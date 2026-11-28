@@ -1,0 +1,130 @@
+{
+ "schema": 2,
+ "versao": "MB-EP23 · React @magic_dequinta: Krenko no turno 1 (28/11/2026)",
+ "chamada": "o krenko do turno um",
+ "falas": [
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "Krenko no turno *UM*… com *ímpeto*! Vai sair um *exército*!",
+   "tts": "Crênco no turno UM… com ímpeto! Vai sair um exército!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Lê a carta.* X é o número de *Goblins que você controla*. No turno um, *só ele*.",
+   "tts": "Lê a carta. Xis é o número de Góblins que você controla. No turno um, só ele."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "Gastou *seis manas* pra fazer *UM* goblin?!",
+   "tts": "Gastou seis manas pra fazer UM góblin?!"
+  },
+  {
+   "quem": "M",
+   "tags": "[bored]",
+   "legenda": "Um agora. Depois *dois*, *quatro*, *oito*: *dobra* todo turno."
+  },
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "Então é só *matar* ele antes!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Com as *Grevas*? *Manto*: ninguém mira nele. *Nem você*."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "*A*: passa o rodo na mesa. *B*: deixa o Krenko viver.",
+   "tts": "Á: passa o rodo na mesa. Bê: deixa o Crênco viver."
+  },
+  {
+   "quem": "M",
+   "tags": "[bored]",
+   "legenda": "Segue pra *próxima correção*."
+  }
+ ],
+ "gap": [
+  0,
+  0.45,
+  -0.06,
+  0.02,
+  -0.08,
+  0.02,
+  0.0,
+  0.38
+ ],
+ "ins": [
+  [
+   2,
+   0.1
+  ],
+  [
+   4,
+   0.1
+  ],
+  [
+   6,
+   0.1
+  ]
+ ],
+ "respiro_max": 0.1,
+ "tempo": {
+  "B": 1.1,
+  "M": 1.15
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -6,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": true
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "abertura": {
+  "ate": 0.4
+ },
+ "sfx_flip": [
+  [
+   5,
+   0.05
+  ]
+ ],
+ "sfx_destaque": [
+  [
+   1,
+   0.1
+  ],
+  [
+   1,
+   0.45
+  ],
+  [
+   3,
+   0.1
+  ],
+  [
+   5,
+   0.15
+  ]
+ ],
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 103.9,
+  "slam_src": 126.3,
+  "stop_len": 2.25,
+  "snap": false
+ }
+}
