@@ -831,7 +831,7 @@ def cena_lista(t, i):
     for j, (n, txt, sub) in enumerate(rows):
         k = eio((t - p[0] - dur * j) / .2)
         if k <= 0: break
-        hl = str(n) == str(L.get('destaque', '')); col = PH if hl else WHITE
+        de = L.get('destaque', ''); hl = str(n) in [str(x) for x in de] if isinstance(de, list) else str(n) == str(de); col = PH if hl else WHITE   # MC-EP11: lista de destaques
         d.text((90 + 30 * (1 - k), y), str(n), font=F(MONOB, 46), fill=(PH if hl else GREY) + (int(255 * k),))
         d.text((170 + 30 * (1 - k), y - 2), txt, font=fit(d, txt, INTB, 44, 520), fill=col + (int(255 * k),))
         d.text((990, y + 26), sub, font=fit(d, sub, MONO, 30, 300), fill=(170, 190, 195, int(255 * k)), anchor='rm'); y += 104
@@ -1106,19 +1106,20 @@ def _logo_circ(key, d, k, anel=(176, 138, 58)):
 def cena_evento_v3(t, i):
     """Ficha do evento numa só composição (MC-EP09 v3): loja (logótipo + nome) → evento → cidade/país com mapa → data →
     números do torneio. p = [t0, 'evento_v3', t_logo, t_mapa, t_alfinete, t_num1, t_num2, t_realce]; D['evento'] (chaves *_v3)."""
-    p = SEQ[i]; E = D['evento']; t0, tl, tm, tp, tn1, tn2, tr = p[0], p[2], p[3], p[4], p[5], p[6], p[7]
+    p = SEQ[i]; E = D[p[8]] if len(p) > 8 else D['evento']; t0, tl, tm, tp, tn1, tn2, tr = p[0], p[2], p[3], p[4], p[5], p[6], p[7]   # MC-EP11: p[8] = chave de outro evento
+    lk = E.get('logo', 'loja')
     im = fundo(t); kp = eio((t - t0) / .3)
     lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
     dl.rounded_rectangle((60, 440, 1020, 1440), 28, fill=(5, 12, 14, int(238 * kp)), outline=(16, 185, 129, int(140 * kp)), width=3)
     dl.line((100, 790, 980, 790), fill=(16, 185, 129, int(70 * kp)), width=2); im.alpha_composite(lay)
     # 1 · loja: logótipo (máscara circular) + nome
-    lg = _logo_circ('loja', 270, (t - tl) / .45) if t >= tl else None
+    lg = _logo_circ(lk, 270, (t - tl) / .45) if t >= tl else None
     if lg is not None:
         im.alpha_composite(lg, (92, 472))
         if tr <= t < tr + .6:                                             # realce quando a voz diz o nome da loja
             kr = (t - tr) / .6; g = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((92 + 4 - 14 * kr, 472 + 4 - 14 * kr, 92 + 282 + 14 * kr, 472 + 282 + 14 * kr), outline=(176, 138, 58, int(200 * (1 - kr))), width=4)
             im.alpha_composite(g)
-    xl = 400 if 'loja' in TERC else 100; d = ImageDraw.Draw(im, 'RGBA')
+    xl = 400 if lk in TERC else 100; d = ImageDraw.Draw(im, 'RGBA')
     kn = eio((t - tl - .2) / .3)
     if kn > 0:
         lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)

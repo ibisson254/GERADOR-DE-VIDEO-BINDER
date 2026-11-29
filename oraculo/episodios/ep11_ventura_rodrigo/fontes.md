@@ -13,7 +13,12 @@ Lidas a 29/11/2026 (agente de leitura web; o TopDeck só abre com JavaScript, po
 | 4 títulos em 2026: 17/01 (1/25, The Windmill Hangout), 07/03 (1/26, Duelos Honra), 19/09 (1/43, Santarém), 03/10 (1/22, Ventura Games) | facto + contagem nossa | cEDH Stats, perfil do jogador (acima) | 29/11 |
 | Ventura Games recebeu 3 etapas do circuito em 2026 (21/02, 06/06, 03/10) | facto | circuito cEDH PT Nationals 2026 no TopDeck (acima) | 29/11 |
 
+| Logótipo da Ventura Games | imagem de terceiros | print do perfil @venturacardgames enviado pelo fundador (29/11/2026 10:09); ver `terceiros/LEIA-ME.md` | 29/11 |
+| Mapa de Portugal, alfinetes em Santarém (39,24 N; 8,69 O) e Barreiro (38,66 N; 9,07 O) | imagem | Natural Earth 1:50m (domínio público) via world-atlas 2.0.2 (`dados/mapa/iberia.json`, cópia do MC-EP09) | 29/11 |
+| Kinnan, Bonder Prodigy (IKO nº 192, Jason Rainville); Kraum (C16 nº 34, Aaron Miller); Tymna (C16 nº 48, Winona Nelson) | imagem + Oracle | Scryfall, `cartas/creditos.json` | 29/11 |
+
 ## Limitações
 - Listas de 100 cartas não lidas: o TopDeck e o Moxfield não abriram nesta sessão. O vídeo não fala do conteúdo das listas.
-- Sem site nem Instagram oficial da Ventura Games encontrados; a morada vem da página do evento (sem número de porta).
-- A pauta toca no Kinnan, objeto do MB-EP05 (Mana & Burn): precisa de decisão do fundador em `nucleo/DECISOES.md`.
+- Instagram da Ventura Games: @venturacardgames (indicado pelo fundador). A morada vem da página do evento (sem número de porta).
+- A pauta toca no Kinnan, objeto do MB-EP05 (Mana & Burn): liberado pelo fundador com a autorização da voz (`nucleo/DECISOES.md` 29/11/2026 10:04).
+- The Windmill Hangout (17/01): o cEDH Stats não mostra a cidade; o vídeo e a legenda não dizem onde foi.

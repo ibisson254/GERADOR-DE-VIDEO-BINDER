@@ -6,7 +6,9 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**MB-EP22 «A Fada Infinita» (28/11/2026, 09h–09h45)**: Splinter Twin + Pestermite, ideia do fundador «duas cartas, turno 4». v2 a pedido do fundador (telas com 3 níveis, prova a 690 px, 43 s; `nucleo/DECISOES.md` 09:30). Vozes autorizadas 09:24 (994 créditos) → PUBLICADO por `eventos.py vozes`. Falta a aprovação final na ficha para o `eventos.py concluir MB-EP22`. Ficha: `manaburn/episodios/ep22_fada_infinita/ficha.md`.
+**MC-EP11 «Ganhou dois seguidos, com decks diferentes» (29/11/2026, 09h40–10h25)**: Rodrigo Costa e Silva, Santarém (Kinnan) e Ventura Games, Barreiro (Kraum + Tymna); loja nova depois de a Mercadia recusar a collab. Voz 464 créditos (autorizada 10:04) → PUBLICADO por `eventos.py vozes`; logótipo da Ventura (print do fundador). Falta a aprovação final na ficha para `eventos.py concluir MC-EP11`. Ficha: `oraculo/episodios/ep11_ventura_rodrigo/ficha.md`. Números do MC-EP09 em `comum/insights/semanas/2026-11-29.md`.
+
+Antes: **MB-EP22 «A Fada Infinita» (28/11/2026, 09h–09h45)**: Splinter Twin + Pestermite, ideia do fundador «duas cartas, turno 4». v2 a pedido do fundador (telas com 3 níveis, prova a 690 px, 43 s; `nucleo/DECISOES.md` 09:30). Vozes autorizadas 09:24 (994 créditos) → PUBLICADO por `eventos.py vozes`. Falta a aprovação final na ficha para o `eventos.py concluir MB-EP22`. Ficha: `manaburn/episodios/ep22_fada_infinita/ficha.md`.
 
 Antes: **Integração Data Binder + Originals (28/11/2026, 02h–08h)**: auditoria do motor, inteligência cultural e reconciliação na `main` (07:53). Evento `episode.completed`: `comum/eventos/LEIA-ME.md`; divergências por confirmar em `nucleo/auditorias/2026-11-28_integracao_data_binder.md`. Sessões que renderizam começam por `sh comum/ferramentas/preparar_ambiente.sh`.
 
