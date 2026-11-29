@@ -29,10 +29,10 @@ FECHO = os.path.join(RAIZ, 'comum', 'outro', 'outro_binder_916.mp4')
 # Áudio por frente (27/11/2026): lufs None = só informativo (música escolhida no Instagram); pico = máximo do true peak;
 # audio True = a frente tem de ter som (voz/trilha), None = vídeo mudo aceite (versão para escolher a música no Instagram).
 #   Lambe-lambe: efeitos próprios a pico −6 dBFS e música no Instagram (lambe-lambe/CONTEXTO.md, «Som nos Reels»).
-#   Órbita: Reels sem áudio, música no Instagram (series.yaml).  TUBO: 25–35 s sem o fecho (oraculo/PERFIL.md, regra de 16/11).
+#   Órbita: Reels sem áudio, música no Instagram (series.yaml).  TUBO: 25–35 s sem o fecho, até 45 s com listas de deck (DECISOES 29/11/2026).
 FRENTES = {
     'manaburn': {'w': 1080, 'h': 1920, 'fps': 30, 'dur': None,     'fecho': True,  'lufs': -14.0, 'pico': -1.0, 'audio': True},
-    'tubo':     {'w': 1080, 'h': 1920, 'fps': 30, 'dur': (25, 35), 'fecho': True,  'lufs': -14.0, 'pico': -1.0, 'audio': True},
+    'tubo':     {'w': 1080, 'h': 1920, 'fps': 30, 'dur': (25, 45), 'fecho': True,  'lufs': -14.0, 'pico': -1.0, 'audio': True},
     'conde':    {'w': 1080, 'h': 1920, 'fps': 30, 'dur': None,     'fecho': True,  'lufs': -14.0, 'pico': -1.0, 'audio': True},
     'orbita':   {'w': 1080, 'h': 1350, 'fps': 30, 'dur': (12, 12), 'fecho': False, 'lufs': None,  'pico': -1.0, 'audio': None},
     'lambe':    {'w': 1080, 'h': 1920, 'fps': 30, 'dur': None,     'fecho': True,  'lufs': None,  'pico': -6.0, 'audio': None},

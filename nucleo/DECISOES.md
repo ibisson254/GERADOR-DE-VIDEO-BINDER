@@ -619,3 +619,11 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 ## 29/11/2026 (10:26) · Meta em Curto: falar de um deck = mostrar a lista
 - **Fundador:** «tem que ser padrão quando falar do deck mostrar a lista, mesmo que você aumente um pouco o vídeo».
 - **Regra:** em todo episódio do TUBO que fala do deck de um jogador, a lista entra no ecrã (cena `decklist`, legível, sem carimbo por cima), mesmo que o vídeo fique mais longo (até 45 s). Sem lista pública verificável: o vídeo não fala do deck como lista e a limitação vai para a ficha e o comentário fixado.
+
+## 29/11/2026 (17:17) · Meta em Curto: melhorias da auditoria do MC-EP11 aplicadas
+- **Fundador:** «Aplique as melhorias de forma eficaz e eficiente e segura depois refaça esse vídeo com as melhorias já implementada. Não consegui a foto do Rodrigo.»
+- **Regras (CONTEXTO §6.4, §7):** listas de deck em páginas paradas (≥ 28 px, quantidade + nome, ≥ 2,5 s por página; numa lista de 100 cartas, as que não são terrenos + rodapé «+ N terrenos»); comparador quando o episódio compara dois decks; duração até 45 s sem fecho quando há listas (o QC do TUBO passa a 25–45 s); foto do campeão pedida antes da voz e registada na ficha, sem foto → silhueta.
+- **Motor (`mc_render.py`, só com chaves novas, regressão dos outros episódios idêntica):** `grade.sem_flash`/`apoio_dim`, `decklist.paginas`, cenas `comparador` e `campeao`, `pergunta1.opcoes` (dois decks + 3 chips), `creditos` (linha de crédito de carta no ecrã).
+- **Processo:** `memoria.py encerramento` exige «Quadro 0» e «Rubrica» nas fichas com data a partir de 29/11/2026.
+- **Em aberto:** a classe do crédito de carta (P0 ou P1) no CHECKLIST não mudou; o motor passa a desenhá-lo.
+- MC-EP11 v3 renderizado com a mesma voz (0 créditos); a v2 continua a ser a publicada até o fundador decidir trocar. Auditoria: `nucleo/auditorias/2026-11-29_auditoria_mc_ep11.md`.

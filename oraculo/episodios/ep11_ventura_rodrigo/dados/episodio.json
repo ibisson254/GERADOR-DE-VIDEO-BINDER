@@ -10,7 +10,17 @@
  "carta_C": "cartas/tymna.png",
  "pergunta1": {
   "sim": "A · TROCO",
-  "nao": "B · NUNCA"
+  "nao": "B · NUNCA",
+  "opcoes": [
+   "A · TROCO DE DECK",
+   "B · NUNCA TROCO",
+   "C · DEPENDE DO META"
+  ],
+  "creditos": [
+   "kinnan",
+   "kraum",
+   "tymna"
+  ]
  },
  "creditos_fecho": [
   "Torneio: Ventura Games · Barreiro · 03/10/2026",
@@ -20,7 +30,7 @@
  "capa_l2": "SEGUIDOS",
  "capa_foco": "2 DECKS",
  "capa_unidade": "KINNAN · KRAUM + TYMNA",
- "saida": "MC_EP11_FINAL_v2.mp4",
+ "saida": "MC_EP11_FINAL_v3.mp4",
  "saida_previa": "MC_EP11_PREVIA.mp4",
  "frases": [
   "O RODRIGO GANHOU DOIS SEGUIDOS. COM DECKS DIFERENTES.",
@@ -35,12 +45,12 @@
  ],
  "voz_cfg": {
   "atempo": 1.0,
-  "alvo_s": 38.0,
+  "alvo_s": 45.0,
   "pausa": 0.15,
   "pausa_min": 0.08,
   "pausas_longas": {
-   "4": 4.0,
-   "6": 4.0,
+   "4": 5.6,
+   "6": 9.0,
    "7": 0.35,
    "8": 0.5
   }
@@ -69,9 +79,14 @@
    "@2+0.1",
    "@2+0.5",
    "@2+2.3",
-   "@2+3.4",
+   99,
    "@2+0.2",
    "evento_santarem"
+  ],
+  [
+   "@2+2.95",
+   "campeao",
+   "campeao"
   ],
   [
    "@3-0.05",
@@ -105,6 +120,11 @@
    "lista_kraum"
   ],
   [
+   "@5>+5.45",
+   "comparador",
+   "comparador_listas"
+  ],
+  [
    "@6-0.05",
    "linha_tempo",
    "@6+1.7"
@@ -131,7 +151,14 @@
   "numero": "2 SEGUIDOS",
   "unidade": "DECKS DIFERENTES",
   "contexto": "Santarém + Barreiro",
-  "heroi": "RODRIGO COSTA E SILVA"
+  "heroi": "RODRIGO COSTA E SILVA",
+  "sem_flash": true,
+  "apoio_dim": 0.12,
+  "creditos": [
+   "kinnan",
+   "kraum",
+   "tymna"
+  ]
  },
  "terceiros": {
   "loja": "terceiros/ventura_logo.png",
@@ -258,7 +285,11 @@
      "verde"
     ]
    ],
-   "selo": "FONTE: cEDH STATS (PERFIL DO JOGADOR) · ORACLE: SCRYFALL"
+   "selo": "FONTE: cEDH STATS (PERFIL DO JOGADOR) · ORACLE: SCRYFALL",
+   "creditos": [
+    "kraum",
+    "tymna"
+   ]
   }
  },
  "linha_tempo": {
@@ -315,28 +346,28 @@
    "TRÊS DOS QUATRO PRIMEIROS JOGAVAM KINNAN."
   ],
   [
-   17.8,
-   20.35,
+   19.4,
+   21.95,
    "DUAS SEMANAS DEPOIS, VENTURA GAMES, NO BARREIRO:"
   ],
   [
-   20.5,
-   23.2,
+   22.1,
+   24.8,
    "VOLTOU AO KRAUM E TYMNA, O PAR QUE MAIS JOGA. E GANHOU."
   ],
   [
-   27.2,
-   30.21,
+   33.8,
+   36.81,
    "EM 2026, JÁ SÃO QUATRO TÍTULOS."
   ],
   [
-   30.56,
-   32.53,
+   37.16,
+   39.13,
    "VOCÊ TROCARIA O DECK QUE ESTÁ GANHANDO?"
   ],
   [
-   33.03,
-   36.4,
+   39.63,
+   43.0,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
  ],
@@ -356,14 +387,14 @@
   "PERF_DEN": "@6+1.1",
   "LEIT": "@7+1.7",
   "LEIT2": "@7+0.9",
-  "DIF": "@7>",
+  "DIF": "@6-0.65",
   "DIF_PT": "@8",
   "DIF_VER": "@8+0.3",
   "DIF_NOTA": "@8+0.6",
   "ASK": "@7",
   "CLOSE": "@8-0.1",
   "CLOSE2": "@8+1",
-  "END": 36.55
+  "END": 43.15
  },
  "abalos": [
   [
@@ -385,6 +416,10 @@
   [
    "@6+1.7",
    12
+  ],
+  [
+   "@5>+5.5",
+   6
   ]
  ],
  "sfx": [
@@ -456,11 +491,6 @@
   ],
   [
    "@2+2.3",
-   "pop",
-   0.45
-  ],
-  [
-   "@2+3.4",
    "pop",
    0.45
   ],
@@ -615,21 +645,83 @@
    0.45
   ],
   [
-   "@3>+0.3",
-   "papel",
-   0.35,
-   3.6
-  ],
-  [
    "@5>+0.15",
    "woosh",
    0.45
   ],
   [
-   "@5>+0.3",
+   "@2+2.95",
+   "woosh",
+   0.4
+  ],
+  [
+   "@2+3.0",
+   "carta",
+   0.4
+  ],
+  [
+   "@2+3.3",
+   "pop",
+   0.4
+  ],
+  [
+   "@3>+0.3",
+   "papel",
+   0.3,
+   1.2
+  ],
+  [
+   "@3>+2.85",
    "papel",
    0.35,
-   3.6
+   0.8
+  ],
+  [
+   "@3>+2.85",
+   "ui",
+   0.3
+  ],
+  [
+   "@5>+0.3",
+   "papel",
+   0.3,
+   1.2
+  ],
+  [
+   "@5>+2.8",
+   "papel",
+   0.35,
+   0.8
+  ],
+  [
+   "@5>+2.8",
+   "ui",
+   0.3
+  ],
+  [
+   "@5>+5.45",
+   "woosh",
+   0.45
+  ],
+  [
+   "@5>+5.5",
+   "pop",
+   0.5
+  ],
+  [
+   "@5>+5.95",
+   "tique",
+   0.3
+  ],
+  [
+   "@5>+6.55",
+   "ui",
+   0.35
+  ],
+  [
+   "@5>+6.8",
+   "ui",
+   0.35
   ]
  ],
  "lista_kinnan": {
@@ -780,9 +872,24 @@
   "chave": [
    "Kinnan, Bonder Prodigy"
   ],
-  "corpo": 27,
-  "entrelinha": 31,
-  "selo": "FONTE: TOPDECK (VIA EDHTOP16) · LISTA DO EVENTO"
+  "corpo": 28,
+  "entrelinha": 32,
+  "selo": "FONTE: TOPDECK (VIA EDHTOP16) · LISTA DO EVENTO",
+  "paginas": [
+   [
+    "COMANDANTE",
+    "CRIATURAS",
+    "ENCANTAMENTOS"
+   ],
+   [
+    "INSTANTÂNEAS",
+    "FEITIÇOS",
+    "ARTEFATOS"
+   ]
+  ],
+  "rodape": "+ 24 TERRENOS · LISTA COMPLETA NOS COMENTÁRIOS",
+  "qtd": true,
+  "so_face": true
  },
  "lista_kraum": {
   "titulo": "LISTA DO CAMPEÃO · BARREIRO · 100 CARTAS",
@@ -933,8 +1040,83 @@
    "Kraum, Ludevic's Opus",
    "Tymna the Weaver"
   ],
-  "corpo": 27,
-  "entrelinha": 31,
-  "selo": "FONTE: TOPDECK (VIA EDHTOP16) · LISTA DO EVENTO"
+  "corpo": 28,
+  "entrelinha": 32,
+  "selo": "FONTE: TOPDECK (VIA EDHTOP16) · LISTA DO EVENTO",
+  "paginas": [
+   [
+    "COMANDANTES",
+    "CRIATURAS",
+    "FEITIÇOS",
+    "ENCANTAMENTOS"
+   ],
+   [
+    "INSTANTÂNEAS",
+    "ARTEFATOS"
+   ]
+  ],
+  "rodape": "+ 25 TERRENOS · LISTA COMPLETA NOS COMENTÁRIOS",
+  "qtd": true,
+  "so_face": true
+ },
+ "campeao": {
+  "titulo": "FICHA DE CAMPEÃO · SANTARÉM",
+  "nome": "RODRIGO\nCOSTA E SILVA",
+  "linhas": [
+   [
+    "POSIÇÃO",
+    "1.º DE 43"
+   ],
+   [
+    "DECK",
+    "KINNAN"
+   ],
+   [
+    "CAMPANHA",
+    "5 V · 0 D · 2 E"
+   ]
+  ],
+  "nota": "Sem foto autorizada do jogador: silhueta (CONTEXTO §6.4)",
+  "selo": "FONTE: TOPDECK (VIA cEDH STATS) · MIDSEASON cEDH PT · 19/09/2026"
+ },
+ "comparador_listas": {
+  "titulo": "AS DUAS LISTAS DO RODRIGO, CARTA A CARTA",
+  "numero": "38 / 100",
+  "sub": "CARTAS IGUAIS NOS DOIS DECKS (13 SÃO TERRENOS)",
+  "iguais_titulo": "NOS DOIS · AS MESMAS 11 INSTANTÂNEAS:",
+  "iguais": [
+   "Force of Will",
+   "Force of Negation",
+   "Pact of Negation",
+   "Fierce Guardianship",
+   "Flusterstorm",
+   "Swan Song",
+   "Mental Misstep",
+   "Mindbreak Trap",
+   "Borne Upon a Wind",
+   "Chain of Vapor",
+   "Snapback"
+  ],
+  "lados": [
+   [
+    "SÓ NO KINNAN · 62",
+    [
+     "Basalt Monolith",
+     "Grim Monolith",
+     "Hullbreaker Horror",
+     "The One Ring"
+    ]
+   ],
+   [
+    "SÓ NO KRAUM + TYMNA · 62",
+    [
+     "Thassa's Oracle",
+     "Demonic Consultation",
+     "Ad Nauseam",
+     "Underworld Breach"
+    ]
+   ]
+  ],
+  "selo": "FONTE: TOPDECK (VIA EDHTOP16) · LISTAS DOS DOIS EVENTOS · CONTAGEM BINDER"
  }
 }

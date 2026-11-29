@@ -1,4 +1,6 @@
-Você trocaria o deck que está ganhando? A) troco · B) nunca. Responda com a letra.
+Você trocaria o deck que está ganhando? A) troco de deck · B) nunca troco · C) depende do meta. Responda com a letra.
+
+As duas listas têm 38 cartas iguais (13 são terrenos), entre elas as mesmas 11 instantâneas: Force of Will, Force of Negation, Pact of Negation, Fierce Guardianship, Flusterstorm, Swan Song, Mental Misstep, Mindbreak Trap, Borne Upon a Wind, Chain of Vapor e Snapback. As outras 62 de cada lista são diferentes.
 
 Os quatro títulos do Rodrigo Costa e Silva em 2026 (cEDH Stats, dados do TopDeck): 17/01 The Windmill Hangout, 1.º de 25, Kraum + Tymna · 07/03 Duelos de Honra (Reboleira), 1.º de 26, Kraum + Tymna · 19/09 MidSeason cEDH PT (Santarém), 1.º de 43, Kinnan · 03/10 Ventura Games (Barreiro), 1.º de 22, Kraum + Tymna.
 

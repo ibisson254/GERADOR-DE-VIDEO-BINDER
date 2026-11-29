@@ -684,7 +684,7 @@ def cena_gancho_grade(t, i):
     # herói: entra no quadro 0 com «tum» (escala 1,12 → 1 em 0,25 s) e fica aceso
     x, y, w = GRADE_POS['A']; k = eio(t / .25); w2 = w * (1.12 - .12 * k); xx, yy = x - (w2 - w) / 2, y - (h(w2) - h(w)) / 2
     c = card_img('A', w2); im.alpha_composite(c, (int(xx), int(yy))); glow_box(im, (int(xx), int(yy), int(xx + c.width), int(yy + c.height)))
-    if t < .12:                                                       # flash do impacto
+    if t < .12 and not g.get('sem_flash'):                            # flash do impacto (MC-EP11 v3: grade.sem_flash tira-o; SHOWRUNNER §4.1.1.3)
         fl = Image.new('RGBA', im.size, (255, 255, 255, int(90 * (1 - t / .12)))); im.alpha_composite(fl)
     d = ImageDraw.Draw(im, 'RGBA'); r = g.get('heroi', '')
     if r:
@@ -701,10 +701,10 @@ def cena_gancho_grade(t, i):
     for j, lado in enumerate(('B', 'C')):
         ka = eio((t - BEAT['HLB'] - .08 * j) / .25)
         if ka <= 0: continue
-        x, y, w = GRADE_POS[lado]; c = card_img(lado, w, 0.45); a = c.getchannel('A').point(lambda v, ka=ka: int(v * ka)); c = c.copy(); c.putalpha(a)
+        x, y, w = GRADE_POS[lado]; c = card_img(lado, w, g.get('apoio_dim', 0.45)); a = c.getchannel('A').point(lambda v, ka=ka: int(v * ka)); c = c.copy(); c.putalpha(a)
         im.alpha_composite(c, (int(x), int(y + 30 * (1 - ka))))
     legenda_topo(im, D.get('pergunta_gancho', ''), 0.0, max(t, .3))
-    selo_txt(im, D.get('selo_fonte', '')); return im.convert('RGB')
+    selo_txt(im, D.get('selo_fonte', '')); credito_carta(im, g.get('creditos', [])); return im.convert('RGB')
 
 def cena_creditos(t, i):
     """Cartão «quem fez»: duas imagens de terceiros em círculo, nomes e ficha do evento (D['creditos'])."""
@@ -796,6 +796,7 @@ def cena_previsao(t, i):
 def cena_pergunta1(t, i):
     """Uma carta grande e a pergunta binária (D['pergunta1'] = {'sim': ..., 'nao': ...})."""
     p = SEQ[i]; im = fundo(t); k = eio((t - p[0]) / .35); pq = D.get('pergunta1', {})
+    if pq.get('opcoes'): return _pergunta_comparar(t, i, p, k, pq)   # MC-EP11 v3: dois decks + 3 chips (CONTEXTO §11)
     c = card_img('A', 470); c2 = c.rotate((1 - k) * 5, expand=True, resample=Image.BICUBIC); im.alpha_composite(c2, (int(540 - c2.width / 2), int(470 + 60 * (1 - k))))
     d = ImageDraw.Draw(im, 'RGBA')
     for j, (s, col, x) in enumerate(((pq.get('sim', 'SIM'), AMBER, 300), (pq.get('nao', 'NÃO'), PH, 780))):
@@ -862,7 +863,9 @@ CENAS.update(gancho_grade=cena_gancho_grade, creditos=cena_creditos, barras=cena
 def cena_decklist(t, i):
     """Impressão da lista inteira em 2 colunas (D['decklist'] = {'titulo','sub','colunas':[[[grupo,[cartas]],...],...],
     'chave':[cartas a verde],'carimbo':[l1,l2],'selo'}); a lista desce como papel de impressora; p[2] = tempo do carimbo."""
-    p = SEQ[i]; im = fundo(t); L = D.get(p[3], {}) if len(p) > 3 else D.get('decklist', {}); d = ImageDraw.Draw(im, 'RGBA')   # MC-EP11: p[3] = chave de outra lista
+    p = SEQ[i]; L = D.get(p[3], {}) if len(p) > 3 else D.get('decklist', {})   # MC-EP11: p[3] = chave de outra lista
+    if L.get('paginas'): return _decklist_paginas(t, i, p, L)         # MC-EP11 v3: páginas paradas (CONTEXTO §6.4)
+    im = fundo(t); d = ImageDraw.Draw(im, 'RGBA')
     d.rounded_rectangle((60, 440, 1020, 1440), 26, fill=(5, 10, 16, 232))
     if L.get('nome'):                                                 # MC-EP09 v4: cabeçalho com o nome do campeão em grande
         kh = eio((t - p[0]) / .3)
@@ -938,8 +941,135 @@ def cena_combo(t, i):
         for j, (a, s, cor) in enumerate(vis):
             k = eio((t - a) / .2); col = PH if cor == 'verde' else ((150, 170, 175) if cor == 'cinza' else WHITE)
             d.text((100 + 20 * (1 - k), y0 + 46 + 62 * j), s, font=fit(d, s, CONDB, 40, 880), fill=col + (int(255 * k),), anchor='lm')
-    topo_fala(im, t); selo_txt(im, C.get('selo', D.get('selo_fonte', ''))); return im.convert('RGB')
+    topo_fala(im, t); selo_txt(im, C.get('selo', D.get('selo_fonte', ''))); credito_carta(im, C.get('creditos', [])); return im.convert('RGB')
 CENAS.update(decklist=cena_decklist, combo=cena_combo)
+
+# ---------- MC-EP11 v3 (29/11/2026, auditoria nucleo/auditorias/2026-11-29_auditoria_mc_ep11.md): lista em páginas
+# paradas, comparador de duas listas, ficha de campeão sem foto, pergunta com dois decks e 3 chips, crédito de carta
+# no ecrã. Tudo só com chaves novas no episodio.json: os episódios antigos não mudam ----------
+_CRED = None
+def credito_carta(im, chaves, y=1556):
+    """Linha de crédito (CONTEXTO §6.4): carta · coleção nº · artista, lida de cartas/creditos.json."""
+    global _CRED
+    if not chaves: return
+    if _CRED is None:
+        f = HERE + 'cartas/creditos.json'; _CRED = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+    partes = []
+    for k in chaves:
+        c = _CRED.get(k)
+        if c: partes.append(f"{c['nome'].split(' // ')[0]} · {c.get('set', '').upper()} {c.get('numero', '')} · {c.get('artista', '')}")
+    if not partes: return
+    d = ImageDraw.Draw(im, 'RGBA'); ls = partes + ['Cartas © Wizards of the Coast · imagens via Scryfall']   # uma carta por linha, ≥ 26 px
+    d.rounded_rectangle((80, y - 6, 1000, y + 34 * len(ls) + 4), 10, fill=(5, 10, 16, 215))
+    for j, s1 in enumerate(ls): d.text((540, y + 16 + 34 * j), s1, font=F(COND, 26), fill=(200, 212, 216) if j < len(partes) else (150, 165, 170), anchor='mm')
+
+def _decklist_paginas(t, i, p, L):
+    """Lista em páginas paradas: L['paginas'] = [[grupo, ...], ...]; cada página fica parada (≥ 2,5 s com a janela
+    da cena), corpo ≥ 28 px, quantidade + nome, cartas-chave a verde; L['rodape'] = o que não coube («+ 24 terrenos…»)."""
+    im = fundo(t); d = ImageDraw.Draw(im, 'RGBA'); corpo = max(28, L.get('corpo', 28)); ls = L.get('entrelinha', 32)
+    grupos = {}
+    for col in L.get('colunas', []):
+        for g, cartas in col: grupos.setdefault(g, []).extend(cartas)
+    pags = L['paginas']; t_fim = SEQ[i + 1][0] if i + 1 < len(SEQ) else p[0] + 5
+    dur = (t_fim - p[0]) / len(pags); n = min(len(pags) - 1, int(max(0, t - p[0]) / dur)); tp = p[0] + n * dur
+    d.rounded_rectangle((60, 440, 1020, 1440), 26, fill=(5, 10, 16, 232))
+    d.text((90, 474), L.get('titulo', ''), font=fit(d, L.get('titulo', ''), MONOB, 30, 760), fill=EM, anchor='lm')
+    pg = f'{n + 1}/{len(pags)}'; d.text((990, 474), pg, font=F(MONOB, 30), fill=PH, anchor='rm')
+    d.text((90, 528), L.get('nome', ''), font=fit(d, L.get('nome', ''), INTB, 60, 900), fill=WHITE, anchor='lm')
+    d.text((90, 582), L.get('sub', ''), font=fit(d, L.get('sub', ''), MONOB, 28, 900), fill=(170, 195, 190), anchor='lm')
+    d.line((90, 608, 990, 608), fill=(16, 185, 129, 90), width=2)
+    linhas = []
+    for g in pags[n]:
+        cs = grupos.get(g, []); linhas.append(('g', f'{g} ({len(cs)})'))
+        linhas += [('c', c) for c in cs]
+    metade = (len(linhas) + 1) // 2; chave = set(L.get('chave', []))
+    k = eio((t - tp) / .22); lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
+    for j, (tipo, s) in enumerate(linhas):
+        ci, r = (0, j) if j < metade else (1, j - metade)
+        x = 100 if ci == 0 else 562; y = 626 + r * ls
+        if tipo == 'g': dl.text((x - 6, y + 2), s, font=F(MONOB, 26), fill=GREY + (255,)); continue
+        nome = s.split(' // ')[0] if L.get('so_face', True) else s; on = s in chave
+        pre = '1  ' if L.get('qtd', True) else ''; fo = F(CONDB, corpo); txt = pre + nome
+        while dl.textlength(txt, font=fo) > 440 and len(nome) > 4: nome = nome[:-1]; txt = pre + nome.rstrip(' ,') + '…'
+        dl.text((x, y), txt, font=fo, fill=(PH if on else (196, 224, 210)) + (255,))
+    lay.putalpha(lay.getchannel('A').point(lambda v: int(v * k))); im.alpha_composite(lay, (int(30 * (1 - k)), 0))
+    rd = L.get('rodape', '')
+    if rd and n == len(pags) - 1:
+        d = ImageDraw.Draw(im, 'RGBA'); d.text((540, 1412), rd, font=fit(d, rd, MONOB, 28, 900), fill=EM, anchor='mm')
+    topo_fala(im, t); selo_txt(im, L.get('selo', D.get('selo_fonte', ''))); return im.convert('RGB')
+
+def cena_comparador(t, i):
+    """Duas listas lado a lado (D[p[2]] = {'titulo','numero','sub','iguais_titulo','iguais':[...],'lados':[[titulo,[cartas]],
+    [titulo,[cartas]]],'selo'}): número de cartas iguais, as iguais citadas e exemplos do que muda. Contagens vêm dos dados."""
+    p = SEQ[i]; C = D.get(p[2], {}); im = fundo(t); d = ImageDraw.Draw(im, 'RGBA')
+    d.rounded_rectangle((60, 440, 1020, 1440), 26, fill=(5, 10, 16, 235), outline=(16, 185, 129, 120), width=3)
+    d.text((540, 482), C.get('titulo', ''), font=fit(d, C.get('titulo', ''), MONOB, 32, 900), fill=EM, anchor='mm')
+    k = eio((t - p[0]) / .3); s = C.get('numero', '')
+    d.text((540, 580), s, font=F(INTB, int(120 * (1.15 - .15 * k))), fill=PH + (int(255 * k),), anchor='mm')
+    d.text((540, 668), C.get('sub', ''), font=fit(d, C.get('sub', ''), MONOB, 32, 900), fill=WHITE + (int(255 * k),), anchor='mm')
+    k2 = eio((t - p[0] - .45) / .3)
+    if k2 > 0:
+        d.text((100, 728), C.get('iguais_titulo', ''), font=fit(d, C.get('iguais_titulo', ''), MONOB, 28, 880), fill=PH + (int(255 * k2),), anchor='lm')
+        ig = C.get('iguais', []); h = (len(ig) + 1) // 2
+        for j, c in enumerate(ig):
+            x = 100 if j < h else 562; y = 766 + (j % h) * 46
+            d.text((x, y), c, font=fit(d, c, CONDB, 34, 440), fill=(196, 224, 210, int(255 * k2)))
+    yb = 766 + ((len(C.get('iguais', [])) + 1) // 2) * 46 + 40
+    for j, (tit, cs) in enumerate(C.get('lados', [])):
+        kk = eio((t - p[0] - 1.1 - .25 * j) / .3)
+        if kk <= 0: continue
+        x = 100 if j == 0 else 562; d.line((x, yb, x + 420, yb), fill=(16, 185, 129, int(120 * kk)), width=2)
+        d.text((x, yb + 30), tit, font=fit(d, tit, MONOB, 28, 430), fill=AMBER + (int(255 * kk),), anchor='lm')
+        for r, c in enumerate(cs): d.text((x, yb + 64 + r * 46), c, font=fit(d, c, CONDB, 34, 430), fill=(230, 236, 238, int(255 * kk)))
+    topo_fala(im, t); selo_txt(im, C.get('selo', D.get('selo_fonte', ''))); return im.convert('RGB')
+
+def _silhueta(w, h):
+    """Silhueta neutra (CONTEXTO §6.4: sem foto autorizada do campeão)."""
+    s = Image.new('RGBA', (w, h), (0, 0, 0, 0)); g = ImageDraw.Draw(s); c = (16, 185, 129, 150)
+    g.ellipse((w * .32, h * .14, w * .68, h * .50), fill=c); g.rounded_rectangle((w * .14, h * .55, w * .86, h * 1.05), int(w * .3), fill=c)
+    return s
+
+def cena_campeao(t, i):
+    """FICHA DE CAMPEÃO (CONTEXTO §6.4): foto autorizada (terceiros[p[3]]) ou, sem ela, silhueta; dados à direita
+    (D[p[2]] = {'titulo','nome','linhas':[[rótulo, valor]],'selo'})."""
+    p = SEQ[i]; C = D.get(p[2], {}); im = fundo(t); d = ImageDraw.Draw(im, 'RGBA'); k = eio((t - p[0]) / .3)
+    d.rounded_rectangle((60, 440, 1020, 1440), 26, fill=(5, 12, 14, 238), outline=(16, 185, 129, 140), width=3)
+    d.text((540, 500), C.get('titulo', 'FICHA DE CAMPEÃO'), font=fit(d, C.get('titulo', 'FICHA DE CAMPEÃO'), MONOB, 40, 880), fill=PH, anchor='mm')
+    x0, y0, w, h = 100, 560, 380, 480
+    d.rounded_rectangle((x0, y0, x0 + w, y0 + h), 18, fill=(8, 20, 18, 255))
+    fk = p[3] if len(p) > 3 else None
+    if fk and fk in TERC: im.alpha_composite(TERC[fk].convert('RGBA').resize((w, h), Image.LANCZOS), (x0, y0))
+    else: im.alpha_composite(_silhueta(w, h), (x0, y0))
+    ys = y0 + int(h * min(1, (t - p[0]) / .5)); d = ImageDraw.Draw(im, 'RGBA')
+    if t - p[0] < .55: d.line((x0, ys, x0 + w, ys), fill=PH + (220,), width=4)          # entrada «scan»
+    for (a, b) in (((x0, y0), (1, 1)), ((x0 + w, y0), (-1, 1)), ((x0, y0 + h), (1, -1)), ((x0 + w, y0 + h), (-1, -1))):
+        d.line((a[0], a[1], a[0] + 50 * b[0], a[1]), fill=PH, width=6); d.line((a[0], a[1], a[0], a[1] + 50 * b[1]), fill=PH, width=6)
+    nome = C.get('nome', ''); xr = 520
+    for j, s in enumerate(nome.split('\n')):
+        d.text((xr + 20 * (1 - k), 600 + j * 74), s, font=fit(d, s, INTB, 68, 470), fill=WHITE + (int(255 * k),), anchor='lm')
+    y = 600 + 74 * len(nome.split('\n')) + 30
+    for j, (rot, val) in enumerate(C.get('linhas', [])):
+        kk = eio((t - p[0] - .2 - .15 * j) / .25)
+        d.text((xr, y), rot, font=F(MONOB, 28), fill=GREY + (int(255 * kk),), anchor='lm')
+        d.text((xr, y + 44), val, font=fit(d, val, INTB, 48, 470), fill=(PH if j == 0 else WHITE) + (int(255 * kk),), anchor='lm'); y += 112
+    nt = C.get('nota', '')
+    if nt: d.text((540, 1400), nt, font=fit(d, nt, MONO, 26, 880), fill=(140, 160, 165), anchor='mm')
+    topo_fala(im, t); selo_txt(im, C.get('selo', D.get('selo_fonte', ''))); return im.convert('RGB')
+
+def _pergunta_comparar(t, i, p, k, pq):
+    """Pergunta de comparação: carta A à esquerda, B (+C) à direita, «VS» e 3 chips em coluna (CONTEXTO §11)."""
+    im = fundo(t); w = 330
+    ca = card_img('A', w); im.alpha_composite(ca, (int(80 - 40 * (1 - k)), 470))
+    cb = card_img('B', 250); cc = card_img('C', 250) if 'C' in CARD else None
+    im.alpha_composite(cb, (int(560 + 40 * (1 - k)), 470))
+    if cc is not None: im.alpha_composite(cc, (int(770 + 40 * (1 - k)), 520))
+    d = ImageDraw.Draw(im, 'RGBA'); d.text((505, 700), 'VS', font=F(INTB, 64), fill=AMBER + (int(255 * k),), anchor='mm')
+    for j, (s, col) in enumerate(zip(pq['opcoes'], (AMBER, PH, EM))):
+        kk = eio((t - p[0] - .3 - .12 * j) / .25); y = 960 + j * 118
+        d.rounded_rectangle((140, y, 940, y + 96), 22, fill=(8, 16, 20, int(245 * kk)), outline=col + (int(255 * kk),), width=5)
+        d.text((540, y + 48), s, font=fit(d, s, INTB, 50, 760), fill=col + (int(255 * kk),), anchor='mm')
+    topo_fala(im, t); credito_carta(im, pq.get('creditos', [])); return im.convert('RGB')
+CENAS.update(comparador=cena_comparador, campeao=cena_campeao)
 
 # ---------- gancho em mosaico + ficha do evento com mapa (MC-EP09 v2, 27/11/2026). Todo o texto e imagens vêm do
 # episodio.json; cenas usadas só por episódios que as pedem (regressão dos outros intacta) ----------

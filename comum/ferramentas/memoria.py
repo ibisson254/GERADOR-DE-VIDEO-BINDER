@@ -204,6 +204,14 @@ def verificar_encerramento(raiz, entrada):
                             ('Ficheiros finais', 'localização do vídeo e da capa na ficha')):
             if marca.lower() not in txt.lower():
                 faltas.append(nome)
+        # Desde 29/11/2026 (auditoria do MC-EP11): a ficha tem os campos do gancho e a rubrica (SHOWRUNNER §4.1–4.2).
+        # Só para fichas cuja data mais antiga é 29/11/2026 ou posterior; as anteriores não são reabertas.
+        datas = [(int(a), int(m), int(d)) for d, m, a in re.findall(r'\b(\d{1,2})/(\d{1,2})/(20\d\d)\b', txt)]
+        if datas and min(datas) >= (2026, 11, 29):
+            for marca, nome in (('Quadro 0', 'campos do gancho na ficha («Quadro 0», SHOWRUNNER §4.1)'),
+                                ('Rubrica', 'rubrica de seleção na ficha (SHOWRUNNER §4.2)')):
+                if marca.lower() not in txt.lower():
+                    faltas.append(nome)
         if entrada['ID'] not in txt:
             faltas.append('ID editorial na ficha')
     if entrada['Estado'] not in ('CONCLUÍDO', 'PUBLICADO'):
