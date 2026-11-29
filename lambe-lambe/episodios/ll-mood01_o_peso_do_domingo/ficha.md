@@ -74,5 +74,11 @@ Guardados e partilhas por alcance; tempo médio de visualização vs 15 s. UTM d
 - **Passagens:** «água a escorrer»: a imagem seguinte desce sobre a anterior como água no vidro, com frente irregular e escorridos (1,0 s); cada píxel mostra uma arte ou a outra, sem mistura de cores fora da borda.
 - **QC v2 (chuva provisória):** 15,000 s, 450 quadros, 1080×1920, 30 fps, sem áudio, `qc_video` sem problemas, 0 pretos, PSNR das artes 39,7–41,4 dB.
 
+## v3 · pedido do fundador (29/11/2026, 19:42)
+«Faça transições mais suaves e elegantes e textura nas bordas das ilustrações.» Mesmo `reel_v2.py`:
+- **Bordas:** papel de impressão desfiado (irregular em três escalas, fibras soltas, orla clara da alma do papel); só a margem exterior (≤ ~10 px no ecrã) é afetada, o interior da ilustração fica intacto (PSNR 39,6–41,3 dB).
+- **Passagens:** 1,4 s, frente da água larga e difusa (±150 px), com aceleração e travagem suaves e percurso só sobre a ilustração (antes atravessava o ecrã todo e passava na arte em ~0,3 s). Maior salto de luminância entre quadros: 2,1 níveis (era 5,1).
+- Contrapartida: com 7 cartas, as do meio ficam ~0,5 s sem passagem; se precisar de mais respiração, passar a 6 cartas ou `LAV = 1.1`.
+
 ## Handoff
-29/11/2026 (19h50): v2 com chuva provisória entregue; à espera do vídeo do Pexels para o render final. (19h: v1 entregue.) Falta: o fundador ver no telemóvel, escrever «Aprovação final: <nome> · <data>» nesta ficha e publicar com a música. Depois: `eventos.py concluir LL-MOOD01 --qc lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/qc.json`.
+29/11/2026 (20h05): v3 (passagens suaves, bordas de papel) entregue, com chuva provisória; à espera do vídeo do Pexels. Antes, 19h50: v2 com chuva provisória entregue; à espera do vídeo do Pexels para o render final. (19h: v1 entregue.) Falta: o fundador ver no telemóvel, escrever «Aprovação final: <nome> · <data>» nesta ficha e publicar com a música. Depois: `eventos.py concluir LL-MOOD01 --qc lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/qc.json`.

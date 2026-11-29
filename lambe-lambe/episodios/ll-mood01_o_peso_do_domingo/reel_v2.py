@@ -18,7 +18,7 @@ CARTAS = [('Drown in Sorrow', 'bng', '65'), ('Moorland Haunt', 'isd', '244'), ('
           ('Haunted Fengraf', 'dka', '157'), ('Bereaved Survivor', 'mid', '4'), ('Silent Departure', 'isd', '75'),
           ('Farewell', 'neo', '13')]
 TB = [0, 2.6, 4.5, 6.4, 8.3, 10.3, 12.2, 15.0]     # 1.ª e última mais longas; meio a ~1,9 s
-LAV = 1.0                                             # duração da passagem (a água desce sobre a imagem)
+LAV = 1.4                                             # duração da passagem (a água desce sobre a imagem)
 LARG = 1000                                           # largura da ilustração no ecrã
 CY = 875                                              # centro vertical (fim em y≈1250, acima dos botões do Reels)
 
@@ -82,13 +82,31 @@ def fundo_sintetico(seed=4):
         yield f + r.normal(0, 1.6, (CH, CW, 1)).astype(np.float32)
 
 # ------------------------------------------------------------------ cartas e passagens
+def borda_papel(h, w, seed):
+    """textura nas bordas (pedido do fundador, 19:42): papel de impressão com a borda desfiada, irregular em várias
+    escalas, com fibras soltas. Come no máximo ~6 px da origem (~10 px no ecrã) na margem; o interior fica intacto."""
+    r = np.random.default_rng(100 + seed); H, W = h + 8, w + 8
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.minimum(np.minimum(xx - 4, W - 5 - xx), np.minimum(yy - 4, H - 5 - yy))          # distância à borda (px)
+    n = sum(cv2.GaussianBlur(r.normal(0, 1, (H, W)).astype(np.float32), (0, 0), sg) * k for sg, k in ((18, 1.6), (5, .9), (1.2, .5)))
+    n = n / (n.std() + 1e-6)
+    lim = 2.6 + 1.1 * n                                                                      # onde o papel acaba
+    al = np.clip((d - lim) / 1.6 + .5, 0, 1)
+    fib = (r.random((H, W)) < .006).astype(np.float32)                                     # fibras soltas na orla
+    fib = cv2.GaussianBlur(cv2.dilate(fib, np.ones((1, 3), np.uint8)), (0, 0), .6) * ((d > lim - 3) & (d < lim + 1))
+    al = np.clip(np.maximum(al, fib * .8), 0, 1)
+    rim = np.clip(1 - np.abs(d - lim - 1.4) / 1.3, 0, 1) * .55 * (.6 + .4 * np.clip(n * .5 + .5, 0, 1))   # alma clara do papel rasgado
+    return al, rim.astype(np.float32)
+
 def prep(cache):
     out = []
     for nome, st, num in CARTAS:
         im, meta = arte(cache, nome, st, num)
         h, w = im.shape[:2]; s = LARG / w
-        al = np.zeros((h + 8, w + 8), np.float32); al[4:-4, 4:-4] = 1     # borda limpa de impressão
-        out.append(dict(im=cv2.copyMakeBorder(im, 4, 4, 4, 4, cv2.BORDER_REPLICATE), al=al, s=s, meta=meta, h=h * s))
+        al, rim = borda_papel(h, w, len(out))
+        im = cv2.copyMakeBorder(im, 4, 4, 4, 4, cv2.BORDER_REPLICATE).astype(np.float32)
+        im = (im * (1 - rim[..., None]) + np.array((196, 200, 204), np.float32) * rim[..., None])   # só a orla (≤ 3 px)
+        out.append(dict(im=im, al=al, s=s, meta=meta, h=h * s))
     return out
 
 def matriz(c, i, t):
@@ -111,10 +129,10 @@ COLS = [cv2.GaussianBlur(rngm.normal(0, 1, (1, CW)).astype(np.float32), (0, 0), 
 GOTAS = [np.where(rngm.random(CW) < .006, rngm.uniform(40, 120, CW), 0).astype(np.float32) for _ in range(len(CARTAS))]
 def lavagem(j, u):
     """máscara da passagem: a nova imagem desce como água pelo vidro (frente irregular, com escorridos à frente)"""
-    off = COLS[j] / (np.abs(COLS[j]).max() + 1e-6) * 55 + cv2.GaussianBlur(GOTAS[j][None], (0, 0), 7).ravel() * 9
-    frente = -260 + u * (CH + 600)                           # posição da água (y), por coluna
+    off = COLS[j] / (np.abs(COLS[j]).max() + 1e-6) * 70 + cv2.GaussianBlur(GOTAS[j][None], (0, 0), 14).ravel() * 9
+    frente = (CY - 560) + ss(0, 1, u) * 1120   # só atravessa a ilustração: toda a passagem é visível                           # posição da água (y), por coluna
     y = np.arange(CH, dtype=np.float32)[:, None]
-    return ss(-48, 48, (frente + off)[None, :] - y)          # 1 acima da frente (já lavado), 0 abaixo
+    return ss(-150, 150, (frente + off)[None, :] - y)          # 1 acima da frente (já lavado), 0 abaixo
 
 def sombra(al):
     return cv2.GaussianBlur(al, (0, 0), 22) * .55
