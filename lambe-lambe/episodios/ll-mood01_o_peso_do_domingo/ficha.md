@@ -66,5 +66,13 @@ Guardados e partilhas por alcance; tempo médio de visualização vs 15 s. UTM d
 ## Ficheiros finais (não versionados)
 `/mnt/project-files/lambe-lambe/ll-mood01/`: `O_PESO_DO_DOMINGO_FINAL.mp4`, `O_PESO_DO_DOMINGO_FOLHA_CONTACTO.png`, `folha_contacto_qc.png`, `reel.py`, `QC.md`.
 
+## v2 · pedido do fundador (29/11/2026, 19:24)
+«Coloque um vídeo de chuva no fundo […] melhore a hierarquia visual das cartas, coloque mais cartas que tenham ilustrações melancólicas […] e melhore as transformações». Script `reel_v2.py` (`reel.py` fica como registo da v1).
+- **Fundo:** vídeo de chuva no vidro de banco livre, escolhido: Pexels 32661246 «Rainy Window View with Drops on Glass» (Soner Sen, licença Pexels, vertical 2160×3840, 13 s → esticado para 15 s). A cloud não consegue descarregar do Pexels/Pixabay: o fundador descarrega e envia; até lá, a v2 usa uma chuva sintetizada provisória (`O_PESO_DO_DOMINGO_v2_CHUVA_PROVISORIA.mp4`). Render final: `python3 -I reel_v2.py <cache> O_PESO_DO_DOMINGO_FINAL_v2.mp4 --chuva <video>`. Grade fria, escurecida e desfocada só no fundo.
+- **Cartas (7):** Drown in Sorrow · Moorland Haunt (isd 244, James Paick) · Fading Hope · Haunted Fengraf (dka 157, Adam Paquette) · Bereaved Survivor · Silent Departure (isd 75, John Avon) · Farewell. As quatro do fundador mantêm a ordem relativa. Candidatas vistas e postas de parte: Memory's Journey (nudez), Grief, Forlorn Pseudamma, Doomed Traveler e outras (menos melancólicas ou com ação). `cartas_v2.json`.
+- **Hierarquia:** uma ilustração de cada vez, 1000 px (93 % da largura), sozinha e iluminada sobre a chuva escura; sombra suave; aproximação lenta 4 % com leve descida. Tempos: 2,6 s na 1.ª, ~1,9 s no meio, 2,8 s na última (Farewell assenta até parar).
+- **Passagens:** «água a escorrer»: a imagem seguinte desce sobre a anterior como água no vidro, com frente irregular e escorridos (1,0 s); cada píxel mostra uma arte ou a outra, sem mistura de cores fora da borda.
+- **QC v2 (chuva provisória):** 15,000 s, 450 quadros, 1080×1920, 30 fps, sem áudio, `qc_video` sem problemas, 0 pretos, PSNR das artes 39,7–41,4 dB.
+
 ## Handoff
-29/11/2026 (19h): render final validado e entregue. Falta: o fundador ver no telemóvel, escrever «Aprovação final: <nome> · <data>» nesta ficha e publicar com a música. Depois: `eventos.py concluir LL-MOOD01 --qc lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/qc.json`.
+29/11/2026 (19h50): v2 com chuva provisória entregue; à espera do vídeo do Pexels para o render final. (19h: v1 entregue.) Falta: o fundador ver no telemóvel, escrever «Aprovação final: <nome> · <data>» nesta ficha e publicar com a música. Depois: `eventos.py concluir LL-MOOD01 --qc lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/qc.json`.

@@ -1,0 +1,93 @@
+[
+ {
+  "nome": "Drown in Sorrow",
+  "set": "bng",
+  "numero": "65",
+  "artista": "Noah Bradley",
+  "scryfall_id": "287c7570-8080-43dc-a586-963e15566446",
+  "illustration_id": "286a90a1-57b8-4f32-bb6a-05cfb9b01e8b",
+  "art_crop": "https://cards.scryfall.io/art_crop/front/2/8/287c7570-8080-43dc-a586-963e15566446.jpg",
+  "px": [
+   616,
+   452
+  ]
+ },
+ {
+  "nome": "Moorland Haunt",
+  "set": "isd",
+  "numero": "244",
+  "artista": "James Paick",
+  "scryfall_id": "1d5569e3-278c-4cf3-860e-712010333fe6",
+  "illustration_id": "f6681f3b-d94d-49f1-9539-6dfc09ef5a98",
+  "art_crop": "https://cards.scryfall.io/art_crop/front/1/d/1d5569e3-278c-4cf3-860e-712010333fe6.jpg",
+  "px": [
+   616,
+   452
+  ]
+ },
+ {
+  "nome": "Fading Hope",
+  "set": "mid",
+  "numero": "51",
+  "artista": "Rovina Cai",
+  "scryfall_id": "c2fb1fff-12be-4bd5-8dba-c36e84d49651",
+  "illustration_id": "a2df9eff-d8e0-43f1-b554-cc67c778517e",
+  "art_crop": "https://cards.scryfall.io/art_crop/front/c/2/c2fb1fff-12be-4bd5-8dba-c36e84d49651.jpg",
+  "px": [
+   626,
+   457
+  ]
+ },
+ {
+  "nome": "Haunted Fengraf",
+  "set": "dka",
+  "numero": "157",
+  "artista": "Adam Paquette",
+  "scryfall_id": "84bca9e1-c0b7-4dce-9ee4-370db2c322b6",
+  "illustration_id": "b70f0b97-d169-46a2-82f6-c6f92f31d930",
+  "art_crop": "https://cards.scryfall.io/art_crop/front/8/4/84bca9e1-c0b7-4dce-9ee4-370db2c322b6.jpg",
+  "px": [
+   616,
+   452
+  ]
+ },
+ {
+  "nome": "Bereaved Survivor",
+  "set": "mid",
+  "numero": "4",
+  "artista": "Zara Alfonso",
+  "scryfall_id": "4adee830-62fd-4ab4-b1c6-a8bbe15331d1",
+  "illustration_id": "ea82c687-05a5-4dfe-8c64-8ecf9e127dab",
+  "art_crop": "https://cards.scryfall.io/art_crop/front/4/a/4adee830-62fd-4ab4-b1c6-a8bbe15331d1.jpg",
+  "px": [
+   626,
+   457
+  ]
+ },
+ {
+  "nome": "Silent Departure",
+  "set": "isd",
+  "numero": "75",
+  "artista": "John Avon",
+  "scryfall_id": "a18dea16-d535-4310-94ff-836645253d73",
+  "illustration_id": "1287f1e5-a5b6-48ee-884a-abde9cb5bb1c",
+  "art_crop": "https://cards.scryfall.io/art_crop/front/a/1/a18dea16-d535-4310-94ff-836645253d73.jpg",
+  "px": [
+   616,
+   452
+  ]
+ },
+ {
+  "nome": "Farewell",
+  "set": "neo",
+  "numero": "13",
+  "artista": "Seb McKinnon",
+  "scryfall_id": "e1068723-d1ef-4007-97d9-b10dccdbade4",
+  "illustration_id": "c235fd39-b850-46df-9a26-d3330f925627",
+  "art_crop": "https://cards.scryfall.io/art_crop/front/e/1/e1068723-d1ef-4007-97d9-b10dccdbade4.jpg",
+  "px": [
+   626,
+   457
+  ]
+ }
+]
