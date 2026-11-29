@@ -4,6 +4,11 @@ Histórico do `STATUS.md` até 26/11/2026 (14h30), copiado sem alterações quan
 
 ---
 
+## Arquivado a 29/11/2026 (LL-MOOD01)
+
+Antes: **Integração Data Binder + Originals (28/11/2026, 02h–08h)**: auditoria do motor, inteligência cultural e reconciliação na `main` (07:53). Evento `episode.completed`: `comum/eventos/LEIA-ME.md`; divergências por confirmar em `nucleo/auditorias/2026-11-28_integracao_data_binder.md`. Sessões que renderizam começam por `sh comum/ferramentas/preparar_ambiente.sh`.
+
+
 ## Arquivado a 28/11/2026 (07h55) · merge da auditoria, inteligência cultural e reconciliação
 
 Saiu do STATUS porque os quatro episódios passaram a PUBLICADO na reconciliação de 28/11 e as duas branches foram integradas na `main`.

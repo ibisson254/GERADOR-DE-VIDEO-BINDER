@@ -1,0 +1,70 @@
+# Ficha · Lambe-lambe · LL-MOOD01 · «O peso do domingo»
+
+## Identificação
+- ID editorial: LL-MOOD01 (Reel experimental de atmosfera; prefixo novo `MOOD`)
+- Estado no registo: EM PRODUÇÃO (render final validado; falta a aprovação final do fundador e a publicação, que é do fundador)
+- Origem: missão de produção do fundador, 29/11/2026 (18:34): «O peso do domingo», melancolia do fim de domingo, 4 cartas pela ordem dada, 15 s, mudo, sem texto. Música escolhida pelo fundador: *Everything In Its Right Place* (Radiohead), adicionada por ele na biblioteca de áudio do Instagram.
+
+## Classificação
+- Frente: **Lambe-lambe** (espontânea). Peça emocional, não publicitária.
+- Formato: Reel 9:16, 1080×1920, 30 fps, **15,000 s exatos (450 quadros)**, **sem faixa de áudio**.
+- Motor: `reel.py` (nesta pasta). Zero créditos externos.
+
+## Exceções pontuais pedidas pelo fundador (não mudam a identidade da frente)
+- Sem o rosa do Lambe-lambe: paleta azul-ardósia, azul-petróleo escuro, cinzento frio e papel envelhecido.
+- Sem texto, legendas, títulos, logótipo, autocolantes, CTA, **fecho do scanner** (exceção à regra de AGENTS.md §2, pedida explicitamente na missão), efeitos sonoros nem música no ficheiro.
+- Não usa a linguagem do `kit_video` (cartazes que voam e batem, tremor, som próprio): o motor genérico não foi alterado. O script reutiliza do `kit_carrossel` a fibra real do papel (`motor_padrao.kraft`) e as bordas rasgadas (`compor.rasgo_alpha`).
+
+## Originalidade (`memoria.py pauta`, 29/11/2026)
+PAUTA LIVRE: sem conflito no registo (objetos: Drown in Sorrow, Fading Hope, Bereaved Survivor, Farewell; tema: melancolia do fim de domingo).
+
+## Gancho visual (SHOWRUNNER §4.1, adaptado a peça sem texto)
+1. Quadro 0: a ilustração de Drown in Sorrow já colada no muro, figura curvada sob o céu em brasa; nada antes dela
+2. Objeto: quatro artes oficiais de Magic, só a ilustração
+3. Ação: câmara que observa, quase imóvel; dissoluções lentas
+4. Som: a música do fundador, no Instagram
+5. Descoberta até 3 s: o contraste do vermelho da 1.ª arte com o muro frio
+6. Promessa: uma sensação, não uma história
+7. Pagamento: Farewell que fica e assenta, sem mensagem
+
+## Rubrica (SHOWRUNNER §4.2, 1–5, medida na folha de contacto sem som)
+Impacto do gancho 4 · originalidade 4 · compreensão 4 (não há nada a compreender, só a sentir) · potencial visual 4 · partilha 3 · recompensa 3 · identidade 3 (exceção pedida: sem rosa nem fecho). Relevância, clareza e identidade > 2.
+
+## Cartas (ordem obrigatória) e arte
+Não vieram imagens de referência anexadas (os uploads do projeto são prints de outras missões). Usada a arte oficial do Scryfall (`art_crop`, só a área da ilustração), impressão original de cada ilustração, conferida pelo nome no JSON antes de usar (`cartas.json`):
+
+| # | Carta | Impressão | Artista | Tempo |
+|---|---|---|---|---|
+| 1 | Drown in Sorrow | Born of the Gods (bng 65) | Noah Bradley | 0–3,75 s |
+| 2 | Fading Hope | Innistrad: Midnight Hunt (mid 51) | Rovina Cai | 3,75–7,5 s |
+| 3 | Bereaved Survivor (face da frente) | Innistrad: Midnight Hunt (mid 4) | Zara Alfonso | 7,5–11,25 s |
+| 4 | Farewell | Kamigawa: Neon Dynasty (neo 13) | Seb McKinnon | 11,25–15 s |
+
+Integridade: a ilustração inteira (sem moldura, nome, custo nem texto), sem filtro, sem cor alterada, proporção preservada; só escala (Lanczos, ~1,55×; a arte do Scryfall tem ~626 px de largura) e uma inclinação de 0,2–0,35° de «colado à mão». Luz, vinheta, profundidade e grão só no muro.
+
+## Direção
+- Muro físico: duas gerações de cartazes velhos colados em grelha solta, a de cima rasgada com a alma branca do papel à vista, fibra real, rugas, marcas de cola; luz fria de janela de cima à esquerda; muro escuro para a ilustração ser a única luz da cena.
+- Câmara: 1 Drown aproxima 4 % e a imagem desce devagar (peso); 2 Fading deriva lateral lenta; 3 Bereaved quase imóvel (0,7 %); 4 Farewell aproxima e assenta até parar no último quadro. Respiração de câmara sub-píxel.
+- Passagens: dissolução de 1,2 s centrada em 3,75 / 7,5 / 11,25 s, curva suave, cada carta num sítio diferente do muro (uma memória substitui outra). Sem fade a preto: o último quadro é a Farewell limpa.
+
+## Produção
+```
+sh comum/ferramentas/preparar_ambiente.sh --sem-fontes
+python3 -I lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/reel.py <cache> O_PESO_DO_DOMINGO_FINAL.mp4   # ~2 min, 4 núcleos
+```
+v1 rejeitada no QC visual (muro em retalhos contrastados, parecia camuflado/digital) → v2/v3 com cartazes em camadas; v3 subiu a ilustração 55 px e estreitou para 950 px para ficar acima dos botões do Reels.
+
+## Controlo de qualidade (29/11/2026) · ver `QC.md`
+Passou. `qc.json` nesta pasta.
+
+## Publicação (fundador)
+No Instagram: Adicionar áudio → *Everything In Its Right Place* (Radiohead). Sugestão: o trecho de abertura (teclado), para o ritmo lento casar com as dissoluções. Legenda e créditos dos artistas na legenda (o vídeo não tem texto).
+
+## Métrica
+Guardados e partilhas por alcance; tempo médio de visualização vs 15 s. UTM do link: `utm_campaign=LL-MOOD01`.
+
+## Ficheiros finais (não versionados)
+`/mnt/project-files/lambe-lambe/ll-mood01/`: `O_PESO_DO_DOMINGO_FINAL.mp4`, `O_PESO_DO_DOMINGO_FOLHA_CONTACTO.png`, `folha_contacto_qc.png`, `reel.py`, `QC.md`.
+
+## Handoff
+29/11/2026 (19h): render final validado e entregue. Falta: o fundador ver no telemóvel, escrever «Aprovação final: <nome> · <data>» nesta ficha e publicar com a música. Depois: `eventos.py concluir LL-MOOD01 --qc lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/qc.json`.

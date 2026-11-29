@@ -627,3 +627,7 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 - **Processo:** `memoria.py encerramento` exige «Quadro 0» e «Rubrica» nas fichas com data a partir de 29/11/2026.
 - **Em aberto:** a classe do crédito de carta (P0 ou P1) no CHECKLIST não mudou; o motor passa a desenhá-lo.
 - MC-EP11 v3 renderizado com a mesma voz (0 créditos); a v2 continua a ser a publicada até o fundador decidir trocar. Auditoria: `nucleo/auditorias/2026-11-29_auditoria_mc_ep11.md`.
+
+## 29/11/2026 (18:34) · Lambe-lambe: exceção pontual LL-MOOD01 «O peso do domingo»
+- **Fundador (missão):** Reel de 15 s sem texto, sem logótipo, sem fecho do scanner, sem som, sem o rosa do Lambe-lambe; «Esta é uma exceção visual pontual, não uma alteração da identidade permanente da frente.»
+- **Aplicação:** só no LL-MOOD01 (script próprio; `kit_video` não alterado). As regras da frente e o fecho obrigatório continuam para os outros vídeos.

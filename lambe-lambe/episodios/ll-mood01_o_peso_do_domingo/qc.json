@@ -1,0 +1,48 @@
+{
+  "video": "O_PESO_DO_DOMINGO_FINAL.mp4",
+  "frente": "lambe",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 15.0,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 15.0,
+    "acodec": null,
+    "arate": null,
+    "adur": null,
+    "mb": 33.9
+  },
+  "duracao_sem_fecho": 15.0,
+  "lufs": null,
+  "pico_dbtp": null,
+  "alvo_audio": {
+    "lufs": null,
+    "pico_max": -6.0,
+    "som_obrigatorio": null
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
+  },
+  "cortes_s": [],
+  "quadros_na_folha": 15,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}
