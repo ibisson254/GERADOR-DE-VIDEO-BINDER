@@ -609,3 +609,9 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 - **Fundador (cartão, 09:11):** «Sim, nos próximos episódios».
 - **Regra:** episódios novos do TUBO com ducking de **20 dB** sob a voz (`ducking_db: 20`; `oraculo/CONTEXTO.md` §7.1, motor `audio_final`). A trilha continua igual nas pausas, no corte seco e no fecho; −14 LUFS no ficheiro final. Publicados e aprovados não se refazem. Conferir no próximo episódio se o Instagram passa a traduzir.
 
+
+## 29/11/2026 (09:41–10:09) · MC-EP11: loja nova em Portugal depois da recusa da Mercadia; Kinnan liberado
+- **Contexto:** o fundador mandou os números do MC-EP09 (1.455 visualizações, 13 guardados, 5 seguidores, perfis portugueses) e contou que a Mercadia não aceitou a collab; pediu outra loja portuguesa para o TUBO.
+- **Fundador (cartões):** Ventura Games, Barreiro (09:58); «Autorizo a voz» do roteiro do MC-EP11, ~430 créditos estimados, 464 gastos (10:04). Instagram e logótipo da loja enviados por ele (@venturacardgames, 10:04 e 10:09).
+- **Kinnan:** `memoria.py pauta` bloqueou por semelhança com o MB-EP05 (Mana & Burn, preço do Knacksaw Clique). No MC-EP11 é só o comandante do campeão; a liberação foi anunciada no pedido de autorização e aceite com a voz.
+- **Abordagem às lojas (proposta, contactos ficam com o fundador):** episódio editorial primeiro, sem parceria declarada; depois oferecer o vídeo à loja com os números; contactar também a cEDH PT, que organiza o circuito português.

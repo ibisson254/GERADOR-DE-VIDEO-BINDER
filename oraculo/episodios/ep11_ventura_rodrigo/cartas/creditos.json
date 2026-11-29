@@ -1,0 +1,29 @@
+{
+ "kraum": {
+  "nome": "Kraum, Ludevic's Opus",
+  "colecao": "Commander 2016",
+  "set": "C16",
+  "numero": "34",
+  "artista": "Aaron Miller",
+  "scryfall": "https://scryfall.com/card/c16/34/kraum-ludevics-opus",
+  "oracle": "Flying, haste\nWhenever an opponent casts their second spell each turn, draw a card.\nPartner (You can have two commanders if both have partner.)"
+ },
+ "tymna": {
+  "nome": "Tymna the Weaver",
+  "colecao": "Commander 2016",
+  "set": "C16",
+  "numero": "48",
+  "artista": "Winona Nelson",
+  "scryfall": "https://scryfall.com/card/c16/48/tymna-the-weaver",
+  "oracle": "Lifelink\nAt the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards.\nPartner (You can have two commanders if both have partner.)"
+ },
+ "kinnan": {
+  "nome": "Kinnan, Bonder Prodigy",
+  "colecao": "Ikoria: Lair of Behemoths",
+  "set": "IKO",
+  "numero": "192",
+  "artista": "Jason Rainville",
+  "scryfall": "https://scryfall.com/card/iko/192/kinnan-bonder-prodigy",
+  "oracle": "Whenever you tap a nonland permanent for mana, add one mana of any type that permanent produced.\n{5}{G}{U}: Look at the top five cards of your library. You may put a non-Human creature card from among them onto the battlefield. Put the rest on the bottom of your library in a random order."
+ }
+}

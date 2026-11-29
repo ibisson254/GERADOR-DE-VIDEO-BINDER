@@ -1,0 +1,59 @@
+{
+  "video": "MC_EP11_FINAL.mp4",
+  "frente": "tubo",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 32.716,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 32.633333,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 32.716,
+    "mb": 22.5
+  },
+  "duracao_sem_fecho": 28.85,
+  "lufs": -14.0,
+  "pico_dbtp": -3.4,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      30.4,
+      30.87
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 1.6,
+    "inicio_s": 28.85
+  },
+  "cortes_s": [
+    0.03,
+    3.5,
+    6.53,
+    25.23,
+    28.87
+  ],
+  "quadros_na_folha": 33,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}
