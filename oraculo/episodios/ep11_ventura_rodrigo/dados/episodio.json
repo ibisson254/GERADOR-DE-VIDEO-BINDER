@@ -20,7 +20,7 @@
  "capa_l2": "SEGUIDOS",
  "capa_foco": "2 DECKS",
  "capa_unidade": "KINNAN · KRAUM + TYMNA",
- "saida": "MC_EP11_FINAL.mp4",
+ "saida": "MC_EP11_FINAL_v2.mp4",
  "saida_previa": "MC_EP11_PREVIA.mp4",
  "frases": [
   "O RODRIGO GANHOU DOIS SEGUIDOS. COM DECKS DIFERENTES.",
@@ -35,10 +35,12 @@
  ],
  "voz_cfg": {
   "atempo": 1.0,
-  "alvo_s": 30.0,
+  "alvo_s": 38.0,
   "pausa": 0.15,
   "pausa_min": 0.08,
   "pausas_longas": {
+   "4": 4.0,
+   "6": 4.0,
    "7": 0.35,
    "8": 0.5
   }
@@ -76,6 +78,12 @@
    "lista"
   ],
   [
+   "@3>+0.15",
+   "decklist",
+   999,
+   "lista_kinnan"
+  ],
+  [
    "@4-0.05",
    "evento_v3",
    "@4+0.15",
@@ -89,6 +97,12 @@
    "@5-0.05",
    "combo",
    "par"
+  ],
+  [
+   "@5>+0.15",
+   "decklist",
+   999,
+   "lista_kraum"
   ],
   [
    "@6-0.05",
@@ -120,10 +134,11 @@
   "heroi": "RODRIGO COSTA E SILVA"
  },
  "terceiros": {
-  "loja": "terceiros/ventura_logo.png"
+  "loja": "terceiros/ventura_logo.png",
+  "vault": "terceiros/vault01_logo.png"
  },
  "evento_santarem": {
-  "logo": "nenhum",
+  "logo": "vault",
   "mapa": "dados/mapa/iberia.json",
   "caixa": [
    -10.2,
@@ -139,10 +154,10 @@
   "cidade": "SANTARÉM",
   "pais": "PORTUGAL",
   "loja_linhas": [
-   "MIDSEASON",
-   "cEDH PT"
+   "VAULT",
+   "01"
   ],
-  "evento_v3": "VAULT 01 · CIRCUITO cEDH PT",
+  "evento_v3": "MIDSEASON cEDH PT",
   "data_v3": "19.09.2026",
   "numeros_v3": [
    [
@@ -155,7 +170,7 @@
    ]
   ],
   "credito_mapa": "Mapa: Natural Earth",
-  "selo": "FONTE: TOPDECK (VIA cEDH STATS) · MIDSEASON cEDH PT"
+  "selo": "FONTE: TOPDECK (VIA cEDH STATS) · LOGÓTIPO: VAULT 01"
  },
  "evento": {
   "mapa": "dados/mapa/iberia.json",
@@ -300,28 +315,28 @@
    "TRÊS DOS QUATRO PRIMEIROS JOGAVAM KINNAN."
   ],
   [
-   13.95,
-   16.5,
+   17.8,
+   20.35,
    "DUAS SEMANAS DEPOIS, VENTURA GAMES, NO BARREIRO:"
   ],
   [
-   16.65,
-   19.35,
+   20.5,
+   23.2,
    "VOLTOU AO KRAUM E TYMNA, O PAR QUE MAIS JOGA. E GANHOU."
   ],
   [
-   19.5,
-   22.51,
+   27.2,
+   30.21,
    "EM 2026, JÁ SÃO QUATRO TÍTULOS."
   ],
   [
-   22.86,
-   24.83,
+   30.56,
+   32.53,
    "VOCÊ TROCARIA O DECK QUE ESTÁ GANHANDO?"
   ],
   [
-   25.33,
-   28.7,
+   33.03,
+   36.4,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
  ],
@@ -348,7 +363,7 @@
   "ASK": "@7",
   "CLOSE": "@8-0.1",
   "CLOSE2": "@8+1",
-  "END": 28.85
+  "END": 36.55
  },
  "abalos": [
   [
@@ -593,6 +608,333 @@
    "@4+0.6",
    "tique",
    0.22
+  ],
+  [
+   "@3>+0.15",
+   "woosh",
+   0.45
+  ],
+  [
+   "@3>+0.3",
+   "papel",
+   0.35,
+   3.6
+  ],
+  [
+   "@5>+0.15",
+   "woosh",
+   0.45
+  ],
+  [
+   "@5>+0.3",
+   "papel",
+   0.35,
+   3.6
   ]
- ]
+ ],
+ "lista_kinnan": {
+  "titulo": "LISTA DO CAMPEÃO · SANTARÉM · 100 CARTAS",
+  "nome": "RODRIGO · KINNAN",
+  "sub": "1.º DE 43 · MIDSEASON cEDH PT · 19.09.2026",
+  "colunas": [
+   [
+    [
+     "COMANDANTE",
+     [
+      "Kinnan, Bonder Prodigy"
+     ]
+    ],
+    [
+     "CRIATURAS",
+     [
+      "Birds of Paradise",
+      "Clever Impersonator",
+      "Colossal Skyturtle",
+      "Consecrated Sphinx",
+      "Delighted Halfling",
+      "Drift of Phantasms",
+      "Elvish Mystic",
+      "Elvish Spirit Guide",
+      "Endurance",
+      "Enduring Vitality",
+      "Faerie Mastermind",
+      "Flesh Duplicate",
+      "Fyndhorn Elves",
+      "Gene Pollinator",
+      "High Fae Trickster",
+      "Hullbreaker Horror",
+      "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+      "Llanowar Elves",
+      "Mockingbird",
+      "Nezahal, Primal Tide",
+      "Phyrexian Metamorph",
+      "The Cabbage Merchant",
+      "The Unagi of Kyoshi Island",
+      "Thrasios, Triton Hero",
+      "Trophy Mage",
+      "Valley Floodcaller",
+      "Volatile Stormdrake",
+      "Wan Shi Tong, Librarian"
+     ]
+    ],
+    [
+     "INSTANTÂNEAS",
+     [
+      "Borne Upon a Wind",
+      "Chain of Vapor",
+      "Chord of Calling",
+      "Commandeer",
+      "Disrupting Shoal",
+      "Dizzy Spell",
+      "Dramatic Reversal",
+      "Fierce Guardianship",
+      "Flusterstorm",
+      "Force of Negation",
+      "Force of Will",
+      "Mental Misstep",
+      "Mindbreak Trap",
+      "Misdirection",
+      "Pact of Negation",
+      "Sink into Stupor // Soporific Springs",
+      "Snapback",
+      "Swan Song",
+      "Twincast",
+      "Veil of Summer",
+      "Whir of Invention"
+     ]
+    ]
+   ],
+   [
+    [
+     "FEITIÇOS",
+     [
+      "Finale of Devastation",
+      "Flash Photography",
+      "Hidden Strings",
+      "Nature's Rhythm",
+      "Transmute Artifact"
+     ]
+    ],
+    [
+     "ARTEFATOS",
+     [
+      "Arcane Signet",
+      "Basalt Monolith",
+      "Chrome Mox",
+      "Fellwar Stone",
+      "Grim Monolith",
+      "Imposter Mech",
+      "Lotus Petal",
+      "Mana Vault",
+      "Mirage Mirror",
+      "Mox Amber",
+      "Mox Diamond",
+      "Mox Opal",
+      "Sol Ring",
+      "Springleaf Drum",
+      "Talisman of Curiosity",
+      "The One Ring"
+     ]
+    ],
+    [
+     "ENCANTAMENTOS",
+     [
+      "Copy Artifact",
+      "Copy Enchantment",
+      "Mirrormade",
+      "Mystic Remora",
+      "Rhystic Study"
+     ]
+    ],
+    [
+     "TERRENOS",
+     [
+      "Ancient Tomb",
+      "Boseiju, Who Endures",
+      "Botanical Sanctum",
+      "Breeding Pool",
+      "Cephalid Coliseum",
+      "City of Brass",
+      "Command Tower",
+      "Flooded Strand",
+      "Forest",
+      "Gemstone Caverns",
+      "Island",
+      "Mana Confluence",
+      "Misty Rainforest",
+      "Otawara, Soaring City",
+      "Polluted Delta",
+      "Rejuvenating Springs",
+      "Scalding Tarn",
+      "Tarnished Citadel",
+      "Tropical Island",
+      "Verdant Catacombs",
+      "Waterlogged Grove",
+      "Windswept Heath",
+      "Wooded Foothills",
+      "Yavimaya Coast"
+     ]
+    ]
+   ]
+  ],
+  "chave": [
+   "Kinnan, Bonder Prodigy"
+  ],
+  "corpo": 27,
+  "entrelinha": 31,
+  "selo": "FONTE: TOPDECK (VIA EDHTOP16) · LISTA DO EVENTO"
+ },
+ "lista_kraum": {
+  "titulo": "LISTA DO CAMPEÃO · BARREIRO · 100 CARTAS",
+  "nome": "RODRIGO · KRAUM + TYMNA",
+  "sub": "1.º DE 22 · VENTURA GAMES · 03.10.2026",
+  "colunas": [
+   [
+    [
+     "COMANDANTES",
+     [
+      "Kraum, Ludevic's Opus",
+      "Tymna the Weaver"
+     ]
+    ],
+    [
+     "CRIATURAS",
+     [
+      "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+      "Dragon's Rage Channeler",
+      "Esper Sentinel",
+      "Faerie Mastermind",
+      "Grand Abolisher",
+      "Hexing Squelcher",
+      "Knuckles the Echidna",
+      "Lotho, Corrupt Shirriff",
+      "Mockingbird",
+      "Orcish Bowmasters",
+      "Ragavan, Nimble Pilferer",
+      "Ranger-Captain of Eos",
+      "Simian Spirit Guide",
+      "Tataru Taru",
+      "Thassa's Oracle",
+      "Valley Floodcaller",
+      "Voice of Victory"
+     ]
+    ],
+    [
+     "INSTANTÂNEAS",
+     [
+      "Ad Nauseam",
+      "An Offer You Can't Refuse",
+      "Borne Upon a Wind",
+      "Brain Freeze",
+      "Cabal Ritual",
+      "Chain of Vapor",
+      "Culling the Weak",
+      "Dark Ritual",
+      "Deflecting Swat",
+      "Demonic Consultation",
+      "Enlightened Tutor",
+      "Fierce Guardianship",
+      "Final Fortune",
+      "Flare of Duplication",
+      "Flusterstorm",
+      "Force of Negation",
+      "Force of Will",
+      "Into the Flood Maw",
+      "Intuition",
+      "Mental Misstep",
+      "Mindbreak Trap",
+      "Mystical Tutor",
+      "Pact of Negation",
+      "Rain of Filth",
+      "Red Elemental Blast",
+      "Silence",
+      "Snapback",
+      "Swan Song",
+      "Tainted Pact",
+      "Vampiric Tutor"
+     ]
+    ]
+   ],
+   [
+    [
+     "FEITIÇOS",
+     [
+      "Demonic Tutor",
+      "Diabolic Intent",
+      "Gamble",
+      "Imperial Seal",
+      "Jeska's Will",
+      "Last Chance",
+      "Mnemonic Betrayal",
+      "Rite of Flame",
+      "Sevinne's Reclamation"
+     ]
+    ],
+    [
+     "ARTEFATOS",
+     [
+      "Arcane Signet",
+      "Chrome Mox",
+      "Fellwar Stone",
+      "Lion's Eye Diamond",
+      "Lotus Petal",
+      "Mana Vault",
+      "Mox Amber",
+      "Mox Diamond",
+      "Mox Opal",
+      "Sol Ring",
+      "Wishclaw Talisman"
+     ]
+    ],
+    [
+     "ENCANTAMENTOS",
+     [
+      "Gleaming Splendor",
+      "Mystic Remora",
+      "Necropotence",
+      "Rhystic Study",
+      "Smothering Tithe",
+      "Underworld Breach"
+     ]
+    ],
+    [
+     "TERRENOS",
+     [
+      "Ancient Tomb",
+      "Arid Mesa",
+      "Badlands",
+      "Bloodstained Mire",
+      "Cavern of Souls",
+      "City of Brass",
+      "Command Tower",
+      "Exotic Orchard",
+      "Flooded Strand",
+      "Gemstone Caverns",
+      "Mana Confluence",
+      "Marsh Flats",
+      "Misty Rainforest",
+      "Otawara, Soaring City",
+      "Plateau",
+      "Polluted Delta",
+      "Scalding Tarn",
+      "Scrubland",
+      "Spire of Industry",
+      "Tarnished Citadel",
+      "Tundra",
+      "Underground Sea",
+      "Verdant Catacombs",
+      "Volcanic Island",
+      "Windswept Heath"
+     ]
+    ]
+   ]
+  ],
+  "chave": [
+   "Kraum, Ludevic's Opus",
+   "Tymna the Weaver"
+  ],
+  "corpo": 27,
+  "entrelinha": 31,
+  "selo": "FONTE: TOPDECK (VIA EDHTOP16) · LISTA DO EVENTO"
+ }
 }

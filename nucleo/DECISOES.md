@@ -615,3 +615,7 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 - **Fundador (cartões):** Ventura Games, Barreiro (09:58); «Autorizo a voz» do roteiro do MC-EP11, ~430 créditos estimados, 464 gastos (10:04). Instagram e logótipo da loja enviados por ele (@venturacardgames, 10:04 e 10:09).
 - **Kinnan:** `memoria.py pauta` bloqueou por semelhança com o MB-EP05 (Mana & Burn, preço do Knacksaw Clique). No MC-EP11 é só o comandante do campeão; a liberação foi anunciada no pedido de autorização e aceite com a voz.
 - **Abordagem às lojas (proposta, contactos ficam com o fundador):** episódio editorial primeiro, sem parceria declarada; depois oferecer o vídeo à loja com os números; contactar também a cEDH PT, que organiza o circuito português.
+
+## 29/11/2026 (10:26) · Meta em Curto: falar de um deck = mostrar a lista
+- **Fundador:** «tem que ser padrão quando falar do deck mostrar a lista, mesmo que você aumente um pouco o vídeo».
+- **Regra:** em todo episódio do TUBO que fala do deck de um jogador, a lista entra no ecrã (cena `decklist`, legível, sem carimbo por cima), mesmo que o vídeo fique mais longo (até 45 s). Sem lista pública verificável: o vídeo não fala do deck como lista e a limitação vai para a ficha e o comentário fixado.

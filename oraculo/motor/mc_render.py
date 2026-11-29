@@ -862,7 +862,7 @@ CENAS.update(gancho_grade=cena_gancho_grade, creditos=cena_creditos, barras=cena
 def cena_decklist(t, i):
     """Impressão da lista inteira em 2 colunas (D['decklist'] = {'titulo','sub','colunas':[[[grupo,[cartas]],...],...],
     'chave':[cartas a verde],'carimbo':[l1,l2],'selo'}); a lista desce como papel de impressora; p[2] = tempo do carimbo."""
-    p = SEQ[i]; im = fundo(t); L = D.get('decklist', {}); d = ImageDraw.Draw(im, 'RGBA')
+    p = SEQ[i]; im = fundo(t); L = D.get(p[3], {}) if len(p) > 3 else D.get('decklist', {}); d = ImageDraw.Draw(im, 'RGBA')   # MC-EP11: p[3] = chave de outra lista
     d.rounded_rectangle((60, 440, 1020, 1440), 26, fill=(5, 10, 16, 232))
     if L.get('nome'):                                                 # MC-EP09 v4: cabeçalho com o nome do campeão em grande
         kh = eio((t - p[0]) / .3)

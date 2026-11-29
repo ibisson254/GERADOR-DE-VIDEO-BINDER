@@ -17,8 +17,12 @@ Lidas a 29/11/2026 (agente de leitura web; o TopDeck só abre com JavaScript, po
 | Mapa de Portugal, alfinetes em Santarém (39,24 N; 8,69 O) e Barreiro (38,66 N; 9,07 O) | imagem | Natural Earth 1:50m (domínio público) via world-atlas 2.0.2 (`dados/mapa/iberia.json`, cópia do MC-EP09) | 29/11 |
 | Kinnan, Bonder Prodigy (IKO nº 192, Jason Rainville); Kraum (C16 nº 34, Aaron Miller); Tymna (C16 nº 48, Winona Nelson) | imagem + Oracle | Scryfall, `cartas/creditos.json` | 29/11 |
 
+| Lista de 100 cartas de Santarém (Kinnan) | facto | https://edhtop16.com/tournament/midseason-cedh-pt-cedh-european-championship-invitational/decklist/TpyLlDJg6GVpCMHFZ4vsRBFtTU92 (lista do evento, origem TopDeck) | 29/11 |
+| Lista de 100 cartas do Barreiro (Kraum + Tymna) | facto | https://edhtop16.com/tournament/ventura-games-cedh-european-championship-invitational-6/decklist/TpyLlDJg6GVpCMHFZ4vsRBFtTU92 | 29/11 |
+| Logótipo do Vault 01 | imagem de terceiros | print do perfil @vault01.str enviado pelo fundador (29/11/2026 10:27) | 29/11 |
+
 ## Limitações
-- Listas de 100 cartas não lidas: o TopDeck e o Moxfield não abriram nesta sessão. O vídeo não fala do conteúdo das listas.
+- Listas: lidas no edhtop16 (TopDeck e Moxfield não abrem na cloud); 100 cartas cada, contagem conferida.
 - Instagram da Ventura Games: @venturacardgames (indicado pelo fundador). A morada vem da página do evento (sem número de porta).
 - A pauta toca no Kinnan, objeto do MB-EP05 (Mana & Burn): liberado pelo fundador com a autorização da voz (`nucleo/DECISOES.md` 29/11/2026 10:04).
 - The Windmill Hangout (17/01): o cEDH Stats não mostra a cidade; o vídeo e a legenda não dizem onde foi.

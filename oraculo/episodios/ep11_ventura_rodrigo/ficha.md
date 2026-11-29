@@ -23,6 +23,10 @@ Ecrã: loja, cidade, evento e data sempre escritos (feedback de 27/11); fontes e
 - QC (`qc_final.json`): 1080×1920, 30 fps, 32,72 s (28,85 s sem fecho), −14,0 LUFS, pico −3,4 dBTP, fecho presente, sem problemas mensuráveis; folha de contacto conferida. Capa do motor (`CAPA.png`: «GANHOU DOIS SEGUIDOS · 2 DECKS»).
 - Entregas: `/mnt/project-files/tubo/mc-ep11/`.
 
+## v2 · listas no ecrã e logótipo do Vault 01 (fundador, 29/11/2026 10:26)
+Pedido: «tem que ser padrão quando falar do deck mostrar a lista, mesmo que você aumente um pouco o vídeo» (regra em `nucleo/DECISOES.md`). 0 créditos, mesma voz: pausas de 4,0 s antes das frases 4 e 6 (`voz_cfg.pausas_longas`) para duas cenas `decklist` (Kinnan de Santarém; Kraum + Tymna do Barreiro, 100 cartas cada, edhtop16), com a trilha a correr. Cartão de Santarém com o logótipo do Vault 01 (print do fundador 10:27, `terceiros/vault01_logo.png`). Motor: `decklist` aceita `p[3]` = chave de outra lista.
+QC v2 (`qc_final_v2.json`): 40,40 s (36,53 s sem fecho), −14,0 LUFS, pico −4,0 dBTP, fecho presente; único aviso P2 = duração acima de 35 s, pedida pelo fundador. Folha de contacto conferida. Ficheiros: `MC_EP11_FINAL_v2.mp4`, `MC_EP11_FOLHA_CONTACTO_v2.png`. **Versão a publicar: v2.**
+
 ## Controlo de qualidade
 `qc_video.py --frente tubo` (29/11/2026): 1080×1920, 30 fps, 32,72 s (28,85 s sem fecho), h264/yuv420p, −14,0 LUFS, pico −3,4 dBTP, fecho presente desde 28,85 s, sem problemas mensuráveis (`qc_final.json`). Folha de contacto conferida a olho: quadro 6 s é o mergulho na carta (transição), 14 s o cartão da Ventura a montar; logótipo sem distorção. Regressão do motor: ESP03, PAU01, PAU02, PAU08, EP09, EP10 iguais.
 
@@ -34,4 +38,4 @@ Ecrã: loja, cidade, evento e data sempre escritos (feedback de 27/11); fontes e
 - Regenerável: `mc_render.py` + `dados/episodio.json` + voz da geração ZC5tHznHbOyz4zb92A9j montada com `mc_voz.py` (atempo 1,0).
 
 ## Handoff
-Objetivo atual: MC-EP11 pronto para o fundador publicar (MC_EP11_FINAL.mp4 + CAPA). Próximo passo concreto: fundador escreve «Aprovação final: <nome> · <data>» nesta ficha → `python3 comum/ferramentas/eventos.py concluir MC-EP11 --qc oraculo/episodios/ep11_ventura_rodrigo/qc_final.json`. Depois de publicar, o fundador pode enviar o vídeo e os números à Ventura Games e à cEDH PT (contactos são dele). Pendente opcional: PNG original do logótipo (re-render sem voz).
+Objetivo atual: MC-EP11 v2 pronto para o fundador publicar (MC_EP11_FINAL_v2.mp4 + CAPA; listas nas respostas ao comentário fixado: `comentario_listas.txt`). Próximo passo concreto: fundador escreve «Aprovação final: <nome> · <data>» nesta ficha → `python3 comum/ferramentas/eventos.py concluir MC-EP11 --qc oraculo/episodios/ep11_ventura_rodrigo/qc_final.json`. Depois de publicar, o fundador pode enviar o vídeo e os números à Ventura Games e à cEDH PT (contactos são dele). Pendente opcional: PNG original do logótipo (re-render sem voz).
