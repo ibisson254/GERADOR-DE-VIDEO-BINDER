@@ -34,7 +34,7 @@ Origem: pedido do fundador (28/11/2026, 17:27–17:32, thread do projeto claude.
 1. Quadro zero: Krenko em tela cheia, habilidade destacada, selo «TURNO 1». 2. Objeto: Krenko, Chefe da Turba. 3. Ação: carta bate e voa para a TV SAL. 4. Som: pancada + Burn a gritar. 5. Descoberta até 3 s: «turno um, com ímpeto». 6. Promessa: o exército. 7. Pagamento: sai UM goblin (vídeo real) + Mana lê a carta aos 18 s.
 
 ## 5. Roteiro (episode.json)
-1. B: Krenko no turno UM… com ímpeto! Vai sair um exército! → Reel (≈15 s a 1,08x)
+1. B: Krenko no turno UM, com ímpeto… quantos goblins saem? → Reel (≈12 s a 1,08x) (v1: «Vai sair um exército!»)
 2. M: Lê a carta. X é o número de Goblins que você controla. No turno um, só ele.
 3. B: Gastou seis manas pra fazer UM goblin?!
 4. M: Um agora. Depois dois, quatro, oito: dobra todo turno.
@@ -55,3 +55,10 @@ Origem: pedido do fundador (28/11/2026, 17:27–17:32, thread do projeto claude.
 
 ## 8. Parceria
 - `manaburn/autorizacoes/2026-11-28_magic_dequinta_react.md`. O vídeo não afirma parceria.
+
+## 9. Prévia v2 (29/11/2026, 01:19, pedido do fundador «Aplique»)
+Ajustes da comparação com reacts de sucesso (Virlo 11/2026: mediana de 32 s nos reacts que batem 2× as views; gancho em pergunta/teaser 35 % vs afirmação 21–27 %; Emplifi 03/2026: fala nos 3 primeiros segundos):
+- Gancho em pergunta: «Krenko no turno UM, com ímpeto… quantos goblins saem?»
+- Dupla em picture-in-picture (330×362, canto superior direito) durante todo o Reel: `pip_frames.py` (poses de reação, bocas fechadas, numa cópia do kit sem TV nem prova). Cartas do Reel a 760 px, abaixo do PiP.
+- Cortado o trecho «duas aqui… quatro na pool» (26,35–29,25 s do original).
+- QC: 39,67 s (35,80 + fecho) · resposta do Mana aos 15,4 s · −15,7 LUFS e pico −0,9 dBTP sem voz (a medir de novo com as vozes) · bordas OK.

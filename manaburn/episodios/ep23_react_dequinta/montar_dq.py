@@ -2,6 +2,8 @@
 Intercala os blocos do kit (Mana & Burn) com o Reel original de @magic_dequinta e as cartas em tela cheia.
 Original: 720x954 (3:4) -> 1080 de largura sem corte lateral, centrado sobre o próprio vídeo desfocado (9:16).
 O original passa a 1,08x (imagem e áudio, tom preservado) para a resposta do Mana cair antes dos 20 s.
+29/11/2026 (pedido do fundador, pesquisa de reacts): dupla em picture-in-picture durante o Reel (pip_frames.py), cartas a 760 px
+abaixo do PiP, e corte do trecho «duas aqui… quatro na pool».
 uso (na pasta do kit, depois de render.py e de stems_kit.py burn.mp3 mana.mp3):  python3 montar_react.py original.mp4 kit.mp4 outro.mp4 saida.mp4
 """
 import sys, json, subprocess, pathlib, shutil, math
@@ -43,8 +45,14 @@ def kit(a, b):
         '-vf', 'fps=30,format=yuv420p,setsar=1', '-af', 'aresample=48000,afade=t=in:d=0.03', *ENC, str(p))
     segs.append(p); META.append(('kit', a, b))
 
-def orig(a, b):
+def orig(a, b, pip=None):
     p = TMP / f's{len(segs):02d}_orig.mp4'
+    if pip:
+        run('ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{a}', '-to', f'{b}', '-i', ORIG, '-ss', f'{a}', '-to', f'{b}', '-i', str(TMP / 'orig.wav'),
+            '-stream_loop', '-1', '-framerate', '30', '-i', str(PIPDIR / f'{pip}_%04d.png'),
+            '-filter_complex', f'[0:v]setsar=1,fps=30[o];[o][2:v]overlay={PIP_XY[0]}:{PIP_XY[1]}:shortest=1,{CRED},format=yuv420p[v]',
+            '-map', '[v]', '-map', '1:a', '-af', 'afade=t=in:d=0.03', '-t', f'{b - a:.3f}', *ENC, str(p))
+        segs.append(p); META.append(('orig', a, b)); return
     run('ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{a}', '-to', f'{b}', '-i', ORIG, '-ss', f'{a}', '-to', f'{b}', '-i', str(TMP / 'orig.wav'),
         '-map', '0:v', '-map', '1:a', '-vf', VF_ORIG, '-af', 'afade=t=in:d=0.03', *ENC, str(p))
     segs.append(p); META.append(('orig', a, b))
@@ -58,14 +66,19 @@ def carta_png(nome, hl=None):
         im = Image.alpha_composite(im, ov)
     return im
 
-def insercao(a, b, plano, flip_de=None):
+PIPDIR = pathlib.Path('/home/user/kit_pip/pip') if not pathlib.Path('pip').exists() else pathlib.Path('pip')
+PIP_XY = (1080 - 330 - 30, 120)   # canto superior direito, por baixo da tarja de crédito e acima da carta
+def pip_frame(nome, i):
+    fs = sorted(PIPDIR.glob(f'{nome}_*.png')); return Image.open(fs[i % len(fs)]).convert('RGBA')
+
+def insercao(a, b, plano, flip_de=None, pip=None):
     """Carta em tela cheia sobre o original desfocado; áudio original contínuo.
     plano = [(t_rel, nome, hl)] trocas de destaque; flip_de = carta anterior (flip 0,32 s no início)."""
     fr = TMP / f'fr{len(segs):02d}'; fr.mkdir()
     run('ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{a}', '-to', f'{b}', '-i', ORIG,
         '-vf', 'scale=1080:1920,fps=30,boxblur=24:2,eq=brightness=-0.22:saturation=0.7', str(fr / 'bg_%04d.png'))
     bgs = sorted(fr.glob('bg_*.png')); n = len(bgs)
-    CW = 940
+    CW = 760
     cache = {}
     def carta(nome, hl):
         k = (nome, str(hl))
@@ -89,8 +102,9 @@ def insercao(a, b, plano, flip_de=None):
         cc = c.resize((w, h), Image.BILINEAR) if (w, h) != c.size else c
         sh = Image.new('RGBA', (w + 40, h + 40), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle([20, 20, w + 20, h + 20], 30, fill=(0, 0, 0, 150))
         sh = sh.filter(ImageFilter.GaussianBlur(14))
-        x = (1080 - w) // 2; y = (1920 - h) // 2 - 40
+        x = (1080 - w) // 2; y = 500 + (c.height - h) // 2
         bg.alpha_composite(sh, (x - 20, y - 4)); bg.alpha_composite(cc, (x, y))
+        if pip: bg.alpha_composite(pip_frame(pip, i), PIP_XY)
         bg.convert('RGB').save(fr / f'v_{i:04d}.png')
     p = TMP / f's{len(segs):02d}_ins.mp4'
     run('ffmpeg', '-y', '-loglevel', 'error', '-framerate', '30', '-i', str(fr / 'v_%04d.png'), '-ss', f'{a}', '-to', f'{b}', '-i', str(TMP / 'orig.wav'),
@@ -117,13 +131,12 @@ L = d['lines']; K1 = round(L[0]['start'] + L[0]['dur'] + 0.18, 3); K2 = round(L[
 
 # ---- linha do tempo (tempos do Reel original medidos na transcrição local + pausas do áudio, 28/11/2026) ----
 kit(0, K1)                                                            # abertura (Krenko, TURNO 1) + Burn: «exército!»
-insercao(V(13.50), V(15.10), [(0, 'cofre', None)])                    # «Cofre de mana!»
-insercao(V(18.70), V(19.85), [(0, 'petala', None)])                   # «Pétala de lótus»
-insercao(V(20.60), V(22.55), [(0, 'mox', None)])                      # «Vou exilar isso daqui… (pra fazer a Mox)»
-orig(V(26.35), V(29.25))                                              # «Duas aqui… duas vermelhas, mais quatro na pool»
-insercao(V(29.25), V(30.65), [(0, 'krenko', None)])                   # «Krenko»
-insercao(V(31.60), V(34.15), [(0, 'grevas', None), (0.9, 'grevas', HL_MANTO)])  # «com as duas que sobrou, botinha»
-orig(V(34.15), V(38.40))                                              # Krenko com ímpeto vira: sai UM goblin · reação da mesa
+insercao(V(13.50), V(15.10), [(0, 'cofre', None)], pip='hype')        # «Cofre de mana!»
+insercao(V(18.70), V(19.85), [(0, 'petala', None)], pip='hype')       # «Pétala de lótus»
+insercao(V(20.60), V(22.55), [(0, 'mox', None)], pip='hype')          # «Vou exilar isso daqui… (pra fazer a Mox)»
+insercao(V(29.25), V(30.65), [(0, 'krenko', None)], pip='aponta')     # «Krenko» (29/11: cortado «duas aqui… quatro na pool»)
+insercao(V(31.60), V(34.15), [(0, 'grevas', None), (0.9, 'grevas', HL_MANTO)], pip='aponta')  # «com as duas que sobrou, botinha»
+orig(V(34.15), V(38.40), pip='murcha')                                # Krenko com ímpeto vira: sai UM goblin · reação da mesa
 kit(K2, KIT_FIM)                                                      # Mana «Lê a carta» … «Segue pra próxima correção» · TV desliga
 
 # fecho do scanner com a trilha do kit por baixo (como juntar_fecho.py)
