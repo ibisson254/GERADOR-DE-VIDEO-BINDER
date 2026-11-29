@@ -80,5 +80,14 @@ Guardados e partilhas por alcance; tempo médio de visualização vs 15 s. UTM d
 - **Passagens:** 1,4 s, frente da água larga e difusa (±150 px), com aceleração e travagem suaves e percurso só sobre a ilustração (antes atravessava o ecrã todo e passava na arte em ~0,3 s). Maior salto de luminância entre quadros: 2,1 níveis (era 5,1).
 - Contrapartida: com 7 cartas, as do meio ficam ~0,5 s sem passagem; se precisar de mais respiração, passar a 6 cartas ou `LAV = 1.1`.
 
+## v4 · pedido do fundador (29/11/2026, 20:26)
+«Coloque trinta segundos o vídeo, tire essa transição que tem de uma carta para a outra e coloque o zoom aut[o?]» → lido como **zoom out**. Script `reel_v4.py` (reaproveita `reel_v2.py`):
+- **30,0 s (900 quadros)**, as mesmas 7 cartas e bordas de papel; **corte seco** entre cartas (sem a «água a escorrer»).
+- **Zoom out** lento em cada carta, de 1,08× a 1,00× (largura de ~1010 → ~975 px, nunca corta nos lados); a última (Farewell) assenta até parar.
+- Tempos: 4,6 s na 1.ª, ~4,05 s no meio, 5,2 s na última.
+- Chuva para 30 s: abranda até 1,25× e repete com fusão de 1 s (testado com um vídeo de 13 s).
+- **QC v4 (chuva provisória):** 30,00 s, 1080×1920, 30 fps, sem áudio, `qc_video` sem problemas, 0 pretos, PSNR das artes 39,4–40,9 dB.
+- A missão original pedia «sem cortes bruscos»: o corte seco é agora pedido explícito do fundador.
+
 ## Handoff
-29/11/2026 (20h05): v3 (passagens suaves, bordas de papel) entregue, com chuva provisória; à espera do vídeo do Pexels. Antes, 19h50: v2 com chuva provisória entregue; à espera do vídeo do Pexels para o render final. (19h: v1 entregue.) Falta: o fundador ver no telemóvel, escrever «Aprovação final: <nome> · <data>» nesta ficha e publicar com a música. Depois: `eventos.py concluir LL-MOOD01 --qc lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/qc.json`.
+29/11/2026 (20h40): v4 (30 s, corte seco, zoom out) entregue com chuva provisória; à espera do vídeo do Pexels: `reel_v4.py <cache> O_PESO_DO_DOMINGO_FINAL.mp4 --chuva <video>`. Antes, 20h05: v3 (passagens suaves, bordas de papel) entregue, com chuva provisória; à espera do vídeo do Pexels. Antes, 19h50: v2 com chuva provisória entregue; à espera do vídeo do Pexels para o render final. (19h: v1 entregue.) Falta: o fundador ver no telemóvel, escrever «Aprovação final: <nome> · <data>» nesta ficha e publicar com a música. Depois: `eventos.py concluir LL-MOOD01 --qc lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/qc.json`.
