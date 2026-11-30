@@ -58,12 +58,21 @@ QC v2 (`qc_final_v2.json`): 40,40 s (36,53 s sem fecho), −14,0 LUFS, pico −4
 - **Corte seco** na revelação: 33,15–33,75 s, logo antes de «Em 2026, já são quatro títulos» (era depois da pergunta).
 - Também: o 5 V · 0 D · 2 E passou do cartão do evento para a ficha de campeão.
 
+## v4 · trilha até ao fim e fala no comparador (fundador, 30/11/2026 10:34: «A música precisa ser editada melhor, música acaba antes do vídeo e se for necessário fazer mais alguma fala pra encaixar»)
+- Problema medido na v3: `tubo_tema.mp3` tem 40,7 s e o vídeo 47 s; os últimos ~6 s (fala final e fecho) ficavam sem música.
+- Trilha: tema original completo (62 s, composição do fundador) com corte de 3 compassos (34,41 → 44,70 s do original, antes da pausa natural do tema), andamento ×1,029 (sem mudar o tom); o final natural do tema acaba aos 47,8 s, com o fecho. Chave `trilha` no `episodio.json`.
+- Nova fala no comparador: «Nas duas listas, 38 cartas são iguais.» (Antonio de Jesus, eleven_v4, geração hiD2gyka0ybfefIMUS6a, **49 créditos**, autorizada pelo fundador na mensagem de 30/11 10:34), inserida na pausa de 9 s da v3 (30,45–33,81 s); o resto da voz desce 0,86 s. Montagem feita sobre o `voz_montada.wav` da v3 (o `mc_voz.py` reagrupava mal as frases com três ficheiros); `voz_tempos` e âncoras `@6+` ajustados.
+- Corte seco 34,01–34,61 s, logo antes de «Em 2026, já são quatro títulos».
+
 ## Controlo de qualidade
 `qc_video.py --frente tubo` (29/11/2026): 1080×1920, 30 fps, 32,72 s (28,85 s sem fecho), h264/yuv420p, −14,0 LUFS, pico −3,4 dBTP, fecho presente desde 28,85 s, sem problemas mensuráveis (`qc_final.json`). Folha de contacto conferida a olho: quadro 6 s é o mergulho na carta (transição), 14 s o cartão da Ventura a montar; logótipo sem distorção. Regressão do motor: ESP03, PAU01, PAU02, PAU08, EP09, EP10 iguais.
 
 **v3** (`qc_final_v3.json`, 29/11/2026): 1080×1920, 30 fps, 47,00 s (43,13 s sem fecho, dentro dos 45 s da regra das listas), −14,1 LUFS, pico −3,8 dBTP, LRA 3,5, fecho desde 43,13 s, sem problemas mensuráveis. Um só silêncio além do fecho: o corte seco de 0,6 s. Folha de contacto (`MC_EP11_FOLHA_CONTACTO_v3`) conferida a olho. Regressão do motor: ESP03, PAU01, PAU02, PAU08, EP09, EP10 iguais (0 quadros diferentes).
 
+**v4** (30/11/2026): 1080×1920, 30 fps, 47,87 s (44,0 s sem fecho), −14,0 LUFS, pico −4,1 dBTP, fecho desde 44,0 s, sem problemas mensuráveis; um só silêncio (o corte seco de 0,6 s); a trilha soa até 47,6 s.
+
 ## Ficheiros finais
+- **v4 (substitui a v3):** `/mnt/project-files/tubo/mc-ep11/MC_EP11_FINAL_v4.mp4` + `FOLHA_CONTACTO_v4.png` (não versionados).
 - **v3 (a publicar no lugar da v2, se o fundador quiser):** `/mnt/project-files/tubo/mc-ep11/MC_EP11_FINAL_v3.mp4` + `FOLHA_CONTACTO_v3.png` (não versionados). A v2 continua a ser a que está publicada.
 - Vídeo: `/mnt/project-files/tubo/mc-ep11/MC_EP11_FINAL.mp4` (não versionado)
 - Capa: `/mnt/project-files/tubo/mc-ep11/MC_EP11_CAPA.png` (+ `_grelha`, `_grelha_mini`)

@@ -631,3 +631,8 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 ## 29/11/2026 (18:34) · Lambe-lambe: exceção pontual LL-MOOD01 «O peso do domingo»
 - **Fundador (missão):** Reel de 15 s sem texto, sem logótipo, sem fecho do scanner, sem som, sem o rosa do Lambe-lambe; «Esta é uma exceção visual pontual, não uma alteração da identidade permanente da frente.»
 - **Aplicação:** só no LL-MOOD01 (script próprio; `kit_video` não alterado). As regras da frente e o fecho obrigatório continuam para os outros vídeos.
+
+## 30/11/2026 (10:34) · TUBO: a trilha acompanha o vídeo até ao fim
+- **Fundador:** «A música precisa ser editada melhor, música acaba antes do vídeo e se for necessário fazer mais alguma fala pra encaixar no vídeo que já está.»
+- **Regra (CONTEXTO §7, ponto 9):** quando o vídeo passa os ~40 s do `tubo_tema.mp3`, a trilha sai do tema original completo editada a compasso, com o final natural no fim do fecho (chave `trilha`; andamento ajustado até ±6 %). A música nunca acaba antes do vídeo.
+- **MC-EP11 v4:** corte de 3 compassos, andamento ×1,029; nova fala no comparador («Nas duas listas, 38 cartas são iguais», 49 créditos, autorizados nesta mensagem).

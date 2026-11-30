@@ -30,7 +30,7 @@
  "capa_l2": "SEGUIDOS",
  "capa_foco": "2 DECKS",
  "capa_unidade": "KINNAN · KRAUM + TYMNA",
- "saida": "MC_EP11_FINAL_v3.mp4",
+ "saida": "MC_EP11_FINAL_v4.mp4",
  "saida_previa": "MC_EP11_PREVIA.mp4",
  "frases": [
   "O RODRIGO GANHOU DOIS SEGUIDOS. COM DECKS DIFERENTES.",
@@ -39,6 +39,7 @@
   "TRÊS DOS QUATRO PRIMEIROS JOGAVAM KINNAN.",
   "DUAS SEMANAS DEPOIS, VENTURA GAMES, NO BARREIRO:",
   "VOLTOU AO KRAUM E TYMNA, O PAR QUE MAIS JOGA. E GANHOU.",
+  "NAS DUAS LISTAS, 38 CARTAS SÃO IGUAIS.",
   "EM 2026, JÁ SÃO QUATRO TÍTULOS.",
   "VOCÊ TROCARIA O DECK QUE ESTÁ GANHANDO?",
   "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
@@ -50,13 +51,14 @@
   "pausa_min": 0.08,
   "pausas_longas": {
    "4": 5.6,
-   "6": 9.0,
-   "7": 0.35,
-   "8": 0.5
+   "6": 5.65,
+   "7": 0.85,
+   "8": 0.35,
+   "9": 0.5
   }
  },
  "voz": {
-  "arquivo": "voz_montada.wav (geração ZC5tHznHbOyz4zb92A9j, flow sLi8Y2I8OslknQmngXT6, 464 créditos)",
+  "arquivo": "voz_montada.wav (geração ZC5tHznHbOyz4zb92A9j, 464 créditos + frase do comparador hiD2gyka0ybfefIMUS6a, 49 créditos; inserida na pausa da v3)",
   "atempo": 1.0,
   "lead": 0.0,
   "pausas": []
@@ -125,16 +127,16 @@
    "comparador_listas"
   ],
   [
-   "@6-0.05",
+   "@7-0.05",
    "linha_tempo",
-   "@6+1.7"
-  ],
-  [
-   "@7-0.1",
-   "pergunta1"
+   "@7+1.7"
   ],
   [
    "@8-0.1",
+   "pergunta1"
+  ],
+  [
+   "@9-0.1",
    "tubo_fecho",
    "analitico"
   ]
@@ -299,25 +301,25 @@
     "17.01",
     "The Windmill Hangout · 1.º de 25 · Kraum + Tymna",
     "branco",
-    "@6"
+    "@7"
    ],
    [
     "07.03",
     "Duelos de Honra · Reboleira · 1.º de 26",
     "branco",
-    "@6+0.3"
+    "@7+0.3"
    ],
    [
     "19.09",
     "MidSeason · Santarém · 1.º de 43 · Kinnan",
     "verde",
-    "@6+0.6"
+    "@7+0.6"
    ],
    [
     "03.10",
     "Ventura Games · Barreiro · 1.º de 22",
     "verde",
-    "@6+0.9"
+    "@7+0.9"
    ]
   ],
   "tese": "4 TÍTULOS EM 2026",
@@ -356,18 +358,23 @@
    "VOLTOU AO KRAUM E TYMNA, O PAR QUE MAIS JOGA. E GANHOU."
   ],
   [
-   33.8,
-   36.81,
+   30.45,
+   33.81,
+   "NAS DUAS LISTAS, 38 CARTAS SÃO IGUAIS."
+  ],
+  [
+   34.66,
+   37.67,
    "EM 2026, JÁ SÃO QUATRO TÍTULOS."
   ],
   [
-   37.16,
-   39.13,
+   38.02,
+   39.99,
    "VOCÊ TROCARIA O DECK QUE ESTÁ GANHANDO?"
   ],
   [
-   39.63,
-   43.0,
+   40.49,
+   43.86,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
  ],
@@ -384,17 +391,17 @@
   "POP_B": "@3",
   "PERF_A": "@4",
   "PERF_B": "@5+0.5",
-  "PERF_DEN": "@6+1.1",
-  "LEIT": "@7+1.7",
-  "LEIT2": "@7+0.9",
-  "DIF": "@6-0.65",
-  "DIF_PT": "@8",
-  "DIF_VER": "@8+0.3",
-  "DIF_NOTA": "@8+0.6",
-  "ASK": "@7",
-  "CLOSE": "@8-0.1",
-  "CLOSE2": "@8+1",
-  "END": 43.15
+  "PERF_DEN": "@7+1.1",
+  "LEIT": "@8+1.7",
+  "LEIT2": "@8+0.9",
+  "DIF": "@7-0.65",
+  "DIF_PT": "@9",
+  "DIF_VER": "@9+0.3",
+  "DIF_NOTA": "@9+0.6",
+  "ASK": "@8",
+  "CLOSE": "@9-0.1",
+  "CLOSE2": "@9+1",
+  "END": 44.01
  },
  "abalos": [
   [
@@ -414,7 +421,7 @@
    7
   ],
   [
-   "@6+1.7",
+   "@7+1.7",
    12
   ],
   [
@@ -575,57 +582,57 @@
    0.4
   ],
   [
-   "@6-0.05",
+   "@7-0.05",
    "woosh",
    0.45
   ],
   [
-   "@6",
+   "@7",
    "tique",
    0.28
   ],
   [
-   "@6+0.3",
+   "@7+0.3",
    "tique",
    0.28
   ],
   [
-   "@6+0.6",
+   "@7+0.6",
    "tique",
    0.3
   ],
   [
-   "@6+0.9",
+   "@7+0.9",
    "tique",
    0.32
   ],
   [
-   "@6+1.7",
+   "@7+1.7",
    "carimbo",
    0.85
   ],
   [
-   "@6+1.7",
+   "@7+1.7",
    "impacto",
    0.45
   ],
   [
-   "@7-0.1",
+   "@8-0.1",
    "pop",
    0.5
   ],
   [
-   "@7+0.2",
+   "@8+0.2",
    "ui",
    0.35
   ],
   [
-   "@7+0.32",
+   "@8+0.32",
    "ui",
    0.35
   ],
   [
-   "@8-0.1",
+   "@9-0.1",
    "fecho",
    0.6
   ],
@@ -1118,5 +1125,22 @@
    ]
   ],
   "selo": "FONTE: TOPDECK (VIA EDHTOP16) · LISTAS DOS DOIS EVENTOS · CONTAGEM BINDER"
+ },
+ "trilha": {
+  "arquivo": "oraculo/musica/tubo_tema_original.mp3",
+  "segmentos": [
+   [
+    0,
+    34.41
+   ],
+   [
+    44.7,
+    62.38
+   ]
+  ],
+  "xfade": 0.03,
+  "fim_natural": 59.5,
+  "folga": 0.1,
+  "_nota": "compassos de 3,43 s a partir de 0,11 s; corte de 3 compassos (34,41 → 44,70) no tema original completo, antes da pausa natural do tema"
  }
 }

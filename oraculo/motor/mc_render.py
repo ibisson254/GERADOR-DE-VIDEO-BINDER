@@ -1391,12 +1391,35 @@ def _sfx_cues(put, tt, SR, base):
             fade = min(len(x), int(.08 * SR)); x = x.copy(); x[-fade:] *= np.linspace(1, 0, fade)
         put(np.asarray(x, np.float32), at, g)
 
+def _trilha_montada(TOT, SR):
+    """Trilha editada (D['trilha'] = {'arquivo', 'segmentos': [[ini, fim], ...] em segundos do ficheiro, cortados em
+    tempos de compasso, 'xfade': s, 'fim_natural': s no ficheiro onde a música acaba}). Junta os segmentos com
+    crossfade curto e muda o andamento (atempo, sem mudar o tom) só o necessário para o fim natural cair no fim do
+    fecho: a música nunca acaba antes do vídeo (CONTEXTO §7, ponto 9). Limite: ±6 % de andamento."""
+    T = D['trilha']; raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', K + T['arquivo'], '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+                                          capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32); xf = int(T.get('xfade', .03) * SR); out = np.zeros(0, np.float32); fim_orig = T['fim_natural']; fim = None
+    for a, b in T['segmentos']:
+        seg = x[int(a * SR):int(min(b, len(x) / SR) * SR)].copy()
+        if a <= fim_orig <= b: fim = len(out) / SR - (xf / SR if len(out) else 0) + fim_orig - a
+        if len(out) and xf:
+            r = np.linspace(0, 1, xf, dtype=np.float32); out[-xf:] = out[-xf:] * (1 - r) + seg[:xf] * r; seg = seg[xf:]
+        out = np.concatenate([out, seg])
+    fator = (fim / (TOT - T.get('folga', .1))) if fim else 1.0
+    if abs(fator - 1) > .06: raise SystemExit(f'trilha: andamento {fator:.3f} fora de ±6 %; mudar os segmentos')
+    if abs(fator - 1) > .001:
+        out = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f'atempo={fator:.5f}',
+                                            '-f', 'f32le', '-'], input=out.tobytes(), capture_output=True, check=True).stdout, np.float32)
+    print(f'trilha: {len(T["segmentos"])} segmentos, andamento ×{fator:.4f}, fim natural em {fim / fator:.2f} s (vídeo {TOT:.2f} s)')
+    return out
+
 def audio_previa(out='mix_previa.wav', sem_sfx=False):
     SR = 48000; TOT = BEAT['END'] + _dur_outro(); N = int(TOT * SR)
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', K + 'oraculo/musica/tubo_tema.mp3', '-t', str(TOT), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
-    M = np.zeros(N, np.float32); m = np.frombuffer(raw, np.float32)[:N]; M[:len(m)] = m
+    if D.get('trilha'): m = _trilha_montada(TOT, SR)               # MC-EP11 v4: trilha editada a compasso, final no fim do fecho
+    else: m = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', K + 'oraculo/musica/tubo_tema.mp3', '-t', str(TOT), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
+    M = np.zeros(N, np.float32); m = m[:N]; M[:len(m)] = m
     t = np.arange(N) / SR; c = np.ones(N); j0, j1 = int(BEAT['DIF'] * SR), int((BEAT['DIF'] + .6) * SR); c[j0:j1] = 0   # corte seco = pagamento
-    M *= c * np.clip((TOT - t) / 1.5, 0, 1)       # a trilha acompanha o fecho e só termina com ele
+    M *= c * np.clip((TOT - t) / (.3 if D.get('trilha') else 1.5), 0, 1)       # a trilha acompanha o fecho e só termina com ele (com trilha editada, o fim já é o natural)
     def tt(d): return np.arange(int(d * SR)) / SR
     def thump(d=0.7, f0=58): x = tt(d); return (np.sin(2 * np.pi * f0 * x * (1 - .25 * x)) * np.exp(-x * 6) * .9).astype(np.float32)
     def modem(d=0.55):

@@ -191,3 +191,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 29/11/2026, 19h50 · LL-MOOD01 v2 (pedido do fundador): fundo de chuva (Pexels 32661246 por descarregar pelo fundador; chuva sintetizada provisória), 7 cartas melancólicas, passagens «água a escorrer»; QC OK.
 - 29/11/2026, 20h05 · LL-MOOD01 v3 (pedido do fundador): passagens mais suaves (1,4 s, água difusa) e bordas das ilustrações em papel desfiado; QC OK; chuva ainda provisória.
 - 29/11/2026, 20h40 · LL-MOOD01 v4 (pedido do fundador): 30 s, corte seco entre cartas, zoom out lento; QC OK; chuva ainda provisória.
+- 30/11/2026, 10h45 · MC-EP11 v4: trilha editada a compasso a partir do tema original (acaba com o fecho, 47,9 s) e nova fala no comparador (49 créditos).
