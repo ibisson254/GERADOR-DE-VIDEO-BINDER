@@ -1,0 +1,70 @@
+{
+  "video": "ManaBurn_Ep24_SeisCairam_916.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 55.0,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 55.0,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 54.987,
+    "mb": 22.5
+  },
+  "duracao_sem_fecho": 51.13,
+  "lufs": -14.8,
+  "pico_dbtp": -1.9,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      50.83,
+      51.17
+    ],
+    [
+      52.67,
+      53.13
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.07,
+    "inicio_s": 51.13
+  },
+  "cortes_s": [
+    8.53,
+    11.1,
+    14.93,
+    17.13,
+    22.87,
+    29.93,
+    33.4,
+    35.43,
+    36.5,
+    44.3,
+    47.83,
+    50.63
+  ],
+  "quadros_na_folha": 55,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

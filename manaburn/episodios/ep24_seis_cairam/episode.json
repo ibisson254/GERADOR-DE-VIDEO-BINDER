@@ -1,0 +1,221 @@
+{
+ "schema": 2,
+ "versao": "MB-EP24 · Seis caíram, dois escaparam (30/11/2026): anúncio de banidas e restritas de 30/11/2026, Pioneer e Modern",
+ "chamada": "seis caíram, dois escaparam",
+ "falas": [
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "*SEIS* cartas banidas! E as *DUAS* que a galera queria no cemitério… *ESCAPARAM*!",
+   "tts": "SEIS cartas banidas! E as DUAS que a galera queria no cemitério… ESCAPARAM!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Pioneer primeiro: o *Wildgrowth Walker* foi banido… e a *Amalia* saiu da lista.",
+   "tts": "Paionír primeiro: o Uáildgrouth Uóker foi banido… e a Amália saiu da lista."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "Soltaram a *Amalia*?! Fecha a porta que o *combo* volta!",
+   "tts": "Soltaram a Amália?! Fecha a porta que o combo volta!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Lê o anúncio:* a peça presa agora é o *Walker*. A Amalia volta *sem o parceiro*.",
+   "tts": "Lê o anúncio: a peça presa agora é o Uóker. A Amália volta sem o parceiro."
+  },
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "E o resto? Bateram no *vermelho* e no *verde*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Monstrous Rage* e *Academic Dispute*: Prowess e Mono-Red perdem peças. *Badgermole Cub*: mana demais.",
+   "tts": "Mônstrous Rêidj e Acadêmic Dispiút: Práuess e Mono-Réd perdem peças. Bédjermoul Câb: mana demais."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "*Três decks* no caixão numa tacada só, mano!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Caixão nada: perderam *ferramentas*. A Wizards quer o Pioneer *mais lento* para 2027.",
+   "tts": "Caixão nada: perderam ferramentas. A Uízards quer o Paionír mais lento para dois mil e vinte e sete."
+  },
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "E no Modern? Fala que pegaram o *lagarto*!",
+   "tts": "E no Módern? Fala que pegaram o lagarto!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Pegaram. *Broodscale* com a *Blade*: Spawn morre, vira marcador, vira Spawn. E o *Rumble* foi junto.",
+   "tts": "Pegaram. Brúdsqueil com a Blêid: Spón morre, vira marcador, vira Spón. E o Râmbol foi junto."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "E o *Kozilek's Command*? E a *Emrakul*?! A galera *apostou* nas duas!",
+   "tts": "E o Cozilék Comând? E a Émrakul?! A galera apostou nas duas!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ficaram, *sob observação*. A Wizards cortou as peças de *duas manas* e poupou o *Eldrazi*.",
+   "tts": "Ficaram, sob observação. A Uízards cortou as peças de duas manas e poupou o Éldrazi."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "Acertou nas *seis*… ou devia ter levado o *Kozilek's Command* junto?",
+   "tts": "Acertou nas seis… ou devia ter levado o Cozilék Comând junto?"
+  },
+  {
+   "quem": "M",
+   "tags": "[bored]",
+   "legenda": "Lê o anúncio inteiro. Depois *comenta aí*."
+  }
+ ],
+ "gap": [
+  0,
+  0.0,
+  -0.06,
+  0.0,
+  -0.08,
+  0.02,
+  -0.08,
+  0.02,
+  -0.08,
+  0.02,
+  -0.06,
+  0.02,
+  0.0,
+  0.38
+ ],
+ "ins": [
+  [
+   2,
+   0.1
+  ],
+  [
+   4,
+   0.1
+  ],
+  [
+   6,
+   0.1
+  ],
+  [
+   8,
+   0.1
+  ],
+  [
+   10,
+   0.1
+  ],
+  [
+   12,
+   0.1
+  ]
+ ],
+ "respiro_max": 0.1,
+ "tempo": {
+  "B": 1.1,
+  "M": 1.15
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -6,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": true
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "abertura": {
+  "ate": 0.62
+ },
+ "sfx_flip": [
+  [
+   1,
+   0.035
+  ],
+  [
+   3,
+   0.58
+  ],
+  [
+   5,
+   0.035
+  ],
+  [
+   9,
+   0.035
+  ],
+  [
+   11,
+   0.035
+  ]
+ ],
+ "sfx_destaque": [
+  [
+   1,
+   0.1
+  ],
+  [
+   1,
+   0.6
+  ],
+  [
+   3,
+   0.08
+  ],
+  [
+   5,
+   0.1
+  ],
+  [
+   7,
+   0.1
+  ],
+  [
+   9,
+   0.1
+  ],
+  [
+   9,
+   0.6
+  ],
+  [
+   11,
+   0.1
+  ],
+  [
+   11,
+   0.55
+  ]
+ ],
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 2.75,
+  "snap": false
+ }
+}

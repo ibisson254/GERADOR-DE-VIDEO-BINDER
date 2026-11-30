@@ -6,13 +6,13 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-EP24 «Seis caíram. Dois escaparam.» (B&R de 30/11/2026, 19h07–21h UTC)**: pauta bloqueada por objeto liberada e vozes autorizadas pelo fundador (20:25, 1.247 créditos) → PUBLICADO por `eventos.py vozes`. Vídeo de 55,0 s, QC sem problemas, em `/mnt/project-files/manaburn/ep24/`. Falta o fundador rever, publicar, fixar o comentário e escrever a aprovação final. Ficha: `manaburn/episodios/ep24_seis_cairam/ficha.md`.
+
 **MB-EP23 «O Krenko do turno um» (React @magic_dequinta, 28–30/11/2026)**: vozes autorizadas 30/11 12:46 (541 créditos) → PUBLICADO por `eventos.py vozes`. Dois cortes: A (pergunta primeiro, 39,9 s) e B (recompensa primeiro, 36,8 s), QC sem problemas; vídeos em `/mnt/project-files/manaburn/ep23/`. Falta o fundador escolher/testar o corte, pedir a collab (`mensagem_collab.txt`, prazo 05/12), publicar e escrever a aprovação final. Ficha: `manaburn/episodios/ep23_react_dequinta/ficha.md`.
 
 **LL-MOOD01 «O peso do domingo» (29/11/2026, 18h35–19h)**: Reel experimental Lambe-lambe de 15 s, mudo, sem texto (missão do fundador; exceção registada em DECISOES 29/11 18:34). Render final validado em /mnt/project-files/lambe-lambe/ll-mood01/; falta a aprovação final na ficha e a publicação com *Everything In Its Right Place*. Ficha: `lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/ficha.md`.
 
 **MC-EP11 v4 (30/11/2026, 10h45)**: trilha até ao fim do fecho (tema original editado a compasso, chave `trilha`) e fala nova no comparador (49 créditos); `MC_EP11_FINAL_v4.mp4` substitui a v3. **MC-EP11 v3 (29/11/2026, 17h30)**: melhorias da auditoria aplicadas (listas em páginas paradas, comparador, ficha de campeão sem foto, pergunta 3 chips, crédito de carta no ecrã, quadro 0 sem flash; regras em DECISOES 29/11 17:17); `MC_EP11_FINAL_v3.mp4` em /mnt/project-files/tubo/mc-ep11/, a v2 continua publicada até o fundador decidir. **MC-EP11 «Ganhou dois seguidos, com decks diferentes» (29/11/2026, 09h40–10h25)**: Rodrigo Costa e Silva, Santarém (Kinnan) e Ventura Games, Barreiro (Kraum + Tymna); loja nova depois de a Mercadia recusar a collab. Voz 464 créditos (autorizada 10:04) → PUBLICADO por `eventos.py vozes`; logótipo da Ventura (print do fundador). Falta a aprovação final na ficha para `eventos.py concluir MC-EP11`. Ficha: `oraculo/episodios/ep11_ventura_rodrigo/ficha.md`. Números do MC-EP09 em `comum/insights/semanas/2026-11-29.md`.
-
-Antes: **MB-EP22 «A Fada Infinita» (28/11/2026, 09h–09h45)**: Splinter Twin + Pestermite, ideia do fundador «duas cartas, turno 4». v2 a pedido do fundador (telas com 3 níveis, prova a 690 px, 43 s; `nucleo/DECISOES.md` 09:30). Vozes autorizadas 09:24 (994 créditos) → PUBLICADO por `eventos.py vozes`. Falta a aprovação final na ficha para o `eventos.py concluir MB-EP22`. Ficha: `manaburn/episodios/ep22_fada_infinita/ficha.md`.
 
 **Falta o fundador colar** `nucleo/prompts/CLAUDE_PROJECT.md` (claude.ai) e `nucleo/prompts/CHATGPT.md` (ChatGPT).
 

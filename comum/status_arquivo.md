@@ -4,6 +4,10 @@ Histórico do `STATUS.md` até 26/11/2026 (14h30), copiado sem alterações quan
 
 ---
 
+## Arquivado a 30/11/2026 (MB-EP24)
+
+Antes: **MB-EP22 «A Fada Infinita» (28/11/2026, 09h–09h45)**: Splinter Twin + Pestermite, ideia do fundador «duas cartas, turno 4». v2 a pedido do fundador (telas com 3 níveis, prova a 690 px, 43 s; `nucleo/DECISOES.md` 09:30). Vozes autorizadas 09:24 (994 créditos) → PUBLICADO por `eventos.py vozes`. Falta a aprovação final na ficha para o `eventos.py concluir MB-EP22`. Ficha: `manaburn/episodios/ep22_fada_infinita/ficha.md`.
+
 ## Arquivado a 29/11/2026 (LL-MOOD01)
 
 Antes: **Integração Data Binder + Originals (28/11/2026, 02h–08h)**: auditoria do motor, inteligência cultural e reconciliação na `main` (07:53). Evento `episode.completed`: `comum/eventos/LEIA-ME.md`; divergências por confirmar em `nucleo/auditorias/2026-11-28_integracao_data_binder.md`. Sessões que renderizam começam por `sh comum/ferramentas/preparar_ambiente.sh`.

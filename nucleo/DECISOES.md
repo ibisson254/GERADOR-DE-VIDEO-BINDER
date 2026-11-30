@@ -636,3 +636,9 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 - **Fundador:** «A música precisa ser editada melhor, música acaba antes do vídeo e se for necessário fazer mais alguma fala pra encaixar no vídeo que já está.»
 - **Regra (CONTEXTO §7, ponto 9):** quando o vídeo passa os ~40 s do `tubo_tema.mp3`, a trilha sai do tema original completo editada a compasso, com o final natural no fim do fecho (chave `trilha`; andamento ajustado até ±6 %). A música nunca acaba antes do vídeo.
 - **MC-EP11 v4:** corte de 3 compassos, andamento ×1,029; nova fala no comparador («Nas duas listas, 38 cartas são iguais», 49 créditos, autorizados nesta mensagem).
+
+## 30/11/2026 (20:25 UTC) · MB-EP24: pauta bloqueada por objeto liberada pelo fundador; vozes autorizadas
+- **Contexto:** `memoria.py pauta` bloqueou o MB-EP24 «Seis caíram. Dois escaparam.» (anúncio de banidas e restritas de 30/11/2026) por objeto: Basking Broodscale (MB-EP18, combo de Commander) e Emrakul, the Promised End (ESP-2026-01, especial de Halloween).
+- **Fundador:** escolheu «Autorizar vozes e pauta» no cartão «Gerar as vozes do MB-EP24 (~1.247 créditos) e liberar a pauta?» (thread «Produzir Mana & Burn Seis caíram», 30/11/2026 20:25 UTC).
+- **Decisão:** pauta liberada; o ângulo é novo (notícia de banimento: Broodscale como carta banida no Modern, Emrakul como carta poupada). Vozes autorizadas (Talis + Erik, eleven_v4, uma geração de cada).
+- **Aplicação:** só no MB-EP24.
