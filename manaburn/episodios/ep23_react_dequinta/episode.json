@@ -122,9 +122,9 @@
  ],
  "music": {
   "file": "musica.mp3",
-  "body_start": 103.9,
+  "body_start": 103.14,
   "slam_src": 126.3,
-  "stop_len": 2.25,
+  "stop_len": 1.7,
   "snap": false
  }
 }

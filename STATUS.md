@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-EP23 «O Krenko do turno um» (React @magic_dequinta, 28–30/11/2026)**: vozes autorizadas 30/11 12:46 (541 créditos) → PUBLICADO por `eventos.py vozes`. Dois cortes: A (pergunta primeiro, 39,9 s) e B (recompensa primeiro, 36,8 s), QC sem problemas; vídeos em `/mnt/project-files/manaburn/ep23/`. Falta o fundador escolher/testar o corte, pedir a collab (`mensagem_collab.txt`, prazo 05/12), publicar e escrever a aprovação final. Ficha: `manaburn/episodios/ep23_react_dequinta/ficha.md`.
+
 **MB-EP22 «A Fada Infinita» (28/11/2026, 09h–09h45)**: Splinter Twin + Pestermite, ideia do fundador «duas cartas, turno 4». v2 a pedido do fundador (telas com 3 níveis, prova a 690 px, 43 s; `nucleo/DECISOES.md` 09:30). Vozes autorizadas 09:24 (994 créditos) → PUBLICADO por `eventos.py vozes`. Falta a aprovação final na ficha para o `eventos.py concluir MB-EP22`. Ficha: `manaburn/episodios/ep22_fada_infinita/ficha.md`.
 
 Antes: **Integração Data Binder + Originals (28/11/2026, 02h–08h)**: auditoria do motor, inteligência cultural e reconciliação na `main` (07:53). Evento `episode.completed`: `comum/eventos/LEIA-ME.md`; divergências por confirmar em `nucleo/auditorias/2026-11-28_integracao_data_binder.md`. Sessões que renderizam começam por `sh comum/ferramentas/preparar_ambiente.sh`.
@@ -50,4 +52,4 @@ Para fechar um episódio novo: vozes autorizadas → `eventos.py vozes` → QC �
 
 ## Handoff
 
-Último: 28/11/2026 (09h45), MB-EP22, na ficha (`manaburn/episodios/ep22_fada_infinita/ficha.md`, «Handoff»). Antes: 28/11/2026 (07h55), integração Data Binder, em `nucleo/auditorias/2026-11-28_integracao_data_binder.md`. Anteriores: `comum/status_arquivo.md` («Handoff»).
+Último: 30/11/2026 (13h10), MB-EP23, na ficha (`manaburn/episodios/ep23_react_dequinta/ficha.md`, «Handoff»). Antes: 28/11/2026 (09h45), MB-EP22, na ficha do episódio. Antes disso: 28/11/2026 (07h55), integração Data Binder, em `nucleo/auditorias/2026-11-28_integracao_data_binder.md`. Anteriores: `comum/status_arquivo.md` («Handoff»).

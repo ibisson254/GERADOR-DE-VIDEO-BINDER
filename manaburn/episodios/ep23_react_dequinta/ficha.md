@@ -1,6 +1,6 @@
 # MB-EP23 · React «O Krenko do turno um» (@magic_dequinta)
 
-Estado: **EM PRODUÇÃO** (28/11/2026). Prévia sem voz entregue às 18:00 (UTC); vozes à espera da autorização do fundador.
+Estado: **PRONTO PARA PUBLICAR** (30/11/2026). Cortes A e B com vozes entregues; falta a escolha do corte, a publicação e a aprovação final do fundador.
 Origem: pedido do fundador (28/11/2026, 17:27–17:32, thread do projeto claude.ai): «Podemos tentar outros influenciadores ou vídeos para fazer esse react» + «quero desse vídeo» (Reel https://www.instagram.com/reel/De4ad-xCfL5/ de @magic_dequinta, 24/10/2026; ~555 mil views e ~3,7 mil seguidores segundo a pesquisa da sessão do projeto, não verificado aqui). Método «episódio pronto primeiro» (`comum/parcerias.md`). Pauta: `memoria.py pauta` LIVRE.
 
 ## 1. Identificação
@@ -62,3 +62,29 @@ Ajustes da comparação com reacts de sucesso (Virlo 11/2026: mediana de 32 s no
 - Dupla em picture-in-picture (330×362, canto superior direito) durante todo o Reel: `pip_frames.py` (poses de reação, bocas fechadas, numa cópia do kit sem TV nem prova). Cartas do Reel a 760 px, abaixo do PiP.
 - Cortado o trecho «duas aqui… quatro na pool» (26,35–29,25 s do original).
 - QC: 39,67 s (35,80 + fecho) · resposta do Mana aos 15,4 s · −15,7 LUFS e pico −0,9 dBTP sem voz (a medir de novo com as vozes) · bordas OK.
+
+## 10. Vozes e cortes finais (30/11/2026)
+- Fundador, 29/11 01:36: pergunta se o formato é o ideal para viralizar → proposta de dois cortes com as mesmas vozes (A pergunta primeiro, B recompensa primeiro) e teste com Reel de teste do Instagram. 30/11 12:46: «Faz o corte b e já coloque as vezes».
+- Vozes: `faixas_elevenlabs.txt` (541 créditos, uma geração cada). Corte pelo tts (`stems_kit.py`): 4 + 4 cortes conferidos por transcrição local. `music.body_start` = 125,05 − 21,91 = 103,14; `stop_len` 1,7.
+- **Corte A** (`montar_dq.py`): `ManaBurn_Ep23_KrenkoTurno1_A_916.mp4` · 39,87 s (36,00 + fecho) · −14,7 LUFS · pico −1,3 dBTP · QC sem problemas (`qc_A.json`, `folha_contacto_final_A.png`). Mana responde aos 15,3 s.
+- **Corte B** (`montar_dq_b.py`, recompensa primeiro): Burn «Gastou seis manas pra fazer UM goblin?!» com a TV «6 MANAS = 1 GOBLIN» no quadro 0 (o zapping CH 06 do início da fala é tapado pelo quadro de +0,6 s; áudio intacto) → goblin solitário no vídeo real → como chegou lá (Cofre, Pétala, Mox, Krenko, Grevas) → Mana lê a carta → resto. A fala 1 não entra. 36,80 s (32,93 + fecho) · −15,0 LUFS · pico −1,5 dBTP · QC sem problemas (`qc_B.json`, `folha_contacto_final_B.png`).
+- Capa: `capas/capa_mb.py --carta krenko.png --frase "Seis manas pra..." --foco "1 GOBLIN" --selo "TURNO 1" --selo-y 440 --ep 23 --tag REACT`.
+- Teste proposto: um dos cortes como Reel de teste (não seguidores), comparar retenção aos 3 s e tempo médio às 24 h; o vencedor vai para o feed. Mensagem de collab: `mensagem_collab.txt` (prazo 05/12).
+- Ficheiros: `/mnt/project-files/manaburn/ep23/` (vídeos, vozes, capa; fora do Git).
+- Aprovação final: (por escrever pelo fundador: «Aprovação final: <nome> · <data>»)
+
+## Controlo de qualidade (ficheiros finais, 30/11/2026)
+- `qc_video.py --frente manaburn`, os dois cortes a 1080x1920, 30 fps, sem problemas mensuráveis, `bordas.py` OK:
+  - Corte A: 39,87 s · −14,7 LUFS · pico −1,3 dBTP (`qc_A.json`). Resposta do Mana aos 15,3 s.
+  - Corte B: 36,80 s · −15,0 LUFS · pico −1,5 dBTP (`qc_B.json`). Recompensa no quadro 0.
+- Folhas de contacto: `folha_contacto_final_A.png`, `folha_contacto_final_B.png`. Sem P0/P1.
+
+## Ficheiros finais
+- Vídeos: `/mnt/project-files/manaburn/ep23/ManaBurn_Ep23_KrenkoTurno1_A_916.mp4` e `..._B_916.mp4` (não versionados). Prévias sem voz e faixas MP3 na mesma pasta.
+- Capa: `MB_EP23_CAPA.png` (+ `_grelha`) nesta pasta e na pasta do projeto.
+
+## Pacote de publicação
+`legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `fontes.md`, `mensagem_collab.txt`. UTM: `utm_campaign=MB-EP23`.
+
+## Handoff
+MB-EP23 feito a 30/11/2026, 541 créditos de voz, dois cortes (A pergunta primeiro, B recompensa primeiro). Pendente do fundador: escolher o corte (ou testar um como Reel de teste), enviar a mensagem de collab ao @magic_dequinta, publicar, escrever a aprovação final (depois `eventos.py concluir MB-EP23 --qc qc_B.json` ou `qc_A.json`).
