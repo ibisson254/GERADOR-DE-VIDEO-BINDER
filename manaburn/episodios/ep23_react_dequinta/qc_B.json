@@ -1,0 +1,71 @@
+{
+  "video": "ManaBurn_Ep23_KrenkoTurno1_B_916.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 36.8,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 36.8,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 36.7,
+    "mb": 15.2
+  },
+  "duracao_sem_fecho": 32.93,
+  "lufs": -15.0,
+  "pico_dbtp": -1.5,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      32.6,
+      32.97
+    ],
+    [
+      34.47,
+      34.93
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.09,
+    "inicio_s": 32.93
+  },
+  "cortes_s": [
+    3.03,
+    6.97,
+    8.43,
+    9.5,
+    11.3,
+    12.6,
+    14.93,
+    19.2,
+    23.27,
+    24.87,
+    27.6,
+    30.67,
+    32.4
+  ],
+  "quadros_na_folha": 37,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

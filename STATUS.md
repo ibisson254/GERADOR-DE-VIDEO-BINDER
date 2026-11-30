@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-EP23 «O Krenko do turno um» (React @magic_dequinta, 28–30/11/2026)**: vozes autorizadas 30/11 12:46 (541 créditos) → PUBLICADO por `eventos.py vozes`. Dois cortes: A (pergunta primeiro, 39,9 s) e B (recompensa primeiro, 36,8 s), QC sem problemas; vídeos em `/mnt/project-files/manaburn/ep23/`. Falta o fundador escolher/testar o corte, pedir a collab (`mensagem_collab.txt`, prazo 05/12), publicar e escrever a aprovação final. Ficha: `manaburn/episodios/ep23_react_dequinta/ficha.md`.
+
 **LL-MOOD01 «O peso do domingo» (29/11/2026, 18h35–19h)**: Reel experimental Lambe-lambe de 15 s, mudo, sem texto (missão do fundador; exceção registada em DECISOES 29/11 18:34). Render final validado em /mnt/project-files/lambe-lambe/ll-mood01/; falta a aprovação final na ficha e a publicação com *Everything In Its Right Place*. Ficha: `lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/ficha.md`.
 
 **MC-EP11 v4 (30/11/2026, 10h45)**: trilha até ao fim do fecho (tema original editado a compasso, chave `trilha`) e fala nova no comparador (49 créditos); `MC_EP11_FINAL_v4.mp4` substitui a v3. **MC-EP11 v3 (29/11/2026, 17h30)**: melhorias da auditoria aplicadas (listas em páginas paradas, comparador, ficha de campeão sem foto, pergunta 3 chips, crédito de carta no ecrã, quadro 0 sem flash; regras em DECISOES 29/11 17:17); `MC_EP11_FINAL_v3.mp4` em /mnt/project-files/tubo/mc-ep11/, a v2 continua publicada até o fundador decidir. **MC-EP11 «Ganhou dois seguidos, com decks diferentes» (29/11/2026, 09h40–10h25)**: Rodrigo Costa e Silva, Santarém (Kinnan) e Ventura Games, Barreiro (Kraum + Tymna); loja nova depois de a Mercadia recusar a collab. Voz 464 créditos (autorizada 10:04) → PUBLICADO por `eventos.py vozes`; logótipo da Ventura (print do fundador). Falta a aprovação final na ficha para `eventos.py concluir MC-EP11`. Ficha: `oraculo/episodios/ep11_ventura_rodrigo/ficha.md`. Números do MC-EP09 em `comum/insights/semanas/2026-11-29.md`.
@@ -52,4 +54,4 @@ Para fechar um episódio novo: vozes autorizadas → `eventos.py vozes` → QC �
 
 ## Handoff
 
-Último: 28/11/2026 (09h45), MB-EP22, na ficha (`manaburn/episodios/ep22_fada_infinita/ficha.md`, «Handoff»). Antes: 28/11/2026 (07h55), integração Data Binder, em `nucleo/auditorias/2026-11-28_integracao_data_binder.md`. Anteriores: `comum/status_arquivo.md` («Handoff»).
+Último: 30/11/2026 (13h10), MB-EP23, na ficha (`manaburn/episodios/ep23_react_dequinta/ficha.md`, «Handoff»). Antes: 28/11/2026 (09h45), MB-EP22, na ficha do episódio. Antes disso: 28/11/2026 (07h55), integração Data Binder, em `nucleo/auditorias/2026-11-28_integracao_data_binder.md`. Anteriores: `comum/status_arquivo.md` («Handoff»).

@@ -192,3 +192,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 29/11/2026, 20h05 · LL-MOOD01 v3 (pedido do fundador): passagens mais suaves (1,4 s, água difusa) e bordas das ilustrações em papel desfiado; QC OK; chuva ainda provisória.
 - 29/11/2026, 20h40 · LL-MOOD01 v4 (pedido do fundador): 30 s, corte seco entre cartas, zoom out lento; QC OK; chuva ainda provisória.
 - 30/11/2026, 10h45 · MC-EP11 v4: trilha editada a compasso a partir do tema original (acaba com o fecho, 47,9 s) e nova fala no comparador (49 créditos).
+- 30/11/2026, 13h10 · MB-EP23 «O Krenko do turno um» (Mana & Burn React com @magic_dequinta, Krenko turno 1 = 1 goblin): vozes 541 créditos (pedido do fundador «Faz o corte b e já coloque as vezes»); corte A 39,87 s −14,7 LUFS e corte B (recompensa primeiro) 36,80 s −15,0 LUFS, QC sem problemas; collab por pedir (prazo 05/12).

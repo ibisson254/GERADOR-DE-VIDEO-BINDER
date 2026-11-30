@@ -1,0 +1,16 @@
+A: você passava o rodo na mesa. B: deixava o Krenko viver. Qual seria a sua?
+
+Como saiu o Krenko no turno um (vídeo do @magic_dequinta):
+1. Terreno: 1 mana. Sol Ring (custa 1, gera 2).
+2. Mana Vault (custa 1, gera 3): «uma na pool, mais três».
+3. Lotus Petal + Chrome Mox (exilando um card vermelho da mão): duas vermelhas. Total: 6 manas.
+4. Krenko, Chefe da Turba ({2}{R}{R}) + Grevas Faiscantes ({2}, equipar {0}): ímpeto e manto.
+5. Krenko vira: «Crie X fichas de criatura Goblin vermelha 1/1, sendo X o número de Goblins que você controla» (Oracle). Turno um: só ele → 1 ficha.
+
+Por que dobra: com um Krenko e sem remoção, ele cria 1, depois 2, 4, 8 fichas por ativação.
+Por que não dá para matar com alvo: manto = não pode ser alvo de mágicas nem de habilidades, de ninguém (nem do dono). Remoção em massa ainda funciona.
+Bônus do Mana: o Mana Vault não desvira sozinho e, se estiver virado, causa 1 de dano a você na etapa de compra.
+Putômetro: Salt Score do Krenko no EDHREC 1,50 ÷ 4 = 38% (consultado em 28/11/2026).
+Fontes: Oracle no Scryfall e EDHREC, consultados em 28/11/2026.
+
+Achou o easter egg do relógio da TV SAL?
