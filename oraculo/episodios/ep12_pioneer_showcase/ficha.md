@@ -1,0 +1,79 @@
+# MC-EP12 · «188 jogadores. Três Golgari no top 8.» · Pioneer Showcase Challenge (MTGO, 29/11/2026)
+
+Missão do fundador (01/12/2026 14:00, «Missão de produção autónoma — TUBO / episódio: o deck que venceu duas vezes o mesmo adversário»): episódio do TUBO sobre o Pioneer Showcase de 29/11/2026 (188 jogadores, Izzet Lessons campeão), com os banimentos de 30/11 só como contexto. Autonomia total nos detalhes; voz oficial incluída na missão («Preparação da voz oficial», «resultado obrigatório: vídeo finalizado»).
+
+## Auditoria e decisões (fase 2 da missão)
+- Pauta: `memoria.py pauta` → PAUTA LIVRE. Os banimentos já foram objeto do MB-EP24 (Mana & Burn); aqui entram só como consequência, com outro ângulo (o torneio e a lista campeã).
+- Resultado oficial: MTGTOP8 (evento 94735, liga a página oficial do MTGO): 188 jogadores; top 8 completo; listas do 1.º, 2.º e 3.º-4.º lidas (`fontes.md`).
+- **Tese do pedido não confirmada:** «duas vitórias consecutivas contra Golgari no top 8» exige a chave do top 8 (quartos e meia-final), que nenhuma fonte acessível publica. Pela regra da própria missão («retirar a afirmação»), saiu do vídeo e do título. Fica só o confirmado: **a final foi contra um Golgari** (1.º contra 2.º) e havia **três Golgari no top 8**. O título passou a «188 jogadores. Três Golgari no top 8.» Se o fundador tiver a chave do MTGO, a tese pode voltar numa v2 (uma frase nova).
+- Banimentos: anunciados a 30/11/2026 (Wildgrowth Walker, Badgermole Cub, Academic Dispute, Monstrous Rage; Amalia Benavides Aguirre liberada). **Data de entrada em vigor não encontrada**: o vídeo não a diz.
+- «Izzet Lessons intacto»: não se afirma para o arquétipo. Verificado só para **estas 75 cartas** (0 banidas; Academic Dispute não está na lista). No ecrã: «vale para estas listas. Outras podem mudar.»
+- Interpretações marcadas: «Leitura do TUBO» na voz e no ecrã. «Uma final não prova superioridade sobre um arquétipo» na ficha de campeão.
+- Nada inventado: sem jogadas, falas, reações da comunidade, partidas simuladas nem funções do BINDER Vision. Sem foto do campeão: silhueta (CONTEXTO §6.4).
+- Identidade: TUBO, voz Antonio de Jesus (eleven_v4), tema original do TUBO, CRT verde. Sem voz, mascote ou música novas.
+
+## Gancho visual (§4.1)
+1. Quadro 0: Thor, God of Thunder grande e aceso (sem flash), etiqueta «IZZET LESSONS · CAMPEÃO», pergunta «3 GOLGARI NO TOP 8. QUEM GANHOU?», crédito das cartas no rodapé.
+2. Objeto: a carta que faz o dano do deck campeão (Thor) e as duas peças à volta (Sheoldred do lado Golgari, Gran-Gran do lado Izzet).
+3. Ação: entrada com escala no quadro 0; «188 JOGADORES» aos 0,45 s; cartas de apoio aos 0,9 s.
+4. Som: impacto + carta no quadro 0, pop no número, cartas nas de apoio.
+5. Descoberta até 3 s: 188 jogadores, três Golgari no top 8, e um campeão Izzet.
+6. Promessa: como uma lista de 7 criaturas ganhou a um campo cheio de Golgari, e o que os banimentos mudam.
+7. Pagamento: as duas listas completas, a peça Gran-Gran + Thor no Oracle, as remoções que não chegam ao Thor, o Badgermole Cub banido nas duas listas Golgari do top 4 e 0 banidas na lista campeã.
+
+| Rubrica | Prevista | Medida (final) |
+|---|---|---|
+| Relevância visual | 4 | 4 |
+| Impacto inicial | 4 | 4 |
+| Clareza | 4 | 4 |
+| Curiosidade | 4 | 4 |
+| Pagamento | 5 | 4 |
+| Identidade | 5 | 5 |
+
+## Roteiro definitivo (voz; legendas em `MC_EP12_LEGENDAS.srt`)
+1. Cento e oitenta e oito jogadores. Três Golgari no top oito. E um Izzet Lessons campeão.
+2. Showcase de Pioneer, MTGO. Dados do MTGTOP8:
+3. Na final, derrotou um Golgari.
+4. Só sete criaturas. Dezoito Lessons.
+5. Com três Lessons no cemitério, a Gran-Gran barateia as mágicas.
+6. E o Thor transforma o custo de cada uma em dano.
+7. O Golgari responde com descarte e remoção. Mas Fatal Push e Abrupt Decay não matam o Thor.
+8. No dia seguinte, a Wizards baniu o Badgermole Cub, dos dois Golgari do top quatro.
+9. E a Academic Dispute, que não estava nas setenta e cinco cartas do campeão.
+10. Leitura do TUBO: a lista campeã sai inteira da mudança. O Golgari, não.
+11. Agora que o Pioneer mudou: você apostaria no Izzet Lessons, ou outro arquétipo vai dominar?
+12. Probabilidade calculada. Humanos, imprevisíveis.
+
+Precisão no ecrã (a voz simplifica): «barateia as mágicas» = mágicas **não-criatura** custam {1} a menos; «custo» do Thor = **valor de mana**, que o desconto não muda; Bitter Triumph e Extinction Event chegam ao Thor.
+
+## Produção (03/12/2026)
+- Voz: Antonio de Jesus, eleven_v4, flow OhrR8NJbGrZqmRGKIk21. Tomada principal khKq4nIFk59qLOEofRJf (**783 créditos**, 51,3 s). A frase 3 saiu ambígua («Na final, venceu o Golgari.» soa como se o Golgari tivesse ganho): regravada só ela, tw4bWSrtY6hO6hZykTxi (**30 créditos**), e trocada na montagem. **Total: 813 créditos.**
+- Montagem da voz pelos tempos de palavra do ElevenLabs (`montar_voz.py` nesta pasta; `voz.mp3`, `voz_patch_final.mp3`, `voz_montada.wav` não versionados): pausas para a ficha de campeão (2,7 s) e as duas listas (1,4 s e 0,5 s). `voz_tempos` (âncoras) + `legendas` (frases longas divididas pelo tempo da palavra).
+- Planos (`dados/episodio.json`): `gancho_grade` → `tubo_abertura` → `lista` top 8 (elBB e os três Golgari a verde) → `campeao` (silhueta) → `decklist` elBB (60 + 15, uma página) → `combo` Gran-Gran → `combo` Thor → `decklist` NAP_DARKMAGE_MJM (60 + 15) → `combo` Fatal Push + Abrupt Decay → `combo` Badgermole Cub → `combo` Academic Dispute → `previsao` («Leitura do TUBO») → `pergunta1` (Thor VS Sheoldred, 3 chips) → `tubo_fecho`. Ducking 20 dB.
+- Trilha: tema original completo com 2 compassos repetidos (27,55 → 34,41 s do original), fim natural no fim do fecho (chave `trilha`).
+- Motor (chaves novas, episódios antigos iguais): `legendas`; `lista.destaque_idx` e `lista.x_nome`; `decklist.contagem_grupo`; `previsao` com 3 linhas; `pergunta1.sem_C`; crédito de carta aceita o `creditos.json` do `cartas.py`.
+
+## Controlo de qualidade (03/12/2026)
+`qc_video.py --frente tubo` (`qc_final.json`): 1080×1920, 30 fps, h264/yuv420p, **65,32 s (61,45 s sem fecho)**, −14,0 LUFS, pico −2,1 dBTP, fecho presente desde 61,45 s. Único aviso: **P2 de duração** (perfil 25–45 s), aceite pela missão («a duração necessária, sem enchimento»): a voz sozinha tem 51 s e as pausas extra (6,3 s) servem só a ficha de campeão e as duas listas.
+- Revisão integral, quadro a quadro a cada 0,5 s (130 quadros, duas passagens). 1.ª passagem: três linhas de ecrã entravam tarde demais para serem lidas («O desconto não muda o valor de mana», «Bitter Triumph e Extinction Event, sim», «Também: Wildgrowth Walker, Monstrous Rage»): antecipadas e novo render. 2.ª passagem: sem cortes de texto, sem sobreposições, legendas em 1–2 linhas, créditos de carta sempre que há carta, trilha audível até ao fim do fecho (−17 dB médio nos últimos 1,5 s).
+- Na revisão dos stills antes do render: legendas de 3 linhas que tapavam o título dos cartões (divididas pelo tempo da palavra) e posições «3-4»/«5-8» coladas aos nomes no top 8 (nomes afastados).
+- Trilha: tema original, 2 compassos repetidos, andamento ×1,017, fim natural aos 65,22 s (vídeo 65,32 s).
+- Regressão do motor: as mudanças só atuam com chaves novas no `episodio.json`; os valores por omissão dão exatamente o desenho anterior.
+
+## Relatório de validação
+| Pedido da missão | Estado |
+|---|---|
+| 188 jogadores, Izzet Lessons campeão | confirmado (MTGTOP8 + página oficial do MTGO) |
+| «Duas vitórias consecutivas contra Golgari» | **não confirmado** (chave do top 8 não pública): retirado; fica «na final, derrotou um Golgari» |
+| Abertura «188 jogadores…» sem logótipo primeiro | sim (quadro 0 com Thor e 188; logótipo só no fecho) |
+| Engenharia do deck (Gran-Gran, Lessons, Thor) conferida no Oracle | sim, com o texto exato no ecrã |
+| Golgari sem «superioridade universal» | sim («uma final não prova superioridade» na ficha; só factos de Oracle sobre remoções) |
+| Banimentos: Badgermole Cub e Academic Dispute; não dizer «Izzet Lessons intacto» sem verificar | sim; só «estas 75 cartas» (0 banidas), «outras listas podem mudar» |
+| Data de entrada em vigor | não encontrada: não dita |
+| Veredito do TUBO + pergunta + assinatura | sim («Leitura do TUBO», pergunta com 3 chips, «Probabilidade calculada. Humanos, imprevisíveis.») |
+| Identidade (TUBO, voz, música, CRT) | sim; nada novo |
+| BINDER Vision | só o fecho oficial do scanner (função real) |
+| 9:16, 1080×1920, QC e revisão integral | sim |
+
+## Ficheiros finais
+`/mnt/project-files/tubo/TUBO_EP12_PIONEER_SHOWCASE/`: `MC_EP12_FINAL.mp4`, `MC_EP12_CAPA.png` (+ grelha), `MC_EP12_LEGENDAS.srt`, `ROTEIRO_FINAL.md`, `fontes.md`, `RELATORIO_VALIDACAO.md`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `MC_EP12_FOLHA_CONTACTO.png`. Vídeo e capa não versionados.

@@ -642,3 +642,8 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 - **Fundador:** escolheu «Autorizar vozes e pauta» no cartão «Gerar as vozes do MB-EP24 (~1.247 créditos) e liberar a pauta?» (thread «Produzir Mana & Burn Seis caíram», 30/11/2026 20:25 UTC).
 - **Decisão:** pauta liberada; o ângulo é novo (notícia de banimento: Broodscale como carta banida no Modern, Emrakul como carta poupada). Vozes autorizadas (Talis + Erik, eleven_v4, uma geração de cada).
 - **Aplicação:** só no MB-EP24.
+
+## 01/12/2026 (14:00) · MC-EP12: missão de produção autónoma do TUBO (Pioneer Showcase de 29/11)
+- **Fundador (missão):** episódio «o deck que venceu duas vezes o mesmo adversário» sobre o Pioneer Showcase de 29/11/2026; autonomia nos detalhes; voz oficial incluída; «Se uma informação não puder ser confirmada, retirar a afirmação ou identificá-la claramente como hipótese»; duração «a necessária para contar a história com clareza, sem enchimento».
+- **Decisões da sessão:** (1) a chave do top 8 não é pública nas fontes acessíveis, por isso «duas vitórias consecutivas contra Golgari» saiu do vídeo e do título; fica «na final, derrotou um Golgari» e «três Golgari no top 8». (2) Data de entrada em vigor dos banimentos não encontrada: não é dita. (3) Duração 61,5 s sem o fecho, acima dos 45 s da regra das listas, aceite pela regra da própria missão (duas listas completas + Oracle + banimentos); QC só com o aviso P2 de duração. (4) A frase da final saiu ambígua na tomada principal e foi regravada à parte (30 créditos).
+- **Aplicação:** só no MC-EP12. Se o fundador trouxer a chave do MTGO, a tese original pode voltar numa v2.

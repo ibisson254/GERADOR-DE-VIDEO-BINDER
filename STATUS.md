@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MC-EP12 «188 jogadores. Três Golgari no top 8.» (Pioneer Showcase de 29/11/2026, missão do fundador de 01/12 14:00)**: voz 813 créditos → PUBLICADO por `eventos.py vozes`. Vídeo de 65,3 s (61,5 s sem fecho), QC só com o aviso de duração (aceite pela missão), em `/mnt/project-files/tubo/TUBO_EP12_PIONEER_SHOWCASE/`. A tese «duas vitórias seguidas contra Golgari» saiu (chave do top 8 não pública); volta se o fundador trouxer a chave do MTGO. Falta o fundador rever, publicar e escrever a aprovação final. Ficha: `oraculo/episodios/ep12_pioneer_showcase/ficha.md`.
+
 **MB-EP24 «Seis caíram. Dois escaparam.» (B&R de 30/11/2026, 19h07–21h UTC)**: pauta bloqueada por objeto liberada e vozes autorizadas pelo fundador (20:25, 1.247 créditos) → PUBLICADO por `eventos.py vozes`. Vídeo de 55,0 s, QC sem problemas, em `/mnt/project-files/manaburn/ep24/`. Falta o fundador rever, publicar, fixar o comentário e escrever a aprovação final. Ficha: `manaburn/episodios/ep24_seis_cairam/ficha.md`.
 
 **MB-EP23 «O Krenko do turno um» (React @magic_dequinta, 28–30/11/2026)**: vozes autorizadas 30/11 12:46 (541 créditos) → PUBLICADO por `eventos.py vozes`. Dois cortes: A (pergunta primeiro, 39,9 s) e B (recompensa primeiro, 36,8 s), QC sem problemas; vídeos em `/mnt/project-files/manaburn/ep23/`. Falta o fundador escolher/testar o corte, pedir a collab (`mensagem_collab.txt`, prazo 05/12), publicar e escrever a aprovação final. Ficha: `manaburn/episodios/ep23_react_dequinta/ficha.md`.

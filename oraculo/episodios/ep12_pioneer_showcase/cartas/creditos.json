@@ -1,0 +1,175 @@
+{
+ "thor_god_of_thunder_156.png": {
+  "name": "Thor, God of Thunder",
+  "set": "MSH",
+  "setname": "Marvel Super Heroes",
+  "num": "156",
+  "ano": "2026",
+  "artist": "Jesper Ejsing",
+  "illustration_id": "a253526a-3627-411d-8d2b-76da0068e678",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/msh/156/thor-god-of-thunder?utm_source=api",
+  "oracle": "Flying\nWhen Thor enters, exile target Equipment, instant, or sorcery card from your graveyard. Until the end of your next turn, you may play that card.\nWhenever you cast a noncreature spell, Thor deals damage equal to that spell's mana value to any target.",
+  "cost": "{3}{R}{R}"
+ },
+ "gran_gran_54.png": {
+  "name": "Gran-Gran",
+  "set": "TLA",
+  "setname": "Avatar: The Last Airbender",
+  "num": "54",
+  "ano": "2025",
+  "artist": "Arou",
+  "illustration_id": "21fa8e92-b859-43e6-bf12-15ddff80e775",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/tla/54/gran-gran?utm_source=api",
+  "oracle": "Whenever Gran-Gran becomes tapped, draw a card, then discard a card.\nNoncreature spells you cast cost {1} less to cast as long as there are three or more Lesson cards in your graveyard.",
+  "cost": "{U}"
+ },
+ "sheoldred_the_apocalypse_107.png": {
+  "name": "Sheoldred, the Apocalypse",
+  "set": "DMU",
+  "setname": "Dominaria United",
+  "num": "107",
+  "ano": "2022",
+  "artist": "Chris Rahn",
+  "illustration_id": "7111dfce-0bbd-434c-b0a8-33e51a8707af",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/dmu/107/sheoldred-the-apocalypse?utm_source=api",
+  "oracle": "Deathtouch\nWhenever you draw a card, you gain 2 life.\nWhenever an opponent draws a card, they lose 2 life.",
+  "cost": "{2}{B}{B}"
+ },
+ "badgermole_cub_167.png": {
+  "name": "Badgermole Cub",
+  "set": "TLA",
+  "setname": "Avatar: The Last Airbender",
+  "num": "167",
+  "ano": "2025",
+  "artist": "Nathaniel Himawan",
+  "illustration_id": "e179a6a5-7beb-4dca-8671-837605ecfe8e",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/tla/167/badgermole-cub?utm_source=api",
+  "oracle": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+  "cost": "{1}{G}"
+ },
+ "academic_dispute_91.png": {
+  "name": "Academic Dispute",
+  "set": "STX",
+  "setname": "Strixhaven: School of Mages",
+  "num": "91",
+  "ano": "2021",
+  "artist": "Manuel Castañón",
+  "illustration_id": "e80a3753-bdc7-4945-bb91-a6e7dc59fa40",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/stx/91/academic-dispute?utm_source=api",
+  "oracle": "Target creature blocks this turn if able. You may have it gain reach until end of turn.\nLearn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)",
+  "cost": "{R}"
+ },
+ "fatal_push_93.png": {
+  "name": "Fatal Push",
+  "set": "2XM",
+  "setname": "Double Masters",
+  "num": "93",
+  "ano": "2020",
+  "artist": "Eric Deschamps",
+  "illustration_id": "4d42c61d-833c-46cd-aae2-765c2fd90dbb",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/2xm/93/fatal-push?utm_source=api",
+  "oracle": "Destroy target creature if it has mana value 2 or less.\nRevolt — Destroy that creature if it has mana value 4 or less instead if a permanent left the battlefield under your control this turn.",
+  "cost": "{B}"
+ },
+ "abrupt_decay_146.png": {
+  "name": "Abrupt Decay",
+  "set": "MM3",
+  "setname": "Modern Masters 2017",
+  "num": "146",
+  "ano": "2017",
+  "artist": "Svetlin Velinov",
+  "illustration_id": "740f1a76-af24-416e-bd7a-1521a6b175d2",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/mm3/146/abrupt-decay?utm_source=api",
+  "oracle": "This spell can't be countered.\nDestroy target nonland permanent with mana value 3 or less.",
+  "cost": "{B}{G}"
+ },
+ "combustion_technique_128.png": {
+  "name": "Combustion Technique",
+  "set": "TLA",
+  "setname": "Avatar: The Last Airbender",
+  "num": "128",
+  "ano": "2025",
+  "artist": "Devin Elle Kurtz",
+  "illustration_id": "1ab5c8cc-a919-406b-b886-e5810b4fc99b",
+  "fe": [
+   "lesson"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/tla/128/combustion-technique?utm_source=api",
+  "oracle": "Combustion Technique deals damage equal to 2 plus the number of Lesson cards in your graveyard to target creature. If that creature would die this turn, exile it instead.",
+  "cost": "{1}{R}"
+ },
+ "accumulate_wisdom_44.png": {
+  "name": "Accumulate Wisdom",
+  "set": "TLA",
+  "setname": "Avatar: The Last Airbender",
+  "num": "44",
+  "ano": "2025",
+  "artist": "Gemi",
+  "illustration_id": "9bf22043-4b8c-4f23-af68-b8c4a2872916",
+  "fe": [
+   "lesson"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/tla/44/accumulate-wisdom?utm_source=api",
+  "oracle": "Look at the top three cards of your library. Put one of those cards into your hand and the rest on the bottom of your library in any order. Put each of those cards into your hand instead if there are three or more Lesson cards in your graveyard.",
+  "cost": "{1}{U}"
+ }
+}

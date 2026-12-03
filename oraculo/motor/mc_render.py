@@ -394,7 +394,7 @@ def _prova(n):
     p = HERE + 'capturas/' + n
     return Image.open(p).convert('RGB') if os.path.exists(p) else None
 LOGO, MATRIZ, TOP5 = _prova('recorte_cabecalho_portal.png'), _prova('recorte_matriz.png'), _prova('recorte_galeria_top5.png')
-TL = D.get('voz_tempos') or []
+TL = D.get('legendas') or D.get('voz_tempos') or []   # MC-EP12: legendas mais finas que as frases (âncoras continuam nas frases)
 
 def fundo(t):
     im, d = term_base(t, 22); return im.convert('RGBA')
@@ -788,7 +788,7 @@ def cena_previsao(t, i):
     im = tubo_falando(t, 'confiante', zoom=z, tela=[(pv.get('tela1', 'PREVISÃO'), 46, WHITE), (pv.get('tela2', 'REGISTRADA'), 46, PH)] if t >= p[0] + .5 else None)
     if t >= p[0] + .6:
         kc = eio((t - p[0] - .6) / .3); d = ImageDraw.Draw(im, 'RGBA'); y = 1250 + 60 * (1 - kc)
-        d.rounded_rectangle((90, y, 990, y + 200), 22, fill=(5, 12, 14, int(245 * kc)), outline=PH + (int(255 * kc),), width=5)
+        d.rounded_rectangle((90, y, 990, y + 40 + 80 * max(2, len(pv.get('linhas', [])))), 22, fill=(5, 12, 14, int(245 * kc)), outline=PH + (int(255 * kc),), width=5)   # MC-EP12: altura pelas linhas
         for j, s in enumerate(pv.get('linhas', [])):
             d.text((540, y + 60 + j * 80), s, font=fit(d, s, INTB if j == 0 else MONOB, 58 if j == 0 else 36, 840), fill=(PH if j == 0 else WHITE) + (int(255 * kc),), anchor='mm')
     topo_fala(im, t); return im.convert('RGB')
@@ -833,8 +833,9 @@ def cena_lista(t, i):
         k = eio((t - p[0] - dur * j) / .2)
         if k <= 0: break
         de = L.get('destaque', ''); hl = str(n) in [str(x) for x in de] if isinstance(de, list) else str(n) == str(de); col = PH if hl else WHITE   # MC-EP11: lista de destaques
+        if 'destaque_idx' in L: hl = j in L['destaque_idx']; col = PH if hl else WHITE   # MC-EP12: destaque por linha (posições repetidas, «3-4»)
         d.text((90 + 30 * (1 - k), y), str(n), font=F(MONOB, 46), fill=(PH if hl else GREY) + (int(255 * k),))
-        d.text((170 + 30 * (1 - k), y - 2), txt, font=fit(d, txt, INTB, 44, 520), fill=col + (int(255 * k),))
+        xn = L.get('x_nome', 170); d.text((xn + 30 * (1 - k), y - 2), txt, font=fit(d, txt, INTB, 44, 690 - xn), fill=col + (int(255 * k),))   # MC-EP12: x_nome para posições «3-4»
         d.text((990, y + 26), sub, font=fit(d, sub, MONO, 30, 300), fill=(170, 190, 195, int(255 * k)), anchor='rm'); y += 104
     topo_fala(im, t); selo_txt(im, L.get('selo', D.get('selo_fonte', ''))); return im.convert('RGB')
 
@@ -957,7 +958,7 @@ def credito_carta(im, chaves, y=1556):
     partes = []
     for k in chaves:
         c = _CRED.get(k)
-        if c: partes.append(f"{c['nome'].split(' // ')[0]} · {c.get('set', '').upper()} {c.get('numero', '')} · {c.get('artista', '')}")
+        if c: partes.append(f"{(c.get('nome') or c.get('name', '')).split(' // ')[0]} · {c.get('set', '').upper()} {c.get('numero') or c.get('num', '')} · {c.get('artista') or c.get('artist', '')}")   # formato do TUBO ou do cartas.py
     if not partes: return
     d = ImageDraw.Draw(im, 'RGBA'); ls = partes + ['Cartas © Wizards of the Coast · imagens via Scryfall']   # uma carta por linha, ≥ 26 px
     d.rounded_rectangle((80, y - 6, 1000, y + 34 * len(ls) + 4), 10, fill=(5, 10, 16, 215))
@@ -980,7 +981,7 @@ def _decklist_paginas(t, i, p, L):
     d.line((90, 608, 990, 608), fill=(16, 185, 129, 90), width=2)
     linhas = []
     for g in pags[n]:
-        cs = grupos.get(g, []); linhas.append(('g', f'{g} ({len(cs)})'))
+        cs = grupos.get(g, []); linhas.append(('g', f'{g} ({len(cs)})' if L.get('contagem_grupo', True) else g))   # MC-EP12: grupos com a contagem de cartas no nome (decks de 60)
         linhas += [('c', c) for c in cs]
     metade = (len(linhas) + 1) // 2; chave = set(L.get('chave', []))
     k = eio((t - tp) / .22); lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
@@ -1060,7 +1061,7 @@ def _pergunta_comparar(t, i, p, k, pq):
     """Pergunta de comparação: carta A à esquerda, B (+C) à direita, «VS» e 3 chips em coluna (CONTEXTO §11)."""
     im = fundo(t); w = 330
     ca = card_img('A', w); im.alpha_composite(ca, (int(80 - 40 * (1 - k)), 470))
-    cb = card_img('B', 250); cc = card_img('C', 250) if 'C' in CARD else None
+    cb = card_img('B', 250); cc = card_img('C', 250) if 'C' in CARD and not pq.get('sem_C') else None   # MC-EP12: sem_C = só A contra B
     im.alpha_composite(cb, (int(560 + 40 * (1 - k)), 470))
     if cc is not None: im.alpha_composite(cc, (int(770 + 40 * (1 - k)), 520))
     d = ImageDraw.Draw(im, 'RGBA'); d.text((505, 700), 'VS', font=F(INTB, 64), fill=AMBER + (int(255 * k),), anchor='mm')
