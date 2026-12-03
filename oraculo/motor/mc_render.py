@@ -1072,6 +1072,31 @@ def _pergunta_comparar(t, i, p, k, pq):
     topo_fala(im, t); credito_carta(im, pq.get('creditos', [])); return im.convert('RGB')
 CENAS.update(comparador=cena_comparador, campeao=cena_campeao)
 
+def cena_referencia(t, i):
+    """MC-EP12 v2: cartão de referência editorial a uma equipa/organização (D[p[2]] = {'frases':[[t, texto], ...],
+    'rotulo','img' (chave de terceiros),'nome','handle','linhas':[...],'selo'}). Sem «×» nem selo de parceria:
+    é uma menção, não um patrocínio. A imagem de terceiros entra intacta, em círculo, com contorno da cor da marca."""
+    p = SEQ[i]; R = D.get(p[2], {}); im = fundo(t); d = ImageDraw.Draw(im, 'RGBA'); k = eio((t - p[0]) / .35)
+    d.rounded_rectangle((60, 470, 1020, 1430), 26, fill=(5, 10, 16, 232), outline=(16, 185, 129, 110), width=3)
+    s = R.get('rotulo', ''); d.text((540, 515), s, font=fit(d, s, MONOB, 32, 860), fill=EM + (int(255 * k),), anchor='mm')
+    cor = tuple(R.get('cor', (214, 170, 60)))
+    if not circulo(im, R.get('img', ''), 540, 790, 440, k, contorno=cor):
+        d.ellipse((320, 570, 760, 1010), outline=(60, 80, 90), width=4)
+    d = ImageDraw.Draw(im, 'RGBA'); kn = eio((t - p[0] - .25) / .3)
+    s = R.get('nome', ''); d.text((540 + 20 * (1 - kn), 1085), s, font=fit(d, s, INTB, 78, 880), fill=WHITE + (int(255 * kn),), anchor='mm')
+    kh = eio((t - p[0] - .45) / .3); s = R.get('handle', '')
+    if s:
+        f = fit(d, s, MONOB, 54, 760); wd = d.textlength(s, font=f) + 60
+        d.rounded_rectangle((540 - wd / 2, 1135, 540 + wd / 2, 1215), 20, fill=(20, 16, 6, int(245 * kh)), outline=cor + (int(255 * kh),), width=4)
+        d.text((540, 1175), s, font=f, fill=cor + (int(255 * kh),), anchor='mm')
+    for j, s in enumerate(R.get('linhas', [])):
+        kl = eio((t - p[0] - .65 - .15 * j) / .3)
+        d.text((540, 1268 + 52 * j), s, font=fit(d, s, CONDB, 36, 880), fill=(210, 224, 228, int(255 * kl)), anchor='mm')
+    fr = [(_tempo(a_), s_) for a_, s_ in R.get('frases', [])]; atual = [x for x in fr if t >= x[0] - .02]
+    if atual: legenda_topo(im, atual[-1][1], atual[-1][0], t)
+    selo_txt(im, R.get('selo', '')); return im.convert('RGB')
+CENAS['referencia'] = cena_referencia
+
 # ---------- gancho em mosaico + ficha do evento com mapa (MC-EP09 v2, 27/11/2026). Todo o texto e imagens vêm do
 # episodio.json; cenas usadas só por episódios que as pedem (regressão dos outros intacta) ----------
 _ART = {}

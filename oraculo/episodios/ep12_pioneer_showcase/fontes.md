@@ -22,3 +22,11 @@ Lidas entre 01/12 e 03/12/2026. O MTGO, o MTGGoldfish e o AetherHub não abrem a
 - **Chave do top 8** (quem jogou contra quem nos quartos e na meia-final): nenhuma fonte acessível a publica. Por isso a tese do pedido, «duas vitórias consecutivas contra Golgari», **não é afirmada**; o vídeo só diz que a final foi contra um Golgari. Se o fundador tiver a chave do MTGO, a frase pode voltar.
 - **Data de entrada em vigor** dos banimentos no MTGO e no papel: não encontrada; o vídeo só diz que foram anunciados no dia seguinte (30/11).
 - Partidas, jogadas e falas dos jogadores: não há registo; nada disso aparece.
+
+## v2 · Monarchs e-sports (03/12/2026)
+| Afirmação | Tipo | Fonte | Data |
+|---|---|---|---|
+| «Organização de Magic: The Gathering focada em competição, conteúdo e comunidade»; «Fundada em 2019»; formatos Pauper, Pioneer e Legacy | descrição da própria equipa | https://monarchsesports.com/about ; https://monarchsesports.com/ | 03/12 |
+| Perfil de Instagram @monarchstcg | indicado pelo fundador (print do perfil, 03/12 15:49). **O site liga para instagram.com/monarchsmtg**; o Instagram não abre na cloud, por isso fica por conferir | fundador; monarchsesports.com | 03/12 |
+| Imagem do perfil (M dourado em círculo escuro) | imagem de terceiros | print enviado pelo fundador; `terceiros/LEIA-ME.md` | 03/12 |
+| «Equipes mantêm o Pioneer em movimento. A Monarchs e-sports é uma delas.» | leitura editorial apoiada na descrição acima (competição e conteúdo em Pioneer) | idem | 03/12 |

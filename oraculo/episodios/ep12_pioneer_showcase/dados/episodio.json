@@ -1,5 +1,5 @@
 {
- "_leia": "MC-EP12 · TUBO · Pioneer Showcase Challenge (MTGO, 29/11/2026, 188 jogadores): elBB campeão com Izzet Lessons; 3 Golgari no top 8; final contra Golgari (NAP_DARKMAGE_MJM). Banimentos de 30/11/2026 como contexto. Dados: MTGTOP8 (evento 94735, liga a página oficial do MTGO). Oracle, legalidade e imagens: Scryfall. Chave de emparelhamentos do top 8 não pública: só a final é afirmada.",
+ "_leia": "MC-EP12 · TUBO · Pioneer Showcase Challenge (MTGO, 29/11/2026, 188 jogadores): elBB campeão com Izzet Lessons; 3 Golgari no top 8; final contra Golgari (NAP_DARKMAGE_MJM). Banimentos de 30/11/2026 como contexto. Dados: MTGTOP8 (evento 94735, liga a página oficial do MTGO). Oracle, legalidade e imagens: Scryfall. Chave de emparelhamentos do top 8 não pública: só a final é afirmada. v2 (03/12/2026, missão do fundador 15:49): cartão de referência à Monarchs e-sports (@monarchstcg) antes da pergunta; sem parceria afirmada.",
  "confirmado": true,
  "faixa": "META EM CURTO · EP. 12",
  "faixa_collab": "",
@@ -42,7 +42,7 @@
  "capa_l2": "3 GOLGARI NO TOP 8",
  "capa_foco": "IZZET",
  "capa_unidade": "LESSONS CAMPEÃO · PIONEER",
- "saida": "MC_EP12_FINAL.mp4",
+ "saida": "MC_EP12_FINAL_v2.mp4",
  "saida_previa": "MC_EP12_PREVIA.mp4",
  "voz_cfg": {
   "atempo": 1.0
@@ -115,6 +115,11 @@
    "previsao"
   ],
   [
+   "@11>+0.45",
+   "referencia",
+   "referencia"
+  ],
+  [
    "@12-0.1",
    "pergunta1"
   ],
@@ -129,7 +134,8 @@
   "sem": [
    "tubo_abertura",
    "tubo_fecho",
-   "previsao"
+   "previsao",
+   "referencia"
   ]
  },
  "lista": {
@@ -555,7 +561,7 @@
   "ASK": "@12",
   "CLOSE": "@13-0.1",
   "CLOSE2": "@13+1",
-  "END": 61.45
+  "END": 64.65
  },
  "abalos": [
   [
@@ -848,6 +854,26 @@
    "@13-0.1",
    "fecho",
    0.5
+  ],
+  [
+   "@11>+0.45",
+   "woosh",
+   0.4
+  ],
+  [
+   "@11>+0.5",
+   "brilho",
+   0.35
+  ],
+  [
+   "@11>+0.9",
+   "ui",
+   0.3
+  ],
+  [
+   "@11>+1.95",
+   "tique",
+   0.25
   ]
  ],
  "trilha": {
@@ -905,53 +931,53 @@
    "NA FINAL, DERROTOU UM GOLGARI."
   ],
   [
-   15.97,
-   18.77,
+   15.57,
+   18.37,
    "SÓ 7 CRIATURAS. 18 LESSONS."
   ],
   [
-   20.3,
-   24.3,
+   19.9,
+   23.9,
    "COM 3 LESSONS NO CEMITÉRIO, A GRAN-GRAN BARATEIA AS MÁGICAS."
   ],
   [
-   24.63,
-   27.39,
+   24.23,
+   26.99,
    "E O THOR TRANSFORMA O CUSTO DE CADA UMA EM DANO."
   ],
   [
-   28.02,
-   30.54,
+   27.62,
+   30.14,
    "O GOLGARI RESPONDE COM DESCARTE E REMOÇÃO."
   ],
   [
-   32.17,
-   35.25,
+   31.77,
+   34.85,
    "MAS FATAL PUSH E ABRUPT DECAY NÃO MATAM O THOR."
   ],
   [
-   36.18,
-   40.9,
+   35.78,
+   40.5,
    "NO DIA SEGUINTE, A WIZARDS BANIU O BADGERMOLE CUB, DOS DOIS GOLGARI DO TOP 4."
   ],
   [
-   41.33,
-   45.49,
+   40.93,
+   45.09,
    "E A ACADEMIC DISPUTE, QUE NÃO ESTAVA NAS 75 CARTAS DO CAMPEÃO."
   ],
   [
-   46.12,
-   51.0,
+   45.72,
+   50.6,
    "LEITURA DO TUBO: A LISTA CAMPEÃ SAI INTEIRA DA MUDANÇA. O GOLGARI, NÃO."
   ],
   [
-   51.73,
-   56.73,
+   54.93,
+   59.93,
    "AGORA QUE O PIONEER MUDOU: VOCÊ APOSTARIA NO IZZET LESSONS, OU OUTRO ARQUÉTIPO VAI DOMINAR?"
   ],
   [
-   57.46,
-   61.23,
+   60.66,
+   64.43,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
  ],
@@ -977,84 +1003,113 @@
    "NA FINAL, DERROTOU UM GOLGARI."
   ],
   [
-   15.97,
-   18.77,
+   15.57,
+   18.37,
    "SÓ 7 CRIATURAS. 18 LESSONS."
   ],
   [
-   20.3,
-   22.06,
+   19.9,
+   21.66,
    "COM 3 LESSONS NO CEMITÉRIO,"
   ],
   [
-   22.1,
-   24.3,
+   21.7,
+   23.9,
    "A GRAN-GRAN BARATEIA AS MÁGICAS."
   ],
   [
-   24.63,
-   27.39,
+   24.23,
+   26.99,
    "E O THOR TRANSFORMA O CUSTO DE CADA UMA EM DANO."
   ],
   [
-   28.02,
-   30.54,
+   27.62,
+   30.14,
    "O GOLGARI RESPONDE COM DESCARTE E REMOÇÃO."
   ],
   [
-   32.17,
-   35.25,
+   31.77,
+   34.85,
    "MAS FATAL PUSH E ABRUPT DECAY NÃO MATAM O THOR."
   ],
   [
-   36.18,
-   39.14,
+   35.78,
+   38.74,
    "NO DIA SEGUINTE, A WIZARDS BANIU O BADGERMOLE CUB,"
   ],
   [
-   39.18,
-   40.9,
+   38.78,
+   40.5,
    "DOS 2 GOLGARI DO TOP 4."
   ],
   [
-   41.33,
-   42.61,
+   40.93,
+   42.21,
    "E A ACADEMIC DISPUTE,"
   ],
   [
-   42.65,
-   45.49,
+   42.25,
+   45.09,
    "QUE NÃO ESTAVA NAS 75 CARTAS DO CAMPEÃO."
   ],
   [
-   46.12,
-   49.72,
+   45.72,
+   49.32,
    "LEITURA DO TUBO: A LISTA CAMPEÃ SAI INTEIRA DA MUDANÇA."
   ],
   [
-   49.76,
-   51.0,
+   49.36,
+   50.6,
    "O GOLGARI, NÃO."
   ],
   [
-   51.73,
-   53.21,
+   54.93,
+   56.41,
    "AGORA QUE O PIONEER MUDOU:"
   ],
   [
-   53.25,
-   55.05,
+   56.45,
+   58.25,
    "VOCÊ APOSTARIA NO IZZET LESSONS,"
   ],
   [
-   55.09,
-   56.73,
+   58.29,
+   59.93,
    "OU OUTRO ARQUÉTIPO VAI DOMINAR?"
   ],
   [
-   57.46,
-   61.23,
+   60.66,
+   64.43,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
- ]
+ ],
+ "terceiros": {
+  "monarchs": "terceiros/monarchs_logo.png"
+ },
+ "referencia": {
+  "rotulo": "REFERÊNCIA DO CENÁRIO · PIONEER",
+  "img": "monarchs",
+  "nome": "MONARCHS E-SPORTS",
+  "handle": "@monarchstcg",
+  "linhas": [
+   "Organização de Magic: The Gathering desde 2019",
+   "Competição, conteúdo e comunidade · Pauper, Pioneer, Legacy"
+  ],
+  "frases": [
+   [
+    "@11>+0.45",
+    "EQUIPES MANTÊM O PIONEER EM MOVIMENTO."
+   ],
+   [
+    "@11>+1.95",
+    "A MONARCHS E-SPORTS É UMA DELAS."
+   ]
+  ],
+  "selo": "FONTE: MONARCHSESPORTS.COM · IMAGEM: PERFIL @monarchstcg",
+  "cor": [
+   214,
+   170,
+   60
+  ]
+ }
 }

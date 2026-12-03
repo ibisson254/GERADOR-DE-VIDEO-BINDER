@@ -75,5 +75,18 @@ Precisão no ecrã (a voz simplifica): «barateia as mágicas» = mágicas **nã
 | BINDER Vision | só o fecho oficial do scanner (função real) |
 | 9:16, 1080×1920, QC e revisão integral | sim |
 
+## v2 · referência à Monarchs e-sports (missão do fundador, 03/12/2026 15:49)
+Pedido: revisão cirúrgica para integrar a Monarchs e-sports (@monarchstcg) com a foto enviada, sem a apresentar como parceira, e preparar a collab. Tese, resultados, listas e conclusões **sem alterações**.
+- Auditoria: o único ponto que não corta a análise é entre o veredito («O Golgari, não.») e a pergunta final: o vídeo passa da análise à comunidade, e a Monarchs joga Pioneer.
+- Fonte da descrição: site oficial monarchsesports.com (páginas «Sobre» e inicial, lidas a 03/12): «organização de Magic: The Gathering focada em competição, conteúdo e comunidade», «Fundada em 2019», formatos «Pauper, Pioneer e Legacy». Nenhum resultado, título ou jogador é atribuído à equipa.
+- **Perfil de Instagram a conferir:** o fundador indicou @monarchstcg (usado no ecrã, na legenda e no comentário). O site oficial liga para instagram.com/monarchsmtg. O Instagram não abre na cloud, por isso não deu para confirmar qual está ativo.
+- Imagem: recorte circular da imagem de perfil enviada pelo fundador (`terceiros/monarchs_logo.png`, sem retoques; `terceiros/LEIA-ME.md`).
+- Cena nova `referencia` (3,75 s, só trilha e efeitos, **0 créditos**): rótulo «Referência do cenário · Pioneer», logótipo em círculo com contorno dourado, «MONARCHS E-SPORTS», «@monarchstcg», «Organização de Magic: The Gathering desde 2019 · Competição, conteúdo e comunidade · Pauper, Pioneer, Legacy», frases no topo «Equipes mantêm o Pioneer em movimento.» / «A Monarchs e-sports é uma delas.», selo «Fonte: monarchsesports.com · imagem: perfil @monarchstcg». Sem «×», sem «parceiro», sem «patrocínio».
+- Para dar lugar ao cartão sem esticar demais: ficha de campeão 0,4 s mais curta; o vídeo cresce 3,2 s.
+- Sem frase nova na voz: a missão permitia o cartão com texto no ecrã, e uma frase do TUBO custaria créditos (~40) que a missão não autorizou. Fica como opção para uma v3.
+- Capa mantida: a Monarchs é uma menção de 4 s, não o tema; a faixa de collab da capa leria como parceria.
+- Legenda e comentário fixado revistos (menção e convite sem parceria); DM para a Monarchs em `dm_monarchs.txt`.
+- QC v2 (`qc_final_v2.json`): 1080×1920, 30 fps, **68,52 s (64,65 s sem fecho)**, −14,1 LUFS, pico −3,7 dBTP, fecho desde 64,65 s; só o aviso P2 de duração. Trilha ×0,970, fim natural aos 68,42 s. Revisão integral do ficheiro exportado (137 quadros a cada 0,5 s): cartão legível, @ legível, imagem nítida e sem distorção, legendas em sincronia, trilha audível até ao fim.
+
 ## Ficheiros finais
-`/mnt/project-files/tubo/TUBO_EP12_PIONEER_SHOWCASE/`: `MC_EP12_FINAL.mp4`, `MC_EP12_CAPA.png` (+ grelha), `MC_EP12_LEGENDAS.srt`, `ROTEIRO_FINAL.md`, `fontes.md`, `RELATORIO_VALIDACAO.md`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `MC_EP12_FOLHA_CONTACTO.png`. Vídeo e capa não versionados.
+`/mnt/project-files/tubo/TUBO_EP12_PIONEER_SHOWCASE/`: `MC_EP12_FINAL_v2.mp4` (com a Monarchs; a v1 `MC_EP12_FINAL.mp4` fica como estava), `dm_monarchs.txt`, `RELATORIO_v2_MONARCHS.md`, `MC_EP12_CAPA.png` (+ grelha), `MC_EP12_LEGENDAS.srt`, `ROTEIRO_FINAL.md`, `fontes.md`, `RELATORIO_VALIDACAO.md`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `MC_EP12_FOLHA_CONTACTO.png`. Vídeo e capa não versionados.
