@@ -95,5 +95,14 @@ Pedido: trocar as posições do cartão da Monarchs e da ficha de campeão, para
 - Voz, tese, resultados e listas iguais; 0 créditos. Duração quase igual à v2 (+0,3 s).
 - QC v3 (`qc_final_v3.json`): 1080×1920, 30 fps, **68,80 s (64,93 s sem fecho)**, −14,0 LUFS, pico −3,8 dBTP, fecho presente; só o aviso P2 de duração. Trilha ×0,965 (limite ±6 %). Revisão integral do ficheiro exportado (138 quadros a cada 0,5 s): logótipo nítido, @ legível, legendas em sincronia, trilha audível até ao fim.
 
+## v4 · o TUBO diz o nome da Monarchs (fundador, 03/12/2026 16:34)
+Pedido: onde aparece a marca, o TUBO tem de dizer o nome.
+- Frase nova na voz, no mesmo cartão e com o mesmo texto que já estava no ecrã: «Equipes mantêm o Pioneer em movimento. A Monarchs e-sports é uma delas.» Tom seco do TUBO, sem «parceiro», «apoio» nem convite na voz: é uma menção ao cenário, não um anúncio.
+- Voz Antonio de Jesus, eleven_v4, flow OhrR8NJbGrZqmRGKIk21, geração sTRU9i2IbTqK217fBYTI (**70 créditos**; total do episódio 883). Pronúncia escrita «Mônarks i-spórts». Nível igualado à tomada principal (RMS); a fala entra 0,3 s depois do cartão e o nome fica 0,7 s no ecrã depois da fala.
+- O cartão passa de 3,8 s para 6,1 s (13,6–19,7 s). Legendas do cartão sincronizadas com a voz. Âncoras «@N» a partir da frase 4 deslocadas +1 (frase nova é a 4).
+- Trilha: mais um compasso repetido (segmentos [0–34,41] e [24,12–62,38]), andamento ×0,976.
+- QC v4 (`qc_final_v4.json`): 1080×1920, 30 fps, **71,60 s (67,73 s sem fecho)**, −14,0 LUFS, pico −3,4 dBTP, fecho presente; só o aviso P2 de duração. Revisão integral (144 quadros a cada 0,5 s + cartão em detalhe): nome e @ legíveis durante toda a fala, voz da frase nova ao nível das vizinhas (média −16,4 dB vs −16,7 dB).
+- Legenda, comentário fixado e DM sem mudanças.
+
 ## Ficheiros finais
-`/mnt/project-files/tubo/TUBO_EP12_PIONEER_SHOWCASE/`: `MC_EP12_FINAL_v3.mp4` (versão a publicar: Monarchs depois do top 8), `MC_EP12_FINAL_v2.mp4` (Monarchs antes da pergunta), `MC_EP12_FINAL.mp4` (v1), `dm_monarchs.txt`, `RELATORIO_v2_MONARCHS.md`, `MC_EP12_CAPA.png` (+ grelha), `MC_EP12_LEGENDAS.srt`, `ROTEIRO_FINAL.md`, `fontes.md`, `RELATORIO_VALIDACAO.md`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `MC_EP12_FOLHA_CONTACTO.png`. Vídeo e capa não versionados.
+`/mnt/project-files/tubo/TUBO_EP12_PIONEER_SHOWCASE/`: `MC_EP12_FINAL_v4.mp4` (versão a publicar: o TUBO diz o nome da Monarchs), `MC_EP12_FINAL_v3.mp4` (Monarchs depois do top 8, sem voz), `MC_EP12_FINAL_v2.mp4` (Monarchs antes da pergunta), `MC_EP12_FINAL.mp4` (v1), `dm_monarchs.txt`, `RELATORIO_v2_MONARCHS.md`, `MC_EP12_CAPA.png` (+ grelha), `MC_EP12_LEGENDAS.srt`, `ROTEIRO_FINAL.md`, `fontes.md`, `RELATORIO_VALIDACAO.md`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `MC_EP12_FOLHA_CONTACTO.png`. Vídeo e capa não versionados.

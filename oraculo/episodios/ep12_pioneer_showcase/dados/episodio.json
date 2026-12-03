@@ -42,7 +42,7 @@
  "capa_l2": "3 GOLGARI NO TOP 8",
  "capa_foco": "IZZET",
  "capa_unidade": "LESSONS CAMPEÃO · PIONEER",
- "saida": "MC_EP12_FINAL_v3.mp4",
+ "saida": "MC_EP12_FINAL_v4.mp4",
  "saida_previa": "MC_EP12_PREVIA.mp4",
  "voz_cfg": {
   "atempo": 1.0
@@ -74,57 +74,57 @@
    "referencia"
   ],
   [
-   "@4-0.05",
+   "@5-0.05",
    "decklist",
    999,
    "lista_elbb"
   ],
   [
-   "@5-0.05",
+   "@6-0.05",
    "combo",
    "gran"
   ],
   [
-   "@6-0.05",
+   "@7-0.05",
    "combo",
    "thor"
   ],
   [
-   "@7-0.05",
+   "@8-0.05",
    "decklist",
    999,
    "lista_nap"
   ],
   [
-   "@8-0.05",
+   "@9-0.05",
    "combo",
    "remocao"
   ],
   [
-   "@9-0.05",
+   "@10-0.05",
    "combo",
    "cub"
   ],
   [
-   "@10-0.05",
+   "@11-0.05",
    "combo",
    "dispute"
   ],
   [
-   "@11-0.05",
+   "@12-0.05",
    "previsao"
   ],
   [
-   "@11>+0.45",
+   "@12>+0.45",
    "campeao",
    "campeao"
   ],
   [
-   "@12-0.1",
+   "@13-0.1",
    "pergunta1"
   ],
   [
-   "@13-0.1",
+   "@14-0.1",
    "tubo_fecho",
    "analitico"
   ]
@@ -402,12 +402,12 @@
    ],
    "passos": [
     [
-     "@5+0.2",
+     "@6+0.2",
      "COM 3+ LESSONS NO CEMITÉRIO:",
      "branco"
     ],
     [
-     "@5+1.6",
+     "@6+1.6",
      "MÁGICAS NÃO-CRIATURA CUSTAM {1} A MENOS",
      "verde"
     ]
@@ -424,17 +424,17 @@
    ],
    "passos": [
     [
-     "@6+0.2",
+     "@7+0.2",
      "CADA MÁGICA NÃO-CRIATURA CONJURADA:",
      "branco"
     ],
     [
-     "@6+1.0",
+     "@7+1.0",
      "DANO = VALOR DE MANA DELA, A QUALQUER ALVO",
      "verde"
     ],
     [
-     "@6+1.9",
+     "@7+1.9",
      "O DESCONTO NÃO MUDA O VALOR DE MANA",
      "cinza"
     ]
@@ -452,22 +452,22 @@
    ],
    "passos": [
     [
-     "@8+0.4",
+     "@9+0.4",
      "FATAL PUSH: VALOR DE MANA ATÉ 2 (4 COM REVOLTA)",
      "branco"
     ],
     [
-     "@8+1.2",
+     "@9+1.2",
      "ABRUPT DECAY: VALOR DE MANA ATÉ 3",
      "branco"
     ],
     [
-     "@8+2.2",
+     "@9+2.2",
      "THOR: VALOR DE MANA 5",
      "verde"
     ],
     [
-     "@8+2.7",
+     "@9+2.7",
      "BITTER TRIUMPH E EXTINCTION EVENT, SIM",
      "cinza"
     ]
@@ -485,17 +485,17 @@
    ],
    "passos": [
     [
-     "@9+0.9",
+     "@10+0.9",
      "BANIDA NO PIONEER",
      "verde"
     ],
     [
-     "@9+2.6",
+     "@10+2.6",
      "NO 2.º LUGAR: 4 CÓPIAS · NO 3.º-4.º: 3",
      "branco"
     ],
     [
-     "@9+3.4",
+     "@10+3.4",
      "TAMBÉM: WILDGROWTH WALKER, MONSTROUS RAGE",
      "cinza"
     ]
@@ -512,12 +512,12 @@
    ],
    "passos": [
     [
-     "@10+0.2",
+     "@11+0.2",
      "BANIDA NO PIONEER (CARTA DE LEARN)",
      "verde"
     ],
     [
-     "@10+1.9",
+     "@11+1.9",
      "NAS 75 DO CAMPEÃO: 0 CÓPIAS",
      "branco"
     ]
@@ -548,20 +548,20 @@
   "DIVE": "@2+1.9",
   "POP_BAR": "@3",
   "POP_A": "@3+1.0",
-  "POP_B": "@4",
-  "PERF_A": "@5",
-  "PERF_B": "@6",
-  "PERF_DEN": "@8+2.2",
-  "LEIT": "@11",
-  "LEIT2": "@11+1.0",
-  "DIF": "@11-0.5",
-  "DIF_PT": "@12",
-  "DIF_VER": "@12+0.3",
-  "DIF_NOTA": "@12+0.6",
-  "ASK": "@12",
-  "CLOSE": "@13-0.1",
-  "CLOSE2": "@13+1",
-  "END": 64.95
+  "POP_B": "@5",
+  "PERF_A": "@6",
+  "PERF_B": "@7",
+  "PERF_DEN": "@9+2.2",
+  "LEIT": "@12",
+  "LEIT2": "@12+1.0",
+  "DIF": "@12-0.5",
+  "DIF_PT": "@13",
+  "DIF_VER": "@13+0.3",
+  "DIF_NOTA": "@13+0.6",
+  "ASK": "@13",
+  "CLOSE": "@14-0.1",
+  "CLOSE2": "@14+1",
+  "END": 67.74
  },
  "abalos": [
   [
@@ -573,15 +573,15 @@
    6
   ],
   [
-   "@9+0.9",
+   "@10+0.9",
    10
   ],
   [
-   "@10+0.2",
+   "@11+0.2",
    8
   ],
   [
-   "@11-0.05",
+   "@12-0.05",
    6
   ]
  ],
@@ -678,24 +678,14 @@
    0.4
   ],
   [
-   "@4-0.05",
+   "@5-0.05",
    "papel",
    0.25,
    0.6
   ],
   [
-   "@4+0.1",
+   "@5+0.1",
    "pop",
-   0.35
-  ],
-  [
-   "@5-0.05",
-   "carta",
-   0.55
-  ],
-  [
-   "@5+1.6",
-   "ui",
    0.35
   ],
   [
@@ -704,138 +694,148 @@
    0.55
   ],
   [
-   "@6+1.0",
+   "@6+1.6",
+   "ui",
+   0.35
+  ],
+  [
+   "@7-0.05",
+   "carta",
+   0.55
+  ],
+  [
+   "@7+1.0",
    "impacto",
    0.35
   ],
   [
-   "@6+1.9",
+   "@7+1.9",
    "tique",
    0.25
   ],
   [
-   "@7-0.05",
+   "@8-0.05",
    "papel",
    0.25,
    0.6
   ],
   [
-   "@7+0.1",
+   "@8+0.1",
    "pop",
    0.35
   ],
   [
-   "@8-0.05",
+   "@9-0.05",
    "carta",
    0.5
   ],
   [
-   "@8+0.07",
+   "@9+0.07",
    "carta",
    0.45
   ],
   [
-   "@8+0.4",
+   "@9+0.4",
    "tique",
    0.25
   ],
   [
-   "@8+1.2",
+   "@9+1.2",
    "tique",
    0.25
   ],
   [
-   "@8+2.2",
+   "@9+2.2",
    "carimbo",
    0.6
   ],
   [
-   "@8+2.7",
+   "@9+2.7",
    "tique",
    0.25
   ],
   [
-   "@9-0.05",
+   "@10-0.05",
    "woosh",
    0.4
   ],
   [
-   "@9+0.9",
+   "@10+0.9",
    "carimbo",
    0.85
   ],
   [
-   "@9+0.9",
+   "@10+0.9",
    "impacto",
    0.4
   ],
   [
-   "@9+2.6",
+   "@10+2.6",
    "tique",
    0.28
   ],
   [
-   "@9+3.4",
+   "@10+3.4",
    "tique",
    0.22
   ],
   [
-   "@10-0.05",
+   "@11-0.05",
    "carta",
    0.5
   ],
   [
-   "@10+0.2",
+   "@11+0.2",
    "carimbo",
    0.75
   ],
   [
-   "@10+1.9",
+   "@11+1.9",
    "ui",
    0.35
   ],
   [
-   "@11-0.05",
+   "@12-0.05",
    "modem",
    0.3
   ],
   [
-   "@11+0.5",
+   "@12+0.5",
    "pop",
    0.4
   ],
   [
-   "@11+0.9",
+   "@12+0.9",
    "tique",
    0.25
   ],
   [
-   "@11+1.3",
+   "@12+1.3",
    "tique",
    0.25
   ],
   [
-   "@12-0.1",
+   "@13-0.1",
    "woosh",
    0.4
   ],
   [
-   "@12+0.2",
+   "@13+0.2",
    "pop",
    0.4
   ],
   [
-   "@12+0.32",
+   "@13+0.32",
    "pop",
    0.35
   ],
   [
-   "@12+0.44",
+   "@13+0.44",
    "pop",
    0.35
   ],
   [
-   "@13-0.1",
+   "@14-0.1",
    "fecho",
    0.5
   ],
@@ -860,18 +860,18 @@
    0.25
   ],
   [
-   "@11>+0.45",
+   "@12>+0.45",
    "woosh",
    0.4
   ],
   [
-   "@11>+0.5",
+   "@12>+0.5",
    "scan",
    0.18,
    0.5
   ],
   [
-   "@11>+0.9",
+   "@12>+0.9",
    "ui",
    0.3
   ]
@@ -884,7 +884,7 @@
     34.41
    ],
    [
-    27.55,
+    24.12,
     62.38
    ]
   ],
@@ -898,6 +898,7 @@
   "E UM IZZET LESSONS CAMPEÃO.",
   "PIONEER SHOWCASE · MTGO. DADOS DO MTGTOP8:",
   "NA FINAL, DERROTOU UM GOLGARI.",
+  "EQUIPES MANTÊM O PIONEER EM MOVIMENTO. A MONARCHS E-SPORTS É UMA DELAS.",
   "SÓ 7 CRIATURAS. 18 LESSONS.",
   "COM 3 LESSONS NO CEMITÉRIO, A GRAN-GRAN BARATEIA AS MÁGICAS.",
   "E O THOR TRANSFORMA O CUSTO DE CADA UMA EM DANO.",
@@ -931,53 +932,58 @@
    "NA FINAL, DERROTOU UM GOLGARI."
   ],
   [
-   16.97,
-   19.77,
+   13.96,
+   18.93,
+   "EQUIPES MANTÊM O PIONEER EM MOVIMENTO. A MONARCHS E-SPORTS É UMA DELAS."
+  ],
+  [
+   19.76,
+   22.56,
    "SÓ 7 CRIATURAS. 18 LESSONS."
   ],
   [
-   21.3,
-   25.3,
+   24.09,
+   28.09,
    "COM 3 LESSONS NO CEMITÉRIO, A GRAN-GRAN BARATEIA AS MÁGICAS."
   ],
   [
-   25.63,
-   28.39,
+   28.42,
+   31.18,
    "E O THOR TRANSFORMA O CUSTO DE CADA UMA EM DANO."
   ],
   [
-   29.02,
-   31.54,
+   31.81,
+   34.33,
    "O GOLGARI RESPONDE COM DESCARTE E REMOÇÃO."
   ],
   [
-   33.17,
-   36.25,
+   35.96,
+   39.04,
    "MAS FATAL PUSH E ABRUPT DECAY NÃO MATAM O THOR."
   ],
   [
-   37.18,
-   41.9,
+   39.97,
+   44.69,
    "NO DIA SEGUINTE, A WIZARDS BANIU O BADGERMOLE CUB, DOS DOIS GOLGARI DO TOP 4."
   ],
   [
-   42.33,
-   46.49,
+   45.12,
+   49.28,
    "E A ACADEMIC DISPUTE, QUE NÃO ESTAVA NAS 75 CARTAS DO CAMPEÃO."
   ],
   [
-   47.12,
-   52.0,
+   49.91,
+   54.79,
    "LEITURA DO TUBO: A LISTA CAMPEÃ SAI INTEIRA DA MUDANÇA. O GOLGARI, NÃO."
   ],
   [
-   55.23,
-   60.23,
+   58.02,
+   63.02,
    "AGORA QUE O PIONEER MUDOU: VOCÊ APOSTARIA NO IZZET LESSONS, OU OUTRO ARQUÉTIPO VAI DOMINAR?"
   ],
   [
-   60.96,
-   64.73,
+   63.75,
+   67.52,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
  ],
@@ -1003,83 +1009,93 @@
    "NA FINAL, DERROTOU UM GOLGARI."
   ],
   [
-   16.97,
-   19.77,
+   13.96,
+   16.56,
+   "EQUIPES MANTÊM O PIONEER EM MOVIMENTO."
+  ],
+  [
+   16.6,
+   18.93,
+   "A MONARCHS E-SPORTS É UMA DELAS."
+  ],
+  [
+   19.76,
+   22.56,
    "SÓ 7 CRIATURAS. 18 LESSONS."
   ],
   [
-   21.3,
-   23.06,
+   24.09,
+   25.85,
    "COM 3 LESSONS NO CEMITÉRIO,"
   ],
   [
-   23.1,
-   25.3,
+   25.89,
+   28.09,
    "A GRAN-GRAN BARATEIA AS MÁGICAS."
   ],
   [
-   25.63,
-   28.39,
+   28.42,
+   31.18,
    "E O THOR TRANSFORMA O CUSTO DE CADA UMA EM DANO."
   ],
   [
-   29.02,
-   31.54,
+   31.81,
+   34.33,
    "O GOLGARI RESPONDE COM DESCARTE E REMOÇÃO."
   ],
   [
-   33.17,
-   36.25,
+   35.96,
+   39.04,
    "MAS FATAL PUSH E ABRUPT DECAY NÃO MATAM O THOR."
   ],
   [
-   37.18,
-   40.14,
+   39.97,
+   42.93,
    "NO DIA SEGUINTE, A WIZARDS BANIU O BADGERMOLE CUB,"
   ],
   [
-   40.18,
-   41.9,
+   42.97,
+   44.69,
    "DOS 2 GOLGARI DO TOP 4."
   ],
   [
-   42.33,
-   43.61,
+   45.12,
+   46.4,
    "E A ACADEMIC DISPUTE,"
   ],
   [
-   43.65,
-   46.49,
+   46.44,
+   49.28,
    "QUE NÃO ESTAVA NAS 75 CARTAS DO CAMPEÃO."
   ],
   [
-   47.12,
-   50.72,
+   49.91,
+   53.51,
    "LEITURA DO TUBO: A LISTA CAMPEÃ SAI INTEIRA DA MUDANÇA."
   ],
   [
-   50.76,
-   52.0,
+   53.55,
+   54.79,
    "O GOLGARI, NÃO."
   ],
   [
-   55.23,
-   56.71,
+   58.02,
+   59.5,
    "AGORA QUE O PIONEER MUDOU:"
   ],
   [
-   56.75,
-   58.55,
+   59.54,
+   61.34,
    "VOCÊ APOSTARIA NO IZZET LESSONS,"
   ],
   [
-   58.59,
-   60.23,
+   61.38,
+   63.02,
    "OU OUTRO ARQUÉTIPO VAI DOMINAR?"
   ],
   [
-   60.96,
-   64.73,
+   63.75,
+   67.52,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
  ],
@@ -1097,11 +1113,11 @@
   ],
   "frases": [
    [
-    "@3>+0.45",
+    "@4",
     "EQUIPES MANTÊM O PIONEER EM MOVIMENTO."
    ],
    [
-    "@3>+1.95",
+    "@4+2.6",
     "A MONARCHS E-SPORTS É UMA DELAS."
    ]
   ],
