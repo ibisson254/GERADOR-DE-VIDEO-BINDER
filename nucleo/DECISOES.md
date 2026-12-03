@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 03/12/2026 (22:56) · LL-INT01: logótipo da CCXP usado sem licença, por decisão e risco do fundador
+
+**O quê:** o cartaz que se rasga no LL-INT01 («Comunidade não é camarote») usa o logótipo da CCXP, recortado (círculo de 717 px, sem retoque) do print da foto de perfil do Instagram da CCXP enviado pelo fundador. Impresso no cartaz sem deformação; a divisão do logótipo acontece só pelo rasgo do papel. Nota de independência no vídeo e na legenda («sem afiliação com a CCXP»).
+**Porquê:** a CCXP não publica kit de imprensa nem condições de uso da marca (página de imprensa e Termos e Condições lidos a 03/12/2026) e o rodapé diz que o uso não autorizado do nome viola a lei de marcas. Perguntado com cartão de decisão (opções: nome em texto sem logótipo, recomendada; enviar o logótipo e assumir o risco; pedir autorização à CCXP), o fundador escolheu «Envio o logo e assumo o risco» (22:56) e enviou o print.
+**Impacto:** exceção pontual a «imagens só com licença verificada» do briefing, só para esta peça; não cria regra para outras marcas. Se a CCXP pedir a remoção, retira-se a publicação; o script tem `--sem-logo` para uma versão sem a marca.
+
 ## 28/11/2026 (10:30) · Referências culturais do fundador viram princípios, não cópias
 
 **O quê:** novo arquivo `comum/inteligencia/referencias/` (uma ficha YAML por referência enviada pelo fundador) e subcomando `inteligencia.py referencias`. Ciclo: recebida → vista → princípio proposto → regra. Só se tiram princípios de peças vistas; cada princípio diz onde se aplica e como se testa; um princípio só se propõe como regra quando aparece em 3 referências, e só vira regra com decisão do fundador. Primeira ficha: REF-2026-11-28-01.

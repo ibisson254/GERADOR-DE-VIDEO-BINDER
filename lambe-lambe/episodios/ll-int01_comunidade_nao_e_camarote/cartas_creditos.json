@@ -1,0 +1,53 @@
+{
+ "gather_the_townsfolk_23.png": {
+  "name": "Gather the Townsfolk",
+  "set": "INR",
+  "setname": "Innistrad Remastered",
+  "num": "23",
+  "ano": "2025",
+  "artist": "Bryan Sola",
+  "illustration_id": "78225d3b-9c38-4471-8e46-b4518e0fa277",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/inr/23/gather-the-townsfolk?utm_source=api",
+  "oracle": "Create two 1/1 white Human creature tokens.\nFateful hour — If you have 5 or less life, create five of those tokens instead.",
+  "cost": "{1}{W}"
+ },
+ "open_the_gates_151.png": {
+  "name": "Open the Gates",
+  "set": "RVR",
+  "setname": "Ravnica Remastered",
+  "num": "151",
+  "ano": "2024",
+  "artist": "John Thacker",
+  "illustration_id": "a19f0994-aab3-470e-a9bc-90b867bc7c44",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/rvr/151/open-the-gates?utm_source=api",
+  "oracle": "Search your library for a basic land card or Gate card, reveal it, put it into your hand, then shuffle.",
+  "cost": "{G}"
+ },
+ "smothering_tithe_57.png": {
+  "name": "Smothering Tithe",
+  "set": "CMM",
+  "setname": "Commander Masters",
+  "num": "57",
+  "ano": "2023",
+  "artist": "Mark Behm",
+  "illustration_id": "3a8ae066-7ca6-4180-8ae0-4841e2c7bf97",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/cmm/57/smothering-tithe?utm_source=api",
+  "oracle": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "cost": "{3}{W}"
+ }
+}
