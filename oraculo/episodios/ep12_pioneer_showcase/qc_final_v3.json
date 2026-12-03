@@ -1,0 +1,65 @@
+{
+  "video": "MC_EP12_FINAL_v3.mp4",
+  "frente": "tubo",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 68.8,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 68.8,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 68.8,
+    "mb": 44.3
+  },
+  "duracao_sem_fecho": 64.93,
+  "lufs": -14.0,
+  "pico_dbtp": -3.8,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      66.47,
+      66.93
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.06,
+    "inicio_s": 64.93
+  },
+  "cortes_s": [
+    6.33,
+    8.83,
+    47.1,
+    52.47,
+    60.87,
+    64.93
+  ],
+  "quadros_na_folha": 69,
+  "problemas": [
+    [
+      "P2",
+      "64.93 s sem o fecho, perfil pede 25–45 s (P2 se for especial ou formato registado; senão, rever o perfil)"
+    ]
+  ],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

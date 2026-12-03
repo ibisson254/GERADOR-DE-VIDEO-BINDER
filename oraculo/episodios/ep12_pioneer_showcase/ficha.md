@@ -88,5 +88,12 @@ Pedido: revisão cirúrgica para integrar a Monarchs e-sports (@monarchstcg) com
 - Legenda e comentário fixado revistos (menção e convite sem parceria); DM para a Monarchs em `dm_monarchs.txt`.
 - QC v2 (`qc_final_v2.json`): 1080×1920, 30 fps, **68,52 s (64,65 s sem fecho)**, −14,1 LUFS, pico −3,7 dBTP, fecho desde 64,65 s; só o aviso P2 de duração. Trilha ×0,970, fim natural aos 68,42 s. Revisão integral do ficheiro exportado (137 quadros a cada 0,5 s): cartão legível, @ legível, imagem nítida e sem distorção, legendas em sincronia, trilha audível até ao fim.
 
+## v3 · Monarchs mais cedo, ficha de campeão no fim (fundador, 03/12/2026 16:19)
+Pedido: trocar as posições do cartão da Monarchs e da ficha de campeão, para a marca deles aparecer mais cedo (facilitar a collab), já que não há foto do campeão.
+- Cartão da Monarchs logo depois do top 8 («Na final, derrotou um Golgari.»), antes da lista do campeão: 3,8 s, com as mesmas frases («Equipes mantêm o Pioneer em movimento. A Monarchs e-sports é uma delas.») e o mesmo selo. A frase liga o resultado do torneio a quem move o formato, e só depois começa a análise do deck: lê-se como contexto do cenário, não como intervalo comercial.
+- Ficha de campeão desce para depois do veredito, como **resumo** («Resumo · ficha de campeão»), 2,4 s antes da pergunta. Os dados e a nota («uma final não prova superioridade») não mudam.
+- Voz, tese, resultados e listas iguais; 0 créditos. Duração quase igual à v2 (+0,3 s).
+- QC v3 (`qc_final_v3.json`): 1080×1920, 30 fps, **68,80 s (64,93 s sem fecho)**, −14,0 LUFS, pico −3,8 dBTP, fecho presente; só o aviso P2 de duração. Trilha ×0,965 (limite ±6 %). Revisão integral do ficheiro exportado (138 quadros a cada 0,5 s): logótipo nítido, @ legível, legendas em sincronia, trilha audível até ao fim.
+
 ## Ficheiros finais
-`/mnt/project-files/tubo/TUBO_EP12_PIONEER_SHOWCASE/`: `MC_EP12_FINAL_v2.mp4` (com a Monarchs; a v1 `MC_EP12_FINAL.mp4` fica como estava), `dm_monarchs.txt`, `RELATORIO_v2_MONARCHS.md`, `MC_EP12_CAPA.png` (+ grelha), `MC_EP12_LEGENDAS.srt`, `ROTEIRO_FINAL.md`, `fontes.md`, `RELATORIO_VALIDACAO.md`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `MC_EP12_FOLHA_CONTACTO.png`. Vídeo e capa não versionados.
+`/mnt/project-files/tubo/TUBO_EP12_PIONEER_SHOWCASE/`: `MC_EP12_FINAL_v3.mp4` (versão a publicar: Monarchs depois do top 8), `MC_EP12_FINAL_v2.mp4` (Monarchs antes da pergunta), `MC_EP12_FINAL.mp4` (v1), `dm_monarchs.txt`, `RELATORIO_v2_MONARCHS.md`, `MC_EP12_CAPA.png` (+ grelha), `MC_EP12_LEGENDAS.srt`, `ROTEIRO_FINAL.md`, `fontes.md`, `RELATORIO_VALIDACAO.md`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `MC_EP12_FOLHA_CONTACTO.png`. Vídeo e capa não versionados.

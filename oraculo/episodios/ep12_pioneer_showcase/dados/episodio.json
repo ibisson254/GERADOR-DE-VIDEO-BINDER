@@ -1,5 +1,5 @@
 {
- "_leia": "MC-EP12 · TUBO · Pioneer Showcase Challenge (MTGO, 29/11/2026, 188 jogadores): elBB campeão com Izzet Lessons; 3 Golgari no top 8; final contra Golgari (NAP_DARKMAGE_MJM). Banimentos de 30/11/2026 como contexto. Dados: MTGTOP8 (evento 94735, liga a página oficial do MTGO). Oracle, legalidade e imagens: Scryfall. Chave de emparelhamentos do top 8 não pública: só a final é afirmada. v2 (03/12/2026, missão do fundador 15:49): cartão de referência à Monarchs e-sports (@monarchstcg) antes da pergunta; sem parceria afirmada.",
+ "_leia": "MC-EP12 · TUBO · Pioneer Showcase Challenge (MTGO, 29/11/2026, 188 jogadores): elBB campeão com Izzet Lessons; 3 Golgari no top 8; final contra Golgari (NAP_DARKMAGE_MJM). Banimentos de 30/11/2026 como contexto. Dados: MTGTOP8 (evento 94735, liga a página oficial do MTGO). Oracle, legalidade e imagens: Scryfall. Chave de emparelhamentos do top 8 não pública: só a final é afirmada. v2 (03/12/2026, missão do fundador 15:49): cartão de referência à Monarchs e-sports (@monarchstcg) antes da pergunta; sem parceria afirmada. v3 (03/12/2026 16:19): cartão da Monarchs sobe para depois do top 8; ficha de campeão desce para antes da pergunta, como resumo.",
  "confirmado": true,
  "faixa": "META EM CURTO · EP. 12",
  "faixa_collab": "",
@@ -42,7 +42,7 @@
  "capa_l2": "3 GOLGARI NO TOP 8",
  "capa_foco": "IZZET",
  "capa_unidade": "LESSONS CAMPEÃO · PIONEER",
- "saida": "MC_EP12_FINAL_v2.mp4",
+ "saida": "MC_EP12_FINAL_v3.mp4",
  "saida_previa": "MC_EP12_PREVIA.mp4",
  "voz_cfg": {
   "atempo": 1.0
@@ -70,8 +70,8 @@
   ],
   [
    "@3>+0.45",
-   "campeao",
-   "campeao"
+   "referencia",
+   "referencia"
   ],
   [
    "@4-0.05",
@@ -116,8 +116,8 @@
   ],
   [
    "@11>+0.45",
-   "referencia",
-   "referencia"
+   "campeao",
+   "campeao"
   ],
   [
    "@12-0.1",
@@ -193,7 +193,7 @@
   "x_nome": 200
  },
  "campeao": {
-  "titulo": "FICHA DE CAMPEÃO · PIONEER SHOWCASE",
+  "titulo": "RESUMO · FICHA DE CAMPEÃO",
   "nome": "elBB",
   "linhas": [
    [
@@ -561,7 +561,7 @@
   "ASK": "@12",
   "CLOSE": "@13-0.1",
   "CLOSE2": "@13+1",
-  "END": 64.65
+  "END": 64.95
  },
  "abalos": [
   [
@@ -676,22 +676,6 @@
    "@3+0.3",
    "brilho",
    0.4
-  ],
-  [
-   "@3>+0.45",
-   "woosh",
-   0.4
-  ],
-  [
-   "@3>+0.5",
-   "scan",
-   0.18,
-   0.5
-  ],
-  [
-   "@3>+0.9",
-   "ui",
-   0.3
   ],
   [
    "@4-0.05",
@@ -856,24 +840,40 @@
    0.5
   ],
   [
+   "@3>+0.45",
+   "woosh",
+   0.4
+  ],
+  [
+   "@3>+0.5",
+   "brilho",
+   0.35
+  ],
+  [
+   "@3>+0.9",
+   "ui",
+   0.3
+  ],
+  [
+   "@3>+1.95",
+   "tique",
+   0.25
+  ],
+  [
    "@11>+0.45",
    "woosh",
    0.4
   ],
   [
    "@11>+0.5",
-   "brilho",
-   0.35
+   "scan",
+   0.18,
+   0.5
   ],
   [
    "@11>+0.9",
    "ui",
    0.3
-  ],
-  [
-   "@11>+1.95",
-   "tique",
-   0.25
   ]
  ],
  "trilha": {
@@ -931,53 +931,53 @@
    "NA FINAL, DERROTOU UM GOLGARI."
   ],
   [
-   15.57,
-   18.37,
+   16.97,
+   19.77,
    "SÓ 7 CRIATURAS. 18 LESSONS."
   ],
   [
-   19.9,
-   23.9,
+   21.3,
+   25.3,
    "COM 3 LESSONS NO CEMITÉRIO, A GRAN-GRAN BARATEIA AS MÁGICAS."
   ],
   [
-   24.23,
-   26.99,
+   25.63,
+   28.39,
    "E O THOR TRANSFORMA O CUSTO DE CADA UMA EM DANO."
   ],
   [
-   27.62,
-   30.14,
+   29.02,
+   31.54,
    "O GOLGARI RESPONDE COM DESCARTE E REMOÇÃO."
   ],
   [
-   31.77,
-   34.85,
+   33.17,
+   36.25,
    "MAS FATAL PUSH E ABRUPT DECAY NÃO MATAM O THOR."
   ],
   [
-   35.78,
-   40.5,
+   37.18,
+   41.9,
    "NO DIA SEGUINTE, A WIZARDS BANIU O BADGERMOLE CUB, DOS DOIS GOLGARI DO TOP 4."
   ],
   [
-   40.93,
-   45.09,
+   42.33,
+   46.49,
    "E A ACADEMIC DISPUTE, QUE NÃO ESTAVA NAS 75 CARTAS DO CAMPEÃO."
   ],
   [
-   45.72,
-   50.6,
+   47.12,
+   52.0,
    "LEITURA DO TUBO: A LISTA CAMPEÃ SAI INTEIRA DA MUDANÇA. O GOLGARI, NÃO."
   ],
   [
-   54.93,
-   59.93,
+   55.23,
+   60.23,
    "AGORA QUE O PIONEER MUDOU: VOCÊ APOSTARIA NO IZZET LESSONS, OU OUTRO ARQUÉTIPO VAI DOMINAR?"
   ],
   [
-   60.66,
-   64.43,
+   60.96,
+   64.73,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
  ],
@@ -1003,83 +1003,83 @@
    "NA FINAL, DERROTOU UM GOLGARI."
   ],
   [
-   15.57,
-   18.37,
+   16.97,
+   19.77,
    "SÓ 7 CRIATURAS. 18 LESSONS."
   ],
   [
-   19.9,
-   21.66,
+   21.3,
+   23.06,
    "COM 3 LESSONS NO CEMITÉRIO,"
   ],
   [
-   21.7,
-   23.9,
+   23.1,
+   25.3,
    "A GRAN-GRAN BARATEIA AS MÁGICAS."
   ],
   [
-   24.23,
-   26.99,
+   25.63,
+   28.39,
    "E O THOR TRANSFORMA O CUSTO DE CADA UMA EM DANO."
   ],
   [
-   27.62,
-   30.14,
+   29.02,
+   31.54,
    "O GOLGARI RESPONDE COM DESCARTE E REMOÇÃO."
   ],
   [
-   31.77,
-   34.85,
+   33.17,
+   36.25,
    "MAS FATAL PUSH E ABRUPT DECAY NÃO MATAM O THOR."
   ],
   [
-   35.78,
-   38.74,
+   37.18,
+   40.14,
    "NO DIA SEGUINTE, A WIZARDS BANIU O BADGERMOLE CUB,"
   ],
   [
-   38.78,
-   40.5,
+   40.18,
+   41.9,
    "DOS 2 GOLGARI DO TOP 4."
   ],
   [
-   40.93,
-   42.21,
+   42.33,
+   43.61,
    "E A ACADEMIC DISPUTE,"
   ],
   [
-   42.25,
-   45.09,
+   43.65,
+   46.49,
    "QUE NÃO ESTAVA NAS 75 CARTAS DO CAMPEÃO."
   ],
   [
-   45.72,
-   49.32,
+   47.12,
+   50.72,
    "LEITURA DO TUBO: A LISTA CAMPEÃ SAI INTEIRA DA MUDANÇA."
   ],
   [
-   49.36,
-   50.6,
+   50.76,
+   52.0,
    "O GOLGARI, NÃO."
   ],
   [
-   54.93,
-   56.41,
+   55.23,
+   56.71,
    "AGORA QUE O PIONEER MUDOU:"
   ],
   [
-   56.45,
-   58.25,
+   56.75,
+   58.55,
    "VOCÊ APOSTARIA NO IZZET LESSONS,"
   ],
   [
-   58.29,
-   59.93,
+   58.59,
+   60.23,
    "OU OUTRO ARQUÉTIPO VAI DOMINAR?"
   ],
   [
-   60.66,
-   64.43,
+   60.96,
+   64.73,
    "PROBABILIDADE CALCULADA. HUMANOS, IMPREVISÍVEIS."
   ]
  ],
@@ -1097,11 +1097,11 @@
   ],
   "frases": [
    [
-    "@11>+0.45",
+    "@3>+0.45",
     "EQUIPES MANTÊM O PIONEER EM MOVIMENTO."
    ],
    [
-    "@11>+1.95",
+    "@3>+1.95",
     "A MONARCHS E-SPORTS É UMA DELAS."
    ]
   ],
