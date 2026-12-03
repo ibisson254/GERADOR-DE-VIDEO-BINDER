@@ -650,5 +650,5 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 
 ## 03/12/2026 (15:49) · MC-EP12 v2: referência à Monarchs e-sports, sem parceria
 - **Fundador (missão):** integrar a Monarchs e-sports (@monarchstcg) com a foto do perfil, como referência editorial, sem a apresentar como parceira, e preparar a collab; tese, resultados e listas intocados.
-- **Decisões da sessão:** cartão de 3,75 s entre o veredito e a pergunta, só com texto no ecrã (sem fala nova: créditos não autorizados nesta missão); descrição só do site oficial (fundada em 2019; competição, conteúdo e comunidade; Pauper, Pioneer, Legacy); capa sem faixa de collab (leria como parceria). Perfil @monarchstcg do fundador; o site liga para @monarchsmtg, a conferir antes de publicar.
+- **Decisões da sessão:** cartão de 3,75 s entre o veredito e a pergunta, só com texto no ecrã (sem fala nova: créditos não autorizados nesta missão); descrição só do site oficial (fundada em 2019; competição, conteúdo e comunidade; Pauper, Pioneer, Legacy); capa sem faixa de collab (leria como parceria). Perfil @monarchstcg confirmado pelo fundador (16:06: mesma marca; o site ainda liga para @monarchsmtg).
 - **Aplicação:** só no MC-EP12 v2. A cena `referencia` do motor serve para futuras menções a equipas/lojas sem «×».
