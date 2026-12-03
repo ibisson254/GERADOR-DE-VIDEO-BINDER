@@ -1,4 +1,12 @@
-# LL-INT01 · Controlo de qualidade (03/12/2026, 23h05)
+# LL-INT01 · Controlo de qualidade
+
+## v2 · 12 s (03/12/2026, 23h40) · a publicar
+Ficheiro: `LL-INT01_v2_12s_FINAL.mp4` (`reel_v2.py`). Stream de vídeo sha256 `5a0b1c54290b1223dac4ee3e8799c2aa9c08460c69786588aa0853be07d06dfa` (igual na pasta do projeto).
+- 1080×1920, 30 fps, H.264, **11,97 s** (8,1 s + fecho 3,87 s) ≤ 12 s pedidos; **sem faixa de áudio** (ffprobe: só vídeo); fecho detetado a 8,1 s; `qc_video.py --frente lambe`: sem problemas mensuráveis (`qc_v2.json`).
+- A olho (folha `LL-INT01_v2_12s_FOLHA_CONTACTO.png`, 20 quadros): quadro 0 com a pergunta e a carta; logótipo inteiro e redondo antes do rasgo; rasgo de cima para baixo em 0,70 s com franja branca, fios de cola e metades que caem em 0,35 s; cartaz escondido limpo aos 3,55 s; «COMUNIDADE» saía encostado às bordas a 128 px → 116 px (corrigido num 2.º render). Tempos de leitura: pergunta ~1,45 s, «NÃO É CONTRA QUEM PODE IR.» 1,3 s, «É CONTRA QUEM FICA DE FORA.» 1,0 s, mensagem final 1,45 s: curtos mas legíveis; ver no telemóvel.
+- Cortado para caber em 12 s: atos 2 e 3 (porta/bolso, custo de pertencer) e o último cartaz («A cultura é nossa…»); a nota de independência passou para o cartaz final.
+
+## v1 · 28,47 s (03/12/2026, 23h05) · substituída pela v2
 
 Ficheiro: `LL-INT01_COMUNIDADE_NAO_E_CAMAROTE_FINAL.mp4` (render v3; v1 e v2 foram provas internas não entregues).
 Hash do stream de vídeo (sha256, `ffmpeg -map 0:v -c copy -f streamhash`): `95fa3e1d820265ab6b3d8c3a733914510714aeaacff9b93ae71aa48f424fb937` (igual no contentor e na cópia da pasta do projeto).

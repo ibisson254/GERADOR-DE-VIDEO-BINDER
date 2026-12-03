@@ -1,14 +1,38 @@
 # LL-INT01 · Folha de sincronização da música (para o fundador, no Instagram)
 
+## v2 · 12 s (a publicar; pedido do fundador 03/12/2026 23:27)
+Vídeo: `LL-INT01_v2_12s_FINAL.mp4` · **11,97 s** · 30 fps · **sem faixa de áudio**. Atos 2 e 3 e o último cartaz da v1 saem; a rasgadura fica igual, só mais rápida.
+
+**«ODEIO LUGAR DE PLAYBOY» tem de começar aos 2,50 s do vídeo (quadro 75).** No Instagram: comece o trecho **2,5 s antes da frase** e confira que o cartaz da CCXP rasga quando ela entra.
+
+| Tempo | Quadro | O que acontece |
+|---|---|---|
+| 0,00 | 0 | Entrada do trecho. Cartaz «A CULTURA GEEK É DE QUEM?» + Gather the Townsfolk em tela cheia; a câmara recua (0,08–0,63 s); «?» aos 0,75 s |
+| 1,45 → 1,85 | 44 → 56 | O cartaz da CCXP cai e bate no muro; parado até 2,5 s |
+| **2,50** | **75** | **Entrada de «ODEIO LUGAR DE PLAYBOY» = impacto** e primeiro rasgo; segundo puxão aos 2,62 s |
+| 2,50 → 3,20 | 75 → 96 | Rasgadura de cima para baixo (0,70 s); a câmara acompanha |
+| 3,20 → 3,55 | 96 → 107 | As metades caem para fora (0,35 s) |
+| **3,55** | **107** | **Cartaz escondido totalmente visível**: «NÃO É CONTRA QUEM PODE IR.» (até 4,85 s) |
+| 4,85 → 5,25 | 146 → 158 | Impacto, cartaz «É CONTRA QUEM FICA DE FORA.» (até 6,25 s) |
+| 6,25 → 6,65 | 188 → 200 | Impacto, cartaz preto «COMUNIDADE NÃO É CAMAROTE.» + nota de independência; **mensagem final legível 6,65–8,10 s** |
+| **8,10** | **243** | **Fecho oficial do scanner** (3,87 s) |
+| 11,97 | 359 | Fim |
+
+Se a frase cair noutro segundo do trecho: muda-se `TEMPOS` em `reel_v2.py` (re-render de ~30 s, sem custo).
+
+---
+
+## v1 · 28,47 s (substituída pela v2)
+
 Vídeo: `LL-INT01_COMUNIDADE_NAO_E_CAMAROTE_FINAL.mp4` · 28,47 s · 30 fps · **sem faixa de áudio** (conferido com ffprobe e `qc_video.py`).
 Música: áudio original de *Baile da Vogue*, trecho com «ODEIO LUGAR DE PLAYBOY», escolhido e acrescentado **só pelo fundador** na biblioteca de áudio do Instagram. O estúdio não procurou, ouviu, descarregou nem gerou nenhum áudio.
 
-## A regra que importa
+### A regra que importa (v1)
 **«ODEIO LUGAR DE PLAYBOY» tem de começar aos 12,60 s do vídeo (quadro 378).** É o quadro do impacto e do primeiro rasgo.
 
 Como acertar no Instagram: ao escolher a música, arraste o trecho até a frase cair **12,6 s depois do início do trecho**. Truque: comece o trecho ~12–13 s antes da frase, toque em pré-visualizar e confira que o cartaz amarelo da CCXP rasga exatamente quando a frase entra. Se ficar adiantado ou atrasado, mova o trecho meio segundo e repita. O vídeo não muda; só o ponto de início da música.
 
-## Mapa de tempos (fonte única: `TEMPOS` em `reel.py`)
+### Mapa de tempos da v1 (`TEMPOS` em `reel.py`)
 | Tempo | Quadro | O que acontece |
 |---|---|---|
 | 0,00 | 0 | Entrada do trecho escolhido. Cartaz «A CULTURA GEEK É DE QUEM?» com a carta Gather the Townsfolk, em tela cheia; a câmara recua (0,08–0,63 s) |
@@ -33,5 +57,5 @@ Como acertar no Instagram: ao escolher a música, arraste o trecho até a frase 
 | **24,60** | **738** | **Fecho oficial do scanner** (`comum/outro/outro_binder_916.mp4`, 3,87 s) |
 | 28,47 | 854 | Fim do vídeo (o trecho da música deve durar pelo menos isto) |
 
-## Se a frase da música estiver noutra distância do início do trecho que o Instagram deixa escolher
+### (v1) Se a frase da música estiver noutra distância do início do trecho que o Instagram deixa escolher
 Diga ao estúdio quantos segundos a frase fica do início do trecho: muda-se só `TEMPOS['rasgo']` (e o resto desloca-se) num re-render de ~1 min, sem custo.

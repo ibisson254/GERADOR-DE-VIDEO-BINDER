@@ -61,6 +61,13 @@ python3 -I lambe-lambe/episodios/ll-int01_comunidade_nao_e_camarote/capa.py LL-I
 ```
 Versões: v1 e v2 provas internas (texto do quadro 0 cortado, franja fraca, abertura estreita, «COMUNIDADE» cortado); **v3 = final**.
 
+## v2 · 12 s no máximo (pedido do fundador, 03/12/2026 23:27: «Diminuem o vídeo para 12 segundo no máximo»)
+- `reel_v2.py` (a v1 `reel.py` fica para reproduzir a peça longa). 11,97 s = 8,1 s + fecho. **É a versão a publicar.**
+- Fica: quadro 0 «A CULTURA GEEK É DE QUEM?» + Gather the Townsfolk → cartaz da CCXP (1,45 s) → **rasgo aos 2,50 s** (0,70 s + queda 0,35 s) → «NÃO É CONTRA QUEM PODE IR.» → «É CONTRA QUEM FICA DE FORA.» → «COMUNIDADE NÃO É CAMAROTE.» (com a nota de independência) → fecho.
+- Sai: atos 2 e 3 e o último cartaz «A CULTURA É NOSSA. NÃO SÓ DE QUEM PODE PAGAR.» (sem espaço em 12 s com o fecho de 3,87 s). Cartas: só Gather the Townsfolk (créditos da legenda atualizados).
+- Sincronização: «ODEIO LUGAR DE PLAYBOY» aos **2,50 s** (`sincronizacao.md`, secção v2). Capa nova do quadro de 2,95 s (`capa.py <vídeo> <pasta> 2.95`). QC em `QC.md` / `qc_v2.json`.
+- Entregas: `/mnt/project-files/lambe-lambe/ll-int01/LL-INT01_v2_12s_*`.
+
 ## Controlo de qualidade
 Ver `QC.md` e `qc.json`: sem problemas mensuráveis, sem áudio, fecho presente; rasgadura, logótipo, legibilidade e fecho conferidos por quadros-chave.
 

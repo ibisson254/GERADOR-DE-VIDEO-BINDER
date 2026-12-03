@@ -1,6 +1,6 @@
 """LL-INT01 · capa do Reel (1080×1920) a partir do quadro do rasgo do vídeo final + faixa «Comunidade não é camarote».
 Tudo o que importa fica no recorte 3:4 da grelha do perfil (y 240–1680). Gera também a prévia da grelha.
-Uso: python3 -I capa.py <video_final.mp4> <pasta_saida>"""
+Uso: python3 -I capa.py <video_final.mp4> <pasta_saida> [segundo do quadro]"""
 import sys, os, subprocess
 import cv2, numpy as np
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -9,7 +9,7 @@ import motor_video as V
 from motor_video import T, caixa, peca_folha, PRETO
 
 VID, OUT = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2]); os.makedirs(OUT, exist_ok=True)
-T_QUADRO = 13.0          # o rasgo já aberto: as duas metades do logótipo e «NÃO É CONTRA…» por trás
+T_QUADRO = float(sys.argv[3]) if len(sys.argv) > 3 else 13.0          # quadro do rasgo aberto (v1: 13,0 s; v2 de 12 s: 2,95 s)
 
 f = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(T_QUADRO), '-i', VID, '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'],
                    capture_output=True, check=True).stdout

@@ -1,0 +1,55 @@
+{
+  "video": "LL-INT01_v2_12s_FINAL.mp4",
+  "frente": "lambe",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 11.966667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 11.966667,
+    "acodec": null,
+    "arate": null,
+    "adur": null,
+    "mb": 5.3
+  },
+  "duracao_sem_fecho": 8.1,
+  "lufs": null,
+  "pico_dbtp": null,
+  "alvo_audio": {
+    "lufs": null,
+    "pico_max": -6.0,
+    "som_obrigatorio": null
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      9.63,
+      10.1
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.06,
+    "inicio_s": 8.1
+  },
+  "cortes_s": [
+    8.1
+  ],
+  "quadros_na_folha": 12,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}
