@@ -11,7 +11,7 @@ Episódios publicados ou aprovados não se refazem com este motor; o ESP03 mant�
 5. **Voz:** uma geração. Depois `python3 -I oraculo/motor/mc_voz.py <pasta> voz.mp3` → `voz_montada.wav` e `voz_tempos` no JSON (alinha as falas às frases pelo tamanho do texto, números lidos por extenso; encurta pausas até ao alvo).
 6. **Fotogramas:** `python3 -I oraculo/motor/mc_render.py <raiz> <pasta> stills 0.5 2.4 4 ...` → folha de contacto → corrigir.
 7. **Um render:** `... final voz_montada.wav` (vídeo + trilha até ao fim do fecho + loudness −14 LUFS).
-8. **Capa:** `... capa` → `CAPA.png`, `CAPA_grelha.png`, `CAPA_grelha_mini.png` (conferir a miniatura).
+8. **Capa:** `... capa` → `CAPA.png`, `CAPA_grelha.png`, `CAPA_grelha_mini.png` (conferir a miniatura). Desde 03/12/2026 os episódios novos usam a v3 (`"capa_sistema": 3`: marca Magic fixa e, quando aplicável, quem o episódio trata; `CONTEXTO.md` §7.3.1). Sem a chave sai a v2, igual píxel a píxel à de antes.
 9. **QC:** `python3 -I comum/qc/qc_video.py MC_FINAL.mp4 --frente tubo` + folha de contacto a olho.
 
 ## Cenas disponíveis (`seq`)

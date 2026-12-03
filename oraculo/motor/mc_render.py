@@ -1542,7 +1542,8 @@ if __name__ == '__main__':
     elif MODO == 'previa': render(D.get('saida_previa', 'MC_PREVIA_SEM_VOZ.mp4'))
 
 # ---------- capa v2 (19/11, 17h30): mesmo modelo §7.3, mais contraste e hierarquia ----------
-def capa_v2():
+def _capa_base():
+    """Fundo (arte das cartas + chuva), frase em duas cores, foco e unidade: comum à capa v2 e à v3."""
     im = Image.new('RGB', (W, H), BG)
     for lado, y0, y1 in (('A', 0, 980), ('B', 900, 1920)):                               # arte das cartas reais ao fundo
         c = CARD[lado].convert('RGB'); cw, ch = c.size; art = c.crop((int(cw * .08), int(ch * .11), int(cw * .92), int(ch * .55)))
@@ -1562,13 +1563,84 @@ def capa_v2():
     im.alpha_composite(g.filter(ImageFilter.GaussianBlur(34))); im.alpha_composite(g.filter(ImageFilter.GaussianBlur(10))); im.alpha_composite(g)
     d = ImageDraw.Draw(im, 'RGBA'); s = D.get('capa_unidade', '')
     d.text((W / 2, 975), s, font=F(MONOB, 46), fill=(220, 235, 230, 255), anchor='mm')
+    return im
+def _capa_tubo(im, x):
     tubo = tubo_frame(0.5, 'desconfiado').crop((230, 380, 1010, 1080)).resize((640, 574), Image.LANCZOS).convert('RGBA')
     m = Image.new('L', tubo.size, 0); ImageDraw.Draw(m).ellipse((110, 50, tubo.width - 110, tubo.height + 220), fill=255); tubo.putalpha(m.filter(ImageFilter.GaussianBlur(55)))
-    im.alpha_composite(tubo, (220, 1010))
+    im.alpha_composite(tubo, (x, 1010))
+def _capa_faixa(im, collab=True):
     d = ImageDraw.Draw(im, 'RGBA'); d.rectangle((0, 1572, W, 1662), fill=(5, 10, 16, 240)); d.line((0, 1572, W, 1572), fill=EM + (255,), width=4)
     d.text((60, 1617), D.get('faixa', 'META EM CURTO · EP. NN'), font=F(MONOB, 50), fill=EM, anchor='lm')
-    if D.get('faixa_collab'): d.text((W - 60, 1617), D['faixa_collab'], font=F(MONOB, 50), fill=AMBER, anchor='rm')
+    if collab and D.get('faixa_collab'): d.text((W - 60, 1617), D['faixa_collab'], font=F(MONOB, 50), fill=AMBER, anchor='rm')
+def _capa_gravar(im):
     im = im.convert('RGB'); im.save('CAPA.png')
     gr = im.crop((0, 240, W, 1680)); gr.save('CAPA_grelha.png'); gr.resize((270, 360), Image.LANCZOS).save('CAPA_grelha_mini.png')
     print('CAPA.png, CAPA_grelha.png, CAPA_grelha_mini.png')
-if __name__ == '__main__' and MODO == 'capa': capa_v2()
+def capa_v2():
+    im = _capa_base(); _capa_tubo(im, 220); _capa_faixa(im); _capa_gravar(im)
+
+# ---------- capa v3 (03/12/2026): sistema de capas com a marca Magic e a identificação de quem o episódio trata ----------
+# Regras: oraculo/CONTEXTO.md §7.3.1. Ativa-se com "capa_sistema": 3 no episodio.json; sem a chave, a capa continua a v2.
+# Topo e centro iguais à v2 (frase, foco, unidade). Em baixo: TUBO à esquerda; coluna da direita (x 640–1030) com
+#   1) logótipo Magic: The Gathering, sempre no mesmo sítio (caixa 380×118, centro y 1105), ficheiro original sem alterações;
+#   2) quando o episódio trata de uma equipa, loja, organização ou criador: imagem oficial em círculo + nome + @ (y 1190–1545).
+# "capa_magic": false (outro universo) e sem parceiro -> composição v2 (TUBO ao centro), para não criar associação falsa.
+MAGIC_LOGOS = ('comum/marcas/magic_logo_oficial.png', 'comum/marcas/magic_logo_recortado.png')   # o oficial do fundador tem prioridade
+def _capa_logo_magic():
+    f = D.get('capa_logo_magic')
+    for c in ([f] if f else []) + list(MAGIC_LOGOS):
+        if c and os.path.exists(K + c): return Image.open(K + c).convert('RGBA'), c
+    return None, None
+def _caber(img, bw, bh):
+    """Redimensiona mantendo a proporção do ficheiro (nunca deforma) para caber em bw×bh."""
+    a = img.getchannel('A').getbbox() or (0, 0) + img.size; img = img.crop(a)
+    k = min(bw / img.width, bh / img.height); return img.resize((max(1, round(img.width * k)), max(1, round(img.height * k))), Image.LANCZOS)
+def _sombra_zona(im, caixa, a=170, r=60):
+    """Escurece o fundo atrás de um bloco (não toca na marca): legibilidade sobre a arte e a chuva."""
+    m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle(caixa, 40, fill=a)
+    sh = Image.new('RGBA', im.size, BG + (0,)); sh.putalpha(m.filter(ImageFilter.GaussianBlur(r))); im.alpha_composite(sh)
+def _capa_parceiros():
+    P = D.get('capa_parceiro') or []
+    return [P] if isinstance(P, dict) else list(P)[:2]
+def _img_parceiro(p):
+    k = p.get('img', '')
+    if k in TERC: return TERC[k]
+    for base in (HERE, K):
+        if k and os.path.exists(base + k): return Image.open(base + k).convert('RGBA')
+    return None
+def _circulo_marca(src, d, cor):
+    c = src.convert('RGBA'); s = min(c.size); c = c.crop(((c.width - s) // 2, (c.height - s) // 2, (c.width + s) // 2, (c.height + s) // 2)).resize((d, d), Image.LANCZOS)
+    m = Image.new('L', (d * 4, d * 4), 0); ImageDraw.Draw(m).ellipse((0, 0, d * 4 - 1, d * 4 - 1), fill=255); m = m.resize((d, d), Image.LANCZOS)
+    c.putalpha(Image.composite(c.getchannel('A'), Image.new('L', (d, d), 0), m))
+    out = Image.new('RGBA', (d + 20, d + 20), (0, 0, 0, 0)); out.alpha_composite(c, (10, 10))
+    ImageDraw.Draw(out).ellipse((4, 4, d + 15, d + 15), outline=tuple(cor) + (255,), width=6); return out
+def capa_v3():
+    im = _capa_base(); magic = D.get('capa_magic', True); P = _capa_parceiros()
+    if not magic and not P:                                                              # outro universo, sem parceiro: v2
+        _capa_tubo(im, 220); _capa_faixa(im); _capa_gravar(im); return
+    _sombra_zona(im, (650, 1030, 1050, 1560 if P else 1180))
+    _capa_tubo(im, -10)
+    CX = 845
+    if magic:
+        lg, origem = _capa_logo_magic()
+        if lg is None:                                                                   # sem ficheiro: marca o sítio, não inventa a marca
+            d = ImageDraw.Draw(im, 'RGBA'); d.rounded_rectangle((CX - 190, 1046, CX + 190, 1164), 12, outline=AMBER + (255,), width=4)
+            d.text((CX, 1105), 'LOGO MAGIC (FICHEIRO)', font=F(MONOB, 30), fill=AMBER, anchor='mm')
+        else:
+            lg = _caber(lg, 380, 118); im.alpha_composite(lg, (CX - lg.width // 2, 1105 - lg.height // 2))
+    d = ImageDraw.Draw(im, 'RGBA')
+    if len(P) == 1:
+        p = P[0]; cor = p.get('cor', [214, 170, 60]); src = _img_parceiro(p)
+        if src is not None: im.alpha_composite(_circulo_marca(src, 230, cor), (CX - 125, 1185))
+        d = ImageDraw.Draw(im, 'RGBA')
+        d.text((CX, 1462), p.get('nome', ''), font=fit(d, p.get('nome', ''), INTB, 50, 390), fill=WHITE + (255,), anchor='mm')
+        if p.get('handle'): d.text((CX, 1518), p['handle'], font=fit(d, p['handle'], MONOB, 40, 390), fill=tuple(cor) + (255,), anchor='mm')
+    elif len(P) == 2:                                                                    # colaboração entre dois criadores
+        for j, p in enumerate(P):
+            x = CX - 100 + 200 * j; cor = p.get('cor', [214, 170, 60]); src = _img_parceiro(p)
+            if src is not None: im.alpha_composite(_circulo_marca(src, 170, cor), (x - 95, 1205))
+            d = ImageDraw.Draw(im, 'RGBA'); h = p.get('handle') or p.get('nome', '')
+            d.text((x, 1430), p.get('nome', ''), font=fit(d, p.get('nome', ''), INTB, 36, 190), fill=WHITE + (255,), anchor='mm')
+            d.text((x, 1480), h, font=fit(d, h, MONOB, 30, 190), fill=tuple(cor) + (255,), anchor='mm')
+    _capa_faixa(im, collab=bool(D.get('faixa_collab')) and D.get('parceria_confirmada', False)); _capa_gravar(im)
+if __name__ == '__main__' and MODO == 'capa': capa_v3() if D.get('capa_sistema') == 3 else capa_v2()

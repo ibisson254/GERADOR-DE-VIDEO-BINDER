@@ -147,6 +147,37 @@ Todas as capas do Meta em Curto seguem este modelo (fundador, 14/11/2026 02:43; 
 - Capas já publicadas não se refazem.
 - **Variante «comunidade»** (fundador, 14/11/2026 10:44; referência: `ESP02_CAPA_COMUNIDADE.png`, `esp02_render.py <kit> capa_comunidade`): quando o episódio nasce de comentários de contas relevantes (criadores, lojas, ligas), o foco passa a ser os **prints reais** desses comentários, empilhados como cartas (máx. 3, de quem tiver mais peso para quem tiver menos), com as fotos e os @ visíveis. Frase em duas linhas por cima (branco + verde), um selo de apoio por cima da linha de ações do último print (sem tapar texto de ninguém) e a faixa fixa da série. Serve de prova social na grelha e valoriza os parceiros da collab.
 
+## 7.3.1 Sistema de capas v3: marca Magic e identificação de quem o episódio trata (desde 03/12/2026)
+
+Pedido do fundador de 03/12/2026 (`nucleo/DECISOES.md`). Mantém o modelo §7.3 (frase, foco, unidade e faixa nos mesmos sítios) e muda só a zona de baixo. Motor: `mc_render.py ... capa` com `"capa_sistema": 3` no `episodio.json`; sem a chave sai a capa v2, por isso as capas antigas não mudam.
+
+**Ordem de leitura:** 1) frase + foco (o gancho do episódio); 2) marca Magic: The Gathering; 3) equipa, loja, organização ou criador, quando o episódio trata dele; 4) TUBO, faixa e fundo. A capa vende o episódio, não a marca de ninguém.
+
+**Posições fixas (1080×1920, tudo dentro do recorte da grelha y 240–1680):**
+- TUBO à esquerda (x −10, y 1010), mesmo recorte e expressão da v2.
+- Coluna da direita (x 640–1030), com uma sombra suave por trás para ler sobre a arte e a chuva:
+  1. **Logótipo Magic: The Gathering**, sempre no mesmo sítio: caixa de 380×118 px com centro em (845, 1105). Ficheiro original do fundador (`comum/marcas/magic_logo_oficial.png`; enquanto não existir, `magic_logo_recortado.png`), só redimensionado com a proporção intacta. Sem recolorir, rodar, recortar, contornar, brilho nem sombra na própria marca. Nunca maior do que a frase nem a tocar no foco.
+  2. **Quem o episódio trata** (chave `capa_parceiro`): imagem oficial ou autorizada em círculo de 230 px (centro 845, 1310) com anel fino na cor da marca, nome em Inter Black (y 1462) e @ do perfil na cor da marca (y 1518). Dois criadores: dois círculos de 170 px lado a lado, nome e @ por baixo de cada um. Máximo de 2.
+- Faixa fixa «META EM CURTO · EP. NN» igual. O «× NOME» à direita só aparece com `"parceria_confirmada": true` (collab aceite e registada em `oraculo/autorizacoes/`).
+
+**Aplicação por tipo de episódio:**
+
+| Episódio | `capa_magic` | `capa_parceiro` | Resultado |
+|---|---|---|---|
+| Magic, sem ninguém em destaque | `true` (defeito) | — | Proposta A: TUBO + Magic |
+| Sobre uma equipa ou organização | `true` | equipa (logo do perfil) | Proposta B: TUBO + Magic + equipa |
+| Sobre uma loja | `true` | loja (logo ou foto da fachada autorizada) | Proposta B |
+| Colaboração entre criadores | `true` | lista com 2 criadores (fotos de perfil) | Proposta B com dois círculos |
+| Outro universo ou assunto (ex.: só Star Trek sem cartas de Magic) | `false` | — | Composição v2 (TUBO ao centro), sem marca Magic, para não criar associação falsa |
+
+**Exceções e limites:**
+- Identificar não é anunciar parceria: nunca «parceiro oficial», «patrocínio» nem «×» sem collab confirmada. Uma menção de passagem (ex.: cartão de 4 s) não chega para pôr alguém na capa: só quem é parte relevante da história.
+- Imagem de terceiros só oficial ou enviada/autorizada (origem em `terceiros/LEIA-ME.md` do episódio); não usar imagens genéricas quando há material oficial; não tapar nada importante da imagem nem do logo.
+- Máximo de marcas na capa: Magic + 2 identificações. A variante «comunidade» (§7.3) continua válida para episódios feitos de comentários.
+- Conferir sempre `CAPA_grelha_mini.png`: o nome de quem o episódio trata tem de se ler e a imagem reconhecer-se no tamanho da grelha.
+- Capas publicadas ou aprovadas não se refazem com a v3 sem autorização do fundador.
+- Política de conteúdo de fãs da Wizards: o uso do logótipo Magic assenta na autorização declarada pelo fundador (16/11 e 23/11/2026); a legenda mantém a nota «Conteúdo de fã não oficial. © Wizards of the Coast».
+
 ## 7.4 Edição padrão (desde 19/11/2026)
 
 Padrão aprovado pelo fundador no MC-ESP03 (v4, com vídeo de referência; `nucleo/DECISOES.md` 19/11/2026 23:13). Motor: `oraculo/motor/mc_render.py`; voz: `oraculo/motor/mc_voz.py`; guia e modelo: `oraculo/motor/LEIA-ME.md`, `episodio_modelo.json`.
