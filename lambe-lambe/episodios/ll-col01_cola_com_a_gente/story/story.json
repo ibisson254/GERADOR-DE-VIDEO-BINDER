@@ -1,0 +1,13 @@
+{
+  "_nota": "Story do LL-COL01 com lambe-lambe/kit_story/motor_story.py. Cartas do Scryfall não versionadas: ajustar os caminhos à pasta local. Sem foto de terceiros: uma versão só (--sem-foto).",
+  "capa": "/tmp/claude-0/ll/out/01_capa.png",
+  "esquerda": "/tmp/claude-0/ll/cartas/drc_39_art_crop.jpg",
+  "direita": {"carta": "/tmp/claude-0/ll/cartas/dft_317_png.png"},
+  "detalhe": "/tmp/claude-0/ll/cartas/who_219_art_crop.jpg",
+  "nome": "CHAMADA ABERTA",
+  "serie": "Artistas de lambe-lambe",
+  "creditos": {
+    "com_foto": "",
+    "sem_foto": "Artes: Propaganda (WHO 219) · Erikas Perl · Reality Shift (DRC 39) · Villarrte · Thunderous Velocipede (DFT 317)<br>Eduardo Francisco · © Wizards of the Coast · Doctor Who © BBC"
+  }
+}
