@@ -1,0 +1,44 @@
+# MB-EP26 · «Um vira cinco» (Mana & Burn) · EM ANÁLISE
+
+- **Pedido:** fundador, 04/12/2026 15:57 («Faça um vídeo inspirado nesse», Reel de deck tech do @mtg_paradise sobre Torbran) e 17:59 («era pra fazer um episódio do mana burn»). O LL-DECK01 (Lambe-lambe) foi um erro de frente; fica no registo como EM PRODUÇÃO até o fundador decidir se publica ou rejeita.
+- **Frente:** Mana & Burn, episódio de combo e leitura de regras (território: caos de mesa; não é análise de torneio).
+- **Tema dado → 2 ângulos do Torbran:** (A, escolhido) Torbran + Fiery Emancipation: quem leva o dano escolhe a ordem dos efeitos, por isso 1 vira 5 e não 9; dá 4 correções reais. (B, reserva) Torbran + pingers (End the Festivities, Guttersnipe): «1 vira 3», só 1 correção; seria cópia da referência.
+- **Originalidade:** `memoria.py pauta` 04/12/2026: PAUTA LIVRE (Torbran; Fiery Emancipation). Sem episódio anterior sobre ordem de efeitos de substituição.
+- **Tese:** o Torbran triplica o ping, mas com Fiery Emancipation quem escolhe a ordem é quem leva o dano, por isso o ping de 1 vira 5 e não 9.
+
+## Fontes (Scryfall, Oracle e rulings, 04/12/2026)
+- Torbran, Thane of Red Fell (ELD 147, Grzegorz Rutkowski, 2019): «If a red source you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 2 instead.» Ruling 04/10/2019: com outro efeito que mude o dano, quem leva o dano (ou o controlador do permanente) escolhe a ordem.
+- Fiery Emancipation (M21 143, Alexander Forssberg, 2020): triplica. Ruling 01/09/2023: o jogador ou o controlador do permanente escolhe a ordem.
+- Heartless Hidetsugu (CMM 231, Carl Critchlow, 2023): dano igual a metade da vida de cada jogador, arredondado para baixo.
+- End the Festivities (VOW 155, Chris Rallis, 2021): 1 de dano a cada oponente e a cada criatura e planeswalker deles.
+- Regra 616.1 (Regras Completas): ordem de efeitos de substituição escolhida pelo jogador afetado ou pelo controlador do objeto afetado.
+- Putômetro: **sai** (Salt Score do Torbran não verificado na sessão). Sem números do EDHREC no ecrã.
+
+## Gancho (7 campos)
+1 Quadro 0: Torbran inteiro em tela cheia, linha «plus 2» destacada, selo «1 → 3». 2 Objeto: a carta do Torbran. 3 Ação: entra com escala e tremor. 4 Som: pancada + pop; zap na saída. 5 Até 3 s: «um de dano vira TRÊS». 6 Promessa: ver o deck mais injusto ficar ainda pior. 7 Pagamento: ~26 s, Fiery Emancipation, «1 vira 5, não 9», conta na TV.
+
+## Roteiro (14 falas, ~40 s estimados)
+| # | Quem | Fala | Prova |
+|---|---|---|---|
+| 1 | Burn | Esse anão faz um pinguinho de UM virar TRÊS! Isso devia ser banido! | abertura: Torbran, linha «plus 2», selo 1 → 3 |
+| 2 | Mana | Lê a carta. Só fonte *vermelha* sua. E só no oponente ou no que é dele. | Torbran, destaque «red source you control» + «opponent» |
+| 3 | Burn | Então eu jogo End the Festivities. Um em cada criatura deles! | End the Festivities |
+| 4 | Mana | Vira *três* em cada uma. E três em cada oponente. | painel 1 + 2 = 3 por alvo |
+| 5 | Burn | Aí viro o Hidetsugu: metade da vida de todo mundo, MAIS DOIS! | Heartless Hidetsugu |
+| 6 | Mana | Mais dois *só neles*. Você toma a metade seca. | painel EXEMPLO 40 de vida: eles 22, você 20 |
+| 7 | Burn | Agora boto Fiery Emancipation. Triplica! Um vira… NOVE! | Fiery Emancipation, painel (1+2)×3 = 9 |
+| 8 | Mana | Lê o ruling. Quem *leva* o dano escolhe a ordem. | ruling do Torbran destacado |
+| 9 | Burn | Como assim, a VÍTIMA escolhe?! | grande plano do Burn |
+| 10 | Mana | Ele triplica primeiro e soma depois. Um vira *cinco*. Não nove. | painel 1×3 + 2 = 5 |
+| 11 | Burn | Cinco. De um ping. Ainda é crime! | grande plano do Burn |
+| 12 | Mana | Na criatura, quem escolhe é o *dono* dela. Mesma conta. | ruling Fiery Emancipation |
+| 13 | Burn | A: mata o anão na hora. B: deixa e aprende a contar até cinco. | TV SAL: A/B |
+| 14 | Mana | Comenta aí. | TV desliga |
+
+Correções reais do Mana: 2 (fonte vermelha sua; só oponente), 6 (o +2 não te acerta), 8/10 (ordem escolhida por quem leva o dano), 12 (na criatura, o controlador).
+
+## Revisão narrativa (§4.2)
+Tese numa frase ✔ · originalidade com data ✔ · clareza aos 3 s (carta + «1 → 3») ✔ · progressão: cada bloco acrescenta uma carta e uma regra ✔ · evidência: cada fala com carta, ruling ou painel ✔ · CTA: A/B ✔.
+
+## Custo e estado
+Vozes ElevenLabs (Talis = Burn, Erik = Mana, eleven_v4): estimativa ~900–1.100 créditos, **à espera da autorização do fundador**. Nada gerado.
