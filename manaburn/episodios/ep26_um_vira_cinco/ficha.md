@@ -37,6 +37,10 @@
 
 Correções reais do Mana: 2 (fonte vermelha sua; só oponente), 6 (o +2 não te acerta), 8/10 (ordem escolhida por quem leva o dano), 12 (na criatura, o controlador).
 
+## Rubrica (1–5)
+Seleção da pauta (prevista): gancho 4 · originalidade 5 · compreensão 4 · visual 4 · compartilhamento 4 · recompensa 5 · adequação 5 (4 correções reais + A/B).
+Gancho medido no ficheiro final (folha sem som): relevância 5 · impacto 4 · clareza 4 · curiosidade 4 · pagamento 5 (28,0 s) · identidade 5.
+
 ## Revisão narrativa (§4.2)
 Tese numa frase ✔ · originalidade com data ✔ · clareza aos 3 s (carta + «1 → 3») ✔ · progressão: cada bloco acrescenta uma carta e uma regra ✔ · evidência: cada fala com carta, ruling ou painel ✔ · CTA: A/B ✔.
 
@@ -45,7 +49,7 @@ Tese numa frase ✔ · originalidade com data ✔ · clareza aos 3 s (carta + «
 - Telas: `telas_um_vira_cinco.py` (cópia das telas em `telas/`). Medidor: sem Salt verificado, «Danômetro» com a conta real do episódio (1 → 5, não 9).
 - Abertura: `ate` 0,60 da 1.ª fala (~2,45 s, depois de «TRÊS»). Trocas a meio nas falas 4 e 6 (`meio`) para não passar de 3 s parado.
 
-## QC (ficheiro final)
+## Controlo de qualidade (ficheiro final)
 - `ManaBurn_Ep26_UmViraCinco_916.mp4`: 1080×1920, 30 fps, 47,77 s (43,9 s + fecho), −14,1 LUFS, pico −1,2 dBTP, fecho presente; `bordas.py` OK. P2: silêncio 41,4–43,2 s = parada seca da música depois do «Comenta aí» (intencional, como no MB-EP25). Folha: `folha_contacto_final.png`.
 - Retenção: quadro 0 com o Torbran; mudança visual ≤ 3 s depois das trocas a meio; som em cada revelação. Pagamento do gancho: 28,0 s («Um vira cinco», painel 1×3+2 = 5).
 - v1 interna → final: trocas a meio nas falas 4 e 6; ganho +1 dB (−15,1 → −14,1 LUFS).
