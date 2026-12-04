@@ -1,0 +1,70 @@
+{
+  "video": "ManaBurn_Ep25_PagaUm_916.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 50.566667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 50.566667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 50.56,
+    "mb": 17.8
+  },
+  "duracao_sem_fecho": 46.7,
+  "lufs": -13.7,
+  "pico_dbtp": -2.5,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      46.4,
+      46.73
+    ],
+    [
+      48.23,
+      48.7
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.07,
+    "inicio_s": 46.7
+  },
+  "cortes_s": [
+    8.83,
+    11.9,
+    15.47,
+    22.57,
+    24.3,
+    28.43,
+    30.3,
+    32.2,
+    34.43,
+    40.67,
+    43.4,
+    46.2
+  ],
+  "quadros_na_folha": 51,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}
