@@ -25,7 +25,7 @@ const EP = {
   fx: { foco: true, tremor: true, poster: true, celular: true, scanner: false, tv_ligada: true },
   outro: { assinatura: 'Escaneie suas cartas e organize sua coleção.' },
   card: { img: 'cards/t00_milhao.png', cred: C_RS },
-  abertura: { img: 'cards/rhystic.png', ate: 0.42, hl: HL_RS, selo: { txt: '1 MILHÃO DE DECKS', x: 0.05, y: 0.118, rot: -4, size: 34 } },
+  abertura: { img: 'cards/rhystic.png', ate: 0.30, hl: HL_RS, selo: { txt: '1 MILHÃO DE DECKS', x: 0.05, y: 0.118, rot: -4, size: 34 } },
   legenda_paginas: 58,
   prova: { w: 690, top: 300, segs: [
     { fala: 1, de: 0, img: 'cards/rhystic.png', hl: HL_RS, zoom: { de: 0.12, alvo: TXT, s: 1.35 }, faixa: 'CADA MÁGICA · PAGA 1 OU EU COMPRO' },

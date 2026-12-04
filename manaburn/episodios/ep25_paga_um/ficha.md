@@ -2,7 +2,7 @@
 
 ## Identificação
 - ID editorial: MB-EP25 (o último no registo é MB-EP24, 30/11/2026)
-- Estado no registo: EM PRODUÇÃO (prévia sem voz pronta; vozes e liberação da pauta à espera do fundador)
+- Estado no registo: PUBLICADO pela regra «vozes autorizadas = publicado» (fundador, 04/12/2026 00:43 UTC); falta a aprovação final
 - Pedido do fundador (04/12/2026, 00:32 UTC, thread «Produzir episódio para amanhã»): «Faça um episódio para amanhã, escolha o melhor tema». Tema, frente, roteiro e produção escolhidos nesta sessão.
 
 ## Classificação
@@ -66,7 +66,24 @@ Burn abre com o número; Mana lê a carta; Burn «ninguém paga»; Mana: quem de
 ## Produção
 - 04/12/2026 ~01h UTC: telas (`telas_paga_um.py`), prévia sem voz (`previa_sem_voz.py` do MB-EP24, sem alterações), `bordas.py` OK, `check_quadro.py` OK (todas as trocas caem num corte). Cópia de trabalho do kit fora do repositório.
 
+- 04/12/2026 00:43 UTC: fundador autorizou vozes e pauta (cartão «Autorizar vozes e pauta»; `nucleo/DECISOES.md`). Vozes geradas: Burn 498 + Mana 662 = **1.160 créditos** (eleven_v4, uma tomada cada). `eventos.py vozes MB-EP25` → PUBLICADO.
+- Corte das vozes pelos tempos das palavras do ElevenLabs (`processar_vozes_cortes.py`): pausas curtas na geração. Abertura `ate` 0,30 (o «um milhão» cai cedo).
+- Render final: 50,57 s (46,7 s sem fecho). Áudio do `juntar_fecho.py` saiu com pico de +2,2 dBTP; refeito só o áudio (+1,5 dB e limitador a 0,7 com sobreamostragem 192 kHz, vídeo copiado): −13,7 LUFS, pico −2,5 dBTP. QC «sem problemas mensuráveis» (`qc.json`); folha de contacto conferida a olho.
+- Entregas: `/mnt/project-files/manaburn/ep25/` (`ManaBurn_Ep25_PagaUm_916.mp4`, capa, legenda, comentário, texto alternativo, fontes, vozes).
+
+## Controlo de qualidade
+- `comum/qc/qc_video.py --frente manaburn` (04/12/2026): 1080×1920, 30 fps, 50,57 s (46,7 s sem fecho), −13,7 LUFS, pico −2,5 dBTP, fecho presente; «sem problemas mensuráveis» (`qc.json`).
+- `bordas.py` OK; `kit/v3/check_quadro.py` OK (todas as trocas de expressão caem num corte); folha de contacto final conferida (`folha_contacto_final.png`): carta inteira na abertura, relógio 14:12, putômetro 70 %, legendas fora dos botões.
+- Checklist: factos com fonte e data no ecrã; rumor marcado como rumor; «check-in» nunca chamado de banimento.
+
+## Ficheiros finais
+- Vídeo: `/mnt/project-files/manaburn/ep25/ManaBurn_Ep25_PagaUm_916.mp4` (não versionado).
+- Capa: `manaburn/episodios/ep25_paga_um/MB_EP25_CAPA.png` (+ `_grelha`), cópia em `/mnt/project-files/manaburn/ep25/`.
+- Pacote: `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `fontes.md`, `faixas_elevenlabs.txt`.
+
+## Handoff
+- 04/12/2026 ~01h UTC. Feito: pesquisa, roteiro, telas, capa, vozes, render final, QC, registo, radar W49 (linha 5), DECISOES. Falta: o fundador publicar, fixar o comentário e escrever a aprovação final; depois `python3 comum/ferramentas/eventos.py concluir MB-EP25 --qc manaburn/episodios/ep25_paga_um/qc.json`. Seguimento possível a 14/12 com o resultado do check-in.
+
 ## Depende do fundador
-- Autorizar as vozes (~1.160 créditos) e a liberação da pauta (LL-R03).
-- Depois: publicar, fixar o comentário e escrever «Aprovação final: <nome> · <data>».
+- Publicar, fixar o comentário e escrever «Aprovação final: <nome> · <data>».
 - Aprovação final: (por escrever)
