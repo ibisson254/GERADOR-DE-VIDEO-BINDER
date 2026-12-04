@@ -1,0 +1,72 @@
+{
+ "niv_mizzet_parun_192.png": {
+  "name": "Niv-Mizzet, Parun",
+  "set": "GRN",
+  "setname": "Guilds of Ravnica",
+  "num": "192",
+  "ano": "2018",
+  "artist": "Svetlin Velinov",
+  "illustration_id": "e0137c61-511d-4a18-91d4-cac4437f8692",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/grn/192/niv-mizzet-parun?utm_source=api",
+  "oracle": "This spell can't be countered.\nFlying\nWhenever you draw a card, Niv-Mizzet deals 1 damage to any target.\nWhenever a player casts an instant or sorcery spell, you draw a card.",
+  "cost": "{U}{U}{U}{R}{R}{R}"
+ },
+ "curiosity_147.png": {
+  "name": "Curiosity",
+  "set": "JMP",
+  "setname": "Jumpstart",
+  "num": "147",
+  "ano": "2020",
+  "artist": "Igor Kieryluk",
+  "illustration_id": "e8564faf-2b9e-4220-a104-959ece4a6f53",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/jmp/147/curiosity?utm_source=api",
+  "oracle": "Enchant creature\nWhenever enchanted creature deals damage to an opponent, you may draw a card.",
+  "cost": "{U}"
+ },
+ "ophidian_eye_70.png": {
+  "name": "Ophidian Eye",
+  "set": "TSP",
+  "setname": "Time Spiral",
+  "num": "70",
+  "ano": "2006",
+  "artist": "Zoltan Boros & Gabor Szikszai",
+  "illustration_id": "7093a929-deaf-4222-856f-301052ea2dee",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/tsp/70/ophidian-eye?utm_source=api",
+  "oracle": "Flash (You may cast this spell any time you could cast an instant.)\nEnchant creature\nWhenever enchanted creature deals damage to an opponent, you may draw a card.",
+  "cost": "{2}{U}"
+ },
+ "tandem_lookout_53.png": {
+  "name": "Tandem Lookout",
+  "set": "MM3",
+  "setname": "Modern Masters 2017",
+  "num": "53",
+  "ano": "2017",
+  "artist": "Kev Walker",
+  "illustration_id": "c0c018a6-2239-4f46-afca-99c1ad1aed34",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/mm3/53/tandem-lookout?utm_source=api",
+  "oracle": "Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)\nAs long as Tandem Lookout is paired with another creature, each of those creatures has \"Whenever this creature deals damage to an opponent, draw a card.\"",
+  "cost": "{2}{U}"
+ }
+}

@@ -1,0 +1,6 @@
+Esse dragão entra no seu deck? Responda A (já está) ou B (nunca na minha mesa).
+
+Oracle (Scryfall, 04/12/2026):
+Niv-Mizzet, Parun: «Whenever you draw a card, Niv-Mizzet deals 1 damage to any target.»
+Curiosity e Ophidian Eye: «Whenever enchanted creature deals damage to an opponent, you may draw a card.»
+Tandem Lookout: com par, «Whenever this creature deals damage to an opponent, draw a card.» (aqui a compra é obrigatória; para parar, mire o dano fora do oponente).
