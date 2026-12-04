@@ -76,7 +76,8 @@ Regras de conteúdo:
 
 - **Tema:** "Verdict in Varnish and Vellum" (ElevenLabs Music, gerado pelo Ibisson a 25/10/2026), 30 s, ~136 BPM. Ficheiro: `musica/tema.mp3`.
 - **Briefing:** piano de câmara do fim do século XVIII com sátira gótica vitoriana; piano solo, violoncelo contido, pizzicato e cravo discreto. Sem voz, sem percussão épica.
-- **Edição:** tema emendado no compasso (16 batidas de recuo no Ep. 001, 20 no Ep. 002, crossfade 0,25 s); ducking por sidechain (threshold 0.025, ratio 5); no fecho a música sobe e o sting cai no carimbo "Parecer emitido".
+- **Edição:** tema emendado no compasso (16 batidas de recuo no Ep. 001, 20 no Ep. 002, crossfade 0,25 s); ducking por sidechain (threshold 0.025, ratio 5) até ao Ep. 005; no fecho a música sobe e o sting cai no carimbo "Parecer emitido".
+- **Fundo abaixo da voz (desde o Ep. 006, decisão do fundador de 04/12/2026, `nucleo/DECISOES.md`):** para o Instagram conseguir traduzir, a música fica **26 dB abaixo da voz enquanto o Conde fala** (10 dB nas pausas), carimbos 8 dB abaixo do pico da voz; mínimo de 20 dB na mediana, medido e registado na ficha. Código: `build_audio` de `montar_ep006.py`.
 - **Volume final:** -14 LUFS, pico abaixo de -1 dBFS.
 
 ---
@@ -125,7 +126,7 @@ Regras de conteúdo:
 
 ## 10. Próximos réus (candidatos)
 
-Hyalopterous Lemure; Joven (Homelands, 1995, Douglas Shuler, só análise visual); Celestial Prism, Reverse Polarity, Gabriel Angelfire, Mongrel Pack, Sorrow's Path, Urza's Mine, Chains of Mephistopheles. **Não usar:** Stasis (já foi Mana & Burn), Moor Fiend, Olivia Voldaren (Ep. 002) e Voldaren Pariah (Ep. 003).
+Celestial Prism, Reverse Polarity, Gabriel Angelfire, Mongrel Pack, Sorrow's Path, Chains of Mephistopheles (as duas últimas no A/B do Ep. 006). **Não usar:** Stasis (já foi Mana & Burn), Moor Fiend, Olivia Voldaren (Ep. 002), Voldaren Pariah (Ep. 003), Joven (Ep. 004), Hyalopterous Lemure (Ep. 005) e Urza's Mine (Ep. 006, as quatro artes de Antiquities).
 
 ## 11. Métricas
 

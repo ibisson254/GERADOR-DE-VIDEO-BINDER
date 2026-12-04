@@ -668,3 +668,9 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 ## 04/12/2026 (00:43 UTC) · MB-EP25 «Paga um?»: pauta liberada e vozes autorizadas
 - **Fundador (cartão «Autorizar as vozes do MB-EP25», opção «Autorizar vozes e pauta», thread «Produzir episódio para amanhã»):** autoriza as vozes (~1.160 créditos: Burn 498, Mana 662) e libera a pauta bloqueada pelo `memoria.py` (mesmo objeto que o LL-R03, onde o Rhystic Study é uma de 13 cartas do Reel «Pause e descubra»).
 - **Aplicação:** o MB-EP25 trata o Rhystic Study como objeto único (check-in do Commander de 14/12, regra da carta, Game Changers); o LL-R03 não muda.
+
+## 04/12/2026 (09:45) · Conde de Manaforte: fundo bem abaixo da voz (tradução automática do Instagram)
+- **Fundador (CM-EP006, 09:45):** «Coloque a voz, mas cuidado pro som de fundo não ficar muito alto, porque acho que na última que teve do Conde o som ficou alto, então o Instagram não conseguiu traduzir para outras línguas.»
+- **Medição:** o CM-EP005 tinha a voz ~13 dB acima da música (sidechain do Ep. 004, `conde/episodios/ep005_hyalopterous_lemure_ficha.md`). O TUBO já tinha passado a 20 dB pelo mesmo motivo (28/11/2026).
+- **Regra (episódios novos do Conde, desde o CM-EP006):** mistura em numpy com ducking pela fala (tempos por palavra): música **26 dB abaixo do nível da voz enquanto o Conde fala**, 10 dB abaixo nas pausas; carimbos fora do ducking, 8 dB abaixo do pico da voz; −14 LUFS (±1 LU quando o teto de −1,5 dBTP manda). Medir e registar na ficha a diferença voz/fundo (`ep0NN/audio/mix_medidas.json`); mínimo **20 dB na mediana**. Referência: `build_audio` de `conde/montar_ep006.py` (CM-EP006: 24,6 dB). `conde/CONTEXTO.md` §5 atualizado. Publicados não se refazem. Conferir se o Instagram passa a traduzir o CM-EP006.
+

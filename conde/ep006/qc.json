@@ -1,0 +1,58 @@
+{
+  "video": "EP006_CONDE_URZAS_MINE.mp4",
+  "frente": "conde",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 53.966667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 53.966667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 53.952,
+    "mb": 8.5
+  },
+  "duracao_sem_fecho": 50.1,
+  "lufs": -14.7,
+  "pico_dbtp": -1.5,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      51.63,
+      52.1
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.06,
+    "inicio_s": 50.1
+  },
+  "cortes_s": [
+    7.73,
+    24.7,
+    34.13,
+    50.1
+  ],
+  "quadros_na_folha": 54,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "voz_acima_do_fundo_mediana_db": 24.6,
+ "voz_acima_do_fundo_p10_db": 15.0,
+ "janelas": 736,
+ "fundo_pausas_vs_fala_db": 8.4,
+ "ganho_final_db": -0.6,
+ "DUCK_FALA_DB": 26,
+ "DUCK_PAUSA_DB": 10
+}

@@ -330,7 +330,8 @@ T_NARIZ = wt("Nariz.") - 0.05
 T_OLHOS = wt("Olhos") - 0.05
 T_SENH = wt("Senhores...") - 0.1
 T_ROSE = wt("Em") - 0.15                  # facto: Rosewater, 2003
-T_PRIM = wt("contou") - 0.05
+T_PRIM = wt("Rosewater,") - 0.05
+T_OUTRA = wt("outra") - 0.05
 T_TERR = wt("terrestre.") - 0.05
 T_FLAV = wt("O", 2) - 0.1                 # texto de ambientação
 T_ESTA = wt("Esta") - 0.05
@@ -379,7 +380,7 @@ def rosewater(f, t):
     d.text((W / 2, STAGE_Y + 240), "Mark Rosewater  ·  10/11/2003", font=F_SUB, fill=GREY, anchor="mm")
     d.line([(200, STAGE_Y + 292), (W - 200, STAGE_Y + 292)], fill=INK, width=2)
     for (t0, a, b, y) in [(T_PRIM, "Pedido:", "Urza’s Mine, uma mina.", 420),
-                          (T_TERR, "Primeira tentativa:", "uma mina terrestre.", 580)]:
+                          (T_OUTRA, "Primeira tentativa:", "uma mina terrestre." if t >= T_TERR else "outra mina…", 580)]:
         k = prog(t, t0, t0 + 0.3)
         if k <= 0:
             continue
@@ -408,7 +409,7 @@ def render_frame(t):
         pass
     elif t < T_OBS:                                          # 1 · entrada integral da carta + carimbo na margem
         card_full(f, highlight=HL_NAME, hk=prog(t, T_NOME - 0.1, T_NOME + 0.15))
-        paste_center(f, ST_REU, 116, STAGE_Y + STAGE_H / 2)
+        stamp_in(f, ST_REU, 116, STAGE_Y + STAGE_H / 2, t, T_REU)
         credit(ImageDraw.Draw(f))
     elif t < T_RESTO:                                        # 2 · composição: trilhos, boca, garganta
         box = scene_art(f, "f")
@@ -569,27 +570,84 @@ def build_music(path):
 def stamps():
     return [0.02, T_NOTAVEL + 0.05, T_EMITIDO]   # carimbo da abertura de objeto no quadro 0
 
+DUCK_FALA_DB = 26      # fundo (música) abaixo da voz enquanto o Conde fala (04/12/2026, tradução automática do Instagram)
+DUCK_PAUSA_DB = 10     # nas pausas a música sobe até 10 dB abaixo do nível da voz
+CARIMBO_DB = -8        # pico dos carimbos face ao pico da voz
+
+def _ler(path, ch):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", str(ch), "-ar", "48000", "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).reshape(-1, ch).copy()
+
+def _rms_db(x):
+    return 20 * np.log10(np.sqrt(np.mean(x.astype(np.float64) ** 2)) + 1e-12)
+
 def build_audio(path):
+    """Mistura em numpy: ducking pela fala (tempos por palavra) em vez do sidechain do Ep. 005 (voz ~13 dB acima),
+    para o Instagram conseguir traduzir. Mede e grava a diferença voz/fundo em audio/mix_medidas.json."""
+    SR = 48000
+    N = int(round(TOTAL * SR))
     mus = f"{EP}/audio/musica_sync.wav"
     build_music(mus)
-    st = stamps()
-    rise = words[-1][2] + 0.1
-    parts = [
-        "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=-3dB,apad=pad_dur=2[mus]",
-        f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=pad_dur={OUT_LEN + 3},asplit=2[vox][key]",
-        "[mus][key]sidechaincompress=threshold=0.025:ratio=5:attack=25:release=450:makeup=1,"
-        f"volume='1+min(max((t-{rise:.2f})/0.4,0),1)':eval=frame[bed]",
-    ]
-    for i, s_ in enumerate(st):
-        parts.append(f"aevalsrc='0.9*sin(2*PI*70*t)*exp(-18*t)+0.35*(random(0)-0.5)*exp(-40*t)':d=0.35:s=48000,"
-                     f"aformat=channel_layouts=stereo,adelay={int(s_*1000)}|{int(s_*1000)},volume=0.6[st{i}]")
-    mix = "".join(f"[st{i}]" for i in range(len(st)))
-    parts.append(f"[vox][bed]{mix}amix=inputs={len(st)+2}:normalize=0:duration=longest,"
-                 f"atrim=0:{TOTAL},afade=t=out:st={TOTAL-0.6}:d=0.6,loudnorm=I=-14:TP=-2.2:LRA=11[a]")
-    subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-                    *(["-f", "lavfi", "-t", f"{DUR}", "-i", "anullsrc=r=48000:cl=stereo"] if PREVIA
-                      else ["-i", f"{EP}/audio/narracao.wav"]), "-i", mus,
-                    "-filter_complex", ";".join(parts), "-map", "[a]", "-ar", "48000", "-ac", "2", path], check=True)
+    M = np.zeros((N, 2), np.float32); m = _ler(mus, 2)[:N]; M[:len(m)] = m
+    V = np.zeros((N, 2), np.float32)
+    if not PREVIA:
+        v = _ler(f"{EP}/audio/narracao.wav", 1)[:N]; V[:len(v)] = np.repeat(v, 2, axis=1)
+    # atividade de fala a partir das palavras (+80 ms de cada lado), ataque 120 ms e libertação 350 ms
+    fala = np.zeros(N, np.float32)
+    for w in words:
+        fala[max(0, int((w[1] - 0.08) * SR)):min(N, int((w[2] + 0.08) * SR))] = 1
+    e = 0.0
+    dec = fala[::48]                                      # envolvente a 1 kHz (rápido em Python) e depois interpolada
+    a1, r1 = 1 - np.exp(-1 / (0.12 * 1000)), 1 - np.exp(-1 / (0.35 * 1000))
+    envd = np.empty(len(dec), np.float32)
+    for i, f_ in enumerate(dec):
+        e += (f_ - e) * (a1 if f_ > e else r1); envd[i] = e
+    env = np.interp(np.arange(N) / 48, np.arange(len(envd)), envd).astype(np.float32)
+    msk = fala > 0
+    v_db = _rms_db(V[msk, 0]) if not PREVIA else -20.0     # nível da voz durante a fala
+    m_db = _rms_db(M[:int(DUR * SR), 0])
+    g_fala = 10 ** ((v_db - DUCK_FALA_DB - m_db) / 20)
+    g_pausa = 10 ** ((v_db - DUCK_PAUSA_DB - m_db) / 20)
+    gain = g_pausa + (g_fala - g_pausa) * env
+    rise = words[-1][2] + 0.1                             # no fim da fala a música sobe para o nível de pausa (fecho)
+    bed = M * gain[:, None]
+    # carimbos (síntese do Ep. 004), fora do ducking, -8 dB do pico da voz
+    S = np.zeros(N, np.float32)
+    tt = np.arange(int(0.35 * SR)) / SR
+    rng = np.random.default_rng(6)
+    golpe = (0.9 * np.sin(2 * np.pi * 70 * tt) * np.exp(-18 * tt) + 0.35 * (rng.random(len(tt)) - 0.5) * np.exp(-40 * tt)).astype(np.float32)
+    for s_ in stamps():
+        i = int(s_ * SR); n = min(len(golpe), N - i)
+        if n > 0:
+            S[i:i + n] += golpe[:n]
+    pico_v = np.abs(V).max() if not PREVIA else 10 ** (-6 / 20)
+    S *= pico_v * 10 ** (CARIMBO_DB / 20) / max(1e-6, np.abs(S).max())
+    x = V + bed + S[:, None]
+    fade = int(0.6 * SR); x[-fade:] *= np.linspace(1, 0, fade, dtype=np.float32)[:, None]
+    # -14 LUFS sem passar -1,5 dBTP (ganho linear: a relação voz/fundo não muda)
+    tmp = f"{EP}/audio/mix_raw.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", tmp], input=x.astype(np.float32).tobytes(), check=True)
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-i", tmp, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    import re
+    i_lufs = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1]); tp = float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", log)[-1])
+    g = min(-14.0 - i_lufs, -1.5 - tp)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"volume={g:.2f}dB", "-ar", str(SR), "-ac", "2", path], check=True)
+    # medição: voz vs fundo durante a fala, em janelas de 50 ms com voz presente
+    if not PREVIA:
+        W_ = int(0.05 * SR); dif = []
+        for i in range(0, int(DUR * SR) - W_, W_):
+            if fala[i:i + W_].mean() > 0.9:
+                vv, bb = _rms_db(V[i:i + W_, 0]), _rms_db(bed[i:i + W_, 0])
+                if vv > v_db - 15:
+                    dif.append(vv - bb)
+        pz = (~msk[:int(DUR * SR)]) & (np.arange(int(DUR * SR)) / SR > 0.5)
+        med = {"voz_acima_do_fundo_mediana_db": round(float(np.median(dif)), 1),
+               "voz_acima_do_fundo_p10_db": round(float(np.percentile(dif, 10)), 1),
+               "janelas": len(dif), "fundo_pausas_vs_fala_db": round(_rms_db(bed[:int(DUR * SR)][pz, 0]) - _rms_db(bed[:int(DUR * SR)][msk[:int(DUR * SR)], 0]), 1),
+               "ganho_final_db": round(g, 2), "DUCK_FALA_DB": DUCK_FALA_DB, "DUCK_PAUSA_DB": DUCK_PAUSA_DB}
+        json.dump(med, open(f"{EP}/audio/mix_medidas.json", "w"), indent=1)
+        print("medidas:", med)
 
 def main():
     args = sys.argv[1:]
