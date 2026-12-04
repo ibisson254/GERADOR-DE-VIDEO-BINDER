@@ -126,6 +126,7 @@ Prefixos de ID: `MB` Mana & Burn · `MC` Meta em Curto · `CM` Conde de Manafort
 
 | CM-EP004 | Joven, o réu que não explica nada | Joven (Homelands, 1995; arte de Douglas Shuler) | Veredito do Conde | — | PUBLICADO | índice semanal de 08/11 confirmado pelo fundador (00:10–00:15): publicado entre 03 e 08/11 | 12/11/2026 | entre 03 e 08/11/2026 (data por confirmar) | conde/episodios/ep004_joven_ficha.md | CM-EP003 | sem conflito |
 | CM-EP005 | Lémure | Lémure (ilustração) | Veredito do Conde | — | PUBLICADO | fundador 15/11/2026 (02:10), na pauta do Giro nº 3: publicado entre 09 e 15/11 | 12/11/2026 | confirmada, entre 09/11 e 15/11/2026 (dia exato por confirmar) | conde/episodios/ep005_hyalopterous_lemure_ficha.md | CM-EP004 | sem conflito |
+| CM-EP006 | A mina que olha de volta | Urza's Mine (Antiquities, 1994, n.º 83b); Anson Maddocks | Pediram uma mina; à primeira chegou uma mina terrestre (Rosewater 2003), à segunda a mina ganhou rosto | Meus caros apreciadores do duvidoso. O Tribunal recebe hoje um réu de 1994. | EM PRODUÇÃO | pedido do fundador 04/12/2026 08:58 («Faça um episódio do conde»); opção B do A/B do CM-EP005; prévia sem voz 04/12; vozes por autorizar | — | — | conde/episodios/ep006_urzas_mine_ficha.md | CM-EP005 (promessa A/B) | pauta livre (memoria.py pauta, 04/12/2026) |
 
 ## Especiais entre séries
 
