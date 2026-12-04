@@ -1,4 +1,4 @@
-# MB-EP26 · «Um vira cinco» (Mana & Burn) · EM ANÁLISE
+# MB-EP26 · «Um vira cinco» (Mana & Burn)
 
 - **Pedido:** fundador, 04/12/2026 15:57 («Faça um vídeo inspirado nesse», Reel de deck tech do @mtg_paradise sobre Torbran) e 17:59 («era pra fazer um episódio do mana burn»). O LL-DECK01 (Lambe-lambe) foi um erro de frente; fica no registo como EM PRODUÇÃO até o fundador decidir se publica ou rejeita.
 - **Frente:** Mana & Burn, episódio de combo e leitura de regras (território: caos de mesa; não é análise de torneio).
@@ -40,5 +40,21 @@ Correções reais do Mana: 2 (fonte vermelha sua; só oponente), 6 (o +2 não te
 ## Revisão narrativa (§4.2)
 Tese numa frase ✔ · originalidade com data ✔ · clareza aos 3 s (carta + «1 → 3») ✔ · progressão: cada bloco acrescenta uma carta e uma regra ✔ · evidência: cada fala com carta, ruling ou painel ✔ · CTA: A/B ✔.
 
-## Custo e estado
-Vozes ElevenLabs (Talis = Burn, Erik = Mana, eleven_v4): estimativa ~900–1.100 créditos, **à espera da autorização do fundador**. Nada gerado.
+## Produção (04/12/2026)
+- Vozes autorizadas pelo fundador às 18:26 («Pode prosseguir»): 1.014 créditos (`faixas_elevenlabs.txt`); cortes pelos tempos das palavras (`processar_vozes_cortes.py`).
+- Telas: `telas_um_vira_cinco.py` (cópia das telas em `telas/`). Medidor: sem Salt verificado, «Danômetro» com a conta real do episódio (1 → 5, não 9).
+- Abertura: `ate` 0,60 da 1.ª fala (~2,45 s, depois de «TRÊS»). Trocas a meio nas falas 4 e 6 (`meio`) para não passar de 3 s parado.
+
+## QC (ficheiro final)
+- `ManaBurn_Ep26_UmViraCinco_916.mp4`: 1080×1920, 30 fps, 47,77 s (43,9 s + fecho), −14,1 LUFS, pico −1,2 dBTP, fecho presente; `bordas.py` OK. P2: silêncio 41,4–43,2 s = parada seca da música depois do «Comenta aí» (intencional, como no MB-EP25). Folha: `folha_contacto_final.png`.
+- Retenção: quadro 0 com o Torbran; mudança visual ≤ 3 s depois das trocas a meio; som em cada revelação. Pagamento do gancho: 28,0 s («Um vira cinco», painel 1×3+2 = 5).
+- v1 interna → final: trocas a meio nas falas 4 e 6; ganho +1 dB (−15,1 → −14,1 LUFS).
+
+## Ficheiros finais
+Vídeo e capa na sessão claude.ai de 04/12/2026 (`/home/claude/mb26/`), entregues no chat. Capa: `MB_EP26_CAPA.png` (grelha conferida).
+
+## Falta o fundador
+Ver, publicar, fixar o comentário e escrever «Aprovação final: <nome> · <data>». Decidir o LL-DECK01 (publicar ou rejeitar).
+
+## Handoff
+04/12/2026 ~19h20 · MB-EP26 produzido e entregue; vozes autorizadas = PUBLICADO pelo `eventos.py vozes`. Próximo: `eventos.py concluir MB-EP26 --qc qc.json` depois da aprovação final.

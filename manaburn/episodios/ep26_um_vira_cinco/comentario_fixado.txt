@@ -1,0 +1,12 @@
+A: mata o anão na hora. B: deixa e aprende a contar até cinco. Qual é a sua?
+
+A conta (1 de dano de fonte vermelha sua num oponente, com Torbran e Fiery Emancipation):
+- Torbran antes: (1 + 2) × 3 = 9
+- Fiery Emancipation antes: 1 × 3 + 2 = 5
+Quem leva o dano escolhe a ordem, então o oponente escolhe 5. Numa criatura, quem escolhe é o controlador dela.
+
+Oracle e rulings (Scryfall, 04/12/2026):
+Torbran: «If a red source you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 2 instead.» Ruling (04/10/2019): com outro efeito mudando o dano, o jogador que leva o dano, ou o controlador do permanente, escolhe a ordem.
+Fiery Emancipation: «…it deals triple that damage…». Ruling (01/09/2023): o jogador ou o controlador do permanente escolhe a ordem.
+Heartless Hidetsugu: dano igual a metade da vida de cada jogador, arredondado para baixo; o +2 do Torbran só vale nos oponentes.
+Regras Completas: 616.1.

@@ -1,0 +1,32 @@
+{
+ "schema": 2,
+ "versao": "MB-EP26 · Um vira cinco (04/12/2026): Torbran + Fiery Emancipation, quem leva o dano escolhe a ordem",
+ "chamada": "um vira cinco",
+ "falas": [
+  {"quem": "B", "tags": "[shouting]", "legenda": "Esse anão faz um pinguinho de *UM* virar *TRÊS*! Isso devia ser banido!", "tts": "Esse anão faz um pinguinho de UM virar TRÊS! Isso devia ser banido!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Lê a carta.* Só fonte *vermelha sua*. E só no *oponente* ou no que é dele."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Então eu jogo *End the Festivities*. Um em cada criatura deles!", "tts": "Então eu jogo Énd de Féstivitis. Um em cada criatura deles!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Vira *três* em cada uma. E três em cada oponente."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "Aí viro o *Hidetsugu*: metade da vida de todo mundo, *MAIS DOIS*!", "tts": "Aí viro o Ridetsúgu: metade da vida de todo mundo, MAIS DOIS!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Mais dois *só neles*. Você toma a *metade seca*."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "Agora boto *Fiery Emancipation*. Triplica! Um vira… *NOVE*!", "tts": "Agora boto Fáieri Emancipêichon. Triplica! Um vira… NOVE!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Lê o ruling.* Quem *leva* o dano escolhe a ordem.", "tts": "Lê o rúlin. Quem leva o dano escolhe a ordem."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Como assim, a *VÍTIMA* escolhe?!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Ele *triplica primeiro* e soma depois. Um vira *cinco*. Não nove."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "*Cinco.* De um ping. Ainda é *crime*!", "tts": "Cinco. De um pingue. Ainda é crime!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Na criatura, quem escolhe é o *dono* dela. Mesma conta."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "*A*: mata o anão na hora. *B*: deixa e aprende a contar até cinco.", "tts": "A: mata o anão na hora. B: deixa e aprende a contar até cinco."},
+  {"quem": "M", "tags": "[bored]", "legenda": "*Comenta aí.*"}
+ ],
+ "gap": [0, 0.0, -0.06, 0.0, -0.08, 0.02, -0.08, 0.02, -0.08, 0.02, -0.06, 0.02, 0.0, 0.38],
+ "ins": [[2, 0.1], [4, 0.1], [6, 0.1], [8, 0.1], [10, 0.1], [12, 0.1]],
+ "respiro_max": 0.1,
+ "tempo": {"B": 1.1, "M": 1.15},
+ "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+ "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+ "outro": {"scanner": 0, "hold": 2.75},
+ "abertura": {"ate": 0.45},
+ "sfx_flip": [[1, 0.035], [3, 0.035], [5, 0.035], [7, 0.035], [9, 0.035], [11, 0.035]],
+ "sfx_destaque": [[1, 0.1], [1, 0.6], [3, 0.1], [5, 0.1], [7, 0.1], [9, 0.1], [9, 0.6], [11, 0.1]],
+ "music": {"file": "musica.mp3", "body_start": 77.2, "slam_src": 126.3, "stop_len": 2.75, "snap": false}
+}

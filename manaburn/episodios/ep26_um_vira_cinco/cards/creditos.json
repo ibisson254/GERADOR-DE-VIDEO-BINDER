@@ -1,0 +1,74 @@
+{
+ "torbran_thane_of_red_fell_147.png": {
+  "name": "Torbran, Thane of Red Fell",
+  "set": "ELD",
+  "setname": "Throne of Eldraine",
+  "num": "147",
+  "ano": "2019",
+  "artist": "Grzegorz Rutkowski",
+  "illustration_id": "54703a24-1b9b-45f7-a42e-ab559a1d8b04",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/eld/147/torbran-thane-of-red-fell?utm_source=api",
+  "oracle": "If a red source you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 2 instead.",
+  "cost": "{1}{R}{R}{R}"
+ },
+ "fiery_emancipation_143.png": {
+  "name": "Fiery Emancipation",
+  "set": "M21",
+  "setname": "Core Set 2021",
+  "num": "143",
+  "ano": "2020",
+  "artist": "Alexander Forssberg",
+  "illustration_id": "234f5e9c-89d2-4af3-8647-8e1fbc929e8b",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/m21/143/fiery-emancipation?utm_source=api",
+  "oracle": "If a source you control would deal damage to a permanent or player, it deals triple that damage to that permanent or player instead.",
+  "cost": "{3}{R}{R}{R}"
+ },
+ "heartless_hidetsugu_231.png": {
+  "name": "Heartless Hidetsugu",
+  "set": "CMM",
+  "setname": "Commander Masters",
+  "num": "231",
+  "ano": "2023",
+  "artist": "Carl Critchlow",
+  "illustration_id": "92c7ddbe-ef59-4406-a26b-044e954d2af6",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/cmm/231/heartless-hidetsugu?utm_source=api",
+  "oracle": "{T}: Heartless Hidetsugu deals damage to each player equal to half that player's life total, rounded down.",
+  "cost": "{3}{R}{R}"
+ },
+ "end_the_festivities_155.png": {
+  "name": "End the Festivities",
+  "set": "VOW",
+  "setname": "Innistrad: Crimson Vow",
+  "num": "155",
+  "ano": "2021",
+  "artist": "Chris Rallis",
+  "illustration_id": "6df03a82-20bb-4985-a37b-9bb2f18aa2eb",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/vow/155/end-the-festivities?utm_source=api",
+  "oracle": "End the Festivities deals 1 damage to each opponent and each creature and planeswalker they control.",
+  "cost": "{R}"
+ }
+}
