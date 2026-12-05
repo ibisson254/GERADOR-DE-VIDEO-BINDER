@@ -616,16 +616,17 @@ function abertura(t){ if(!AB) return; const T1=aberturaT1(), E=AB.saida||0.32;
   if(AB_SELO){ const q=ease(clamp(t/0.16)); AB_SELO.style.scale=(1.3-0.3*q).toFixed(3); }
   const g=0.55+0.45*Math.abs(Math.sin(t*5)); AB_HL.forEach(e=>e.style.boxShadow=`0 0 ${Math.round(18*g)}px rgba(255,216,74,${(0.7*g).toFixed(2)})`); }
 // ---------- plano de prova (MB-EP16 v2, 22/11/2026, opcional; kit/prova/patch_prova.py) ----------
-const PV = EP.prova || null; let PV_EL=null, PV_CARD=null, PV_IMG=null, PV_HL=null, PV_FX=null, PV_BACK=null, PV_W=0, PV_H=0;
+const PV = EP.prova || null; let PV_INFO=null, PV_EL=null, PV_CARD=null, PV_IMG=null, PV_HL=null, PV_FX=null, PV_BACK=null, PV_W=0, PV_H=0;
 if(PV){ PV_EL=document.getElementById('prova'); const W=PV.w||644, H=W*1040/744, X0=(1080-W)/2, Y0=PV.top||330; PV_W=W; PV_H=H;
   PV_EL.innerHTML=`<div id="pvBack" style="position:absolute;left:0;right:0;top:${PV.fundoTop??200}px;bottom:0;background:rgba(5,10,16,.82);backdrop-filter:blur(6px)"></div>
    <div style="position:absolute;left:0;top:${Y0-24}px;width:1080px;height:${H+48}px;overflow:hidden;perspective:1800px">
     <div id="pvCard" style="position:absolute;left:${X0}px;top:24px;width:${W}px;height:${H}px;transform-origin:50% 50%">
      <img id="pvImg" style="position:absolute;inset:0;width:100%;height:100%;border-radius:${W*0.045}px;box-shadow:0 14px 0 rgba(0,0,0,.5)">
      <div id="pvHL" style="position:absolute;inset:0"></div></div></div>
+   <div id="pvInfo" style="position:absolute;left:34px;right:34px;top:${PV.infoTop??336}px;display:none;background:rgba(58,58,62,.86);padding:16px 26px 18px;text-align:center;font:700 ${PV.infoSize??44}px/1.2 Geist,Inter,Arial,sans-serif;color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.55)"></div>
    <div id="pvFx" style="position:absolute;left:60px;right:60px;top:${Y0+H+34}px;text-align:center;font:400 60px/1 Bangers;letter-spacing:2px;color:#FFD84A;-webkit-text-stroke:10px #050A10;paint-order:stroke fill"></div>`;
   PV_CARD=document.getElementById('pvCard'); PV_IMG=document.getElementById('pvImg'); PV_HL=document.getElementById('pvHL');
-  PV_FX=document.getElementById('pvFx'); PV_BACK=document.getElementById('pvBack');
+  PV_FX=document.getElementById('pvFx'); PV_BACK=document.getElementById('pvBack'); PV_INFO=document.getElementById('pvInfo');
   PV.segs.forEach(sg=>{ const im=new Image(); im.src=sg.img; sg._im=im; }); }
 const pvTipo=sg=>sg.tipo||'carta';
 function pvIni(sg){ const L=LINES[sg.fala]; return L.start+L.dur*(sg.de||0); }
@@ -650,7 +651,9 @@ function prova(t){ if(!PV) return; let k=-1; PV.segs.forEach((sg,j)=>{ if(t>=pvI
   const g=0.55+0.45*Math.abs(Math.sin(t*5)); PV_HL.querySelectorAll('.pvhl').forEach(e=>e.style.boxShadow=`0 0 ${Math.round(16*g)}px rgba(255,216,74,${(0.7*g).toFixed(2)})`);
   PV_CARD.style.transform=`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) scale(${(sc*Z).toFixed(4)}) rotateY(${rot.toFixed(2)}deg)`;
   PV_CARD.style.opacity=entra?Math.min(1,qin*1.6):1;
-  const fx=sg.faixa||''; if(PV_FX.textContent!==fx) PV_FX.textContent=fx; PV_FX.style.opacity=hlOn?qin:0; }
+  const fx=sg.faixa||''; if(PV_FX.textContent!==fx) PV_FX.textContent=fx; PV_FX.style.opacity=hlOn?qin:0;
+  // caixa de informação (formato de 05/12/2026, DECISOES): texto branco em caixa cinza acima da carta grande
+  const inf=sg.info||''; if(PV_INFO.dataset.t!==inf){ PV_INFO.dataset.t=inf; PV_INFO.innerHTML=inf; } PV_INFO.style.display=inf?'block':'none'; PV_INFO.style.opacity=qin; }
 // legenda paginada (opcional): EP.legenda_paginas = N caracteres
 function paginaLegenda(txt,t){ const N=EP.legenda_paginas, j=LINES.findIndex(l=>l.text===txt); if(j<0) return txt;
   const pl=txt.replace(/\*/g,''); if(pl.length<=N) return txt;

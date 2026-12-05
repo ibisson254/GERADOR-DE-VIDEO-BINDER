@@ -71,6 +71,10 @@ Decisão do fundador de 21/11/2026, 02:51 (`nucleo/DECISOES.md`); é a versão d
 - **Saída:** 0,32 s a voar para dentro da TV SAL (som de troca de canal); a tela da TV continua o assunto. A troca a meio da 1.ª tela (`meio.at`) fica depois da aterragem.
 - Não conta como easter egg nem substitui a carta na TV: a TV SAL continua a mostrar a prova de cada fala.
 
+## Informação escrita (padrão desde 05/12/2026)
+
+Decisão do fundador de 05/12/2026 (`nucleo/DECISOES.md`), referência: Reel do @gavinverhey. Toda informação escrita vai numa **caixa cinza translúcida, texto branco em negrito, centrado**, acima da **carta real grande** (`EP.prova`: `w: 580, top: 548, infoTop: 336, infoSize: 44`; texto no campo `info` de cada segmento, até 3 linhas). Proibido: painéis com borda amarela, títulos em Bangers sobre fundo azul, retângulos amarelos de destaque, faixas amarelas e selos sobre a carta. Na TV SAL, só a carta real (a meio de falas longas, a arte da mesma carta). Referência: `episodios/ep26_um_vira_cinco/episode.js`.
+
 ## Plano de prova e flip entre cartas (padrão desde 22/11/2026)
 
 Decisão do fundador de 22/11/2026, 01:03 (`nucleo/DECISOES.md`), a partir do MB-EP16 v2. Substitui, nos episódios novos, a prova nos planos `tvtext` e os inserts ao lado da cabeça do Burn.

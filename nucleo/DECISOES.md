@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 05/12/2026 (09:30) · Mana & Burn: informação escrita só em caixa cinza sobre a carta grande (fim dos painéis de borda amarela)
+
+**O quê:** nos episódios do Mana & Burn, toda informação escrita (regra, conta, ruling, exemplo) passa a ir numa **caixa cinza translúcida com texto branco em negrito**, acima da **carta real grande** (plano de prova a 580 px, topo 548; caixa em `infoTop` 336, 44 px, até 3 linhas), no formato do Reel do @gavinverhey enviado pelo fundador. Acabam: os painéis de prova e as telas da TV com borda amarela, fundo azul e títulos em Bangers; os retângulos amarelos de destaque sobre a carta; a faixa amarela por baixo da carta; o selo com número na abertura. Na TV SAL, a tela mostra só a carta real (e, nas falas longas, a arte da mesma carta a meio, `meio`); a moldura da TV SAL (medidor, plantão, relógio) fica. Motor: campo `info` em cada segmento de `EP.prova` (`manaburn/index.html`, compatível com os episódios antigos). Aplicado de imediato ao MB-EP26 (refeito sem novas vozes).
+**Porquê:** fundador, 05/12/2026 (09:03), com prints do MB-EP26 e do Reel do gavinverhey: «eu não quero esse retângulo amarelo mas nos vídeos do mana burn se tiver alguma informação escrita tem que ser igual o formato que te enviei no Instagram desse influencer, assim fica pequeno a arte e uma bagunça de informações. Refine essa ideia.»
+**Impacto:** substitui a parte visual de 28/11/2026 (09:30, telas de prova com 3 níveis) e o destaque/selo da abertura de 21/11/2026 (a abertura em tela cheia continua). Texto da caixa: uma ideia, fato com fonte, contas com espaços não separáveis; a fonte completa fica no crédito do topo e no comentário fixado. Scripts `telas_*.py` deixam de ser necessários nos episódios novos.
+
 ## 03/12/2026 (22:56) · LL-INT01: logótipo da CCXP usado sem licença, por decisão e risco do fundador
 
 **O quê:** o cartaz que se rasga no LL-INT01 («Comunidade não é camarote») usa o logótipo da CCXP, recortado (círculo de 717 px, sem retoque) do print da foto de perfil do Instagram da CCXP enviado pelo fundador. Impresso no cartaz sem deformação; a divisão do logótipo acontece só pelo rasgo do papel. Nota de independência no vídeo e na legenda («sem afiliação com a CCXP»).

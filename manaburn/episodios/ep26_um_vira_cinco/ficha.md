@@ -54,6 +54,9 @@ Tese numa frase ✔ · originalidade com data ✔ · clareza aos 3 s (carta + «
 - Retenção: quadro 0 com o Torbran; mudança visual ≤ 3 s depois das trocas a meio; som em cada revelação. Pagamento do gancho: 28,0 s («Um vira cinco», painel 1×3+2 = 5).
 - v1 interna → final: trocas a meio nas falas 4 e 6; ganho +1 dB (−15,1 → −14,1 LUFS).
 
+## v2 (05/12/2026, pedido do fundador às 09:03)
+Formato novo de informação escrita (DECISOES 05/12/2026): carta real grande + caixa cinza de informação; sem painéis de borda amarela, sem destaques amarelos, sem selo na abertura; na TV só a carta (arte a meio nas falas 4 e 6). Mesmas vozes (0 créditos). Controlo de qualidade da v2: 47,77 s, −14,1 LUFS, pico −1,2 dBTP, fecho presente, `bordas.py` OK; P2 só a parada seca intencional (41,4–43,2 s).
+
 ## Ficheiros finais
 Vídeo e capa na sessão claude.ai de 04/12/2026 (`/home/claude/mb26/`), entregues no chat. Capa: `MB_EP26_CAPA.png` (grelha conferida).
 
