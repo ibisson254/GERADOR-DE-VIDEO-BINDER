@@ -8,6 +8,7 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 **Porquê:** fundador, 05/12/2026 10:11 (Reel do @evanthegathering: «igual a esse só que em português com a música de fundo do mana burn e a voz… do burn») e 10:20 («Tire o comentário aí por nos siga e de like… eu não quero o ambiente do mana e burn quero só a narração igual… mas com as características deles»); proposta aceite às 10:24 («Sim»).
 **Impacto:** o formato base (sala, TV SAL, «Comenta aí») continua para os episódios normais. Do vídeo de referência herda-se a forma, nunca o texto nem o deck. Métrica do formato: curtidas e seguidores do post, comparados com o MB-EP26.
 **Aplicação:** MB-EP27 em diante, quando o fundador pedir o formato Narração.
+**Revisão 05/12/2026 15:12–15:25 (fundador):** o formato Narração segue a gramática visual do Reel de referência: carta a ~92% da largura sobre a própria arte desfocada, entrada em voo inclinado, etiqueta de secção no topo, zoom no texto com o trecho a verde (no lugar da caixa cinza), contador de vida com cada golpe nomeado e fecho em leque com «SEGUINDO ✓», **sem coração** e sem etiqueta BURN/MANA. Só a narração muda (português, vozes do Mana & Burn, texto nosso). Referência: `manaburn/episodios/ep27_uma_fetch_treze/render2.py`.
 
 ## 05/12/2026 (09:30) · Mana & Burn: informação escrita só em caixa cinza sobre a carta grande (fim dos painéis de borda amarela)
 

@@ -37,7 +37,7 @@ Duração livre (constituição §6): a necessária para reter sem perder o ritm
 
 Formato derivado **Giro de domingo**: três notícias da semana na TV SAL, reação da dupla a cada uma, pergunta "Comenta 1, 2 ou 3" (primeiro publicado a 01/11/2026).
 
-Formato derivado **Narração** (desde 05/12/2026, `nucleo/DECISOES.md` 10:24): sem sala nem TV SAL; cartas reais em tela cheia, legenda palavra a palavra com etiqueta BURN/MANA, o Mana só em voz com «Lê a carta»; fecho «curte e segue o BINDER» em vez de «Comenta aí». Referência: `episodios/ep27_uma_fetch_treze/` (`build.py` + `render.py`).
+Formato derivado **Narração** (desde 05/12/2026, `nucleo/DECISOES.md` 10:24): sem sala nem TV SAL; cartas reais em tela cheia, legenda palavra a palavra com etiqueta BURN/MANA, o Mana só em voz com «Lê a carta»; fecho «curte e segue o BINDER» em vez de «Comenta aí». Revisto às 15:25: visual igual ao Reel de referência (carta grande sobre a arte desfocada, voo de entrada, zoom com texto a verde, contador com golpes nomeados, leque + «SEGUINDO», sem coração). Referência: `episodios/ep27_uma_fetch_treze/` (`build.py` + `render2.py` + `sfx.py`).
 
 ## Capa (modelo fixo desde 14/11/2026)
 

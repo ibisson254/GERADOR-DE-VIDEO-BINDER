@@ -51,8 +51,18 @@ Uma tese (13 de uma fetch), uma ação (curtir e seguir, pedido do fundador em v
 ## Controlo de qualidade (ficheiro final)
 `qc_video.py --frente manaburn`: 1080×1920, 30 fps, 49,47 s (45,6 s sem fecho), −14,1 LUFS, pico −1,9 dBTP, fecho presente, **sem problemas mensuráveis** (`qc.json`, `folha_contacto_final.png`). Conferência a olho: cartas inteiras sem nada por cima (só o CTA final sobre a arte do Zo-Zu), legenda fora da coluna de botões, contador coerente com a fala.
 
+## v2 (05/12/2026, pedido do fundador às 15:12; opção «narração nossa» escolhida às 15:25)
+Pedido: «Melhore a hierarquia visual, muito espaço sobrando; o fundo tem que ser a carta desfocada igual ao vídeo de referência; as transições também; não entendi a lógica de 40 vira 26; o vídeo tem que ficar igual à referência, só muda a narração em português com a voz do Mana & Burn; não precisa do coração.»
+- Mesmas vozes (0 créditos novos). `render2.py` + `sfx.py` → `MB_EP27_UMA_FETCH_TREZE_v2_916.mp4` (substitui a v1).
+- Carta a 992 px (92% da largura) sobre a arte da própria carta ampliada e desfocada; entrada em voo inclinado com rasto e whoosh; carta nova por cima da anterior; brilho laranja na abertura.
+- Etiqueta de secção no topo («O COMANDANTE», «PEGA EM VOCÊ TAMBÉM», «TODO TERRENO DÓI», «MAIS DOR», «LÊ A CARTA», «A CONTA»); sem etiqueta BURN/MANA.
+- Zoom no quadro de texto com o trecho do Oracle a verde (caixas por OCR) em vez da caixa cinza.
+- A conta golpe a golpe: contador «VIDA DELE» em baixo; cada dano salta com o nome da carta (−2 ZO-ZU, −2 ANKH → 36; −2 DINGUS EGG → 34; −2 ZO-ZU, −2 ANKH, −3 IGNUS → 27; −1 FETCH → 26) e a carta responsável está no ecrã; no fim, «13 de dano + 1 de vida da fetch».
+- Fecho: Zo-Zu com Manabarbs, Ankh, Dingus Egg e Tunnel Ignus em leque atrás, botão verde «SEGUINDO ✓» com brilhos; sem coração.
+- QC v2: 49,47 s, −14,1 LUFS, pico −2,1 dBTP, fecho presente, sem problemas mensuráveis (`qc.json`, `folha_contacto_final.png`).
+
 ## Ficheiros finais
-`MB_EP27_UMA_FETCH_TREZE_916.mp4` (entregue na conversa; não versionado), `MB_EP27_CAPA.png`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`.
+`MB_EP27_UMA_FETCH_TREZE_v2_916.mp4` (v2, entregue na conversa; não versionado; a v1 fica substituída), `MB_EP27_CAPA.png`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`.
 
 ## Falta o fundador
 Ver no telemóvel, publicar, fixar o comentário e escrever «Aprovação final: <nome> · <data>» aqui; depois `python3 comum/ferramentas/eventos.py concluir MB-EP27 --qc manaburn/episodios/ep27_uma_fetch_treze/qc.json`.
