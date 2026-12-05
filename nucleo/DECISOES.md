@@ -2,6 +2,13 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 05/12/2026 (10:24) · Mana & Burn: formato derivado «Narração» (sem sala) e fecho «curte e segue»
+
+**O quê:** formato derivado do Mana & Burn, à semelhança do Giro de domingo: **só narração**, sem sala, sofá, TV SAL nem personagens no ecrã. Cartas reais em tela cheia (640 px) sobre a arte da própria carta desfocada; caixa cinza de informação (regra de 05/12 09:30); etiqueta BURN (vermelho) / MANA (azul) acima da legenda palavra a palavra; contador de vida marcado «EXEMPLO» quando há conta. O Burn narra com a voz e o jeito dele; o Mana entra só em voz com «Lê a carta» (correções reais do Oracle). Trilha midnight_throttle ≥ 20 dB abaixo da voz durante a fala. **Fecho do formato:** o Burn pede «curte e segue o BINDER» numa piada ligada ao episódio, com coração e botão «SEGUINDO ✓» no ecrã, em vez da pergunta A/B e do «Comenta aí». Termina com `comum/outro/outro_binder_916.mp4`.
+**Porquê:** fundador, 05/12/2026 10:11 (Reel do @evanthegathering: «igual a esse só que em português com a música de fundo do mana burn e a voz… do burn») e 10:20 («Tire o comentário aí por nos siga e de like… eu não quero o ambiente do mana e burn quero só a narração igual… mas com as características deles»); proposta aceite às 10:24 («Sim»).
+**Impacto:** o formato base (sala, TV SAL, «Comenta aí») continua para os episódios normais. Do vídeo de referência herda-se a forma, nunca o texto nem o deck. Métrica do formato: curtidas e seguidores do post, comparados com o MB-EP26.
+**Aplicação:** MB-EP27 em diante, quando o fundador pedir o formato Narração.
+
 ## 05/12/2026 (09:30) · Mana & Burn: informação escrita só em caixa cinza sobre a carta grande (fim dos painéis de borda amarela)
 
 **O quê:** nos episódios do Mana & Burn, toda informação escrita (regra, conta, ruling, exemplo) passa a ir numa **caixa cinza translúcida com texto branco em negrito**, acima da **carta real grande** (plano de prova a 580 px, topo 548; caixa em `infoTop` 336, 44 px, até 3 linhas), no formato do Reel do @gavinverhey enviado pelo fundador. Acabam: os painéis de prova e as telas da TV com borda amarela, fundo azul e títulos em Bangers; os retângulos amarelos de destaque sobre a carta; a faixa amarela por baixo da carta; o selo com número na abertura. Na TV SAL, a tela mostra só a carta real (e, nas falas longas, a arte da mesma carta a meio, `meio`); a moldura da TV SAL (medidor, plantão, relógio) fica. Motor: campo `info` em cada segmento de `EP.prova` (`manaburn/index.html`, compatível com os episódios antigos). Aplicado de imediato ao MB-EP26 (refeito sem novas vozes).

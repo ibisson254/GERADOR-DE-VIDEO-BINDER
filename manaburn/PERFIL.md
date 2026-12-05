@@ -37,6 +37,8 @@ Duração livre (constituição §6): a necessária para reter sem perder o ritm
 
 Formato derivado **Giro de domingo**: três notícias da semana na TV SAL, reação da dupla a cada uma, pergunta "Comenta 1, 2 ou 3" (primeiro publicado a 01/11/2026).
 
+Formato derivado **Narração** (desde 05/12/2026, `nucleo/DECISOES.md` 10:24): sem sala nem TV SAL; cartas reais em tela cheia, legenda palavra a palavra com etiqueta BURN/MANA, o Mana só em voz com «Lê a carta»; fecho «curte e segue o BINDER» em vez de «Comenta aí». Referência: `episodios/ep27_uma_fetch_treze/` (`build.py` + `render.py`).
+
 ## Capa (modelo fixo desde 14/11/2026)
 
 Todas as capas do Mana & Burn, de episódios novos ou pedidas para episódios antigos, seguem este modelo (fundador, 14/11/2026 02:57; referência: capa do MB-EP11, Numot). Gerador: `manaburn/capas/capa_mb.py`. A capa deixa de ser um quadro tirado do vídeo (`render.py` continua a gerá-lo, mas não é a capa a publicar).

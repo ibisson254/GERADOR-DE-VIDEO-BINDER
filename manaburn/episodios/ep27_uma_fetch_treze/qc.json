@@ -1,0 +1,56 @@
+{
+  "video": "MB_EP27_UMA_FETCH_TREZE_916.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 49.466667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 49.466667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 49.45,
+    "mb": 10.4
+  },
+  "duracao_sem_fecho": 45.6,
+  "lufs": -14.1,
+  "pico_dbtp": -1.9,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      47.13,
+      47.6
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.06,
+    "inicio_s": 45.6
+  },
+  "cortes_s": [
+    35.67,
+    45.6
+  ],
+  "quadros_na_folha": 49,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

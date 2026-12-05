@@ -1,0 +1,12 @@
+Curtiu? Segue o @binder_vision pra ver o próximo deck de castigo.
+
+A conta (EXEMPLO: Zo-Zu, Ankh of Mishra, Dingus Egg e Tunnel Ignus na mesa, oponente joga e quebra uma fetch no turno dele, com 40 de vida):
+1. A fetch entra: Zo-Zu 2 + Ankh 2 = 4 (Tunnel Ignus ainda não: é o primeiro terreno do turno)
+2. A fetch é sacrificada: Dingus Egg 2
+3. O terreno buscado entra: Zo-Zu 2 + Ankh 2 + Tunnel Ignus 3 = 7
+Total: 13 de dano + 1 de vida que a fetch cobra = 40 vira 26.
+
+Oracle e rulings (Scryfall, 05/12/2026):
+Zo-Zu the Punisher e Ankh of Mishra: «Whenever a land enters, … deals 2 damage to that land's controller.» Acertam você também.
+Burning Earth: «Whenever a player taps a nonbasic land for mana…». A fetch não gera mana, por isso não dispara.
+Tunnel Ignus: ruling: conta o outro terreno que entrou no turno, mesmo que ele já tenha saído do campo.
