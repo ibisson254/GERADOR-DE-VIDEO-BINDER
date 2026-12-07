@@ -1,0 +1,85 @@
+{
+ "id": "T01",
+ "titulo": "Uma carta só",
+ "estado": "PROPOSTA (06/12/2026)",
+ "quadros": [
+  {
+   "fundo": "amarelo",
+   "descricao": "Cozinha. Bizonho entra a abraçar uma sacola enorme; Cojac deitado na mesa",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Fui comprar uma carta só.",
+     "x": 0.64,
+     "alvo": [
+      0.72,
+      0.44
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "descricao": "Cojac olha a sacola (P2); Bizonho de dedo no ar (O5)",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Uma.",
+     "x": 0.36,
+     "alvo": [
+      0.28,
+      0.56
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Ela é comandante. Não podia chegar sozinha.",
+     "x": 0.64,
+     "alvo": [
+      0.72,
+      0.44
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "verde",
+   "descricao": "Bizonho tira maços de cartas da sacola; Cojac afasta-se",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Comandante precisa de noventa e nove amigos. Eu só fiz as apresentações.",
+     "x": 0.5,
+     "alvo": [
+      0.72,
+      0.44
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "rosa",
+   "descricao": "Cojac de pata levantada; Bizonho congela, orelhas a cair (O6)",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "E a mesada?",
+     "x": 0.36,
+     "alvo": [
+      0.28,
+      0.56
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "A mesada foi a primeira amiga a ir embora.",
+     "x": 0.64,
+     "alvo": [
+      0.72,
+      0.44
+     ]
+    }
+   ]
+  }
+ ]
+}

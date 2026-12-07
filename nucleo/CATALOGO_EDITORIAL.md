@@ -149,6 +149,21 @@ Tudo o que está no repositório foi testado, aprovado e lançado. O especial de
 | Formatos | Reel 9:16 principal; carrossel 4:5 e Stories derivados quando acrescentarem valor |
 | Relação com o BINDER Vision | Editorial; não forçar demonstração do app. Ponte só quando verdadeira; fecho comum do scanner segundo a constituição |
 
+## Cojac & Bizonho (tirinhas em carrossel)
+
+| Campo | Valor |
+|---|---|
+| Classificação | Série permanente · episódio de série (tirinha) |
+| Estado | Em desenvolvimento: entrou na grade a 07/12/2026 (pedido do fundador, 17:03); nomes, papéis, diálogo, marca BINDER e personagens da folha sépia decididos a 06/12; modelo de carrossel, fonte e tiras T01–T05 por aprovar; sem calendário |
+| Objetivo editorial | Rir do comportamento atemporal de quem joga Magic (comprar cartas, mulligan, topdeck, mesa de Commander, manias) pela conversa entre um menino imaginativo e um companheiro irónico |
+| Identidade | Bizonho (menino de capuz branco com orelhas de coelho, camisola tijolo, jardineiras) e Cojac (criatura redonda de pelo castanho, rosto preto, olhos brancos, cauda listrada), **exatamente** como na folha sépia do fundador (`cojac-bizonho/kit/personagens/REFERENCIA_FIXA_dupla_sepia.jpg`); 4 quadros com fundos de cor plana; cabeçalho com o símbolo BINDER, sem logótipo de Magic |
+| Documentação | Bíblia: `cojac-bizonho/CONTEXTO.md` · Perfil: `cojac-bizonho/PERFIL.md` · Visual: `cojac-bizonho/IDENTIDADE_VISUAL.md` · Carrossel: `cojac-bizonho/MODELO_CARROSSEL.md` · Prompts: `cojac-bizonho/PROMPTS_GEMINI.md` · Estado e pendências: `cojac-bizonho/PROPOSTA.md` |
+| Regras específicas | Os dois em igualdade (ninguém ganha sempre); diálogo PT-BR em 4 momentos (situação, interpretação, contraponto, virada); a referência interna a uma dupla clássica de tira nunca é pública nem copiada; facto de regra só conferido nas Regras Abrangentes; nota de conteúdo de fã na legenda; personagens nunca redesenhados |
+| Território | Comportamento de jogadores à volta da mesa e da loja. Fora: carta do momento e notícia → Mana & Burn; torneio → Meta em Curto; ilustração → Conde; preço → Vince Vault; pessoas reais → Lisa Marie / Lambe-lambe |
+| Conteúdo produzido | Lote de validação CB-T01 a CB-T05 (EM ANÁLISE, 06/12/2026; arte provisória, imagens fora do Git em `/mnt/project-files/quadrinhos/prontas_para_postar/`) |
+| Formatos | Carrossel 4:5 (1080 × 1350): modelo A = 4 quadros ampliados + tira inteira (5 slides); modelo B = uma tira por página |
+| Relação com o BINDER Vision | Editorial: símbolo BINDER discreto no cabeçalho e @binder_vision nos créditos do último slide; sem fecho do scanner (carrossel) |
+
 ## Frente nova
 
 Criar a pasta, `PERFIL.md` (modelo em `modelos/PERFIL_SERIE.md`) e a bíblia (`CONTEXTO.md`), acrescentar uma secção aqui e uma entrada em `../series.yaml`, e registar em `DECISOES.md`. A constituição não muda.

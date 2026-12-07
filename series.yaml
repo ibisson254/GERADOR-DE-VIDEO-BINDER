@@ -131,3 +131,20 @@ series:
     trilha: []                                 # tema e assinatura sonora por criar
     referencia: lisa-marie/episodios/lm-ep00_piloto_mulheres_da_alpha/   # LM-EP00 piloto (EM PRODUÇÃO, 21/11)
     motor: lisa-marie/motor/piloto_lm_ep00.py
+
+  - slug: cojac-bizonho
+    nome: Cojac & Bizonho (tirinhas em carrossel) — série em desenvolvimento, na grade desde 07/12/2026
+    palavras: [cojac, bizonho, tirinha]
+    formato: carrossel_4x5                     # 1080x1350; modelo A = 4 quadros + tira inteira (5 slides)
+    pasta: cojac-bizonho/
+    perfil: cojac-bizonho/PERFIL.md
+    identidade: cojac-bizonho/CONTEXTO.md
+    visual: cojac-bizonho/IDENTIDADE_VISUAL.md
+    tecnico: cojac-bizonho/MODELO_CARROSSEL.md
+    assets: cojac-bizonho/kit/personagens/     # REFERENCIA_FIXA_dupla_sepia.jpg (folha do fundador, 06/12)
+    motor: cojac-bizonho/carrosseis/montar.py
+    marca: comum/marcas/binder_simbolo.png     # sem logótipo de Magic (fundador, 06/12 01:59)
+    fecho: false                               # carrossel, sem fecho do scanner
+    vozes: {}
+    trilha: []
+    referencia: cojac-bizonho/carrosseis/t01_uma_carta_so/   # CB-T01 (EM ANÁLISE, 07/12)

@@ -1,0 +1,87 @@
+{
+ "id": "T03",
+ "titulo": "O topo me odeia",
+ "estado": "PROPOSTA (06/12/2026)",
+ "quadros": [
+  {
+   "fundo": "azul",
+   "descricao": "Bizonho deitado no chão em drama, cartas espalhadas (O6)",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Perdi. O topo do meu deck me odeia.",
+     "x": 0.5,
+     "alvo": [
+      0.5,
+      0.631
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "amarelo",
+   "descricao": "Cojac na beira da mesa a olhar para baixo; Bizonho no chão",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "O topo do deck não tem sentimentos.",
+     "x": 0.36,
+     "alvo": [
+      0.26,
+      0.682
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Então por que ele só me manda terreno?",
+     "x": 0.64,
+     "alvo": [
+      0.745,
+      0.631
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "verde",
+   "descricao": "Cojac lê a lista do deck (P2); Bizonho senta-se de repente (O5)",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Seu deck tem vinte e oito terrenos.",
+     "x": 0.36,
+     "alvo": [
+      0.381,
+      0.871
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Pra ele ter opção!",
+     "x": 0.64,
+     "alvo": [
+      0.708,
+      0.627
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "laranja",
+   "descricao": "Cojac de olhos fechados, satisfeito; Bizonho de boca aberta (O3)",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Ele não te odeia. Ele te obedece.",
+     "x": 0.45,
+     "alvo": [
+      0.28,
+      0.871
+     ]
+    }
+   ]
+  }
+ ]
+}

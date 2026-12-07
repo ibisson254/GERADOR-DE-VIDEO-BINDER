@@ -1,0 +1,87 @@
+{
+ "id": "T02",
+ "titulo": "A mão que fala",
+ "estado": "PROPOSTA (06/12/2026)",
+ "quadros": [
+  {
+   "fundo": "amarelo",
+   "descricao": "Bizonho sentado a olhar 7 cartas; Cojac deitado do outro lado com as dele",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Faz onze minutos que você olha essa mão.",
+     "x": 0.5,
+     "alvo": [
+      0.25,
+      0.678
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "verde",
+   "descricao": "Bizonho encosta as cartas à orelha do capuz, olhos fechados (O2)",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Estou ouvindo o que ela tem a dizer.",
+     "x": 0.5,
+     "alvo": [
+      0.487,
+      0.711
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "descricao": "Cojac de sobrancelha levantada; Bizonho com as cartas na orelha",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "E o que ela diz?",
+     "x": 0.36,
+     "alvo": [
+      0.381,
+      0.871
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Que tem dois terrenos e muita fé.",
+     "x": 0.64,
+     "alvo": [
+      0.708,
+      0.627
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "rosa",
+   "descricao": "Bizonho decidido (O1); Cojac esconde as cartas atrás da asa, gota de suor · Bizonho à esquerda (fala primeiro)",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Mantenho. E a sua?",
+     "x": 0.36,
+     "alvo": [
+      0.273,
+      0.627
+     ]
+    },
+    {
+     "quem": "C",
+     "texto": "A minha ainda está falando.",
+     "x": 0.64,
+     "alvo": [
+      0.821,
+      0.871
+     ]
+    }
+   ],
+   "corpo": 64
+  }
+ ]
+}

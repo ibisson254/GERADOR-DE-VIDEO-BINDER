@@ -1,0 +1,85 @@
+{
+ "id": "T05",
+ "titulo": "A tese",
+ "estado": "PROPOSTA (06/12/2026)",
+ "quadros": [
+  {
+   "fundo": "amarelo",
+   "descricao": "Bizonho em pé na cadeira a mostrar o fichário aberto como um quadro (O5)",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Meu deck é uma reflexão sobre a impermanência.",
+     "x": 0.64,
+     "alvo": [
+      0.72,
+      0.44
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "descricao": "Cojac de sobrancelha levantada",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Ele ganha?",
+     "x": 0.36,
+     "alvo": [
+      0.28,
+      0.56
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Ganhar é um conceito muito pequeno.",
+     "x": 0.64,
+     "alvo": [
+      0.72,
+      0.44
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "verde",
+   "descricao": "Cojac de pata no queixo; Bizonho para, olhos de lado (O3)",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Quantas vezes você ganhou com ele?",
+     "x": 0.36,
+     "alvo": [
+      0.28,
+      0.56
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Define \"ganhar\".",
+     "x": 0.64,
+     "alvo": [
+      0.72,
+      0.44
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "rosa",
+   "descricao": "Bizonho no chão a abraçar o fichário (O1); Cojac congelado, sem balão",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Perder com uma ideia é mais legal que ganhar sem nenhuma.",
+     "x": 0.6,
+     "alvo": [
+      0.72,
+      0.44
+     ]
+    }
+   ]
+  }
+ ]
+}

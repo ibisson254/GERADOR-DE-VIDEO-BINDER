@@ -1,0 +1,88 @@
+{
+ "id": "T04",
+ "titulo": "Quem ataca primeiro",
+ "estado": "PROPOSTA (06/12/2026)",
+ "quadros": [
+  {
+   "fundo": "amarelo",
+   "descricao": "Mesa de Commander: Bizonho, Cojac e duas silhuetas, todos imóveis",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Ninguém ataca faz seis turnos.",
+     "x": 0.64,
+     "alvo": [
+      0.738,
+      0.627
+     ],
+     "pequeno": true
+    }
+   ]
+  },
+  {
+   "fundo": "verde",
+   "descricao": "Cojac em primeiro plano, só os olhos de lado (P2)",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "É estratégia. Quem ataca primeiro vira alvo.",
+     "x": 0.5,
+     "alvo": [
+      0.5,
+      0.817
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "descricao": "Bizonho de olhos enormes, orelhas em pé · Bizonho à esquerda (fala primeiro)",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Então a gente vai ficar aqui pra sempre?",
+     "x": 0.36,
+     "alvo": [
+      0.273,
+      0.627
+     ]
+    },
+    {
+     "quem": "C",
+     "texto": "Até alguém ter coragem.",
+     "x": 0.64,
+     "alvo": [
+      0.614,
+      0.871
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "rosa",
+   "descricao": "Mesma mesa de noite, caixas de pizza vazias, silhuetas a dormir; os dois com olheiras · Bizonho à esquerda (fala primeiro)",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Ataca você.",
+     "x": 0.36,
+     "alvo": [
+      0.243,
+      0.627
+     ]
+    },
+    {
+     "quem": "C",
+     "texto": "Ataca você.",
+     "x": 0.64,
+     "alvo": [
+      0.755,
+      0.74
+     ]
+    }
+   ],
+   "corpo": 64
+  }
+ ]
+}

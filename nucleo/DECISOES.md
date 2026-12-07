@@ -2,6 +2,67 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 07/12/2026 (17:03 UTC) · Cojac & Bizonho entra na grade como frente em desenvolvimento
+
+**Fundador (07/12/2026 17:03):** «O carrocel quero que você salvar as informações no Github em umas pasta para o bizonho e cojac para que se torne uma pauta da grade do Binder original».
+- A proposta de 06/12 entra na `main` na pasta própria **`cojac-bizonho/`** (antes `quadrinhos/`, só fora do Git).
+- A série passa a constar do catálogo, de `series.yaml` e do `AGENTS.md` como **em desenvolvimento**; prefixo de ID **`CB`** (`memoria.py`); as cinco tiras de validação entram no registo como CB-T01 a CB-T05, `EM ANÁLISE`.
+- A folha sépia do fundador (referência fixa dos dois personagens, 06/12 02:44) entra no Git em `cojac-bizonho/kit/personagens/REFERENCIA_FIXA_dupla_sepia.jpg` (598 KB, sem alterações).
+
+**Continua por aprovar:** modelo de carrossel e cabeçalho, fonte de lettering, texto e arte das tiras, frequência. Os carrosséis renderizados ficam fora do Git (`/mnt/project-files/quadrinhos/prontas_para_postar/`).
+
+**Substitui:** o ponto «Não muda: catálogo, series.yaml… a série não está ativa» da entrada de 06/12.
+
+## 06/12/2026 (01:04–01:59 UTC) · Série de tirinhas Cojac & Bizonho: nomes, papéis, direção de diálogo e marca BINDER (série em desenvolvimento)
+
+**Fundador (missão «Cojac & Bizonho», 06/12/2026 01:04):**
+- **Nomes definitivos:** COJAC, a esfinge azul, e BIZONHO, sem outras propostas nem mudanças de grafia.
+- **Papéis:**
+  - Bizonho é o provocador imaginativo e curioso; o Cojac é o interlocutor perspicaz e irónico.
+  - A referência interna de papéis (Bizonho = função do miúdo, Cojac = função do companheiro de uma dupla clássica de tira de jornal) serve só para explicar a dinâmica e nunca é identidade pública.
+  - Os dois são protagonistas em igualdade.
+- **Direção de diálogo:** conversa inteligente em PT-BR (tratar o público por você), em 4 momentos flexíveis: situação, interpretação, contraponto e virada.
+- **Magic visível:** identificação imediata nos carrosséis (o pedido original era o logótipo oficial de Magic; substituído às 01:59, ver abaixo).
+
+**Fundador (01:05):** «Pode usar esse personagem com capuz e é um menino e o bizonho»: o **Bizonho é um menino com capuz de orelhas de coelho**, desenvolvido a partir da folha de referência enviada. É arte de terceiros e usa-se como direção, com design original.
+
+**Decidido:**
+- os nomes e a grafia;
+- a marca BINDER, e não a de Magic, nos carrosséis;
+- os papéis e a igualdade;
+- a direção de diálogo;
+- o Bizonho como menino de capuz de coelho.
+
+**Continua em PROPOSTA** (`cojac-bizonho/PROPOSTA.md`):
+- as personalidades detalhadas e os bordões;
+- o design e as paletas (`cojac-bizonho/IDENTIDADE_VISUAL.md`; as mestras ainda não foram geradas);
+- o modelo de carrossel e a forma do cabeçalho com o símbolo BINDER (`cojac-bizonho/MODELO_CARROSSEL.md`);
+- a frequência;
+- a criação da frente.
+
+**Substitui:**
+- a proposta «Contra & Ficha» de 04–05/12, que nunca foi aprovada nem commitada (arquivo em `cojac-bizonho/historico/`);
+- o coelho branco da folha de 04/12 como personagem.
+
+**Não muda:**
+- `nucleo/CATALOGO_EDITORIAL.md`, `series.yaml` e as identidades, vozes e músicas das outras frentes;
+- a série não está ativa.
+
+**Fundador (01:59):** «Quero que ao invés da marca do Magic use a logo da marca de forma elegante e discreta.»
+- Nos carrosséis desta série **não entra o logótipo de Magic**: entra o símbolo do BINDER, discreto, num cabeçalho fixo (proposta de forma em `cojac-bizonho/MODELO_CARROSSEL.md` §3).
+- Ficheiro: `comum/marcas/binder_simbolo.png`, cópia sem alterações do PNG de 09/11/2026.
+- O universo Magic lê-se pelos objetos, pelo vocabulário e pela esfinge (§4), e pela nota de conteúdo de fã na legenda.
+- A dependência do ficheiro oficial do logótipo de Magic deixa de existir **para esta série**; o pedido continua aberto para as capas do TUBO.
+
+**Fundador (02:30):** «Percebi que a esfinge não e a que eu te mandei eu quero exatamente a que eu vou te enviar no ficheiro».
+- O Cojac é **exatamente** a folha de 12 expressões enviada (rosto preto, pelo eriçado, nemes às riscas, gema, asas pequenas, cauda com tufo). Nada do design dele se altera.
+- A folha fica como referência fixa em `/mnt/project-files/quadrinhos/folhas/gemini_2026-12-06/cojac_REFERENCIA_FIXA.jpg` (imagem fora do Git).
+
+**Fundador (02:42–02:44):** «Você consegue usar exatamente esse desenho?» · «Esse desenho e meu criei com outra ferramenta de ia» · «Quero usar os dois personagens que enviei no fichário anterior».
+- Os **dois** personagens passam a ser os da folha sépia, exatamente como estão: o menino de capuz = Bizonho; a criatura redonda de rosto preto = Cojac.
+- O Cojac **deixa de ser esfinge** (substitui a decisão das 02:30 e a regra anterior das cinco marcas de esfinge).
+- Referência fixa: `/mnt/project-files/quadrinhos/folhas/sepia_2026-12-06/REFERENCIA_FIXA_dupla_sepia.jpg` (fora do Git). Autoria declarada pelo fundador (gerada por ele noutra ferramenta de IA).
+
 ## 05/12/2026 (10:24) · Mana & Burn: formato derivado «Narração» (sem sala) e fecho «curte e segue»
 
 **O quê:** formato derivado do Mana & Burn, à semelhança do Giro de domingo: **só narração**, sem sala, sofá, TV SAL nem personagens no ecrã. Cartas reais em tela cheia (640 px) sobre a arte da própria carta desfocada; caixa cinza de informação (regra de 05/12 09:30); etiqueta BURN (vermelho) / MANA (azul) acima da legenda palavra a palavra; contador de vida marcado «EXEMPLO» quando há conta. O Burn narra com a voz e o jeito dele; o Mana entra só em voz com «Lê a carta» (correções reais do Oracle). Trilha midnight_throttle ≥ 20 dB abaixo da voz durante a fala. **Fecho do formato:** o Burn pede «curte e segue o BINDER» numa piada ligada ao episódio, com coração e botão «SEGUINDO ✓» no ecrã, em vez da pergunta A/B e do «Comenta aí». Termina com `comum/outro/outro_binder_916.mp4`.

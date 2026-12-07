@@ -38,6 +38,7 @@ Para fechar um episódio novo: vozes autorizadas → `eventos.py vozes` → QC �
 
 ## Em desenvolvimento
 
+- **Cojac & Bizonho** (tirinhas em carrossel, na grade desde 07/12/2026, pasta `cojac-bizonho/`): lote CB-T01 a CB-T05 EM ANÁLISE. Falta o fundador aprovar o modelo de carrossel, a fonte e as cinco tiras, e enviar a folha sépia em alta resolução + folha de expressões no mesmo estilo (a arte atual é recortada de uma captura de ecrã). Pendências: `cojac-bizonho/PROPOSTA.md` §3.
 - **Lisa Marie no Ar:** veredito do fundador sobre o recorte 2D e as prévias LM-EP00/LM-EP01; faltam personagem-mestre, voz e trilha oficiais (autorização de custo) e as decisões de 19/11 (paleta, estética de papel, símbolos). Próxima tarefa: `lisa-marie/PROMPT_CLAUDE.md` → ficha de modelo + preview estático.
 - **Vince Vault:** kit 2D em falta (refazer ou recuperar do PR #17); decidir a fonte de preços (Cardmarket sim/não).
 - **Meta em Curto · ciclo:** conferência de PR-PAU02-01 a 30/11 (anúncio de banidos) → MC-PAU03; a prestação de contas do Pauper de 01/12 passa a «#4». Começar sempre por `python3 -I oraculo/previsoes/ciclo.py continuacao`.
