@@ -79,6 +79,10 @@ Diagnóstico do fundador: muita gente sai nos 3 primeiros segundos e os vídeos 
 - Comandos: `python3 scan_comp.py cards/dreadmaw_pt.png scan5/dread`, idem Toski; `python3 build_audio_v5.py`; `python3 render_v5.py MB_EP28_v5_FINAL_916.mp4`; `python3 capa_v5.py`.
 - Ficheiro final: `/mnt/project-files/manaburn/ep28/MB_EP28_v5_FINAL_916.mp4` (v1–v4 em subpastas).
 
+## v6 · versão final (fundador 07/12/2026 20:27: «Acelere um pouco a imagem das cartas escaneadas e coloque a logo no final igual era antes e tire a imagem que está no final das duas cartas»)
+- Scanner a 0,9× (2,6 s), parte da logo do fecho padrão no fim (16,18–18,53 s), sem o loop das cartas. 18,53 s, −14,1 LUFS, = 5 aos 6,52 s, 0 créditos. Detalhe em `FICHA_TECNICA_v5.md` (secção v6), `QC_v6_quadros.png`, `qc_v6.json`.
+- Ficheiro final: `/mnt/project-files/manaburn/ep28/MB_EP28_v6_FINAL_916.mp4` (v1–v5 em subpastas).
+
 ## Falta o fundador
 1. (Resolvido na v3 com o fecho padrão.)
 2. Ver a versão final, aprovar capa, legenda e comentário fixado e escrever «Aprovação final: <nome> · <data>» aqui; depois `python3 comum/ferramentas/eventos.py concluir MB-EP28 --qc manaburn/episodios/ep28_indestrutivel_tomou_5/qc.json`.
