@@ -1,22 +1,22 @@
 {
-  "video": "MB_EP28_TOSKI_v1_916.mp4",
+  "video": "MB_EP28_v3_FINAL_916.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 30.866667,
+    "dur": 22.695,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 30.866667,
+    "vdur": 22.666667,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 30.848,
-    "mb": 8.2
+    "adur": 22.695,
+    "mb": 4.6
   },
-  "duracao_sem_fecho": 27.0,
-  "lufs": -14.5,
-  "pico_dbtp": -2.0,
+  "duracao_sem_fecho": 22.7,
+  "lufs": -14.8,
+  "pico_dbtp": -1.9,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -25,24 +25,35 @@
   "silencios_s": [],
   "pretos_s": [
     [
-      28.53,
-      29.0
+      18.87,
+      19.33
     ]
   ],
   "fecho": {
     "exigido": true,
-    "presente": true,
-    "diferenca_media": 0.06,
-    "inicio_s": 27.0
+    "presente": false,
+    "diferenca_media": 32.9,
+    "inicio_s": 18.33
   },
   "cortes_s": [
-    3.3,
-    5.27,
-    9.07,
-    27.0
+    2.3,
+    4.7,
+    7.33,
+    11.13,
+    17.33,
+    21.2
   ],
-  "quadros_na_folha": 31,
-  "problemas": [],
+  "quadros_na_folha": 23,
+  "problemas": [
+    [
+      "P0",
+      "fecho do scanner não encontrado no fim (diferença média 32.9)"
+    ],
+    [
+      "P1",
+      "quadros pretos no corpo: 18.87–19.33 s"
+    ]
+  ],
   "zona_segura_aprox_px": {
     "topo": 220,
     "base": 380,

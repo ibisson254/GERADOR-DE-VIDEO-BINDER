@@ -60,8 +60,15 @@ Diagnóstico do fundador: muita gente sai nos 3 primeiros segundos e os vídeos 
 - Resultado: 22,56 s, −14,1 LUFS; o 5 entra aos 8,65 s (alvo 8,0). Ficha técnica e QC por quadro: `FICHA_TECNICA_v2.md`, `QC_v2_quadros.png`, `qc_v2.json`.
 - A v2 substitui a v1 (arquivada em `/mnt/project-files/manaburn/ep28/v1/`). Continua **PRÉVIA**: a cena do scanner tem «ATIVO EM FALTA».
 
+## v3 · versão final (fundador 07/12/2026 18:26: «No ativo que falta pode colocar o vídeo padrão final»)
+- O fecho padrão (`comum/outro/outro_binder_916.mp4`) entra no lugar do scanner das duas cartas. Por isso saíram a frase do Mana «Escaneei os dois no BINDER…» e o texto «OS DOIS, DIRETO PRA COLEÇÃO» (a imagem não os prova). Termina no quadro inicial com o 5 (loop).
+- `SEM_SCANNER=1 FECHO_PADRAO=1 python3 build_audio_v2.py` + `FECHO_PADRAO=1 python3 render_v2.py MB_EP28_v3_FINAL_916.mp4`. 0 créditos novos.
+- 22,70 s · 1080×1920 · 30 fps · −14,1 LUFS até ao fim da voz (−14,8 no total, com o fecho sem voz) · pico −1,9 dBTP · payoff 8,65 s · fecho 17,33–21,20 s, loop 21,20–22,70 s. `qc_video.py` marca «fecho ausente no fim» e «pretos 18,87–19,33 s»: os dois vêm do fecho estar antes do loop e da sua própria passagem a preto (esperado). QC por quadro: `QC_v3_quadros.png`.
+- Legenda: CTA trocado para «Escaneie no BINDER Vision e monte a sua coleção» (sem dizer que as duas cartas foram escaneadas); texto alternativo e story das 09:00 ajustados.
+- Ficheiros finais: `/mnt/project-files/manaburn/ep28/MB_EP28_v3_FINAL_916.mp4`, `MB_EP28_v2_CAPA.png`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `stories.txt` (v1 e v2 em subpastas).
+
 ## Falta o fundador
-1. Enviar a gravação de tela do scanner a ler a Colossal Dreadmaw e o Toski.
+1. (Resolvido na v3 com o fecho padrão.)
 2. Ver a versão final, aprovar capa, legenda e comentário fixado e escrever «Aprovação final: <nome> · <data>» aqui; depois `python3 comum/ferramentas/eventos.py concluir MB-EP28 --qc manaburn/episodios/ep28_indestrutivel_tomou_5/qc.json`.
 
 ## Handoff

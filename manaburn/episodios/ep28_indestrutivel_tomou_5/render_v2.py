@@ -89,8 +89,18 @@ def T(sid, w=None):
 
 # cenas: (início, nome)
 CENAS = [(0.0, "abre"), (T("L2"), "toski"), (T("L3"), "dread"), (T("L4"), "conta"), (T("L5"), "consequencia"),
-         (T("L6"), "regra"), (T("L7"), "pergunta"), (T("L8"), "scanner")]
-LOOP_T = FIM + 0.25; TOTAL = LOOP_T + 1.5
+         (T("L6"), "regra"), (T("L7"), "pergunta")]
+FECHO_PADRAO = os.environ.get("FECHO_PADRAO") == "1"     # fundador 07/12 18:26: fecho padrão no lugar do scanner em falta
+if FECHO_PADRAO:
+    CENAS.append((FIM + 0.15, "fecho")); LOOP_T = FIM + 0.15 + 3.866667
+    import glob
+    _tmp = f"{D}/out/fecho_frames"
+    if not os.path.isdir(_tmp):
+        os.makedirs(_tmp); subprocess.run(f"ffmpeg -v error -i {os.environ.get('REPO', '/home/user/repo')}/comum/outro/outro_binder_916.mp4 {_tmp}/%03d.png", shell=True, check=True)
+    FECHO_FR = sorted(glob.glob(f"{_tmp}/*.png"))
+else:
+    CENAS.append((T("L8"), "scanner")); LOOP_T = FIM + 0.25
+TOTAL = LOOP_T + 1.5
 CENAS.append((LOOP_T, "loop"))
 
 def ease(x): x = max(0, min(1, x)); return 1 - (1 - x) ** 3
@@ -255,6 +265,8 @@ def quadro(t):
             lw = ImageDraw.Draw(fr).textlength(lab, font=BF(96)); pp = punch(t, tt, .2, .12); f = BF(96 * pp); lw = ImageDraw.Draw(fr).textlength(lab, font=f); caixa(fr, lab, x, 1430, f, pad=((250 * pp - lw) / 2, 6 * pp), cor=CINZA)
         titulo(fr, "INDESTRUTÍVEL DEVIA SEGURAR TUDO?", 50, 150)
         legenda(fr, t, 282, 76)
+    elif nome == "fecho":
+        k = min(len(FECHO_FR) - 1, int((t - t0) * FPS)); fr = Image.open(FECHO_FR[k]).convert("RGBA")
     elif nome == "scanner":
         if SCAN_DIR:
             fs = sorted(os.listdir(SCAN_DIR)); k = min(len(fs) - 1, int((t - t0) * FPS))

@@ -1,10 +1,10 @@
 A regra está certa ou indestrutível devia segurar o dano inteiro? Quero ver a mesa se dividir: SIM ou NÃO?
 
 Passo a passo (exemplo de mesa, 40 de vida):
-1. Colossal Dreadmaw (6/6, atropelar) ataca. Toski, Bearer of Secrets (1/1, indestrutível) bloqueia.
+1. Bocarra Sinistra Colossal (6/6, atropelar) ataca. Toski, Bearer of Secrets (1/1, indestrutível) bloqueia.
 2. Quem ataca precisa atribuir dano letal ao bloqueador antes de passar o excesso. Dano letal = o suficiente para igualar a resistência: 1 no Toski.
 3. Os outros 5 vão para o jogador: 40 vira 35.
 4. Indestrutível só impede a destruição. Toski fica em campo com 1 de dano marcado, mas não segura o excesso.
 
 Regra: Regras Completas 702.19b (atropelar): «Once all those blocking creatures are assigned lethal damage, any excess damage is assigned … among those blocking creatures and the player…». O cálculo do dano letal ignora efeitos que mudam o dano que de fato acontece.
-Fontes (07/12/2026): Scryfall (Colossal Dreadmaw, The List XLN-180; Toski, Bearer of Secrets, SPG 60); MTG Wiki «Trample».
+Fontes (07/12/2026): Scryfall (Bocarra Sinistra Colossal / Colossal Dreadmaw, XLN 180; Toski, Bearer of Secrets, SPG 60); MTG Wiki «Trample».
