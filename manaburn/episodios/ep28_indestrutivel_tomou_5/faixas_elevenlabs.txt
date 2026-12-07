@@ -7,3 +7,8 @@ MANA (Erik):
 Geradas a 07/12/2026 17:19 UTC (autorização do fundador no pedido de 17:12, transmitida pelo coordenador do projeto), flow ElevenLabs mgfg6ZU5wBOUQjy92bim, eleven_v4, 1 geração por faixa, plano Starter:
 Burn (Talis, E9a8LlXPNWtyvvSoZzrb): 188 créditos, 10,72 s · Mana (Erik, nfiLpQ54jEQninp3nNqL): 337 créditos, 21,76 s · total 525 créditos.
 Tempos por palavra do ElevenLabs em audio/words.json.
+
+v2 (corte de retenção, pedido do fundador 07/12 17:58; autorização no cartão 18:00 «Gerar a narração nova»), 18:01 UTC, mesmo flow:
+BURN (Talis): [shouting] Ele bloqueou com um indestrutível. Quantos entram? [long pause] [excited] Na sua mesa, indestrutível devia segurar tudo: sim ou não? — 143 créditos, 7,84 s
+MANA (Erik): [deadpan] Tóski é um por um e indestrutível. [long pause] [deadpan] Mas a Bocarra é seis por seis e atropela. [long pause] [confident] Seis menos um: entram cinco. [long pause] [calm] Tóski vive. O jogador toma cinco. [long pause] [calm] Indestrutível sobrevive, mas não segura o excesso. — 288 créditos, 17,92 s
+Total v2: 431 créditos. Total do episódio: 956 créditos.

@@ -51,6 +51,15 @@ Ver `qc.json`. Conferido a olho na folha de contacto: cartas inteiras, sem corte
 ## Ficheiros finais
 `/mnt/project-files/manaburn/ep28/`: `MB_EP28_TOSKI_v1_916.mp4` (v1, não versionado; cena do scanner com aviso de prévia), `MB_EP28_CAPA.png` (+ `_grelha.png`, também nesta pasta), `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `stories.txt`, `folha_contacto_v1.png`.
 
+## v2 · corte de retenção (pedido do fundador 07/12/2026 17:58; vozes autorizadas no cartão às 18:00)
+Diagnóstico do fundador: muita gente sai nos 3 primeiros segundos e os vídeos são longos para a promessa. Pedido: pergunta aberta no quadro 0 sem o 5, um foco por plano, informação nova a cada 1,2–1,8 s, payoff até 8 s, regra dita uma vez, 22–24 s, scanner real sem carta substituta, fecho em loop.
+- Vozes novas: 431 créditos (`faixas_elevenlabs.txt`); a frase do scanner reaproveita a gravação das 17:19.
+- `build_audio_v2.py` + `render_v2.py` + `capa_v2.py`. Bocarra em português (XLN 180 PT, só em baixa resolução); Toski em inglês (não há impressão PT).
+- **Sem o fecho padrão** (mostra a Iron Man Armor, proibida neste pedido): o scanner real das duas cartas faz de fecho e o vídeo termina em loop com o quadro inicial. Exceção à regra do fecho só para este episódio, por pedido do fundador.
+- Classificação: teste de formato «carta em close» (sem sala, TV nem chassis).
+- Resultado: 22,56 s, −14,1 LUFS; o 5 entra aos 8,65 s (alvo 8,0). Ficha técnica e QC por quadro: `FICHA_TECNICA_v2.md`, `QC_v2_quadros.png`, `qc_v2.json`.
+- A v2 substitui a v1 (arquivada em `/mnt/project-files/manaburn/ep28/v1/`). Continua **PRÉVIA**: a cena do scanner tem «ATIVO EM FALTA».
+
 ## Falta o fundador
 1. Enviar a gravação de tela do scanner a ler a Colossal Dreadmaw e o Toski.
 2. Ver a versão final, aprovar capa, legenda e comentário fixado e escrever «Aprovação final: <nome> · <data>» aqui; depois `python3 comum/ferramentas/eventos.py concluir MB-EP28 --qc manaburn/episodios/ep28_indestrutivel_tomou_5/qc.json`.
