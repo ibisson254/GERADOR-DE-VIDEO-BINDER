@@ -56,9 +56,12 @@ def scan_img(c, x):
     im = im.copy(); d = ImageDraw.Draw(im)
     d.rectangle((0, 1600, W, H), fill=FUNDO_APP); d.rectangle((0, 0, W, 150), fill=FUNDO_APP)                                     # tira a frase do app por baixo do telemóvel
     return im
-VEL = 0.6
+VEL = float(os.environ.get("SCAN_VEL", 0.6)); HOLD1 = float(os.environ.get("SCAN_HOLD1", 0.5))
+LOGO = P.get("logo", False)
+import glob
+FECHO_FR = sorted(glob.glob(f"{D}/out/fecho_frames/*.png"))
 def scanner(t):
-    dt = t - SCAN_T; dur1 = 22 / FPS / VEL + 0.5
+    dt = t - SCAN_T; dur1 = 22 / FPS / VEL + HOLD1
     if dt < dur1: c, x, z0 = "dread", dt * FPS * VEL, dt
     else: c, x, z0 = "toski", 5 + (dt - dur1) * FPS * VEL, dt - dur1
     im = scan_img(c, x)
@@ -78,6 +81,8 @@ def chip(fr, lab, x, y, tt, t):
 
 def quadro(t):
     t0, nome = cena(t)
+    if nome == "loop" and LOGO:                                                       # v6: logo do fecho padrão, sem as cartas
+        k = min(len(FECHO_FR) - 1, 45 + int((t - t0) * FPS)); return Image.open(FECHO_FR[k]).convert("RGB")
     if nome == "abre":
         fr = abre_base(t); textos_abre(fr, t)
     elif nome == "loop":

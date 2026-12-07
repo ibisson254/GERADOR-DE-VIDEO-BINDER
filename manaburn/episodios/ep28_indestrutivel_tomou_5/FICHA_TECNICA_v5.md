@@ -46,3 +46,11 @@
 ## QC
 - `QC_v5_quadros.png`: quadros 0; 1,2; 2,8; 4,4; 7; 9,2; 12; 16,5; último.
 - qc_video.py: resolução, fps, loudness e pico OK. Assinala «fecho ausente» (esperado: o pedido tira o card final e o vídeo acaba em loop).
+
+---
+# v6 (fundador 07/12/2026 20:27): scanner mais rápido, logo no fim, sem o loop das cartas
+- Ficheiro: `MB_EP28_v6_FINAL_916.mp4` · 18,53 s · 1080×1920 · 30 fps · −14,1 LUFS · pico −2,1 dBTP. Payoff igual (= 5 aos 6,52 s).
+- Scanner 13,58–16,18 s (2,6 s em vez de 3,6 s): gravação a 0,9× (antes 0,6×), Bocarra 1,1 s, Toski 1,5 s. Fala do scanner começa aos 13,70 s.
+- Fim: parte da logo do fecho padrão (ponto verde → logo BINDER Vision, «Escaneie suas cartas e organize seus decks.», «Disponível no Google Play · Link na bio», fade), 16,18–18,53 s. Sem o loop das duas cartas, por isso o último quadro já não é igual ao primeiro (pedido do fundador).
+- QC: `QC_v6_quadros.png`. qc_video.py assinala «quadros pretos 16,23–16,7 s» = fase do ponto verde do fecho padrão (igual a antes) e «fecho ausente» porque o fecho começa na logo e não no scanner da Iron Man. Ambos esperados.
+- Comandos: `LOGO=1 SCAN_DUR=2.6 python3 build_audio_v5.py`; `SCAN_VEL=0.9 SCAN_HOLD1=0.3 python3 render_v5.py MB_EP28_v6_FINAL_916.mp4`.

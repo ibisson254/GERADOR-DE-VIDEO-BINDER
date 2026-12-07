@@ -18,7 +18,8 @@ SEGS = [("L1", "b2", [(0.15, 1.92), (2.08, 2.86)], 1.50, 0.05, "Ele bloqueou com
         ("L4", "m2", [(8.49, 9.28), (9.58, 10.47)], 1.30, 0.30, "Seis menos um: entram cinco."),
         ("L5", "m2", [(11.26, 12.26), (14.52, 16.03), (16.22, 17.80)], 1.30, 0.15, "Toski vive. Indestrutível sobrevive, mas não segura o excesso."),
         ("L7", "b2", [(4.05, 6.96), (7.04, 7.72)], 1.35, 0.15, "Na sua mesa, indestrutível devia segurar tudo: sim ou não?")]
-SCAN_DUR, LOOP_DUR = 3.6, 1.6
+SCAN_DUR = float(os.environ.get("SCAN_DUR", 3.6)); LOGO = os.environ.get("LOGO") == "1"
+LOOP_DUR = (3.866667 - 1.5) if LOGO else 1.6   # v6: parte da logo do fecho padrão (1,5–3,87 s) no lugar do loop
 def load(f, a, b, tp):
     raw = subprocess.run(f"ffmpeg -v error -ss {a} -to {b} -i {f} -af atempo={tp} -ac 1 -ar {SR} -f f32le -", shell=True, check=True, capture_output=True).stdout
     x = np.frombuffer(raw, np.float32).copy(); fd = int(0.008 * SR); x[:fd] *= np.linspace(0, 1, fd); x[-fd:] *= np.linspace(1, 0, fd); return x
@@ -38,8 +39,8 @@ t = 0.06
 for sid, src, pecas, tp, gap, txt in SEGS: t = falar(sid, src, pecas, tp, t, txt) + gap
 SCAN_T = t; LOOP_T = SCAN_T + SCAN_DUR; total = LOOP_T + LOOP_DUR
 if "sc" in SRC:
-    ws = SRC["sc"][1]; a, b = ws[0][1] - 0.05, ws[-1][2] + 0.08; tp = max(1.0, (b - a) / 2.9)
-    falar("L8", "sc", [(a, b)], round(tp, 3), SCAN_T + 0.35, "Escaneia as suas cartas no Binder e organiza a coleção.")
+    ws = SRC["sc"][1]; a, b = ws[0][1] - 0.05, ws[-1][2] + 0.08; tp = max(1.0, (b - a) / (2.75 if LOGO else 2.9))
+    falar("L8", "sc", [(a, b)], round(tp, 3), SCAN_T + (0.12 if LOGO else 0.35), "Escaneia as suas cartas no Binder e organiza a coleção.")
 N = int(math.ceil(total * SR)); v = np.zeros(N, np.float32)
 for i, x in voz: v[i:i + len(x)] += x[:N - i]
 mus = np.frombuffer(subprocess.run(f"ffmpeg -v error -i {REPO}/manaburn/musica.mp3 -ac 1 -ar {SR} -f f32le -", shell=True, check=True, capture_output=True).stdout, np.float32).copy()
@@ -76,11 +77,12 @@ for _ in range(15):
     G *= 10 ** ((-14 - Lc) / 20)
 out = np.clip(mg, -lim, lim)
 # fecho em loop: últimos 0,25 s em fade para o nível do quadro 0 (a pancada volta no início)
-fl = int(0.25 * SR); out[-fl:] *= np.linspace(1, 0.35, fl)
+fl = int((0.6 if LOGO else 0.25) * SR); out[-fl:] *= np.linspace(1, 0.0 if LOGO else 0.35, fl)
 fala = mask > .9
 med = {"duracao_s": round(total, 3), "scanner_t0": round(SCAN_T, 3), "loop_t0": round(LOOP_T, 3), "fim_voz_s": round(fim_voz, 3),
        "igual5_s": round(EV["igual5"], 2), "cinco_s": round(T("L4", "cinco"), 2), "lufs": round(float(Lc), 2),
        "pico_dbfs": round(20 * math.log10(float(np.max(np.abs(out)))), 2), "voz_sobre_trilha_db": round(20 * math.log10(rms(v[fala]) / rms(m[fala])), 1),
        "voz_scanner": "sc" in SRC, "eventos": {k: round(x, 3) for k, x in EV.items()}}
+med["logo"] = LOGO; med["scan_dur"] = SCAN_DUR
 json.dump({"falas": plano, **med}, open(f"{D}/out/plano_v5.json", "w"), indent=1, ensure_ascii=False); print(json.dumps(med, ensure_ascii=False))
 wf.write(f"{D}/out/audio_v5.wav", SR, (np.stack([out, out], 1) * 32767).astype(np.int16))
