@@ -100,7 +100,7 @@ if FECHO_PADRAO:
     FECHO_FR = sorted(glob.glob(f"{_tmp}/*.png"))
 else:
     CENAS.append((T("L8"), "scanner")); LOOP_T = FIM + 0.25
-TOTAL = LOOP_T + 1.5
+TOTAL = LOOP_T + (0.0 if os.environ.get("SEM_LOOP") == "1" else 1.5)
 CENAS.append((LOOP_T, "loop"))
 
 def ease(x): x = max(0, min(1, x)); return 1 - (1 - x) ** 3

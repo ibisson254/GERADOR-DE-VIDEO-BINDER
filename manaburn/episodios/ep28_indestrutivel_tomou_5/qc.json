@@ -1,22 +1,22 @@
 {
-  "video": "MB_EP28_v3_FINAL_916.mp4",
+  "video": "MB_EP28_v4_FINAL_916.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 22.695,
+    "dur": 21.195,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 22.666667,
+    "vdur": 21.166667,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 22.695,
-    "mb": 4.6
+    "adur": 21.195,
+    "mb": 4.3
   },
-  "duracao_sem_fecho": 22.7,
-  "lufs": -14.8,
-  "pico_dbtp": -1.9,
+  "duracao_sem_fecho": 17.33,
+  "lufs": -14.4,
+  "pico_dbtp": -1.8,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -31,29 +31,19 @@
   ],
   "fecho": {
     "exigido": true,
-    "presente": false,
-    "diferenca_media": 32.9,
-    "inicio_s": 18.33
+    "presente": true,
+    "diferenca_media": 1.71,
+    "inicio_s": 17.33
   },
   "cortes_s": [
     2.3,
     4.7,
     7.33,
     11.13,
-    17.33,
-    21.2
+    17.33
   ],
-  "quadros_na_folha": 23,
-  "problemas": [
-    [
-      "P0",
-      "fecho do scanner não encontrado no fim (diferença média 32.9)"
-    ],
-    [
-      "P1",
-      "quadros pretos no corpo: 18.87–19.33 s"
-    ]
-  ],
+  "quadros_na_folha": 21,
+  "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,
     "base": 380,

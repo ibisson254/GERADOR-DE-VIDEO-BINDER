@@ -67,6 +67,11 @@ Diagnóstico do fundador: muita gente sai nos 3 primeiros segundos e os vídeos 
 - Legenda: CTA trocado para «Escaneie no BINDER Vision e monte a sua coleção» (sem dizer que as duas cartas foram escaneadas); texto alternativo e story das 09:00 ajustados.
 - Ficheiros finais: `/mnt/project-files/manaburn/ep28/MB_EP28_v3_FINAL_916.mp4`, `MB_EP28_v2_CAPA.png`, `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `stories.txt` (v1 e v2 em subpastas).
 
+## v4 · versão final (fundador 07/12/2026 18:49: tirar o ~1 s das duas cartas depois do fecho)
+- Sem o loop final: o vídeo acaba no fim do fecho padrão. `SEM_SCANNER=1 FECHO_PADRAO=1 SEM_LOOP=1` em `build_audio_v2.py` e `render_v2.py`. 0 créditos.
+- 21,17 s · 1080×1920 · 30 fps · −14,4 LUFS · pico −1,8 dBTP · fecho presente a partir de 17,33 s · `qc_video.py` sem problemas (`qc.json`). Abaixo dos 22–24 s pedidos às 17:58 por decisão do fundador às 18:49.
+- Ficheiro final: `/mnt/project-files/manaburn/ep28/MB_EP28_v4_FINAL_916.mp4` (v1–v3 em subpastas).
+
 ## Falta o fundador
 1. (Resolvido na v3 com o fecho padrão.)
 2. Ver a versão final, aprovar capa, legenda e comentário fixado e escrever «Aprovação final: <nome> · <data>» aqui; depois `python3 comum/ferramentas/eventos.py concluir MB-EP28 --qc manaburn/episodios/ep28_indestrutivel_tomou_5/qc.json`.

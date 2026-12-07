@@ -35,7 +35,7 @@ for sid, src, pecas, txt in SEGS:
             s, e = max(cand[k][1], a), min(cand[k][2], b); ws.append((disp[k], cursor + (s - a) / tp, cursor + (e - a) / tp)); k += 1
         cursor += len(x) / SR
     plano.append({"id": sid, "t0": t0, "t1": cursor, "words": ws}); t = cursor + GAP
-fim = plano[-1]["t1"]; LOOP = 1.5
+fim = plano[-1]["t1"]; LOOP = 0.0 if os.environ.get("SEM_LOOP") == "1" else 1.5
 FECHO = 0.15 + 3.866667 if os.environ.get("FECHO_PADRAO") == "1" else 0.25
 total = fim + FECHO + LOOP; N = int(math.ceil(total * SR))
 v = np.zeros(N, np.float32)
