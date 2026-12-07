@@ -1,0 +1,61 @@
+{
+  "video": "MB_EP28_v5_FINAL_916.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 18.766667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 18.766667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 18.752,
+    "mb": 4.8
+  },
+  "duracao_sem_fecho": 18.77,
+  "lufs": -14.1,
+  "pico_dbtp": -2.1,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": true,
+    "presente": false,
+    "diferenca_media": 49.43,
+    "inicio_s": 14.4
+  },
+  "cortes_s": [
+    1.83,
+    3.83,
+    5.83,
+    7.47,
+    13.6,
+    15.27,
+    17.2
+  ],
+  "quadros_na_folha": 19,
+  "problemas": [
+    [
+      "P0",
+      "fecho do scanner não encontrado no fim (diferença média 49.43)"
+    ]
+  ],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

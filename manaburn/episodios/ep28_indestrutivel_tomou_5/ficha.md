@@ -72,6 +72,13 @@ Diagnóstico do fundador: muita gente sai nos 3 primeiros segundos e os vídeos 
 - 21,17 s · 1080×1920 · 30 fps · −14,4 LUFS · pico −1,8 dBTP · fecho presente a partir de 17,33 s · `qc_video.py` sem problemas (`qc.json`). Abaixo dos 22–24 s pedidos às 17:58 por decisão do fundador às 18:49.
 - Ficheiro final: `/mnt/project-files/manaburn/ep28/MB_EP28_v4_FINAL_916.mp4` (v1–v3 em subpastas).
 
+## v5 · MONTAGEM FINAL 10/10 (fundador 07/12/2026 19:28; fala nova do scanner autorizada no cartão às 19:40)
+- 18,77 s · 1080×1920 · 30 fps · −14,1 LUFS · pico −2,1 dBTP · «= 5» aos 6,52 s · um texto principal por bloco · loop (último quadro = quadro 0). Detalhe em `FICHA_TECNICA_v5.md`, quadros em `QC_v5_quadros.png`.
+- Scanner: gravação real do fecho com a Iron Man Armor trocada pela Bocarra e depois pelo Toski (`scan_comp.py`), sem rótulo, preço, Confirmar nem card final (exceção pedida; ver DECISOES 07/12 19:28). `qc_video.py` assinala «fecho ausente»: esperado.
+- Fala nova (Erik, eleven_v4, 66 créditos): «Escaneia as suas cartas no Binder e organiza a coleção.» («tuas» → «suas», PT-BR).
+- Comandos: `python3 scan_comp.py cards/dreadmaw_pt.png scan5/dread`, idem Toski; `python3 build_audio_v5.py`; `python3 render_v5.py MB_EP28_v5_FINAL_916.mp4`; `python3 capa_v5.py`.
+- Ficheiro final: `/mnt/project-files/manaburn/ep28/MB_EP28_v5_FINAL_916.mp4` (v1–v4 em subpastas).
+
 ## Falta o fundador
 1. (Resolvido na v3 com o fecho padrão.)
 2. Ver a versão final, aprovar capa, legenda e comentário fixado e escrever «Aprovação final: <nome> · <data>» aqui; depois `python3 comum/ferramentas/eventos.py concluir MB-EP28 --qc manaburn/episodios/ep28_indestrutivel_tomou_5/qc.json`.
