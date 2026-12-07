@@ -1,0 +1,59 @@
+# MB-EP28 · «Um indestrutível bloqueou. Mesmo assim, entraram 5 de dano.» (Mana & Burn · formato Narração)
+
+- **Pedido:** fundador, 07/12/2026 17:12 UTC, com roteiro completo pensado noutro agente (34 s, cartas, fato, capa, legenda, comentário fixado, stories, QC) e «Quero que você faça esse vídeo no mesmo estilo do último só as cartas com narração». Vozes autorizadas no mesmo pedido (Mana = Erik, Burn = Talis, eleven_v4), transmitido pelo coordenador do projeto.
+- **Frente:** Mana & Burn, formato **Narração** (DECISOES 05/12/2026 10:24 e revisão 15:25; referência MB-EP27 v2). Roteiro externo: SHOWRUNNER §4.3 (não se refez ideação nem roteiro).
+- **ID:** MB-EP28 = próximo livre (MB-EP27 é o último no registo).
+- **Originalidade:** `memoria.py pauta --objeto "Toski, Bearer of Secrets"` e `--objeto "Colossal Dreadmaw"` (07/12/2026): PAUTA LIVRE; sem atropelar/indestrutível no registo.
+- **Tese:** atropelar atribui só o dano letal ao bloqueador; indestrutível não muda a conta. Toski 1/1 recebe 1, passam 5.
+
+## Fato verificado (07/12/2026; `fontes.md`)
+Oracle no Scryfall (Colossal Dreadmaw 6/6 Trample; Toski 1/1 Indestructible) e Regras Completas 702.19b via MTG Wiki: excesso só depois de dano letal atribuído; o cálculo ignora efeitos que mudam o dano de fato. Resultado do roteiro confirmado: 1 no Toski, 5 no jogador, Toski sobrevive.
+
+## Alterações ao roteiro do fundador (§4.3)
+1. Falas distribuídas pelas vozes da série: Burn = gancho, «Pronto. O esquilo segura.» (voz do defensor) e pergunta; Mana = virada, conta, regra e scanner.
+2. «Lê a carta.» antes de «Só tem um detalhe» (bordão do Mana; +0,9 s).
+3. «Na tua mesa» → «Na sua mesa» (PT-BR, tratamento por você).
+4. Cartas no ecrã em inglês (o Toski não tem impressão em português; a Bocarra fica igual ao Toski por coerência). O nome PT «Bocarra Sinistra Colossal» vai na legenda.
+5. Duração: 30,9 s com fecho (27,0 s sem fecho) contra 34 s previstos; a cena do scanner real pode crescer quando chegar a gravação.
+6. Capa: modelo de 14/11 adaptado a duas cartas (Toski à frente, Bocarra atrás, selo «VIDA −5», «BLOQUEOU. / TOMOU 5»).
+Sentido do episódio não mudou.
+
+## Gancho (7 campos)
+1 Quadro 0: Bocarra + Toski, caixa cinza «BLOQUEOU. ENTRARAM 5.», contador «VIDA DELE 35 −5». 2 Objeto: as duas cartas. 3 Ação: pancada com brilho laranja. 4 Som: trilha midnight_throttle + Burn a gritar + pancada grave. 5 Até 3 s: «Ele bloqueou com um indestrutível… e tomou CINCO!» (~3,1 s). 6 Promessa: entender como passou. 7 Pagamento: 9–12 s (6 − 1 = 5) e 13–18 s (setas 1 e 5).
+
+## Rubrica (1–5)
+Seleção (roteiro do fundador, sem candidatos alternativos: §4.3): gancho 5 (paradoxo «indestrutível tomou 5» no quadro 0) · originalidade 4 (primeira regra de combate da série) · compreensão 5 (uma conta: 6 − 1 = 5) · visual 4 (duas cartas, setas e contador) · compartilhamento 4 (engano comum de mesa) · recompensa 4 · adequação 4 (1 correção real do Mana; pergunta A/B no fim).
+Gancho medido no ficheiro v1 (folha sem som): relevância 5 · impacto 4 · clareza 5 · curiosidade 4 · pagamento 5 (9–18 s) · identidade 4.
+
+## Roteiro final (7 falas)
+| # | Quem | Fala | Ecrã |
+|---|---|---|---|
+| 1 | Burn | Ele bloqueou com um indestrutível… e tomou CINCO! | duo · «BLOQUEOU. ENTRARAM 5.» · vida 35 −5 |
+| 2 | Burn (defensor) | Pronto. O esquilo segura. | Toski · «TOSKI É INDESTRUTÍVEL» · Indestructible e 1/1 a verde |
+| 3 | Mana | Lê a carta. Só tem um detalhe: o dinossauro atropela. | Bocarra · «SÓ TEM UM DETALHE: ATROPELAR» · Trample e 6/6 a verde |
+| 4 | Mana | Seis de poder. Um de resistência. Sobram cinco. | duo · «A CONTA» · caixa cinza 6 − 1 = 5 |
+| 5 | Mana | Indestrutível impede a destruição, mas não muda o dano letal: um basta para o Toski, e o resto passa. | duo · «INDESTRUTÍVEL SOBREVIVE. NÃO SEGURA O EXCESSO.» · seta 1 → Toski (treme, «SOBREVIVE»), seta 5 → vida 40 → 35 |
+| 6 | Burn | Na sua mesa, indestrutível devia segurar tudo: sim ou não? | duo · «INDESTRUTÍVEL DEVIA SEGURAR TUDO?» · SIM / NÃO |
+| 7 | Mana | Escaneei os dois no BINDER. A mesa esquece; a coleção, não. | «OS DOIS, DIRETO PRA COLEÇÃO» · **scanner real (falta a gravação)** |
+
+## Produção (07/12/2026)
+- Vozes: `faixas_elevenlabs.txt` (525 créditos, uma geração por faixa).
+- Áudio: `build_audio.py` (janelas + atempo Burn 1,06 / Mana 1,08, trilha `manaburn/musica.mp3` com ducking) e `mix.py` (whoosh nas trocas, pancada no gancho e no dano que passa, clique na conta; −14 LUFS; voz 22,4 dB acima da trilha na fala).
+- Vídeo: `render.py` (gramática do MB-EP27 v2; informação escrita só em caixa cinza com texto branco, sem painel amarelo; trecho da carta a verde; nada cortado nas laterais). Caminhos: pasta de trabalho da sessão (`/home/user/ep28`).
+- Capa: `capa.py` → `MB_EP28_CAPA.png` (+ `_grelha.png`, recorte 3:4 conferido).
+
+## Scanner real (pendente)
+O roteiro pede o scanner do BINDER Vision a ler as duas cartas. Não existe gravação dessas cartas (o fecho padrão mostra a Iron Man Armor de 24/10) e a tela do app não se redesenha (`comum/outro/LEIA-ME.md`). A v1 tem um aviso «PRÉVIA · AQUI ENTRA A GRAVAÇÃO REAL» na cena 7: **não é para publicar**. Com a gravação do fundador: extrair quadros para `out/scan_frames/` e `SCAN=<mp4> python3 render.py` (o código já trata a cena).
+
+## Controlo de qualidade (v1, sem a gravação do scanner)
+Ver `qc.json`. Conferido a olho na folha de contacto: cartas inteiras, sem corte lateral, legendas fora da zona vermelha, maior trecho sem mudança visual ≤ 3 s depois de acender os trechos da carta durante a fala 5.
+
+## Ficheiros finais
+`/mnt/project-files/manaburn/ep28/`: `MB_EP28_TOSKI_v1_916.mp4` (v1, não versionado; cena do scanner com aviso de prévia), `MB_EP28_CAPA.png` (+ `_grelha.png`, também nesta pasta), `legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `stories.txt`, `folha_contacto_v1.png`.
+
+## Falta o fundador
+1. Enviar a gravação de tela do scanner a ler a Colossal Dreadmaw e o Toski.
+2. Ver a versão final, aprovar capa, legenda e comentário fixado e escrever «Aprovação final: <nome> · <data>» aqui; depois `python3 comum/ferramentas/eventos.py concluir MB-EP28 --qc manaburn/episodios/ep28_indestrutivel_tomou_5/qc.json`.
+
+## Handoff
+07/12/2026 ~17h40 UTC · MB-EP28 produzido (v1 sem scanner real) e entregue em `/mnt/project-files/manaburn/ep28/`; vozes autorizadas = PUBLICADO pelo `eventos.py vozes`. Próximo: gravação do scanner → v2 → aprovação final → `eventos.py concluir MB-EP28`.

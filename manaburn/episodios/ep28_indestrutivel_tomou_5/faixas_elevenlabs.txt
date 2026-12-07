@@ -1,0 +1,9 @@
+BURN (Talis):
+[shouting] Ele bloqueou com um indestrutível… e tomou CINCO! [long pause] [smug] Pronto. O esquilo segura. [long pause] [excited] Na sua mesa, indestrutível devia segurar tudo: sim ou não?
+
+MANA (Erik):
+[deadpan] Lê a carta. Só tem um detalhe: o dinossauro atropela. [long pause] [deadpan] Seis de poder. Um de resistência. Sobram cinco. [long pause] [calm] Indestrutível impede a destruição, mas não muda o dano letal: um basta para o Tóski, e o resto passa. [long pause] [calm] Escaneei os dois no Báinder. A mesa esquece; a coleção, não.
+
+Geradas a 07/12/2026 17:19 UTC (autorização do fundador no pedido de 17:12, transmitida pelo coordenador do projeto), flow ElevenLabs mgfg6ZU5wBOUQjy92bim, eleven_v4, 1 geração por faixa, plano Starter:
+Burn (Talis, E9a8LlXPNWtyvvSoZzrb): 188 créditos, 10,72 s · Mana (Erik, nfiLpQ54jEQninp3nNqL): 337 créditos, 21,76 s · total 525 créditos.
+Tempos por palavra do ElevenLabs em audio/words.json.
