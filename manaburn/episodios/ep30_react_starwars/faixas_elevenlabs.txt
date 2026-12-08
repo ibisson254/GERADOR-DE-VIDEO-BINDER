@@ -1,0 +1,14 @@
+MB-EP30 · vozes geradas a 08/12/2026 ~17h31 UTC (autorização do fundador 17:30: «pode colocar a voz»), eleven_v4, uma geração cada.
+Burn = Talis (E9a8LlXPNWtyvvSoZzrb), 290 créditos:
+[excited] Isso é Magic ou Star Wars?!
+[shouting] Dois mil e vinte e sete?! Eu já quero um Vader comandante!
+[mischievously] Tá, mas dá pra chutar: Vader preto e vermelho, sacrificando as próprias criaturas pra ficar mais forte.
+[excited] Eu voto genial!
+Quando sair, escaneia no BINDER.
+Mana = Erik (nfiLpQ54jEQninp3nNqL), 284 créditos:
+[calm] Os dois. E é oficial.
+[dry] Calma. Ainda não mostraram nenhuma carta.
+[thoughtful] Então o meu chute: Yoda verde e branco, pequenininho, protegendo o time todo.
+Mas, por agora, é só o anúncio: a jornada começa em dois mil e vinte e sete.
+[skeptical] Eu desconfio... e você?
+Total: 574 créditos. Montagem: vozes_v2.py (cortes pelas marcas de palavra do ElevenLabs, atempo 1,22).

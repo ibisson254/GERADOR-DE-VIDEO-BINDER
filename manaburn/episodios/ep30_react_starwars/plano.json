@@ -1,0 +1,99 @@
+{
+ "falas": [
+  [
+   "B1",
+   "B",
+   0.03,
+   1.494,
+   "Isso é Magic ou Star Wars?!",
+   "choque"
+  ],
+  [
+   "M1",
+   "M",
+   1.684,
+   3.418,
+   "Os dois. E é *oficial*.",
+   "manafala"
+  ],
+  [
+   "B2",
+   "B",
+   3.608,
+   6.413,
+   "*2027*?! Eu já quero um Vader comandante!",
+   "quer"
+  ],
+  [
+   "M2",
+   "M",
+   6.603,
+   8.735,
+   "Calma. Ainda não mostraram *nenhuma carta*.",
+   "calma"
+  ],
+  [
+   "B3",
+   "B",
+   8.925,
+   13.947,
+   "Tá, mas dá pra chutar: Vader *preto e vermelho*, sacrificando as próprias criaturas pra ficar mais forte.",
+   "quer"
+  ],
+  [
+   "M3",
+   "M",
+   14.137,
+   18.632,
+   "Então o meu chute: Yoda *verde e branco*, pequenininho, protegendo o time todo.",
+   "manafala"
+  ],
+  [
+   "M4",
+   "M",
+   18.822,
+   22.72,
+   "Mas, por agora, é só o anúncio: a jornada começa em *2027*.",
+   "manafala"
+  ],
+  [
+   "B4",
+   "B",
+   22.91,
+   24.121,
+   "Eu voto *GENIAL*!",
+   "genial"
+  ],
+  [
+   "M5",
+   "M",
+   24.311,
+   25.903,
+   "Eu desconfio... e *você*?",
+   "desconf"
+  ],
+  [
+   "B5",
+   "B",
+   26.343,
+   27.636,
+   "Quando sair, escaneia no *BINDER*.",
+   "olha"
+  ]
+ ],
+ "eventos": {
+  "pausa": 1.634,
+  "zoom": 4.088,
+  "zoom_fim": 4.488,
+  "palpite_b": 8.875,
+  "palpite_m": 14.087,
+  "replay": 18.772,
+  "ab": 22.81,
+  "voto_b": 23.402,
+  "voto_m": 24.411,
+  "scan": 26.093,
+  "logo": 28.493
+ },
+ "total": 30.86,
+ "atempo": 1.22
+}
