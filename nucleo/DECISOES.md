@@ -27,7 +27,7 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 - `comum/qc/qc_video.py --frente tubo` passa a 18–25 s, sem fecho (aviso P2 quando passa).
 - O motor `mc_render.py` adapta-se no primeiro episódio novo, com regressão igual para os antigos.
 
-**Aplicação:** episódios do TUBO a partir de 08/12/2026. Publicados e aprovados (até ao MC-EP12 e o MC-PAU09) não se reabrem.
+**Aplicação:** episódios do TUBO a partir de 08/12/2026. Publicados e aprovados não se reabrem. O MC-PAU09 (prévia sem voz de 06/12, ainda sem commit) fica como está até o fundador dizer se passa ao formato novo.
 
 ## 07/12/2026 (17:03 UTC) · Cojac & Bizonho entra na grade como frente em desenvolvimento
 
