@@ -38,6 +38,7 @@ def main(card_path, out):
     global PELE
     p = np.asarray(Image.open(f"{SC}/022.jpg").convert("RGB")).astype(np.float32); r, g, b = p[..., 0], p[..., 1], p[..., 2]
     pele = np.clip(((r - b) - 8) / 14, 0, 1) * np.clip(((r - g) + 2) / 8, 0, 1) * (r > 50)
+    yy, xx = np.mgrid[0:p.shape[0], 0:p.shape[1]]; pele *= (yy > 1150) & (xx < 600)   # só o polegar (a armadura vermelha da Iron Man não conta)
     PELE = np.asarray(Image.fromarray((pele * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.5))).astype(np.float32) / 255
     for f in FR:
         im = Image.open(f"{SC}/{f:03d}.jpg").convert("RGB"); a = np.asarray(im).astype(np.float32)

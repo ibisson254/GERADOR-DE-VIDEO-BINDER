@@ -83,6 +83,9 @@ Diagnóstico do fundador: muita gente sai nos 3 primeiros segundos e os vídeos 
 - Scanner a 0,9× (2,6 s), parte da logo do fecho padrão no fim (16,18–18,53 s), sem o loop das cartas. 18,53 s, −14,1 LUFS, = 5 aos 6,52 s, 0 créditos. Detalhe em `FICHA_TECNICA_v5.md` (secção v6), `QC_v6_quadros.png`, `qc_v6.json`.
 - Ficheiro final: `/mnt/project-files/manaburn/ep28/MB_EP28_v6_FINAL_916.mp4` (v1–v5 em subpastas).
 
+## v7 · correção (08/12/2026 01:20)
+- Defeito da v5/v6: a máscara do polegar (cor de pele) apanhava a armadura vermelha da Iron Man e deixava-a por cima da arte das cartas no scanner. `scan_comp.py` passa a limitar a máscara à zona do polegar. Resto igual à v6. Ficheiro: `/mnt/project-files/manaburn/ep28/MB_EP28_v7_FINAL_916.mp4` (v6 em v6/), `QC_v7_quadros.png`.
+
 ## Falta o fundador
 1. (Resolvido na v3 com o fecho padrão.)
 2. Ver a versão final, aprovar capa, legenda e comentário fixado e escrever «Aprovação final: <nome> · <data>» aqui; depois `python3 comum/ferramentas/eventos.py concluir MB-EP28 --qc manaburn/episodios/ep28_indestrutivel_tomou_5/qc.json`.
