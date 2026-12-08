@@ -16,7 +16,7 @@ Ponto de entrada para qualquer agente (Claude, ChatGPT ou outro). As instruçõe
    | Palavra | Frente | Tipo | Ler |
    |---|---|---|---|
    | `manaburn` | Mana & Burn | Série | `manaburn/PERFIL.md` → doc da série no Drive / skill `binder-mana-burn-episodio` → `manaburn/LEIA-ME.md` |
-   | `tubo` / `meta` / `oraculo` | Meta em Curto | Série | `oraculo/PERFIL.md` → `oraculo/CONTEXTO.md` |
+   | `tubo` / `meta` / `oraculo` | Meta em Curto | Série | `oraculo/PERFIL.md` → `oraculo/PROMPT_MESTRE_MONTAGEM.md` (montagem desde 08/12/2026, prevalece) → `oraculo/CONTEXTO.md` |
    | `tubo segunda` / `tubo quinta` | Meta em Curto · ciclo semanal | Série | `oraculo/CICLO_SEMANAL.md` → `python3 -I oraculo/previsoes/ciclo.py segunda` ou `quinta` |
    | `conde` | Conde de Manaforte | Série | `conde/PERFIL.md` → `conde/CONTEXTO.md` |
    | `especial` | Especiais e homenagens | Pontual | constituição §14 + bíblias das séries envolvidas |

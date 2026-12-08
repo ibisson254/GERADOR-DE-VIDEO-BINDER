@@ -123,6 +123,16 @@ with tempfile.TemporaryDirectory() as tmp:
     finally:
         ciclo.AQUI = velho
 
+# 7 · placar acumulado: CONFIRMADA = acerto, REFUTADA = erro, pendentes à parte
+sint = [{"estado": "CONFIRMADA", "publicacao": "publica"}, {"estado": "REFUTADA", "publicacao": "registo"},
+        {"estado": "PENDENTE", "publicacao": "publica"}, {"estado": "PARCIALMENTE CONFIRMADA", "publicacao": "registo"}]
+tot, pub = ciclo.contar_placar(sint)
+check("placar conta acertos, erros, parciais e pendentes",
+      (tot["acertos"], tot["erros"], tot["parciais"], tot["pendentes"]) == (1, 1, 1, 1))
+check("placar público só conta publicacao: publica", (pub["acertos"], pub["erros"], pub["pendentes"]) == (1, 0, 1))
+saida = capt(ciclo.placar)
+check("placar corre sobre o registo real", saida.startswith("PLACAR DO TUBO"))
+
 print()
 if FALHAS:
     print(f"{len(FALHAS)} teste(s) falharam: {FALHAS}")

@@ -1,13 +1,17 @@
 # Perfil operacional · Meta em Curto (TUBO)
 
-Herda `nucleo/CONSTITUICAO_EDITORIAL_BINDER_ORIGINALS.md`. Identidade, visual, trilha, estrutura do Reel e tipos de episódio: `oraculo/CONTEXTO.md` (autoridade). Pasta e scripts mantêm o nome antigo `oraculo/`; o nome público da série é **Meta em Curto**.
+Herda `nucleo/CONSTITUICAO_EDITORIAL_BINDER_ORIGINALS.md`. Identidade, visual, trilha, estrutura do Reel e tipos de episódio: `oraculo/CONTEXTO.md` (autoridade). **Montagem desde 08/12/2026: `oraculo/PROMPT_MESTRE_MONTAGEM.md` (regra do fundador; prevalece; encaixe em `CONTEXTO.md` §0).**
+
+**Ideia central (08/12/2026):** o TUBO não é jornal de Magic. É um oráculo arrogante que regista uma previsão pública, marca data para conferir, volta para prestar contas e paga quando erra. Cada episódio responde «o TUBO acertou, errou ou ainda vai pagar essa aposta?». Notícia sem aposta verificável não vira Reel principal (`BLOQUEIO: episódio sem aposta verificável do TUBO`). Pasta e scripts mantêm o nome antigo `oraculo/`; o nome público da série é **Meta em Curto**.
 
 - **Território:** competição. Torneios mais recentes e mais falados da comunidade mundial; decks, metagame, matchups, mulligan, sideboard, sequenciamento, decisões de jogo.
 - **Previsões de pré-release** de uma coleção nova (Limited/Sealed) entram no território pelo Protocolo de Pré-Release (secção abaixo; fundador, 06/11/2026).
 - **Fora do território:** curiosidades, hype de sets, preço, Salt Score, cultura → Mana & Burn. Arte → Conde. Temas genéricos ou sem torneio por trás não entram.
-- **Público e necessidade:** jogador competitivo e de Commander que quer perceber *porquê* um deck ou uma jogada funcionou, em 40 s.
+- **Público e necessidade:** jogador competitivo e de Commander que quer perceber *porquê* um deck ou uma jogada funcionou, e escolher um lado antes do resultado, em 18–25 s.
 
 ## Classes e estratégia por defeito
+
+Desde 08/12/2026 as classes são a **prova** de uma aposta do TUBO (previsão nova, conferência ou cobrança), nunca o episódio sozinho.
 
 | Classe (`CONTEXTO.md` §6) | Estratégia | Prova mínima |
 |---|---|---|
@@ -37,15 +41,19 @@ Quinta prevê, segunda presta contas: `CICLO_SEMANAL.md`. Toda previsão vai par
 
 ## Gancho e fecho
 
-Gancho: abertura padrão de `CONTEXTO.md` §7 (desde 16/11/2026): grelha 2×2 do MC-ESP01 com cartas ou deck reais no quadro 0, revelação até 3 s, mergulho no terminal, dados e fonte legíveis, sonoplastia do TUBO, mudança visual ≤ 3 s e pagamento antes do fecho; os 7 campos vão para a ficha (`nucleo/SHOWRUNNER.md` §4.1). A frase seca «fora do tubo, desconfiado» passou para depois da revelação. Fecho: pergunta competitiva + «Probabilidade calculada. Humanos, imprevisíveis.» + fecho do scanner.
+**Desde 08/12/2026 (episódios novos):** quadro 0 = TUBO a reagir + veredito ou número dominante («ACERTEI 2 DE 3», «PREVISÃO REGISTRADA»); fecho = pergunta A/B com as duas opções do mesmo peso + «VOLTO DIA [DATA] PARA PRESTAR CONTAS», em loop para o primeiro quadro, sem o fecho do scanner (`PROMPT_MESTRE_MONTAGEM.md` §3; `CONTEXTO.md` §0). O texto abaixo é a regra até ao MC-EP12.
+
+Até 07/12/2026 · gancho: abertura padrão de `CONTEXTO.md` §7 (desde 16/11/2026): grelha 2×2 do MC-ESP01 com cartas ou deck reais no quadro 0, revelação até 3 s, mergulho no terminal, dados e fonte legíveis, sonoplastia do TUBO, mudança visual ≤ 3 s e pagamento antes do fecho; os 7 campos vão para a ficha (`nucleo/SHOWRUNNER.md` §4.1). A frase seca «fora do tubo, desconfiado» passou para depois da revelação. Fecho: pergunta competitiva + «Probabilidade calculada. Humanos, imprevisíveis.» + fecho do scanner.
 
 ## Formato
 
-Duração: 25–35 s sem o fecho, pela regra de 16/11/2026 (`CONTEXTO.md` §7), que prevalece sobre a duração livre da constituição §6 nesta série. Referência histórica: EP01 43,4 s, EP02 45,0 s. Áudio alvo da trilha -16 LUFS (`CONTEXTO.md` §7.1); mix final -14 LUFS. Corte seco da trilha alinhado à revelação (não a um segundo fixo).
+**Desde 08/12/2026: 18–25 s, sem fecho; se não couber sem perder um facto essencial, a versão mais curta e o excesso reportado.** Placar acumulado no ecrã em todos os episódios (`python3 -I oraculo/previsoes/ciclo.py placar`).
+
+Até 07/12/2026 · duração: 25–35 s sem o fecho, pela regra de 16/11/2026 (`CONTEXTO.md` §7), que prevalece sobre a duração livre da constituição §6 nesta série. Referência histórica: EP01 43,4 s, EP02 45,0 s. Áudio alvo da trilha -16 LUFS (`CONTEXTO.md` §7.1); mix final -14 LUFS. Corte seco da trilha alinhado à revelação (não a um segundo fixo).
 
 ## Ponte para o BINDER
 
-O "scan" da carta a entrar no tubo ecoa o scanner real do fecho. Nenhuma outra função.
+O "scan" da carta a entrar no tubo ecoa o scanner real. Desde 08/12/2026 o scanner só entra quando a carta ou o deck da aposta é parte da história e pode entrar na coleção; composição sobre vídeo promocional nunca se apresenta como escaneamento real. Nenhuma outra função.
 
 ## Métrica principal
 
@@ -53,11 +61,14 @@ Guardados + partilhas (conteúdo de referência). Secundária: respostas à perg
 
 ## Critérios de aceitação próprios
 
+Desde 08/12/2026, antes destes: o QC de 15 pontos e o pacote de entrega de `PROMPT_MESTRE_MONTAGEM.md` §9–§10 (ficha técnica com previsão, critério, data de conferência e placar antes/depois).
+
 - [ ] Torneio, formato, data, jogadores e listas confirmados na fonte.
 - [ ] Cada número no ecrã tem fonte e data visíveis.
 - [ ] Representação, desempenho e confronto não estão misturados.
 - [ ] Previsão marcada e registada em `previsoes/registo.yaml` (se houver).
 - [ ] Pré-release: ficha `pre-release/<CÓDIGO>_previsoes.md` com critério de avaliação em cada ID; linhas no histórico; nenhuma percentagem sem fonte, amostra, formato e período; grau de certeza sem %.
+- [ ] Aposta verificável do TUBO identificada (ID em `previsoes/registo.yaml`) e placar tirado de `ciclo.py placar`.
 - [ ] Nenhuma imagem de transmissão.
 - [ ] Ficha e `*_fontes.txt` em `oraculo/episodios/`.
 

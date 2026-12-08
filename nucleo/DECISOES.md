@@ -2,6 +2,33 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 08/12/2026 (00:28 UTC) · TUBO: prompt mestre de montagem (oráculo que aposta e presta contas, 18–25 s)
+
+**Fundador (08/12/2026 00:28, «PROMPT MESTRE — TUBO / META EM CURTO»; pedido: registar como regra do TUBO e aplicar aos próximos episódios):** o TUBO não é jornal de Magic; é um oráculo arrogante que regista uma previsão pública, marca data, volta para prestar contas e paga quando erra. Texto integral, sem edição: **`oraculo/PROMPT_MESTRE_MONTAGEM.md`**.
+
+**Regra:** todo episódio novo do TUBO é montado por esse prompt. Ele prevalece sobre `oraculo/CONTEXTO.md` e `oraculo/PERFIL.md` onde os contradiz; o encaixe ponto a ponto está em `oraculo/CONTEXTO.md` §0. Em resumo: aposta verificável obrigatória (sem ela, `BLOQUEIO`); 18–25 s; quadro 0 = TUBO a reagir + veredito; prova com no máximo dois números; consequência; nova aposta ou cobrança com o placar; A/B + «VOLTO DIA [DATA] PARA PRESTAR CONTAS» em loop; três expressões; cor = estado (verde acerto, vermelho erro, âmbar pendente, branco/cinza neutro); um texto principal e um número dominante por quadro; nunca tabela completa no Reel; capa com veredito legível em miniatura; QC de 15 pontos e pacote de 7 peças.
+
+**Substitui, só para episódios novos:**
+- 16/11/2026 (08:48 e 09:12) e 23/11 (12:24): abertura com a grelha 2×2 de cartas no quadro 0, «abre dentro do tubo» e «placar depois da revelação».
+- 29/11/2026 (10:26) e 29/11 (17:17), na parte do Reel: a lista do deck e o comparador saem do Reel (tabela completa proibida) e vão para o comentário fixado e o carrossel; duração até 45 s deixa de valer.
+- A duração de 25–35 s (`CONTEXTO.md` §7).
+- O fecho do scanner (`outro_binder_916.mp4`) e a frase de fecho obrigatória: **exceção da frente à regra geral de fecho do `AGENTS.md`**. O vídeo acaba em loop; o scanner só entra quando a carta ou o deck da aposta é parte da história.
+- As expressões «analítico» e «desconfiado»; entra «prestando contas».
+- O verde como cor geral de números, legendas e faixas.
+
+**Não muda:** personagem e imagem-mestra, voz, ducking de 20 dB (28/11), rigor e fontes, registo da previsão antes da voz (09–10/11), feedback de 27/11 (loja, cidade e origem do campeonato quando a aposta é sobre um torneio), capas v3 (03/12) dentro do novo modelo de capa.
+
+**Leituras desta sessão (a confirmar pelo fundador):**
+- Ecrã fósforo, olhos e LED do TUBO são o rosto e continuam verdes; a chuva de código deixa de ser fundo constante.
+- Placar no ecrã = todas as previsões do registo.
+
+**Ferramentas:**
+- `python3 -I oraculo/previsoes/ciclo.py placar` dá o placar a partir de `previsoes/registo.yaml`, com teste em `test_ciclo.py`. A 08/12: ACERTOS 2 · ERROS 1 · PENDENTES 5, e as 5 pendentes já passaram o prazo (PR-PAU02-01 a 30/11; PR-TRK-01..04 a 01/12).
+- `comum/qc/qc_video.py --frente tubo` passa a 18–25 s, sem fecho (aviso P2 quando passa).
+- O motor `mc_render.py` adapta-se no primeiro episódio novo, com regressão igual para os antigos.
+
+**Aplicação:** episódios do TUBO a partir de 08/12/2026. Publicados e aprovados (até ao MC-EP12 e o MC-PAU09) não se reabrem.
+
 ## 07/12/2026 (17:03 UTC) · Cojac & Bizonho entra na grade como frente em desenvolvimento
 
 **Fundador (07/12/2026 17:03):** «O carrocel quero que você salvar as informações no Github em umas pasta para o bizonho e cojac para que se torne uma pauta da grade do Binder original».

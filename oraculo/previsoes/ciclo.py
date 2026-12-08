@@ -6,6 +6,7 @@ Uso:
   python3 -I oraculo/previsoes/ciclo.py segunda [AAAA-MM-DD]       # briefing de prestação de contas (CICLO_SEMANAL.md §3)
   python3 -I oraculo/previsoes/ciclo.py quinta  [AAAA-MM-DD]       # briefing de previsão (§4)
   python3 -I oraculo/previsoes/ciclo.py validar                    # valida o registo (sai 1 se houver erros)
+  python3 -I oraculo/previsoes/ciclo.py placar                     # placar acumulado do TUBO para o ecrã (PROMPT_MESTRE_MONTAGEM.md)
 
 Não acede à internet: diz o que conferir e onde. O agente pesquisa com as ferramentas web.
 """
@@ -218,6 +219,40 @@ def validar():
     return 1 if erros else 0
 
 
+def contar_placar(prevs):
+    """Placar acumulado do TUBO (oraculo/PROMPT_MESTRE_MONTAGEM.md, 08/12/2026), contado do registo.
+
+    Acerto = CONFIRMADA, erro = REFUTADA. Parciais, inconclusivas e pendentes contam à parte."""
+    chaves = {"CONFIRMADA": "acertos", "REFUTADA": "erros", "PARCIALMENTE CONFIRMADA": "parciais",
+              "INCONCLUSIVA": "inconclusivas", "PENDENTE": "pendentes"}
+    total = {v: 0 for v in chaves.values()}
+    publicas = dict(total)
+    for p in prevs:
+        k = chaves.get(p.get("estado"))
+        if k:
+            total[k] += 1
+            if p.get("publicacao") == "publica":
+                publicas[k] += 1
+    return total, publicas
+
+
+def placar():
+    prevs, _ = carregar()
+    total, publicas = contar_placar(prevs)
+
+    def fmt(c):
+        txt = f"ACERTOS {c['acertos']} · ERROS {c['erros']}"
+        if c["parciais"]:
+            txt += f" · PARCIAIS {c['parciais']}"
+        if c["inconclusivas"]:
+            txt += f" · INCONCLUSIVAS {c['inconclusivas']}"
+        return txt + f" · PENDENTES {c['pendentes']}"
+
+    print(f"PLACAR DO TUBO (todas as previsões do registo, {len(prevs)}): {fmt(total)}")
+    print(f"  só as ditas em público (publicacao: publica): {fmt(publicas)}")
+    print("No ecrã: o placar de todas as previsões do registo; a ficha guarda o placar antes e depois do episódio.")
+
+
 if __name__ == "__main__":
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else ""), sys.argv[2:]
     if cmd == "segunda":
@@ -228,6 +263,8 @@ if __name__ == "__main__":
         continuacao(hoje(args))
     elif cmd == "validar":
         sys.exit(validar())
+    elif cmd == "placar":
+        placar()
     else:
         print(__doc__)
         sys.exit(2)

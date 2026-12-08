@@ -1,10 +1,31 @@
 # META EM CURTO (TUBO, ex-Oráculo de Tubo) — CONTEXTO (v6, 29/10/2026)
 
-Fonte de verdade da série. Ler inteiro antes de qualquer produção.
+Fonte de verdade da série. Ler inteiro antes de qualquer produção. **Desde 08/12/2026 a montagem segue `PROMPT_MESTRE_MONTAGEM.md`, que prevalece sobre este ficheiro (§0).**
 
 Série BINDER Originals do @binder_vision. Análise competitiva de Magic: metagame, matchups, mulligan, sideboard, sequenciamento e decisões de torneio. Reels 9:16 (1080×1920, 30 fps), duração livre (constituição §6, 02/11/2026), PT-BR.
 
 Território distinto: Mana & Burn = cultura/caos · Conde de Manaforte = estética · Meta em Curto = competição e decisão.
+
+---
+
+## 0. Montagem desde 08/12/2026 (prevalece sobre o resto deste ficheiro)
+
+Regra do fundador: **`oraculo/PROMPT_MESTRE_MONTAGEM.md`** (texto integral, sem edição; `nucleo/DECISOES.md` 08/12/2026). Vale para os episódios novos; publicados e aprovados não se reabrem. As secções abaixo continuam válidas em tudo o que o prompt não muda. O que muda nelas:
+
+- **Território (§6, `PERFIL.md`):** todo Reel principal tem uma **aposta verificável do TUBO**: previsão registada em `previsoes/registo.yaml` (antes da voz, como sempre), conferência ou cobrança de uma anterior. Leitura de Carta, Relatório do Meta e torneio entram como **prova** de uma aposta. Sem aposta: `BLOQUEIO: episódio sem aposta verificável do TUBO` (o assunto pode ir para carrossel ou Stories). O feedback de 27/11 continua: quando a aposta é sobre um torneio, loja, cidade e origem do campeonato aparecem (selo de contexto ou consequência).
+- **Duração (§7, §7.4 ponto 10):** **18–25 s**. Se o roteiro não couber sem perder um facto essencial, a versão mais curta possível e o excesso reportado (QC: aviso P2). Substitui os 25–35 s e os «até 45 s com listas».
+- **Quadro 0 e estrutura (§7 pontos 1–3 e tabela, §7.4 ponto 1):** o primeiro quadro é o **TUBO a reagir + o veredito ou número dominante**; depois prova (2–7 s), consequência (7–15 s), nova aposta ou cobrança com o placar (15–20 s), pergunta A/B e «VOLTO DIA [DATA] PARA PRESTAR CONTAS» (20–25 s), em **loop para o primeiro quadro**. Substitui a grelha 2×2 de cartas no quadro 0, «o vídeo abre dentro do tubo» e «placar só depois da revelação».
+- **Fecho (§1, §7, §11):** sem `outro_binder_916.mp4` e sem cartão de assinatura; o vídeo acaba no loop. O scanner só entra quando a carta ou o deck da aposta é parte da história (prompt §7). «Probabilidade calculada. Humanos, imprevisíveis.» deixa de ser obrigatória: entra só se o roteiro a usar como frase ritual, sempre a mesma.
+- **Placar acumulado:** visível em todos os episódios e sempre tirado de `python3 -I oraculo/previsoes/ciclo.py placar` (acertos = CONFIRMADA, erros = REFUTADA, parciais, pendentes), com o placar antes/depois na ficha. Nunca escrito à mão.
+- **Expressões (§4, §7.4 ponto 8):** só três, grandes: **confiante**, **erro de sistema** e **prestando contas** (a nova, feita por camadas na montagem a partir da imagem-mestra, sem gerar personagem novo). Analítico e desconfiado saem. No payoff, corte para o TUBO em plano próximo. Chassis, silhueta e proporção nunca mudam e nunca são cortados.
+- **Cor (§2, §7.2 ponto 7, §7.3, §7.4):** em textos, números, barras, selos e faixas: **verde = acerto confirmado, vermelho = erro confirmado, âmbar = previsão pendente, branco/cinza = neutro**. Os «números a verde» da legenda e o foco verde da capa passam a seguir o estado. Leitura desta sessão, a confirmar pelo fundador: o ecrã fósforo, os olhos e o LED do personagem são o rosto e ficam como estão; a chuva de código deixa de ser fundo constante das cenas de dados (efeito decorativo constante é proibido).
+- **Hierarquia (§7.4 pontos 3, 5 e 6):** uma família tipográfica (Inter, também nos rótulos que eram mono), um texto principal por vez, um número dominante por quadro, no máximo um selo curto + rodapé `META EM CURTO`, texto principal sempre na mesma zona segura. Fonte curta no ecrã só se couber; metodologia, créditos de carta e fonte completa vão para o comentário fixado. Caixa cinza com texto branco sobre carta grande; nada de painéis amarelos.
+- **Gráficos e listas (§6.3, §6.4 «Deck citado», DECISOES 29/11/2026 10:26):** no máximo duas barras, um placar ou dois números em confronto; **nunca tabela completa no Reel**, o que inclui as páginas de lista de deck e o comparador. A lista completa vai para o comentário fixado e o carrossel derivado, com fonte; no Reel só a carta ou o deck que é objeto da aposta.
+- **Movimento e som (§7.1, §7.2 ponto 1, §7.4 ponto 9):** glitch/CRT só no veredito, no erro e na cobrança; um som curto fixo de «previsão registrada» e outro de «erro de sistema», sempre os mesmos (a criar uma vez e guardar em `oraculo/assets/`); nova informação a cada 1,2–1,8 s. Trilha oficial e ducking de 20 dB continuam.
+- **Capa (§7.3, §7.3.1):** TUBO a reagir, veredito ou número em até duas linhas grandes, carta ou deck só quando é o objeto da aposta, um selo curto de contexto e o rodapé `META EM CURTO`. A marca Magic e a identificação de quem o episódio trata (v3) mantêm-se quando §7.3.1 as pede; o resto do pôster não leva logos nem cartas decorativas. A capa é rejeitada se em miniatura não se lê o veredito e não se reconhece o TUBO em menos de 1 s.
+- **Mantém-se:** personagem e imagem-mestra (§1–§3), voz Antonio de Jesus, «dentro do tubo = dado com fonte» (§5), rigor (§9), previsões no registo antes da voz (`CICLO_SEMANAL.md` §0), imagens de transmissão proibidas, sem corte lateral, legenda + comentário fixado + texto alternativo.
+- **Motor:** `oraculo/motor/mc_render.py` ainda monta a abertura antiga. O primeiro episódio no formato novo adapta-o com chaves novas no `episodio.json`, e `python3 -I oraculo/motor/mc_render_regressao.py` tem de dar os quadros dos episódios antigos iguais. QC: `comum/qc/qc_video.py --frente tubo` já mede 18–25 s sem fecho.
+- **Entrega:** o pacote e o QC de 15 pontos do prompt (§9–§10) entram na ficha do episódio, com a ficha técnica curta (duração, previsão, critério, data de conferência, placar antes/depois).
 
 ---
 
@@ -84,6 +105,8 @@ Tudo o que o TUBO cita aparece no ecrã.
 - Imagens de transmissão continuam proibidas (6.2).
 
 ## 7. Estrutura do Reel (25–35 s) · abertura padrão desde 16/11/2026
+
+> **Substituída para episódios novos a 08/12/2026** (18–25 s, quadro 0 = TUBO + veredito, loop sem fecho): §0 e `PROMPT_MESTRE_MONTAGEM.md`. Fica como referência dos episódios até ao MC-EP12 e do motor atual.
 
 **Regra fixa (fundador, 16/11/2026, depois do MC-EP08: 7 s de tempo médio em 59 s; os episódios do TUBO que funcionaram abriam com cartas):**
 1. **Quadro 0 = abertura modelo do MC-ESP01** (vídeo de referência enviado pelo fundador a 16/11): grelha 2×2 em ecrã inteiro sobre o TUBO escurecido, com cartas reais ligadas ao pagamento e, quando o episódio fala de um jogador, **a foto dele como um dos quatro quadros** (com autorização registada). Cabeçalho em mono («CAMPEÃO DO MUNDO · MAGIC», «MESA DE 4 · COMMANDER») e linha de fonte por baixo; um selo em cada quadro (vida, cópias, país). Destaque = contorno verde a brilhar + o resto escurece + caixa com o número grande («25% · 1 em 4», «1,6% · 2 em 128»). Depois os quadros sobem para uma fila por cima do TUBO, o ecrã dele mostra o número ou a carta e o vídeo mergulha nele. Nunca o TUBO sozinho, nunca só texto. Código de referência: desde 19/11/2026 `oraculo/motor/mc_render.py` (§7.4; antes, `hook()` em `oraculo/esp01/esp01_render.py` e `oraculo/episodios/ep08b_render.py`).

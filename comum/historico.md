@@ -215,3 +215,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 07/12/2026, 20h40 · MB-EP28 v6 final (fundador 20:27): scanner a 0,9×, logo do fecho padrão no fim e sem o loop das duas cartas; 18,53 s, 0 créditos novos.
 - 08/12/2026, 00h20 · Mana & Burn passa a ter dois formatos com nome: «Corte Rápido» (novo padrão dos Reels, molde do MB-EP28 v6) e «Sofá» (com personagens); decisão do fundador registada em DECISOES e PERFIL.
 - 08/12/2026, 00h35 · O formato novo do Mana & Burn passa a chamar-se «Paradoxo» (era «Corte Rápido»; fundador 00:28).
+- 08/12/2026, 00h50 · TUBO: «Prompt mestre de montagem» do fundador passa a regra da série para episódios novos (oráculo que aposta e presta contas, 18–25 s, quadro 0 = TUBO + veredito, loop sem fecho); texto em `oraculo/PROMPT_MESTRE_MONTAGEM.md`, encaixe em `oraculo/CONTEXTO.md` §0, `ciclo.py placar` e QC do TUBO a 18–25 s.
