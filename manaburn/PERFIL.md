@@ -37,6 +37,25 @@ Duração livre (constituição §6): a necessária para reter sem perder o ritm
 
 Formato derivado **Giro de domingo**: três notícias da semana na TV SAL, reação da dupla a cada uma, pergunta "Comenta 1, 2 ou 3" (primeiro publicado a 01/11/2026).
 
+### Os dois formatos da série (fundador, 08/12/2026 00:12–00:15; `nucleo/DECISOES.md`)
+
+Cada episódio diz na ficha, no registo e na faixa da capa qual dos dois formatos usa. A numeração MB-EPNN é a mesma para os dois.
+
+- **Mana & Burn · Sofá** (o formato com personagens, intocado): sala, sofá, TV SAL, quadro do Conde, bate-volta (molde MB-EP11/EP15), «Comenta aí». Inclui o Giro de domingo e os React.
+- **Mana & Burn · Corte Rápido** (o novo padrão dos Reels; referência MB-EP28 v6, `episodios/ep28_indestrutivel_tomou_5/`):
+  1. 18–20 s, 9:16, 30 fps; só cartas em close (sem personagens, TV nem chassi) e as vozes do Burn (Talis) e do Mana (Erik).
+  2. Quadro 0: pergunta aberta com o número escondido (ex.: «QUANTOS ENTRAM?», vida «40 −?»), pancada na primeira ação (~0,4 s).
+  3. Uma carta grande de cada vez (~76 % da largura), mesma escala entre cartas; destaque do número e da palavra-chave quando são ditos.
+  4. Payoff até aos 7 s; o número da resposta grande ≥ 0,7 s; a consequência (vida que cai) dentro do bloco do payoff.
+  5. Regra dita uma vez. Um texto principal por vez (caixa cinza, letra branca; sem título em cima + legenda duplicada em baixo); sem painéis amarelos.
+  6. Pergunta de mesa no fim com SIM/NÃO do mesmo tamanho, fora da zona da interface do Instagram.
+  7. Scanner: a gravação do fecho com a carta do episódio composta na moldura (`episodios/ep28_indestrutivel_tomou_5/scan_comp.py`), a 0,9×, sem nome, preço nem Confirmar; voz «Escaneia as suas cartas no Binder e organiza a coleção.» (nunca dizer que a carta foi escaneada). Depois a parte da logo do fecho padrão (1,5–3,87 s) e **nada depois da logo**.
+  8. Sons só nas batidas (bloqueio, conta, queda de vida); −14 LUFS; música ≥ 20 dB abaixo da voz.
+  9. Capa: carta da pergunta à frente, a outra atrás, «?» grande, frase da pergunta; faixa «MANA & BURN · EP. NN» + «CORTE RÁPIDO» à direita (`episodios/ep28_indestrutivel_tomou_5/capa_v5.py`).
+  10. Legenda PT-BR com «você»; comentário fixado com a pergunta na 1.ª linha, passo a passo, regra e fontes.
+
+O formato **Narração** (abaixo, MB-EP27) fica absorvido pelo Corte Rápido: não se abre episódio novo como «Narração».
+
 Formato derivado **Narração** (desde 05/12/2026, `nucleo/DECISOES.md` 10:24): sem sala nem TV SAL; cartas reais em tela cheia, legenda palavra a palavra com etiqueta BURN/MANA, o Mana só em voz com «Lê a carta»; fecho «curte e segue o BINDER» em vez de «Comenta aí». Revisto às 15:25: visual igual ao Reel de referência (carta grande sobre a arte desfocada, voo de entrada, zoom com texto a verde, contador com golpes nomeados, leque + «SEGUINDO», sem coração). Referência: `episodios/ep27_uma_fetch_treze/` (`build.py` + `render2.py` + `sfx.py`).
 
 ## Capa (modelo fixo desde 14/11/2026)
