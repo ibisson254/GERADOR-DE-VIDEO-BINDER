@@ -214,3 +214,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 07/12/2026, 19h55 · MB-EP28 v5 «montagem final 10/10» (pedido do fundador às 19:28): 18,77 s, «= 5» aos 6,52 s, um texto por bloco, loop com o último quadro igual ao primeiro, scanner do fecho com a carta trocada pela Bocarra e pelo Toski (exceção registada em DECISOES); fala nova do scanner 66 créditos.
 - 07/12/2026, 20h40 · MB-EP28 v6 final (fundador 20:27): scanner a 0,9×, logo do fecho padrão no fim e sem o loop das duas cartas; 18,53 s, 0 créditos novos.
 - 08/12/2026, 00h20 · Mana & Burn passa a ter dois formatos com nome: «Corte Rápido» (novo padrão dos Reels, molde do MB-EP28 v6) e «Sofá» (com personagens); decisão do fundador registada em DECISOES e PERFIL.
+- 08/12/2026, 00h35 · O formato novo do Mana & Burn passa a chamar-se «Paradoxo» (era «Corte Rápido»; fundador 00:28).
