@@ -1,0 +1,11 @@
+Blightsteel Colossus é JUSTO ou ROUBADO? Responde A ou B 👇
+
+Passo a passo:
+1. O Blightsteel tem infect: o dano que ele causa a um jogador não tira vida, dá marcadores de veneno (um por ponto de dano).
+2. Ele é 11/11 e tem atropelar. Um ataque que passa = 11 marcadores de veneno.
+3. Com 10 ou mais marcadores de veneno você perde o jogo, mesmo com os 40 de vida do Commander intactos. É uma ação de estado: não usa a pilha, não dá pra responder.
+4. Matar o colosso não resolve: ele é indestrutível e, se fosse para o cemitério de qualquer lugar, volta embaralhado para o grimório do dono.
+
+Regra: Regras Completas 704.5c (dez ou mais marcadores de veneno = derrota). Rulings oficiais do Blightsteel (07/08/2020, via Scryfall): dano de infect vira veneno e não perda de vida.
+
+Fontes: Oracle e rulings do Blightsteel Colossus no Scryfall (conferidos a 09/12/2026); Regras Completas da Wizards.

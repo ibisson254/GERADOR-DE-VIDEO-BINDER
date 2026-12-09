@@ -80,7 +80,7 @@ def ecra(t):
     if modo in ("carta", "payoff", "ab"):
         z = 1 + 0.05 * ease(u)                                              # aproximação lenta (movimento contínuo)
         c = CARTA_ECRA if z == 1 else CARTA_ECRA.resize((int(CARTA_ECRA.width * z), int(CARTA_ECRA.height * z)), Image.BILINEAR)
-        if modo == "payoff" and t >= EV["payoff"]:                         # o anjo sai: carta sem cor, racha, cai
+        if modo == "payoff" and t >= EV["payoff"] and P.get("payoff_fx", "cai") == "cai":   # o anjo sai: carta sem cor, racha, cai
             k = ease((t - EV["payoff"]) / 0.45)
             c = ImageEnhance.Color(c.convert("RGB")).enhance(1 - k).convert("RGBA")
             c = c.rotate(-14 * k, resample=Image.BICUBIC, expand=True)
@@ -107,6 +107,13 @@ def ecra(t):
         z = punch(t, t0, 0.25, 0.25); bx = (SW - CARTA_ECRA.width) / 4          # na faixa livre à esquerda da carta
         d.text((bx, 40), "VIDA", font=MONO(30), fill=cor, anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
         d.text((bx, 92), str(vida), font=MONO(52 * z), fill=cor, anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+    vn = prm.get("veneno")                                                  # opcional (MB-EP32): contador de veneno à direita, com contagem [t0, t1, de, até]
+    if vn is not None and modo != "linha":
+        if isinstance(vn, list): vt0, vt1, va, vb = vn; vn = int(round(va + (vb - va) * ease((t - vt0) / max(0.01, vt1 - vt0))))
+        d = ImageDraw.Draw(s); cor = (190, 255, 90); bx = SW - (SW - CARTA_ECRA.width) / 4; z = 1.0
+        for k in P.get("veneno_beats", []): z *= punch(t, k, 0.2, 0.22)
+        d.text((bx, 40), "VENENO", font=MONO(24), fill=cor, anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+        d.text((bx, 92), str(vn), font=MONO(52 * z), fill=(255, 90, 80) if vn >= 10 else cor, anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
     if modo == "payoff" and t >= EV["perdeu"]:
         k = ease((t - EV["perdeu"]) / 0.18); z = punch(t, EV["perdeu"], 0.3, 0.18)
         ov = Image.new("RGBA", s.size, (150, 0, 0, int(110 * k))); s.alpha_composite(ov)
