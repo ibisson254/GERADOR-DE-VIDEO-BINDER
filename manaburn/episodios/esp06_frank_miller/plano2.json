@@ -1,0 +1,89 @@
+{
+ "falas": [
+  [
+   "B1",
+   "B",
+   0.18,
+   1.51,
+   "Frank Miller morreu.",
+   "burnfala"
+  ],
+  [
+   "M1",
+   "M",
+   1.75,
+   3.72,
+   "E deixou uma carta no *Magic*.",
+   "manafala"
+  ],
+  [
+   "M2",
+   "M",
+   4.18,
+   6.82,
+   "Ele quebrou o *Demolidor* para reconstruir o homem.",
+   "manafala"
+  ],
+  [
+   "B2",
+   "B",
+   9.48,
+   12.03,
+   "Fez o *Batman* velho, brutal e humano.",
+   "burnfala"
+  ],
+  [
+   "M3",
+   "M",
+   15.38,
+   17.78,
+   "Em *Sin City*, preto e branco bastavam.",
+   "manafala"
+  ],
+  [
+   "B3",
+   "B",
+   21.38,
+   24.02,
+   "Em *300*, transformou espartanos em mito.",
+   "burnfala"
+  ],
+  [
+   "M4",
+   "M",
+   26.53,
+   29.7,
+   "No Magic, assinou *Fight to the Death* com Klaus Janson.",
+   "manafala"
+  ],
+  [
+   "B4",
+   "B",
+   32.43,
+   35.27,
+   "Bloqueou ou foi bloqueado: *ninguém sai vivo*.",
+   "aponta"
+  ],
+  [
+   "M5",
+   "M",
+   37.63,
+   38.78,
+   "Obrigado, Frank.",
+   "manafala"
+  ]
+ ],
+ "eventos": {
+  "dd": 3.75,
+  "dkr": 9.0,
+  "y1": 12.0,
+  "sin": 15.0,
+  "s300": 21.0,
+  "carta": 26.0,
+  "credito": 28.6,
+  "combate": 32.0,
+  "choque": 34.21,
+  "fim": 37.0
+ },
+ "total": 40.0
+}

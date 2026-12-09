@@ -51,3 +51,13 @@ Ver, aprovar, publicar e escrever «Aprovação final: <nome> · <data>» aqui; 
 - Recorte do fundo passa a preencher o 9:16 (`min(largura, altura×9/16)`), menos reflexo. Mesmas vozes e áudio.
 - Risco: capas e foto têm direitos de terceiros (DC, Marvel, Dark Horse; autor da foto desconhecido); aparecem escurecidas e desfocadas, com crédito, por decisão do fundador.
 - QC: 58,97 s, −14,4 LUFS, sem problemas (`qc.json`). Entregas: `MB_ESP06_FRANK_MILLER_FINAL_v2.mp4`, `MB_ESP06_FOLHA_CONTACTO_FINAL_v2.png` (v1 em `v1/`).
+
+## V2 · refeito do zero, 40 s (fundador 09/12/2026 02:33 UTC: «A versão de 58s foi rejeitada»)
+- **Rejeitado (58 s, v1 e v2 com capas):** longo, personagens parados, fundos desfocados, caixas cinza, scanner composto. Scripts e capa antigos em `rejeitado_58s/` (não reabrir).
+- **Montagem nova** (`render_v2.py`): capas inteiras e nítidas ~1 s, depois escurecidas (−60 %) com zoom lento e um «push» para um detalhe a ~2,4 s; Mana & Burn pequenos no canto inferior esquerdo (`sprites2.py`: piscar, olhar para a obra, sobrancelhas, pulo de reação em cada corte, respiração, boca); um título pequeno por vez no topo com crédito; legendas sem caixa; carta gigante 26 s, zoom no crédito 28,6 s; combate na própria arte da carta (texto de regras sublinhado, a arte perde a cor no «ninguém» 34,2 s); fecho 37 s na carta + «FRANK MILLER 1957–2026» + foto (enviada pelo fundador). **Sem scanner** (o que havia era composto) e **sem o fecho padrão**: termina na carta, por regra do pedido.
+- Demolidor: sem capa da HQ Born Again (a imagem enviada era o logótipo da série de TV); usa-se o Demolidor desenhado por Frank Miller & Klaus Janson na própria carta, com esse crédito no ecrã. Ronin e Elektra: Assassin saem (não estão no roteiro fechado).
+- Vozes: as mesmas gerações da v1 (0 créditos novos), recortadas por marcas de palavra (`vozes2.py`); «Obrigado, Frank.» é o início da fala M5. Áudio `audio_v2.py`: −14,2 LUFS, fundo 23,8 dB abaixo da voz.
+- Capa `capa_v2.py`: tudo dentro do recorte 3:4 da grelha (`MB_ESP06_V2_CAPA_grelha_3x4.png`, teste de perfil em `/mnt/project-files/…/MB_ESP06_V2_CAPA_teste_grelha.png`).
+- Legenda: créditos das obras e da carta acrescentados no fim (pedido «Creditar obras e carta na legenda»); o resto é o texto do fundador.
+- QC (`qc.json`, `--sem-fecho`): 40,00 s, 1080×1920, −14,2 LUFS, sem problemas mensuráveis; folha com tempos `MB_ESP06_V2_FOLHA_CONTACTO.png` conferida a olho (enquadramento, fundos reconhecíveis, reação das personagens, crédito legível, texto sem corte).
+- Entregas: `/mnt/project-files/manaburn/esp06_frank_miller/MB_ESP06_FRANK_MILLER_V2_40s.mp4` (+ capa, grelha, folha, legenda, comentário, alt); rejeitados em `rejeitado_58s/`.

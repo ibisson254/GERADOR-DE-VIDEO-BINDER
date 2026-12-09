@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 09/12/2026 · MB-ESP06 (especial Frank Miller): termina na carta, sem scanner nem fecho padrão
+
+**O quê:** o especial v2 (40 s) acaba na carta Fight to the Death com o nome e as datas; sem `outro_binder_916.mp4` e sem scanner.
+**Porquê:** pedido do fundador de 09/12/2026 02:33 UTC («Scanner só se for real e limpo… Se não houver scanner real, terminar na carta»); o único scanner disponível era composto (`scan_comp.py`).
+**Impacto:** só este episódio. A legenda mantém o CTA do app escrito pelo fundador.
+
 ## 08/12/2026 (00:28 UTC) · TUBO: prompt mestre de montagem (oráculo que aposta e presta contas, 18–25 s)
 
 **Fundador (08/12/2026 00:28, «PROMPT MESTRE — TUBO / META EM CURTO»; pedido: registar como regra do TUBO e aplicar aos próximos episódios):** o TUBO não é jornal de Magic; é um oráculo arrogante que regista uma previsão pública, marca data, volta para prestar contas e paga quando erra. Texto integral, sem edição: **`oraculo/PROMPT_MESTRE_MONTAGEM.md`**.

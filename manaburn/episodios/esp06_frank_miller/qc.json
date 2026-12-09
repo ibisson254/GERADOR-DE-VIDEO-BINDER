@@ -1,55 +1,48 @@
 {
-  "video": "MB_ESP06_FRANK_MILLER_FINAL_v2.mp4",
+  "video": "MB_ESP06_FRANK_MILLER_V2_40s.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 58.966667,
+    "dur": 40.0,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 58.966667,
+    "vdur": 40.0,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 58.965,
-    "mb": 17.1
+    "adur": 40.0,
+    "mb": 20.0
   },
-  "duracao_sem_fecho": 55.1,
-  "lufs": -14.4,
-  "pico_dbtp": -1.1,
+  "duracao_sem_fecho": 40.0,
+  "lufs": -14.1,
+  "pico_dbtp": -1.6,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
     "som_obrigatorio": true
   },
   "silencios_s": [],
-  "pretos_s": [
-    [
-      56.67,
-      57.1
-    ]
-  ],
+  "pretos_s": [],
   "fecho": {
-    "exigido": true,
-    "presente": true,
-    "diferenca_media": 11.72,
-    "inicio_s": 55.1
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
   },
   "cortes_s": [
-    3.97,
-    10.0,
-    14.2,
-    18.0,
-    27.0,
-    31.6,
-    33.3,
-    35.0,
-    45.63,
-    45.67,
-    50.0,
-    56.6
+    3.77,
+    9.0,
+    12.0,
+    15.0,
+    21.0,
+    26.0,
+    26.03,
+    34.23,
+    34.27,
+    37.0
   ],
-  "quadros_na_folha": 59,
+  "quadros_na_folha": 40,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,
