@@ -1,5 +1,5 @@
 {
-  "video": "MB_ESP06_FRANK_MILLER_FINAL.mp4",
+  "video": "MB_ESP06_FRANK_MILLER_FINAL_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 58.965,
-    "mb": 14.3
+    "mb": 17.1
   },
   "duracao_sem_fecho": 55.1,
   "lufs": -14.4,

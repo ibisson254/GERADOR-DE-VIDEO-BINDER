@@ -44,3 +44,10 @@ Ver, aprovar, publicar e escrever «Aprovação final: <nome> · <data>» aqui; 
 
 ## Handoff
 09/12/2026 ~02:20 UTC · MB-ESP06 com vozes entregue; vozes autorizadas = PUBLICADO (`eventos.py vozes`). Próximo: aprovação final → `eventos.py concluir MB-ESP06`. Se o fundador quiser as capas reais: liberar upload.wikimedia.org (uma linha por domínio) e trocar os ficheiros em `obras/<chave>.jpg` (o render já os usa), 0 créditos.
+
+## v2 · capas das obras e foto (fundador 09/12/2026 02:21, 0 créditos)
+- O fundador enviou as capas (baixadas da Wikipédia) e uma foto de Frank Miller (print de perfil): capas no fundo de DKR, Year One, Sin City (só o vermelho volta à cor), 300, Ronin e Elektra: Assassin, com crédito no ecrã (`creditos.json`: DKR Miller/Janson/Varley © DC; Year One Mazzucchelli © DC; Sin City Miller © Dark Horse; 300 Miller e Varley © Dark Horse; Ronin Miller © DC; Elektra: Assassin Bill Sienkiewicz © Marvel). Foto em círculo P&B na abertura (0–3,9 s). As imagens não são versionadas (direitos de terceiros).
+- **Daredevil: Born Again** continua com fundo tipográfico: a imagem enviada era o logótipo da série de TV «Daredevil: Born Again» (Marvel Television), não a BD de 1986.
+- Recorte do fundo passa a preencher o 9:16 (`min(largura, altura×9/16)`), menos reflexo. Mesmas vozes e áudio.
+- Risco: capas e foto têm direitos de terceiros (DC, Marvel, Dark Horse; autor da foto desconhecido); aparecem escurecidas e desfocadas, com crédito, por decisão do fundador.
+- QC: 58,97 s, −14,4 LUFS, sem problemas (`qc.json`). Entregas: `MB_ESP06_FRANK_MILLER_FINAL_v2.mp4`, `MB_ESP06_FOLHA_CONTACTO_FINAL_v2.png` (v1 em `v1/`).

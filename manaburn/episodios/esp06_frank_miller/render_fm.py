@@ -91,7 +91,7 @@ for y in range(0, 330): _dv.line((0, y, W, y), fill=(0, 0, 0, int(max(0, 150 - y
 def fundo_obra(k, t, t0, t1, cinza=False):
     """fundo em movimento: zoom lento (1,00→1,10) e deriva vertical; desfocado e escurecido; personagens legíveis"""
     img, _ = obra(k); u = (t - t0) / max(0.1, t1 - t0)
-    cw0 = img.width * 0.92; cw = cw0 / (1 + 0.10 * eio(u))
+    cw0 = min(img.width, img.height * W / H) * 0.98; cw = cw0 / (1 + 0.10 * eio(u))
     ch = cw * H / W; cy = img.height / 2 + (0.06 * img.height) * (0.5 - eio(u))
     s = recorte(img, img.width / 2, cy, cw)
     s = s.filter(ImageFilter.GaussianBlur(5)); s = ImageEnhance.Brightness(s).enhance(0.50)
@@ -164,6 +164,8 @@ def personagens(fr, t, dy=0):
     x = int(W / 2 - sp.width / 2 + 10); y = int(1078 - (sp.height - 845) / 2) + dy
     sh = sp.getchannel("A").point(lambda a: int(a * 0.5)).filter(ImageFilter.GaussianBlur(12))
     fr.paste((0, 0, 0), (x + 14, y + 16), sh); fr.alpha_composite(sp, (x, y))
+
+FOTO = Image.open(f"{WK}/obras/foto_fm.png").convert("RGB") if os.path.exists(f"{WK}/obras/foto_fm.png") else None
 
 # ---------- carta ----------
 CARTA = Image.open(f"{WK}/cards/fight_mar90.png").convert("RGBA")
@@ -287,9 +289,15 @@ def quadro(t):
     else:
         cena_combate(fr, t)
     if t < EV["dd"]:                                            # abertura: nome e datas (um texto por vez)
-        a = ease(t / 0.5) * (1 - ease((t - EV["dd"] + 0.3) / 0.3)); d = ImageDraw.Draw(fr)
-        d.text((W / 2, 640), "FRANK MILLER", font=BF(150 * punch(t, 0.0, 0.35, 0.06)), fill=BRANCO + (int(255 * a),), anchor="mm", stroke_width=10, stroke_fill=(0, 0, 0))
-        d.text((W / 2, 770), "1957 – 2026", font=GB(64), fill=AMARELO + (int(255 * a),), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+        a = ease(t / 0.5) * (1 - ease((t - EV["dd"] + 0.3) / 0.3))
+        if FOTO is not None:                                  # foto enviada pelo fundador (09/12 02:21), círculo P&B
+            rr = int(230 * (1 + 0.04 * eio(t / EV["dd"]))); ph = FOTO.resize((2 * rr, 2 * rr), Image.LANCZOS)
+            m = Image.new("L", ph.size, 0); ImageDraw.Draw(m).ellipse((0, 0, 2 * rr - 1, 2 * rr - 1), fill=int(255 * a))
+            ImageDraw.Draw(fr).ellipse((W / 2 - rr - 6, 560 - rr - 6, W / 2 + rr + 6, 560 + rr + 6), fill=(255, 255, 255, int(220 * a)))
+            fr.paste(ph, (int(W / 2 - rr), 560 - rr), m)
+        d = ImageDraw.Draw(fr); ty = 880 if FOTO is not None else 640
+        d.text((W / 2, ty), "FRANK MILLER", font=BF(150 * punch(t, 0.0, 0.35, 0.06)), fill=BRANCO + (int(255 * a),), anchor="mm", stroke_width=10, stroke_fill=(0, 0, 0))
+        d.text((W / 2, ty + 125), "1957 – 2026", font=GB(64), fill=AMARELO + (int(255 * a),), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
     if vis > 0.01:
         if vis < 1:
             tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0)); personagens(tmp, t, int(300 * (1 - vis)))
