@@ -1,0 +1,7 @@
+MC-PAU03 · fontes (conferidas a 09/12/2026)
+- Wizards of the Coast, «Banned and Restricted November 30, 2026» (magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026): Pauper «No changes»; «Next announcement: Early 2027». Lido pelo excerto da pesquisa web a 09/12/2026 (a página não abre pelo leitor desta sessão); o MB-EP24 registou o mesmo a 30/11 (cinco leituras de terceiros iguais).
+- Wizards of the Coast, «Pauper Format Check-in, August 10, 2026» (magic.wizards.com): o painel diz que a Snacker não esteve forte demais nos resultados recentes, mas mudou decisões de construção de deck.
+- Draftsim, 30/06/2026: o anúncio de 29/06 baniu Seeker of Skybreak e pôs a Snacker sob observação.
+- MTGGoldfish, Pauper League 2026-11-17 (mtggoldfish.com/tournament/68454): Sneaky Snacker é a carta mais jogada da liga (32 cópias, 62 % dos decks). Só no registo da previsão (riscos), não no vídeo.
+- Placar: python3 -I oraculo/previsoes/ciclo.py placar (09/12/2026, depois da conferência e da nova aposta): ACERTOS 3 · ERROS 1 · PENDENTES 5 (todas); públicas 2 · 0 · 2.
+- Carta: Sneaky Snacker (Modern Horizons 3, 2024), nº 205, arte de Irina Nordsol (Scryfall).

@@ -1,0 +1,8 @@
+MC-PAU03 · locução do TUBO (por gerar; precisa de autorização do fundador). Antonio de Jesus (MK5tXPmT83J5SUlpUo4K), eleven_v4, uma geração; atempo 1,10 na montagem (mc_voz.py).
+Texto (245 caracteres, números por extenso; estimativa 22,8 s com pausas):
+Acertei. A Snacker ficou.
+Wizards, trinta de novembro: Pauper sem mudanças.
+Quem joga com ela, segue jogando.
+Placar: três acertos, um erro. Nova aposta: ela fica até trinta e um de março.
+Cai ou fica? Comenta A ou B. Volto dia trinta e um de março.
+Custo: correr estimate_only antes; referência MC-PAU02 (≈ 390 caracteres) = 416 créditos → este ≈ 260–300 créditos.

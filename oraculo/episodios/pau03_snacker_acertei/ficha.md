@@ -1,0 +1,72 @@
+# MC-PAU03 «Acertei. A Snacker ficou.» · Meta em Curto (TUBO) · Pauper #4
+
+- **Pedido:** fundador, 09/12/2026 16:54 («Faça um episódio do tubo»). Pauta tirada do ciclo (`ciclo.py continuacao`): a PR-PAU02-01, pública e com prazo vencido a 30/11, era a prestação de contas em atraso (STATUS: «conferência de PR-PAU02-01 → MC-PAU03»).
+- **Formato:** o **primeiro episódio no formato «aposta»** (`oraculo/PROMPT_MESTRE_MONTAGEM.md`, 08/12/2026). Não tem fecho do scanner e termina em loop.
+- **Estado:** EM PRODUÇÃO. Prévia sem voz feita; falta autorizar a voz (Antonio de Jesus, cerca de 260–300 créditos, uma geração).
+- **Pauta:** `memoria.py pauta --objeto "Sneaky Snacker"` dá BLOQUEIO contra o MC-PAU02 (mesmo objeto). Avancei mesmo assim porque é a conferência que o próprio PAU02 prometeu («prepara o PAU03 do backlog») e o ciclo obriga a ela (`CICLO_SEMANAL.md` §3). Não há tema novo. Nota: o MC-PAU02 foi publicado a 23/11 e apagado três horas e meia depois, mas a previsão foi dita em público.
+
+## Ficha técnica (prompt §10.5)
+| | |
+|---|---|
+| Duração | 22,77 s (tempos estimados a 11,8 car/s; confere-se com a voz) |
+| Previsão conferida | PR-PAU02-01 «Sneaky Snacker NÃO será banida no Pauper no anúncio de B&R de 30/11/2026» → **CONFIRMADA** (anúncio oficial: Pauper «No changes») |
+| Nova aposta | PR-PAU03-01 «Sneaky Snacker continua legal no Pauper a 31/03/2027», grau 3/5. Critério: confirma se for legal a 31/03/2027; refuta se for banida em qualquer anúncio até lá |
+| Data de conferência | 31/03/2027 |
+| Placar antes (todas) | 2 acertos · 1 erro · 5 pendentes |
+| Placar depois (todas) | 3 acertos · 1 erro · 5 pendentes (só as públicas: 2 · 0 · 2) |
+| A/B | A CAI · B FICA (até 31/03) |
+
+## Estrutura (tempos estimados)
+| Tempo | Cena | Fala |
+|---|---|---|
+| 0–2,4 | `veredito`: TUBO em plano próximo, ecrã «ACERTEI / PR-PAU02-01»; «ACERTEI. / A SNACKER FICOU.» a verde; selo «PREVISÃO DE 23/11 · CONFIRMADA» | Acertei. A Snacker ficou. |
+| 2,4–6,9 | `confronto`: carta + «EU DISSE 23/11: FICA» (âmbar → verde) = «WIZARDS 30/11: FICOU · Pauper: sem mudanças» (4,4 s); fonte curta no topo | Wizards, trinta de novembro: Pauper sem mudanças. |
+| 6,9–10,0 | `consequencia`: carta grande + «QUEM JOGA COM ELA, SEGUE. / Próximo anúncio: começo de 2027» | Quem joga com ela, segue jogando. |
+| 10,0–16,9 | `placar`: 2·1·5 → 3·1·4 (10,4 s) → nova aposta âmbar 3·1·5 (12,6 s) | Placar: três acertos, um erro. Nova aposta: ela fica até trinta e um de março. |
+| 16,9–22,8 | `ab`: TUBO «A OU B?», A CAI · B FICA; «VOLTO DIA 31/03 / PARA PRESTAR CONTAS» (19,3 s); funde-se com o quadro 0 nos últimos 0,35 s | Cai ou fica? Comenta A ou B. Volto dia trinta e um de março. |
+
+## Gancho visual (7 campos)
+1. **Quadro 0:** o TUBO em plano próximo, com «ACERTEI» no ecrã e o veredito verde «ACERTEI. / A SNACKER FICOU.».
+2. **Objeto:** Sneaky Snacker (MH3 205).
+3. **Ação:** glitch curto aos 0,06–0,36 s, com o quadro 0 limpo.
+4. **Som:** carimbo e «ui» no 0 s; carimbo no resultado (4,4 s) e na nova aposta (12,6 s). Os sons são sintetizados e sempre os mesmos (`D['sfx']`).
+5. **Descoberta até 3 s:** «acertei» + a data da previsão (23/11).
+6. **Promessa:** a prova de que acertou e a próxima aposta.
+7. **Pagamento:** «FICOU» = «FICA» aos 4,4 s.
+
+## Motor (adaptação do formato novo, `CONTEXTO.md` §0)
+- `oraculo/motor/mc_render.py` tem cenas novas: `veredito`, `confronto`, `consequencia`, `placar` e `ab`. Juntam-se as chaves `aposta` (textos e estados), `formato: "aposta"` (sem corte seco nem efeitos padrão) e `sem_fecho` (sem o fecho do scanner e com áudio preenchido até ao último quadro do loop).
+- Nas cenas novas: fundo liso de terminal, sem a chuva de código constante, e sem a legenda da narração no topo, para não duplicar o texto principal.
+- Na capa: `capa_tela` (o TUBO reage no ecrã) e `capa_tubo_x` (o TUBO não encosta à borda).
+- `mc_render_regressao.py --passo 30`: os 9 episódios antigos saem iguais píxel a píxel, antes e depois das alterações.
+
+## QC de 15 pontos (prompt §9), na prévia
+- [x] O primeiro quadro mostra o TUBO + o veredito.
+- [x] O payoff aparece aos 4,4 s («FICOU» = «FICA»); o veredito já está no 0 s.
+- [x] 22,77 s (18–25).
+- [x] Uma só afirmação: «a Snacker ficou».
+- [x] Um texto principal por vez, sem legenda duplicada.
+- [x] Gráfico: dois blocos em confronto; um só placar.
+- [x] Cor = estado (verde acerto, vermelho erros, âmbar pendente e nova aposta, cinza neutro).
+- [x] Placar acumulado tirado de `ciclo.py placar`.
+- [x] A data de conferência está visível (31/03/2027 e «VOLTO DIA 31/03»).
+- [x] A/B com caixas iguais.
+- [x] O TUBO aparece em plano próximo no veredito (zoom 1,3: o monitor fica inteiro).
+- [x] Laterais, TV e chassi sem corte.
+- [x] A capa lê-se no corte 3:4 e em miniatura (`MC_PAU03_CAPA_grelha_mini.png`).
+- [x] Nenhum número inventado: todos vêm do anúncio oficial e do registo.
+- [x] Sem scanner: a carta não entra na coleção nesta história (prompt §7).
+- `qc_video.py --frente tubo`: «Sem problemas mensuráveis» (22,77 s, −14,5 LUFS só com a trilha).
+
+## Bloqueios e pendências
+- Voz por autorizar (`faixa_elevenlabs.txt`).
+- Ficam por confirmar pelo fundador (CONTEXTO §0):
+  - a leitura de que o placar no ecrã conta todas as previsões, e não só as públicas;
+  - o fundo liso nas cenas de dados.
+- O som fixo de «previsão registrada» e de «erro de sistema» ainda não está gravado em `oraculo/assets/`. Por agora usam-se os efeitos sintetizados `carimbo` e `ui`, que saem sempre iguais.
+- O ficheiro oficial do logo Magic ainda falta: a capa usa o recortado de 16/11.
+
+## Handoff (09/12/2026, 17h50)
+1. O fundador vê a prévia e a capa e autoriza (ou não) a voz.
+2. Com a voz: `mc_voz.py <pasta> voz.mp3` → `voz_tempos` medidos; stills; `mc_render.py … final voz_montada.wav`; QC; `previa` sai do JSON.
+3. `eventos.py vozes MC-PAU03`; aprovação final do fundador; `eventos.py concluir`.

@@ -1352,9 +1352,135 @@ def frame(t):
                 im = big.crop(((bw - W) // 2 - dx, (bh - H) // 2 - dy, (bw - W) // 2 - dx + W, (bh - H) // 2 - dy + H))
     return im
 
+# ---------- formato «aposta» (PROMPT_MESTRE_MONTAGEM.md, 08/12/2026; 1.º episódio: MC-PAU03, 09/12/2026) ----------
+# Só com "formato": "aposta" no episodio.json e/ou com as cenas abaixo na seq; os episódios antigos não mudam.
+# Sem legenda da narração no topo: o texto principal de cada cena já é a fala (o prompt proíbe duplicar o título).
+# Cor = estado: verde acerto, vermelho erro, âmbar pendente, branco/cinza neutro. Um texto principal por vez.
+RED = (232, 64, 52)
+ESTADO_COR = {'acerto': PH, 'erro': RED, 'pendente': AMBER, 'neutro': WHITE}
+AP = D.get('aposta', {})
+def _cor(x): return ESTADO_COR.get(x, x if isinstance(x, tuple) else WHITE)
+def glitch(im, k, seed=0):
+    """Glitch/CRT curto (só veredito, erro e cobrança): separação RGB e faixas deslocadas, intensidade k 0–1."""
+    im = im.convert('RGB')
+    if k <= 0.01: return im
+    r, g, b = im.split(); o = int(16 * k)
+    im = Image.merge('RGB', (r.transform(im.size, Image.AFFINE, (1, 0, -o, 0, 1, 0)), g, b.transform(im.size, Image.AFFINE, (1, 0, o, 0, 1, 0))))
+    rg = np.random.default_rng(seed); a = np.asarray(im).copy()
+    for _ in range(int(7 * k)):
+        y0 = int(rg.integers(0, H - 60)); hh = int(rg.integers(8, 60)); dx = int(rg.integers(-60, 60) * k)
+        a[y0:y0 + hh] = np.roll(a[y0:y0 + hh], dx, axis=1)
+    return Image.fromarray(a)
+def rodape(im, txt=None):
+    """Rodapé fixo da série (zona segura): META EM CURTO + ID da aposta."""
+    d = ImageDraw.Draw(im, 'RGBA'); s = txt or AP.get('rodape', 'META EM CURTO')
+    d.rounded_rectangle((80, 1500, 1000, 1556), 12, fill=(5, 10, 16, 225))
+    d.text((540, 1528), s, font=fit(d, s, INTB, 34, 880), fill=(180, 196, 202), anchor='mm')
+def caixa_cinza(im, linhas, y, cores=None, size=60, k=1.0):
+    """Texto principal: caixa cinza com texto branco (ou cor do estado), centrada; devolve o fundo da caixa."""
+    d = ImageDraw.Draw(im, 'RGBA'); fs = [fit(d, l, INTB, size if j == 0 else int(size * .72), 900) for j, l in enumerate(linhas)]
+    hs = [f.size * 1.18 for f in fs]; w = max(d.textlength(l, font=f) for l, f in zip(linhas, fs)) + 70; h = sum(hs) + 36
+    yy = y + 14 * (1 - k); d.rounded_rectangle((540 - w / 2, yy, 540 + w / 2, yy + h), 20, fill=(58, 62, 66, int(235 * k)))
+    cy = yy + 18
+    for j, (l, f) in enumerate(zip(linhas, fs)):
+        col = _cor((cores or [])[j]) if cores and j < len(cores) else WHITE
+        d.text((540, cy + hs[j] / 2), l, font=f, fill=col + (int(255 * k),), anchor='mm'); cy += hs[j]
+    return yy + h
+_FA = None
+def fundo_aposta():
+    """Fundo liso do terminal (sem chuva de código constante: CONTEXTO §0), com vinheta e linhas de CRT."""
+    global _FA
+    if _FA is None: _FA = term_finish(Image.new('RGB', (W, H), (8, 14, 20))).convert('RGBA')
+    return _FA.copy()
+def _tubo_perto(t, t0, expr, tela, z0=1.3, z1=1.24):
+    """TUBO em plano próximo (zoom ≤ 1,3: o monitor fica inteiro, sem cortar o chassi)."""
+    return tubo_falando(t, expr, zoom=z0 + (z1 - z0) * ease((t - t0) / 2.5), tela=tela)
+def cena_veredito(t, i):
+    """Quadro 0: TUBO a reagir em plano próximo + veredito dominante (AP['veredito'] = [linha grande, linha 2], AP['estado'])."""
+    p = SEQ[i]; est = p[2] if len(p) > 2 else AP.get('estado', 'acerto'); col = _cor(est); tl = AP.get('tela', ['ACERTEI'])
+    im = _tubo_perto(t, p[0], 'confiante' if est != 'erro' else 'desconfiado', [(tl[0], 56, col)] + [(x, 32, WHITE) for x in tl[1:]])
+    caixa_cinza(im, AP.get('veredito', ['ACERTEI']), 1130, [est, 'neutro'], 118)
+    d = ImageDraw.Draw(im, 'RGBA'); s = AP.get('selo', '')
+    if s:
+        f = fit(d, s, INTB, 34, 700); wd = d.textlength(s, font=f) + 44
+        d.rounded_rectangle((540 - wd / 2, 1405, 540 + wd / 2, 1461), 14, fill=(8, 16, 20, 235), outline=col + (255,), width=3)
+        d.text((540, 1433), s, font=f, fill=col + (255,), anchor='mm')
+    rodape(im); marca(ImageDraw.Draw(im, 'RGBA'))
+    k = 0.0 if t < 0.06 else max(0, 1 - (t - 0.06) / 0.3)            # glitch curto logo depois do quadro 0 (o quadro 0 fica limpo)
+    return glitch(im, k, int(t * 30))
+def cena_confronto(t, i):
+    """Prova: a carta da aposta e dois blocos em confronto (AP['confronto'] = {'a': [rótulo, grande, sub, estado], 'b': [...]}); p[2] = entrada do B."""
+    p = SEQ[i]; im = fundo_aposta(); cf = AP.get('confronto', {}); tb = p[2] if len(p) > 2 else p[0] + 1.0
+    k = eio((t - p[0]) / .35); w = 330 + 30 * k; c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 440))
+    d = ImageDraw.Draw(im, 'RGBA')
+    for j, key in enumerate(('a', 'b')):
+        if key not in cf: continue
+        rot, big, sub, est = cf[key]; t0 = p[0] + .25 if j == 0 else tb; kk = eio((t - t0) / .28)
+        if kk <= 0: continue
+        if j == 0 and t >= tb and cf.get('a_depois'): est = cf['a_depois']           # a previsão muda de cor quando chega o resultado
+        col = _cor(est); x0 = 80 if j == 0 else 556; y0 = 960 + 30 * (1 - kk)
+        d.rounded_rectangle((x0, y0, x0 + 444, y0 + 330), 22, fill=(8, 14, 18, int(245 * kk)), outline=col + (int(255 * kk),), width=5)
+        d.text((x0 + 222, y0 + 52), rot, font=fit(d, rot, INTB, 34, 400), fill=(190, 205, 210, int(255 * kk)), anchor='mm')
+        d.text((x0 + 222, y0 + 165), big, font=fit(d, big, INTB, int(120 * (1.15 - .15 * kk)), 400), fill=col + (int(255 * kk),), anchor='mm')
+        d.text((x0 + 222, y0 + 272), sub, font=fit(d, sub, INTB, 30, 400), fill=WHITE + (int(255 * kk),), anchor='mm')
+    if t >= tb + .2 and cf.get('meio'):
+        km = eio((t - tb - .2) / .2); s = cf['meio']; d.ellipse((540 - 44, 1081 - 44, 540 + 44, 1081 + 44), fill=(5, 10, 16, int(255 * km)), outline=PH + (int(255 * km),), width=4)
+        d.text((540, 1081), s, font=F(INTB, 52), fill=PH + (int(255 * km),), anchor='mm')
+    fc = AP.get('fonte_curta')                                         # fonte curta só no plano da prova; metodologia no comentário
+    if fc: d.text((540, 330), fc, font=fit(d, fc, INTB, 34, 900), fill=(170, 186, 192), anchor='mm')
+    rodape(im); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
+def cena_consequencia(t, i):
+    """Consequência na mesa: a carta grande e uma frase em caixa cinza (AP['consequencia'] = linhas, AP['consequencia_cor'])."""
+    p = SEQ[i]; im = fundo_aposta(); k = eio((t - p[0]) / .35); w = 470 + 40 * ease((t - p[0]) / 3)
+    c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 430))
+    caixa_cinza(im, AP.get('consequencia', []), 1140, AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
+    rodape(im); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
+def cena_placar(t, i):
+    """Placar acumulado (AP['placar'] = {'antes': [a, e, p], 'meio': [...], 'depois': [...]}, tirado de ciclo.py placar) e a nova aposta.
+    p[2] = quando o placar passa de antes a meio (conferência); p[3] = nova aposta (meio → depois + cartão âmbar)."""
+    p = SEQ[i]; im = fundo_aposta(); pl = AP.get('placar', {}); ta = p[2] if len(p) > 2 else p[0] + .6; tn = p[3] if len(p) > 3 else 99
+    est = pl['antes'] if t < ta else (pl.get('meio', pl['depois']) if t < tn else pl['depois'])
+    d = ImageDraw.Draw(im, 'RGBA'); d.rounded_rectangle((70, 440, 1010, 900), 26, fill=(5, 10, 16, 232))
+    d.text((540, 500), AP.get('placar_titulo', 'PLACAR DO TUBO'), font=F(INTB, 44), fill=(190, 205, 210), anchor='mm')
+    ant = pl['antes'] if t < tn else pl.get('meio', pl['antes'])
+    for j, (rot, col) in enumerate((('ACERTOS', PH), ('ERROS', RED), ('PENDENTES', AMBER))):
+        x = 230 + 310 * j; mud = est[j] != (pl['antes'][j] if t < tn else pl.get('meio', pl['antes'])[j]); t_m = ta if t < tn else tn
+        z = 1 + (0.22 * max(0, 1 - (t - t_m) / .35) if mud and t >= t_m else 0)
+        d.text((x, 690), str(est[j]), font=F(INTB, int(190 * z)), fill=col, anchor='mm')
+        d.text((x, 830), rot, font=fit(d, rot, INTB, 40, 290), fill=col, anchor='mm')
+    if t >= tn:
+        kc = eio((t - tn) / .3); nv = AP.get('nova', [])
+        y = 980 + 30 * (1 - kc); d.rounded_rectangle((90, y, 990, y + 80 + 78 * max(1, len(nv) - 1)), 22, fill=(30, 22, 4, int(245 * kc)), outline=AMBER + (int(255 * kc),), width=5)
+        for j, s in enumerate(nv):
+            d.text((540, y + 46 + j * 78), s, font=fit(d, s, INTB, 46 if j == 0 else 56, 840), fill=(AMBER if j == 0 else WHITE) + (int(255 * kc),), anchor='mm')
+    rodape(im); marca(ImageDraw.Draw(im, 'RGBA'))
+    out = im.convert('RGB')
+    return glitch(out, max(0, 1 - (t - tn) / .25) * .6, int(t * 30)) if 0 <= t - tn < .25 else out
+def cena_ab(t, i):
+    """Participação: TUBO + A/B do mesmo peso (AP['ab'] = [[letra, texto], [letra, texto]]) e, em p[2], «VOLTO DIA …» (AP['volto']).
+    Últimos AP['loop'] s: volta ao quadro 0 com glitch (loop, sem fecho)."""
+    p = SEQ[i]; tv = p[2] if len(p) > 2 else p[0] + 1.5; tl = AP.get('tela_ab', ['A OU B?'])
+    im = tubo_falando(t, 'confiante', zoom=1.0 + 0.04 * ease((t - p[0]) / 3), tela=[(tl[0], 56, AMBER)])
+    d = ImageDraw.Draw(im, 'RGBA')
+    for j, (l, s) in enumerate(AP.get('ab', [])):
+        kk = eio((t - p[0] - .15 - .1 * j) / .25); x0 = 80 + 476 * j; y0 = 1000 + 20 * (1 - kk)
+        d.rounded_rectangle((x0, y0, x0 + 444, y0 + 200), 22, fill=(8, 14, 18, int(245 * kk)), outline=WHITE + (int(255 * kk),), width=5)
+        d.text((x0 + 60, y0 + 100), l, font=F(INTB, 110), fill=AMBER + (int(255 * kk),), anchor='mm')
+        d.text((x0 + 270, y0 + 100), s, font=fit(d, s, INTB, 62, 300), fill=WHITE + (int(255 * kk),), anchor='mm')
+    if t >= tv:
+        kv = eio((t - tv) / .3); vt = AP.get('volto', ['VOLTO DIA [DATA]', 'PARA PRESTAR CONTAS'])
+        caixa_cinza(im, vt, 1250, ['pendente', 'neutro'], 64, kv)
+    rodape(im); marca(ImageDraw.Draw(im, 'RGBA')); out = im.convert('RGB')
+    lp = AP.get('loop', .35); te = BEAT['END']
+    if t >= te - lp:                                                   # loop: funde com o quadro 0 e o glitch do veredito
+        k = (t - (te - lp)) / lp; out = Image.blend(out, frame(0.0), eio(k)); out = glitch(out, math.sin(math.pi * k) * .8, int(t * 30))
+    return out
+CENAS.update(veredito=cena_veredito, confronto=cena_confronto, consequencia=cena_consequencia, placar=cena_placar, ab=cena_ab)
+
 # ---------- áudio da prévia: trilha do TUBO + SFX do ESP01 (sem voz) ----------
 OUTRO = None
 def _dur_outro():
+    if D.get('sem_fecho'): return 0.0                                  # formato aposta (08/12/2026): sem fecho, loop
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', K + 'comum/outro/outro_binder_916.mp4'], capture_output=True, text=True).stdout)
 def _sfx_cues(put, tt, SR, base):
     """Deixas de efeitos do episódio: D['sfx'] = [[tempo|@âncora, nome, ganho], ...]. O nome procura primeiro um ficheiro
@@ -1444,7 +1570,7 @@ def audio_previa(out='mix_previa.wav', sem_sfx=False):
     if D.get('trilha'): m = _trilha_montada(TOT, SR)               # MC-EP11 v4: trilha editada a compasso, final no fim do fecho
     else: m = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', K + 'oraculo/musica/tubo_tema.mp3', '-t', str(TOT), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
     M = np.zeros(N, np.float32); m = m[:N]; M[:len(m)] = m
-    t = np.arange(N) / SR; c = np.ones(N); j0, j1 = int(BEAT['DIF'] * SR), int((BEAT['DIF'] + .6) * SR); c[j0:j1] = 0   # corte seco = pagamento
+    t = np.arange(N) / SR; c = np.ones(N); j0, j1 = int(BEAT['DIF'] * SR), int((BEAT['DIF'] + .6) * SR); c[j0:j1] = 0 if D.get('formato') != 'aposta' else 1   # corte seco = pagamento (formato aposta: sem)
     M *= c * np.clip((TOT - t) / (.3 if D.get('trilha') else 1.5), 0, 1)       # a trilha acompanha o fecho e só termina com ele (com trilha editada, o fim já é o natural)
     def tt(d): return np.arange(int(d * SR)) / SR
     def thump(d=0.7, f0=58): x = tt(d); return (np.sin(2 * np.pi * f0 * x * (1 - .25 * x)) * np.exp(-x * 6) * .9).astype(np.float32)
@@ -1458,7 +1584,9 @@ def audio_previa(out='mix_previa.wav', sem_sfx=False):
         x = tt(d); r = np.random.default_rng(7).normal(0, 1, len(x)); e = np.sin(np.pi * x / d) ** 2
         lp = np.convolve(r, np.ones(24) / 24, 'same'); return (lp * e * .9).astype(np.float32)
     S = np.zeros(N, np.float32)
-    def put(x, at, g): i = int(at * SR); n = min(len(x), N - i); S[i:i + n] += x[:n] * g
+    def put(x, at, g):
+        if at < 0: return                                            # formato aposta: efeitos padrão desligados (BEAT = -9)
+        i = int(at * SR); n = min(len(x), N - i); S[i:i + n] += x[:n] * g
     if D.get('sfx'):                                            # MC-EP09 v2: lista de deixas nos dados (efeito ligado a cada movimento)
         _sfx_cues(put, tt, SR, dict(thump=thump, modem=modem, click=click, pop=pop, stamp=stamp, whoosh=whoosh))
     elif D.get('grade', {}).get('heroi'):                         # abertura do MC-EP08B: «tum» + carimbo na carta-herói no quadro 0
@@ -1468,6 +1596,7 @@ def audio_previa(out='mix_previa.wav', sem_sfx=False):
     else:
         put(thump(), 0, .8); [put(click(), .04 * k, .45) for k in range(4)]
         put(modem(), BEAT['SCAN'], .5); put(pop(), BEAT['NUM'], .5); put(pop(f0=800, f1=1600), BEAT['HLB'], .5); put(click(), BEAT['Q'], .35)
+    if D.get('formato') == 'aposta': BEAT.update(DIVE=-9, POP_BAR=-9, POP_A=-9, POP_B=-9, PERF_A=-9, PERF_B=-9, PERF_DEN=-9, LEIT=-9, LEIT2=-9, DIF_PT=-9, DIF_VER=-9, DIF_NOTA=-9, ASK=-9, CLOSE=-9)
     put(modem(), BEAT['DIVE'], .55); put(click(), BEAT['POP_BAR'], .35); put(pop(), BEAT['POP_A'], .45); put(pop(.09, 900, 1400), BEAT['POP_B'], .4)
     put(click(), BEAT['PERF_A'], .4); put(pop(f0=800, f1=1600), BEAT['PERF_B'], .5); put(click(), BEAT['PERF_DEN'], .4)
     put(thump(.4, 70), BEAT['LEIT'], .35); put(click(), BEAT['LEIT2'], .4)
@@ -1519,15 +1648,19 @@ def render(out='MC_PREVIA_SEM_VOZ.mp4', audio=None):
     # o fecho (antes: corpo.mp4 a CRF 18 e depois tudo recodificado outra vez). Mesmos filtros e parâmetros; menos uma
     # geração de compressão e ~13 s a menos por episódio. O fecho não tem faixa de áudio: silêncio com a duração dele.
     nf = int(round(BEAT['END'] * FPS)); outro = K + 'comum/outro/outro_binder_916.mp4'
-    p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', outro,
+    if D.get('sem_fecho'):                                         # formato aposta (08/12/2026): só o corpo, em loop, sem fecho
+        p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                              '-vf', 'fps=30,format=yuv420p,setsar=1', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', 'video_so.mp4'], stdin=subprocess.PIPE)
+    else: p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', outro,
                           '-filter_complex', '[0:v]fps=30,format=yuv420p,setsar=1[v0];[1:v]scale=1080:1920,fps=30,format=yuv420p,setsar=1[v1];[v0][v1]concat=n=2:v=1:a=0[v]',
                           '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', 'video_so.mp4'], stdin=subprocess.PIPE)
     for i in range(nf): p.stdin.write(frame(i / FPS).tobytes())
     p.stdin.close()
     if p.wait(): raise SystemExit('ffmpeg falhou ao codificar o vídeo')
     a = audio or audio_previa()
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', 'video_so.mp4', '-i', a, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
-                    '-shortest', '-movflags', '+faststart', out], check=True)
+    pad = ['-af', 'apad'] if D.get('sem_fecho') else []           # sem fecho: o áudio não pode cortar os últimos quadros do loop
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', 'video_so.mp4', '-i', a, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k'] + pad +
+                   ['-shortest', '-movflags', '+faststart', out], check=True)
     print(out)
 
 if __name__ == '__main__':
@@ -1565,7 +1698,9 @@ def _capa_base():
     d.text((W / 2, 975), s, font=F(MONOB, 46), fill=(220, 235, 230, 255), anchor='mm')
     return im
 def _capa_tubo(im, x):
-    tubo = tubo_frame(0.5, 'desconfiado').crop((230, 380, 1010, 1080)).resize((640, 574), Image.LANCZOS).convert('RGBA')
+    x = D.get('capa_tubo_x', x)                                     # formato aposta: TUBO a reagir (tela) e sem encostar à borda; sem as chaves, igual
+    tl = D.get('capa_tela'); tela = [(tl[0], 56, _cor(D.get('aposta', {}).get('estado', 'acerto')))] + [(z, 32, WHITE) for z in tl[1:]] if tl else None
+    tubo = tubo_frame(0.5, 'desconfiado', tela=tela).crop((230, 380, 1010, 1080)).resize((640, 574), Image.LANCZOS).convert('RGBA')
     m = Image.new('L', tubo.size, 0); ImageDraw.Draw(m).ellipse((110, 50, tubo.width - 110, tubo.height + 220), fill=255); tubo.putalpha(m.filter(ImageFilter.GaussianBlur(55)))
     im.alpha_composite(tubo, (x, 1010))
 def _capa_faixa(im, collab=True):

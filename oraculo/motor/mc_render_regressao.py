@@ -31,6 +31,8 @@ def main():
         except Exception as e: print(f'{os.path.relpath(pasta)}: não carrega ({type(e).__name__}: {e}); ignorado'); continue
         if not ga.get('SEQ'): print(f'{os.path.relpath(pasta)}: sem seq (motor antigo do episódio); ignorado'); continue
         nf = int(round(ga['BEAT']['END'] * 30)); tr = ta = 0.0; dif = []
+        try: gr['frame'](0.0)
+        except KeyError as e: print(f'{os.path.relpath(pasta)}: a referência não tem a cena {e} (episódio novo); ignorado'); continue
         for i in range(0, nf, passo):
             t = i / 30
             x = time.perf_counter(); fr = np.asarray(gr['frame'](t)); y = time.perf_counter(); fa = np.asarray(ga['frame'](t)); z = time.perf_counter()

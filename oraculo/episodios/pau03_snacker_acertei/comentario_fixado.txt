@@ -1,0 +1,9 @@
+A Snacker CAI ou FICA até 31/03/2027? Responde A (cai) ou B (fica) 👇 Dia 31/03 o TUBO volta pra conferir e conta os votos.
+
+Como o TUBO confere:
+1. Previsão PR-PAU02-01, registrada a 23/11/2026: «Sneaky Snacker NÃO será banida no Pauper no anúncio de Banned & Restricted de 30/11/2026». Critério fixado antes do resultado: confirma se a carta continua legal depois do anúncio.
+2. Anúncio oficial da Wizards de 30/11/2026, secção Pauper: «No changes». Estado: CONFIRMADA.
+3. Placar (todas as previsões do registo do TUBO): 3 acertos, 1 erro, 5 pendentes. Só as ditas em vídeo: 2 acertos, 0 erros.
+4. Nova aposta PR-PAU03-01: a Sneaky Snacker continua legal no Pauper a 31/03/2027. Erra se for banida em qualquer anúncio até lá. Certeza média (3 de 5): sobreviveu a quatro anúncios seguidos com o painel de olho, mas aparece em muitos decks.
+
+Fontes: Wizards of the Coast, Banned and Restricted Announcement, 30/11/2026 (magic.wizards.com); Pauper Format Check-in, 10/08/2026. Registo público das previsões: oraculo/previsoes/registo.yaml.

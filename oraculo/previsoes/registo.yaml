@@ -237,6 +237,33 @@ previsoes:
       inconclusiva: "anúncio adiado ou sem secção de Pauper até 01/12/2026"
     prazo: 2026-11-30
     conferencias_marcadas: [2026-11-30]
+    conferencias:
+      - data: 2026-12-09
+        episodio: MC-PAU03
+        dado: "Anúncio oficial de Banned and Restricted de 30/11/2026 (magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026), secção Pauper: «No changes». Mudanças só em Pioneer, Modern, Timeless, Alchemy e Competitive Brawl. Próximo anúncio: «Early 2027». Conferido a 09/12/2026 pela pesquisa web (excerto da página oficial); o MB-EP24 já tinha registado «Pauper sem mudanças» a 30/11"
+        evidencia_recebida: "D · Wizards of the Coast (fonte do critério)"
+        muda_estado: true
+        estado: CONFIRMADA
+    estado: CONFIRMADA
+    erro_de_sistema_se_refutada: true
+
+  - id: PR-PAU03-01
+    episodio: MC-PAU03
+    data_registo: 2026-12-09
+    publicacao: publica
+    texto_original: "Sneaky Snacker continua legal no Pauper a 31/03/2027"
+    fala_no_video: "Nova aposta: ela segue legal até trinta e um de março."
+    grau_certeza: 3
+    evidencias: "sobreviveu a quatro anúncios seguidos com o painel a observá-la: 29/06 (a observar), 10/08 (Pauper Format Check-in: sem evidência de ser forte demais), 12/10 e 30/11 (Pauper sem mudanças); o anúncio de 30/11 diz que o próximo é no início de 2027"
+    riscos: "presença alta em vários arquétipos (MTGGoldfish, Pauper League de 17/11/2026: Sneaky Snacker é a carta mais jogada da liga, 32 cópias, em 62 % dos decks; uma só liga); o painel já discutiu se torna o formato menos divertido; o primeiro anúncio de 2027 ainda não tem data"
+    criterio:
+      fonte: "Wizards of the Coast: anúncios de Banned and Restricted publicados entre 01/12/2026 e 31/03/2027 (secção Pauper) e a lista oficial de cartas banidas do Pauper a 31/03/2027"
+      confirma: "Sneaky Snacker legal no Pauper a 31/03/2027"
+      parcial: "não se aplica"
+      refuta: "Sneaky Snacker banida no Pauper em qualquer anúncio até 31/03/2027"
+      inconclusiva: "não se aplica (a legalidade a 31/03/2027 decide sempre)"
+    prazo: 2027-03-31
+    conferencias_marcadas: [2027-03-31]
     conferencias: []
     estado: PENDENTE
     erro_de_sistema_se_refutada: true
