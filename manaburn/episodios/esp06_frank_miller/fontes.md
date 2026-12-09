@@ -1,0 +1,6 @@
+# MB-ESP06 · fontes (verificadas a 09/12/2026 ~01:05 UTC)
+
+- Morte: CBS News (08/12/2026), «He died Sunday of atherosclerotic cardiovascular disease, according to his brother, Steve.»; 69 anos; família confirmou. Domingo = 06/12/2026. Também Rolling Stone, ABC News, NBC, Comics Beat e Yahoo (título: «dies at 69 in New York»). https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/ · https://www.rollingstone.com/culture/culture-news/frank-miller-dead-obituary-1235672039/
+- Carta: Fight to the Death, Marvel Universe (MAR) #90, mítica, borderless «source material», lançada 26/06/2026, artista «Frank Miller & Klaus Janson»; Oracle: «Destroy all blocking creatures and all blocked creatures.» Única carta com crédito de Frank Miller no Scryfall (pesquisa a:"Frank Miller", 1 resultado). https://scryfall.com/card/mar/90 (imagem PNG e art_crop do Scryfall).
+- Anos das obras (no ecrã): Daredevil: Born Again 1986; The Dark Knight Returns 1986; Batman: Year One 1987; Sin City 1991; 300 1998; Ronin 1983; Elektra: Assassin 1986.
+- Capas das obras: NÃO usadas. upload.wikimedia.org / en.wikipedia.org bloqueados na cloud; no computador do fundador o ambiente Linux não arrancou (sem espaço em disco) e o browser não estava disponível. Fundos = cartões tipográficos próprios (título + cores), sem imagem de terceiros.

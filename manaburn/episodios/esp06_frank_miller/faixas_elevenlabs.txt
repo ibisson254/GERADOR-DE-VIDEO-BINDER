@@ -1,0 +1,13 @@
+MB-ESP06 · vozes geradas a 09/12/2026 ~02:04 UTC (fundador 02:04: «OK PODE PROSSEGUIR», depois da prévia sem voz e da estimativa de ~450 créditos), eleven_v4, uma geração cada.
+Burn = Talis (E9a8LlXPNWtyvvSoZzrb), 187 créditos:
+[somber] Frank Miller morreu.
+[serious] Fez o Batman velho, brutal e humano.
+[serious] Em trezentos, transformou espartanos em mito.
+[intense] Bloqueou ou foi bloqueado: ninguém sai vivo.
+Mana = Erik (nfiLpQ54jEQninp3nNqL), 260 créditos:
+[softly] E deixou uma carta no Magic.
+[thoughtful] Ele quebrou o Demolidor para reconstruir o homem.
+[thoughtful] Em Sin City, preto e branco bastavam.
+No Magic, assinou Fight to the Death com Klaus Janson.
+[softly] Obrigado, Frank. A tua arte fica na coleção.
+Total: 447 créditos. Montagem: vozes_fm.py (cortes pelas marcas de palavra, sem atempo, cada fala no tempo do roteiro).
