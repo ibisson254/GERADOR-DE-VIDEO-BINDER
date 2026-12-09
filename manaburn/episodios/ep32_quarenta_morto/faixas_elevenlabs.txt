@@ -1,13 +1,13 @@
-MB-EP32 · faixas para o ElevenLabs (por gerar; precisa de autorização do fundador). eleven_v4, uma geração por faixa.
+MB-EP32 · versão na sala (09/12/2026 16:42) · faixas para o ElevenLabs (por gerar; precisa de autorização do fundador). eleven_v4, uma geração por faixa.
+Gerar com `python3 roteiro.py episode.json` na cópia do kit (episode.json em sala/). Texto equivalente:
 Burn = Talis (E9a8LlXPNWtyvvSoZzrb):
-[shouting] Quarenta de vida... e morri num ataque?!
-[excited] Então a minha vida nem conta!
-[suspicious] Peraí... e se eu matar o colosso?
-[mischievously] Blightsteel na mesa: justo ou roubado?
+[shouting] QUARENTA de vida... e morri num ataque?!
+[outraged] Então a minha vida nem conta?!
+[outraged] Então eu mato o colosso primeiro!
+[shouting] Bláit-stiil na mesa: justo ou roubado?
 Mana = Erik (nfiLpQ54jEQninp3nNqL):
-[calm] Blightsteel tem infect: o dano vira veneno.
-[dry] Onze de veneno. Dez já é derrota.
-[deadpan] Indestrutível. E do cemitério ele volta pro deck.
-Comenta A ou B. Próximo paradoxo: quatro jogadores, zero vencedores.
-Pronúncia: «Blightsteel» = «Blait-stiil»; «infect» em inglês («in-FÉCT»). Conferir na geração.
-Estimativa: ~550 créditos (MB-EP30, 8 falas do mesmo tamanho: 574; MB-EP31 igual).
+[deadpan] Lê a carta: infect. O dano vira veneno.
+[deadpan] Onze de veneno. Com dez, você já perdeu.
+[deadpan] Indestrutível. E se fosse pro cemitério, volta pro deck.
+[bored] Comenta A ou B. Próximo: quatro jogadores, zero vencedores.
+Estimativa: ~550 créditos (8 falas curtas; MB-EP30 = 574).

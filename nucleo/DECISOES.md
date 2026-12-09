@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 09/12/2026 (16:42 UTC) · MB-EP32: na sala, não no modelo recortado do Paradoxo V3
+
+**Fundador (09/12/2026 16:42), ao ver a prévia do MB-EP32 no modelo do Paradoxo V3:** «Não faça o modelo deles. Na sala».
+**Decisão:** o MB-EP32 é feito na sala do Mana & Burn (kit `manaburn/index.html`, como o MB-EP25), com o fecho padrão do scanner. A prévia no modelo recortado fica como arquivo. O roteiro, a pergunta A/B e o «próximo paradoxo» mantêm-se.
+**Por confirmar:** se vale também para o MB-EP31 e para os MB-EP33 a 35 do teste de 5.
+
 ## 09/12/2026 (10:40 UTC) · Mana & Burn: Paradoxo V3 (reconstrução a partir do MB-EP13) e teste de 5 vídeos
 
 **Fundador (09/12/2026 10:40, «MANABURN PARADOXO RECONSTRUÇÃO V3»):** análise de 28 Reels (mediana de 1.322 views, *skip rate* de 43,5 %, tempo médio de 17,5 s em 47,5 s, 3 seguidores); o MB-EP13 carrega a série (*skip rate* de 27,7 %, 31 s, 205 seguidores). Reconstruir a partir dele. Prompt afinado e regras: **`manaburn/paradoxo_v3/PROMPT.md`**. Motor: `manaburn/paradoxo_v3/motor.py`.

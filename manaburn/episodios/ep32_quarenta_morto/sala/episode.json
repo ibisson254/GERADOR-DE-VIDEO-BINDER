@@ -1,0 +1,143 @@
+{
+ "schema": 2,
+ "versao": "MB-EP32 · 40 de vida. Morto? (09/12/2026): Blightsteel Colossus, infect, na sala (pedido do fundador 16:42: «Não faça o modelo deles. Na sala»)",
+ "chamada": "quarenta de vida",
+ "falas": [
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "*Quarenta* de vida... e morri num ataque?!",
+   "tts": "QUARENTA de vida... e morri num ataque?!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Lê a carta:* *infect*. O dano vira *veneno*.",
+   "tts": "Lê a carta: infect. O dano vira veneno."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "Então a minha vida *nem conta*?!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Onze* de veneno. Com *dez*, você já perdeu.",
+   "tts": "Onze de veneno. Com dez, você já perdeu."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "Então eu *mato* o colosso primeiro!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Indestrutível.* E se fosse pro cemitério, *volta pro deck*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "Blightsteel na mesa: *justo* ou *roubado*?",
+   "tts": "Bláit-stiil na mesa: justo ou roubado?"
+  },
+  {
+   "quem": "M",
+   "tags": "[bored]",
+   "legenda": "Comenta *A* ou *B*. Próximo: *4 jogadores, 0 vencedores*.",
+   "tts": "Comenta A ou B. Próximo: quatro jogadores, zero vencedores."
+  }
+ ],
+ "gap": [
+  0,
+  0.0,
+  -0.06,
+  0.0,
+  -0.08,
+  0.02,
+  -0.06,
+  0.38
+ ],
+ "ins": [
+  [
+   2,
+   0.1
+  ],
+  [
+   4,
+   0.1
+  ],
+  [
+   6,
+   0.1
+  ]
+ ],
+ "respiro_max": 0.1,
+ "tempo": {
+  "B": 1.1,
+  "M": 1.15
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -6,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": true
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "abertura": {
+  "ate": 0.3
+ },
+ "sfx_flip": [
+  [
+   1,
+   0.035
+  ],
+  [
+   3,
+   0.035
+  ],
+  [
+   5,
+   0.035
+  ]
+ ],
+ "sfx_destaque": [
+  [
+   1,
+   0.1
+  ],
+  [
+   1,
+   0.6
+  ],
+  [
+   3,
+   0.1
+  ],
+  [
+   3,
+   0.5
+  ],
+  [
+   5,
+   0.1
+  ]
+ ],
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 3.6,
+  "snap": false
+ }
+}

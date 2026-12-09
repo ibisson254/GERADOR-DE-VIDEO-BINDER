@@ -1,12 +1,19 @@
 # MB-EP32 «40 de vida. Morto?» · Mana & Burn · Paradoxo V3 (2.º do teste de 5)
 
 - **Pedido:** fundador, 09/12/2026 10:40 UTC, «MANABURN PARADOXO RECONSTRUÇÃO V3» (teste de 5); executado a 09/12/2026 16:12 («Escolha um episódio e execute»). Escolhido porque o MB-EP31 termina a prometer «Próximo paradoxo: 40 de vida, morto num ataque».
-- **Formato:** Paradoxo V3 (dupla a reagir em frente à TV SAL inteira; sem scanner, porque não há gravação real da carta).
+- **Formato:** **sala do Mana & Burn** (kit `manaburn/index.html`, como o MB-EP25), por pedido do fundador de 09/12/2026 16:42: «Não faça o modelo deles. Na sala». A primeira prévia (modelo recortado do Paradoxo V3, `plano.json` + `out/`) fica como arquivo e não se usa. Termina com o fecho padrão (`comum/outro/outro_binder_916.mp4`), como os episódios da sala.
 - **Estado:** EM PRODUÇÃO. Prévia sem voz feita; faltam as vozes (autorização do fundador), o render final e o QC de áudio.
 - **Pauta:** `memoria.py pauta --objeto "Blightsteel Colossus"` (09/12/2026 16h) só bloqueia contra a própria linha reservada do MB-EP32 (IDEIA, pauta LIVRE às 10:40). Sem outro conflito.
 - **Motor:** `paradoxo_v3/motor.py` ganhou duas opções retrocompatíveis (sem elas o MB-EP31 sai igual): `"payoff_fx": "nenhum"` (a carta não cai: o colosso é indestrutível, quem perde é o jogador) e `"veneno"` no ecrã (contador à direita, com contagem `[t0, t1, de, até]`) + `"veneno_beats"`.
 
-## Gancho visual (7 campos)
+## Versão na sala (09/12/2026, 16h50) · a que vale
+- Ficheiros: `sala/episode.json`, `sala/episode.js`, `sala/telas_quarenta.py` (telas da TV SAL: 40 DE VIDA / MORTO?, VIDA 40 × VENENO 11, A/B JUSTO × ROUBADO); prévia com `previa_sem_voz.py` do MB-EP25 sem alterações, numa cópia do kit fora do repositório (copiar estes três ficheiros e `cards/src/2xm_235.png` = `blightsteel_colossus.png` para a raiz da cópia).
+- Abertura de carta (selo «40 DE VIDA. MORTO?», linha «Trample, infect, indestructible» destacada) → TV → prova com a linha do infect → painel VIDA 40 / VENENO 11 aos **7,07 s** → rosto do Burn → prova «INDESTRUTÍVEL · VOLTA PRO DECK» → A/B na TV → Mana «Comenta A ou B. Próximo: 4 jogadores, 0 vencedores» → TV desliga → fecho do scanner.
+- Tempos estimados: 21,6 s + fecho 3,87 s = 25,5 s. Medidor «VENENÔMETRO 11/10». Expressões do Conde por fala.
+- Controlo: `bordas.py` OK; `kit/v3/check_quadro.py` OK (todas as trocas num corte); `qc_video.py`: fecho presente; P1 volume −16,4 LUFS e P2 silêncio 17,5–20,9 s, ambos por não haver vozes (prévia). Folha: `folha_contacto_previa.png`.
+- Vídeo: `MB_EP32_SALA_PREVIA_SEM_VOZ_916.mp4`, fora do Git e entregue na conversa.
+
+## Gancho visual (7 campos) · versão Paradoxo V3 (arquivo)
 1. **Quadro 0:** «40 DE VIDA. MORTO?» a vermelho sobre a carta Blightsteel Colossus (760 px de largura), com a dupla à frente (Burn de braços no ar). Encurtado de «40 DE VIDA. MORTO NUM ATAQUE.» para ler na miniatura.
 2. **Objeto:** Blightsteel Colossus (2XM 235, arte de Chris Rahn).
 3. **Ação:** pancada de entrada da carta e tremor; o número pulsa aos 0,9 s; a carta voa para a TV a 1,58–1,9 s.
@@ -44,7 +51,12 @@ Ver `fontes.md`. Todos **C**; a partida é EXEMPLO.
 - Prévia sem áudio; os tempos mudam com as vozes.
 - 903.7 (40 de vida no Commander) não foi relida no documento nesta sessão (media.wizards.com fora da lista de acesso).
 
-## Handoff (09/12/2026, 16h40)
+## Handoff (09/12/2026, 16h55) · versão na sala
+1. O fundador vê a prévia na sala e autoriza (ou não) as vozes (~550 créditos, uma geração; `faixas_elevenlabs.txt`).
+2. Com as vozes: na cópia do kit, `python3 process.py burn.mp3 mana.mp3` (com cortes como `ep25_paga_um/processar_vozes_cortes.py` se preciso), `bordas.py`, `check_quadro.py`, `render.py`, `juntar_fecho.py` (do MB-EP25), QC a −14 LUFS.
+3. `eventos.py vozes MB-EP32`; aprovação final do fundador; `eventos.py concluir`.
+
+## Handoff (09/12/2026, 16h40) · versão Paradoxo V3 (substituída)
 1. O fundador vê a prévia e a capa e autoriza (ou não) as vozes: ~550 créditos, uma geração (`faixas_elevenlabs.txt`). Pode autorizar o EP31 e o EP32 juntos (~1.100).
 2. Com as vozes: medir tempos → `plano.json`; mixar a −14 LUFS com a música ≥ 20 dB abaixo; `PREVIA=0 motor.py . video`; juntar o áudio; `qc_video.py --frente manaburn`.
 3. `eventos.py vozes MB-EP32` depois da autorização; aprovação final do fundador; `eventos.py concluir`.
