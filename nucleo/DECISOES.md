@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 09/12/2026 (23:44 UTC) · MC-PAU03: volta o estilo visual de antes do TUBO
+
+**Fundador (09/12/2026 23:44), ao ver a prévia do MC-PAU03 no formato «aposta»:** «Tem como nós mudarmos esse estilo para o que tínhamos antes?»
+**Decisão:** o MC-PAU03 mantém a estrutura de prestação de contas (veredito, prova, consequência, placar e nova aposta, A/B), mas volta ao visual dos episódios anteriores do TUBO: chuva de código ao fundo, legenda da fala no topo, fecho do scanner no fim, sem glitch nem loop. A capa volta ao modelo v3 anterior.
+**Por confirmar:** se vale para a série toda. Se valer, o `PROMPT_MESTRE_MONTAGEM.md` (§3 loop sem fecho, §5 chuva só como transição) e o perfil de QC do TUBO mudam.
+
 ## 09/12/2026 (16:42 UTC) · MB-EP32: na sala, não no modelo recortado do Paradoxo V3
 
 **Fundador (09/12/2026 16:42), ao ver a prévia do MB-EP32 no modelo do Paradoxo V3:** «Não faça o modelo deles. Na sala».

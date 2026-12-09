@@ -1,8 +1,7 @@
 {
- "_leia": "MC-PAU03 · prestação de contas da PR-PAU02-01 (CONFIRMADA) + nova aposta PR-PAU03-01. Formato «aposta» (PROMPT_MESTRE_MONTAGEM.md, 08/12/2026). Prévia: voz_tempos estimados a 11,8 caracteres/s (texto lido por extenso); com a voz, mc_voz.py substitui-os.",
+ "_leia": "MC-PAU03 · prestação de contas da PR-PAU02-01 (CONFIRMADA) + nova aposta PR-PAU03-01. Formato «aposta» (PROMPT_MESTRE_MONTAGEM.md, 08/12/2026). Prévia: voz_tempos estimados a 11,8 caracteres/s (texto lido por extenso); com a voz, mc_voz.py substitui-os. Estilo clássico (fundador 09/12/2026 23:44): chuva de código, legenda da fala no topo e fecho do scanner; sem glitch nem loop.",
  "confirmado": true,
  "formato": "aposta",
- "sem_fecho": true,
  "ducking_db": 20,
  "previa": "PRÉVIA SEM VOZ · NÃO PUBLICAR",
  "faixa": "META EM CURTO · PAUPER #4",
@@ -79,7 +78,11 @@
    "PARA PRESTAR CONTAS"
   ],
   "loop": 0.35,
-  "fonte_curta": "Fonte: anúncio oficial da Wizards, 30/11/2026"
+  "estilo": "classico",
+  "consequencia_classico": [
+   "PRÓXIMO ANÚNCIO:",
+   "começo de 2027"
+  ]
  },
  "frases": [
   "ACERTEI. A SNACKER FICOU.",
@@ -235,9 +238,5 @@
  "capa_foco": "3 × 1",
  "capa_unidade": "ACERTOS × ERROS · PLACAR DO TUBO",
  "saida": "MC_PAU03_FINAL.mp4",
- "saida_previa": "MC_PAU03_PREVIA_SEM_VOZ.mp4",
- "capa_tubo_x": 40,
- "capa_tela": [
-  "ACERTEI"
- ]
+ "saida_previa": "MC_PAU03_PREVIA_SEM_VOZ.mp4"
 }

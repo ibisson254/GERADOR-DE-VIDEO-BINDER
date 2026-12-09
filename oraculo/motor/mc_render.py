@@ -1359,11 +1359,12 @@ def frame(t):
 RED = (232, 64, 52)
 ESTADO_COR = {'acerto': PH, 'erro': RED, 'pendente': AMBER, 'neutro': WHITE}
 AP = D.get('aposta', {})
+CLASSICO = AP.get('estilo') == 'classico'                          # fundador 09/12/2026 23:44: «mudar esse estilo para o que tínhamos antes»: chuva, legenda no topo, fecho; sem glitch nem loop
 def _cor(x): return ESTADO_COR.get(x, x if isinstance(x, tuple) else WHITE)
 def glitch(im, k, seed=0):
     """Glitch/CRT curto (só veredito, erro e cobrança): separação RGB e faixas deslocadas, intensidade k 0–1."""
     im = im.convert('RGB')
-    if k <= 0.01: return im
+    if k <= 0.01 or CLASSICO: return im
     r, g, b = im.split(); o = int(16 * k)
     im = Image.merge('RGB', (r.transform(im.size, Image.AFFINE, (1, 0, -o, 0, 1, 0)), g, b.transform(im.size, Image.AFFINE, (1, 0, o, 0, 1, 0))))
     rg = np.random.default_rng(seed); a = np.asarray(im).copy()
@@ -1387,9 +1388,10 @@ def caixa_cinza(im, linhas, y, cores=None, size=60, k=1.0):
         d.text((540, cy + hs[j] / 2), l, font=f, fill=col + (int(255 * k),), anchor='mm'); cy += hs[j]
     return yy + h
 _FA = None
-def fundo_aposta():
+def fundo_aposta(t=0.0):
     """Fundo liso do terminal (sem chuva de código constante: CONTEXTO §0), com vinheta e linhas de CRT."""
     global _FA
+    if CLASSICO: return fundo(t)
     if _FA is None: _FA = term_finish(Image.new('RGB', (W, H), (8, 14, 20))).convert('RGBA')
     return _FA.copy()
 def _tubo_perto(t, t0, expr, tela, z0=1.3, z1=1.24):
@@ -1405,12 +1407,12 @@ def cena_veredito(t, i):
         f = fit(d, s, INTB, 34, 700); wd = d.textlength(s, font=f) + 44
         d.rounded_rectangle((540 - wd / 2, 1405, 540 + wd / 2, 1461), 14, fill=(8, 16, 20, 235), outline=col + (255,), width=3)
         d.text((540, 1433), s, font=f, fill=col + (255,), anchor='mm')
-    rodape(im); marca(ImageDraw.Draw(im, 'RGBA'))
+    rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA'))
     k = 0.0 if t < 0.06 else max(0, 1 - (t - 0.06) / 0.3)            # glitch curto logo depois do quadro 0 (o quadro 0 fica limpo)
     return glitch(im, k, int(t * 30))
 def cena_confronto(t, i):
     """Prova: a carta da aposta e dois blocos em confronto (AP['confronto'] = {'a': [rótulo, grande, sub, estado], 'b': [...]}); p[2] = entrada do B."""
-    p = SEQ[i]; im = fundo_aposta(); cf = AP.get('confronto', {}); tb = p[2] if len(p) > 2 else p[0] + 1.0
+    p = SEQ[i]; im = fundo_aposta(t); cf = AP.get('confronto', {}); tb = p[2] if len(p) > 2 else p[0] + 1.0
     k = eio((t - p[0]) / .35); w = 330 + 30 * k; c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 440))
     d = ImageDraw.Draw(im, 'RGBA')
     for j, key in enumerate(('a', 'b')):
@@ -1428,32 +1430,33 @@ def cena_confronto(t, i):
         d.text((540, 1081), s, font=F(INTB, 52), fill=PH + (int(255 * km),), anchor='mm')
     fc = AP.get('fonte_curta')                                         # fonte curta só no plano da prova; metodologia no comentário
     if fc: d.text((540, 330), fc, font=fit(d, fc, INTB, 34, 900), fill=(170, 186, 192), anchor='mm')
-    rodape(im); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
+    rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
 def cena_consequencia(t, i):
     """Consequência na mesa: a carta grande e uma frase em caixa cinza (AP['consequencia'] = linhas, AP['consequencia_cor'])."""
-    p = SEQ[i]; im = fundo_aposta(); k = eio((t - p[0]) / .35); w = 470 + 40 * ease((t - p[0]) / 3)
+    p = SEQ[i]; im = fundo_aposta(t); k = eio((t - p[0]) / .35); w = 470 + 40 * ease((t - p[0]) / 3)
     c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 430))
-    caixa_cinza(im, AP.get('consequencia', []), 1140, AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
-    rodape(im); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
+    caixa_cinza(im, AP.get('consequencia_classico' if CLASSICO else 'consequencia', AP.get('consequencia', [])), 1140, AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
+    rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
 def cena_placar(t, i):
     """Placar acumulado (AP['placar'] = {'antes': [a, e, p], 'meio': [...], 'depois': [...]}, tirado de ciclo.py placar) e a nova aposta.
     p[2] = quando o placar passa de antes a meio (conferência); p[3] = nova aposta (meio → depois + cartão âmbar)."""
-    p = SEQ[i]; im = fundo_aposta(); pl = AP.get('placar', {}); ta = p[2] if len(p) > 2 else p[0] + .6; tn = p[3] if len(p) > 3 else 99
+    p = SEQ[i]; im = fundo_aposta(t); pl = AP.get('placar', {}); ta = p[2] if len(p) > 2 else p[0] + .6; tn = p[3] if len(p) > 3 else 99
     est = pl['antes'] if t < ta else (pl.get('meio', pl['depois']) if t < tn else pl['depois'])
-    d = ImageDraw.Draw(im, 'RGBA'); d.rounded_rectangle((70, 440, 1010, 900), 26, fill=(5, 10, 16, 232))
-    d.text((540, 500), AP.get('placar_titulo', 'PLACAR DO TUBO'), font=F(INTB, 44), fill=(190, 205, 210), anchor='mm')
+    dy = 110 if CLASSICO else 0                                        # estilo clássico: espaço para a legenda no topo
+    d = ImageDraw.Draw(im, 'RGBA'); d.rounded_rectangle((70, 440 + dy, 1010, 900 + dy), 26, fill=(5, 10, 16, 232))
+    d.text((540, 500 + dy), AP.get('placar_titulo', 'PLACAR DO TUBO'), font=F(INTB, 44), fill=(190, 205, 210), anchor='mm')
     ant = pl['antes'] if t < tn else pl.get('meio', pl['antes'])
     for j, (rot, col) in enumerate((('ACERTOS', PH), ('ERROS', RED), ('PENDENTES', AMBER))):
         x = 230 + 310 * j; mud = est[j] != (pl['antes'][j] if t < tn else pl.get('meio', pl['antes'])[j]); t_m = ta if t < tn else tn
         z = 1 + (0.22 * max(0, 1 - (t - t_m) / .35) if mud and t >= t_m else 0)
-        d.text((x, 690), str(est[j]), font=F(INTB, int(190 * z)), fill=col, anchor='mm')
-        d.text((x, 830), rot, font=fit(d, rot, INTB, 40, 290), fill=col, anchor='mm')
+        d.text((x, 690 + dy), str(est[j]), font=F(INTB, int(190 * z)), fill=col, anchor='mm')
+        d.text((x, 830 + dy), rot, font=fit(d, rot, INTB, 40, 290), fill=col, anchor='mm')
     if t >= tn:
         kc = eio((t - tn) / .3); nv = AP.get('nova', [])
-        y = 980 + 30 * (1 - kc); d.rounded_rectangle((90, y, 990, y + 80 + 78 * max(1, len(nv) - 1)), 22, fill=(30, 22, 4, int(245 * kc)), outline=AMBER + (int(255 * kc),), width=5)
+        y = 980 + dy + 30 * (1 - kc); d.rounded_rectangle((90, y, 990, y + 80 + 78 * max(1, len(nv) - 1)), 22, fill=(30, 22, 4, int(245 * kc)), outline=AMBER + (int(255 * kc),), width=5)
         for j, s in enumerate(nv):
             d.text((540, y + 46 + j * 78), s, font=fit(d, s, INTB, 46 if j == 0 else 56, 840), fill=(AMBER if j == 0 else WHITE) + (int(255 * kc),), anchor='mm')
-    rodape(im); marca(ImageDraw.Draw(im, 'RGBA'))
+    rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA'))
     out = im.convert('RGB')
     return glitch(out, max(0, 1 - (t - tn) / .25) * .6, int(t * 30)) if 0 <= t - tn < .25 else out
 def cena_ab(t, i):
@@ -1470,9 +1473,9 @@ def cena_ab(t, i):
     if t >= tv:
         kv = eio((t - tv) / .3); vt = AP.get('volto', ['VOLTO DIA [DATA]', 'PARA PRESTAR CONTAS'])
         caixa_cinza(im, vt, 1250, ['pendente', 'neutro'], 64, kv)
-    rodape(im); marca(ImageDraw.Draw(im, 'RGBA')); out = im.convert('RGB')
+    rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); out = im.convert('RGB')
     lp = AP.get('loop', .35); te = BEAT['END']
-    if t >= te - lp:                                                   # loop: funde com o quadro 0 e o glitch do veredito
+    if D.get('sem_fecho') and t >= te - lp:                                                   # loop: funde com o quadro 0 e o glitch do veredito
         k = (t - (te - lp)) / lp; out = Image.blend(out, frame(0.0), eio(k)); out = glitch(out, math.sin(math.pi * k) * .8, int(t * 30))
     return out
 CENAS.update(veredito=cena_veredito, confronto=cena_confronto, consequencia=cena_consequencia, placar=cena_placar, ab=cena_ab)

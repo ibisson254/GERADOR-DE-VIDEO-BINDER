@@ -1,14 +1,15 @@
 # MC-PAU03 «Acertei. A Snacker ficou.» · Meta em Curto (TUBO) · Pauper #4
 
 - **Pedido:** fundador, 09/12/2026 16:54 («Faça um episódio do tubo»). Pauta tirada do ciclo (`ciclo.py continuacao`): a PR-PAU02-01, pública e com prazo vencido a 30/11, era a prestação de contas em atraso (STATUS: «conferência de PR-PAU02-01 → MC-PAU03»).
-- **Formato:** o **primeiro episódio no formato «aposta»** (`oraculo/PROMPT_MESTRE_MONTAGEM.md`, 08/12/2026). Não tem fecho do scanner e termina em loop.
+- **Formato:** estrutura «aposta» (`oraculo/PROMPT_MESTRE_MONTAGEM.md`, 08/12/2026: veredito → prova → consequência → placar/nova aposta → A/B) com o **estilo visual de antes** (fundador, 09/12/2026 23:44: «Tem como nós mudarmos esse estilo para o que tínhamos antes?»). Tem chuva de código ao fundo, a legenda da fala no topo e o fecho do scanner no fim. Não tem glitch nem loop. Chave: `aposta.estilo = "classico"`.
+- **Versão anterior (arquivo):** fundo liso, sem legenda, glitch e loop sem fecho, entregue às 17h50 e substituída.
 - **Estado:** EM PRODUÇÃO. Prévia sem voz feita; falta autorizar a voz (Antonio de Jesus, cerca de 260–300 créditos, uma geração).
 - **Pauta:** `memoria.py pauta --objeto "Sneaky Snacker"` dá BLOQUEIO contra o MC-PAU02 (mesmo objeto). Avancei mesmo assim porque é a conferência que o próprio PAU02 prometeu («prepara o PAU03 do backlog») e o ciclo obriga a ela (`CICLO_SEMANAL.md` §3). Não há tema novo. Nota: o MC-PAU02 foi publicado a 23/11 e apagado três horas e meia depois, mas a previsão foi dita em público.
 
 ## Ficha técnica (prompt §10.5)
 | | |
 |---|---|
-| Duração | 22,77 s (tempos estimados a 11,8 car/s; confere-se com a voz) |
+| Duração | 22,77 s de corpo + 3,87 s de fecho = 26,63 s (tempos estimados a 11,8 car/s; confere-se com a voz) |
 | Previsão conferida | PR-PAU02-01 «Sneaky Snacker NÃO será banida no Pauper no anúncio de B&R de 30/11/2026» → **CONFIRMADA** (anúncio oficial: Pauper «No changes») |
 | Nova aposta | PR-PAU03-01 «Sneaky Snacker continua legal no Pauper a 31/03/2027», grau 3/5. Critério: confirma se for legal a 31/03/2027; refuta se for banida em qualquer anúncio até lá |
 | Data de conferência | 31/03/2027 |
@@ -66,7 +67,17 @@
 - O som fixo de «previsão registrada» e de «erro de sistema» ainda não está gravado em `oraculo/assets/`. Por agora usam-se os efeitos sintetizados `carimbo` e `ui`, que saem sempre iguais.
 - O ficheiro oficial do logo Magic ainda falta: a capa usa o recortado de 16/11.
 
-## Handoff (09/12/2026, 17h50)
+## Estilo clássico (09/12/2026, 23h55)
+- No motor, `CLASSICO` (com `aposta.estilo = "classico"`) põe nas cenas novas a chuva de código (`fundo(t)`) e a legenda da fala (`topo_fala`). Tira o glitch e o loop; o loop só existe com `sem_fecho`. O placar desce 110 px para dar lugar à legenda, e a consequência usa `consequencia_classico` («PRÓXIMO ANÚNCIO: / começo de 2027»), para a caixa não repetir a legenda.
+- A capa volta ao modelo v3 anterior: o TUBO aparece desconfiado e sem texto no ecrã (sem `capa_tela` nem `capa_tubo_x`).
+- QC (`--frente tubo`): o fecho está presente a olho. O preto aos 24,3–24,8 s é a transição do próprio fecho padrão. O P2 (26,6 s > 25 s) aparece porque o perfil novo do TUBO não conta com o fecho. Regressão: os 8 episódios antigos saem iguais.
+
+## Handoff (09/12/2026, 23h55)
+1. O fundador vê a prévia no estilo clássico e autoriza (ou não) a voz.
+2. Com a voz: `mc_voz.py`, `mc_render.py … final`, QC; retirar `previa`.
+3. Confirmar se o estilo clássico vale para a série toda (aí `PROMPT_MESTRE_MONTAGEM.md` e `qc/perfis` mudam) ou só para o MC-PAU03.
+
+## Handoff (09/12/2026, 17h50) · versão substituída
 1. O fundador vê a prévia e a capa e autoriza (ou não) a voz.
 2. Com a voz: `mc_voz.py <pasta> voz.mp3` → `voz_tempos` medidos; stills; `mc_render.py … final voz_montada.wav`; QC; `previa` sai do JSON.
 3. `eventos.py vozes MC-PAU03`; aprovação final do fundador; `eventos.py concluir`.
