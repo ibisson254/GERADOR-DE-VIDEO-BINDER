@@ -54,6 +54,8 @@ Cada episódio diz na ficha, no registo e na faixa da capa qual dos dois formato
   9. Capa: carta da pergunta à frente, a outra atrás, «?» grande, frase da pergunta; faixa «MANA & BURN · EP. NN» + «PARADOXO» à direita (`episodios/ep28_indestrutivel_tomou_5/capa_v5.py`).
   10. Legenda PT-BR com «você»; comentário fixado com a pergunta na 1.ª linha, passo a passo, regra e fontes.
 
+**Paradoxo V3 (desde 09/12/2026, prevalece nos episódios novos):** a dupla volta a reagir em frente à TV SAL inteira; scanner só real e limpo, senão termina na carta e na pergunta; teste de 5 vídeos (MB-EP31–35). Regras e controlos: `paradoxo_v3/PROMPT.md`; motor: `paradoxo_v3/motor.py`.
+
 O formato **Narração** (abaixo, MB-EP27) fica absorvido pelo Paradoxo: não se abre episódio novo como «Narração».
 
 Formato derivado **Narração** (desde 05/12/2026, `nucleo/DECISOES.md` 10:24): sem sala nem TV SAL; cartas reais em tela cheia, legenda palavra a palavra com etiqueta BURN/MANA, o Mana só em voz com «Lê a carta»; fecho «curte e segue o BINDER» em vez de «Comenta aí». Revisto às 15:25: visual igual ao Reel de referência (carta grande sobre a arte desfocada, voo de entrada, zoom com texto a verde, contador com golpes nomeados, leque + «SEGUINDO», sem coração). Referência: `episodios/ep27_uma_fetch_treze/` (`build.py` + `render2.py` + `sfx.py`).

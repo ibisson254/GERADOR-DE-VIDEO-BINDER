@@ -1,0 +1,10 @@
+Platinum Angel é JUSTO ou CHATO? Responde A ou B 👇
+
+Passo a passo:
+1. O Platinum Angel diz: «Você não pode perder o jogo e os seus oponentes não podem ganhar o jogo.»
+2. Com o anjo em jogo, menos dez de vida não te tira da partida. Você continua jogando.
+3. Se o anjo sair do jogo (removido, destruído, exilado), a vida negativa volta a contar: você perde assim que o jogo checar as ações de estado.
+
+Regra: Regras Completas 704.5a (jogador com 0 ou menos de vida perde o jogo). Ruling oficial do Platinum Angel (01/10/2009, via Scryfall): nenhum efeito do jogo te faz perder enquanto você controla o anjo; conceder continua valendo.
+
+Fontes: Oracle e rulings do Platinum Angel no Scryfall (conferidos a 09/12/2026); Regras Completas da Wizards.

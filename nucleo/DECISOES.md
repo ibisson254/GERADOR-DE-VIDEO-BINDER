@@ -2,6 +2,30 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 09/12/2026 (10:40 UTC) · Mana & Burn: Paradoxo V3 (reconstrução a partir do MB-EP13) e teste de 5 vídeos
+
+**Fundador (09/12/2026 10:40, «MANABURN PARADOXO RECONSTRUÇÃO V3»):** análise de 28 Reels (mediana de 1.322 views, *skip rate* de 43,5 %, tempo médio de 17,5 s em 47,5 s, 3 seguidores); o MB-EP13 carrega a série (*skip rate* de 27,7 %, 31 s, 205 seguidores). Reconstruir a partir dele. Prompt afinado e regras: **`manaburn/paradoxo_v3/PROMPT.md`**. Motor: `manaburn/paradoxo_v3/motor.py`.
+
+**Regra para os episódios novos do formato Paradoxo:**
+- Número ou paradoxo no quadro 0 e carta gigante até 2 s.
+- Payoff até 7 s.
+- A/B para escolher lado e «próximo paradoxo» no fim.
+- Duração de 18–25 s.
+- Um texto principal por vez e movimento a cada 0,7–1,2 s (conferido com `motor.py movimento`).
+- **Mana & Burn a reagir em frente à TV SAL inteira**, sem corte do chassi nem das laterais.
+
+**Substitui, só em episódios novos:**
+- O ponto 1 do Paradoxo de 08/12 («sem personagens, TV nem chassi»).
+- O ponto 7 (carta composta no scanner, `scan_comp.py`, e a exceção do MB-EP28 de 07/12 19:28): **só entra scanner real e limpo que resolva a pergunta**. Sem ele, o vídeo termina na carta e na pergunta, sem o fecho padrão, e o CTA do app fica na legenda. É uma exceção da frente à regra geral de fecho do `AGENTS.md`, que alarga a do MB-ESP06.
+
+**Teste:**
+- MB-EP31 a MB-EP35, com pautas livres e mecânicas diferentes.
+- Nada pago nas primeiras 24 h; leitura aos 7 dias.
+- Sucesso: *skip rate* mediano < 35 %, tempo médio > metade da duração, guardados ≥ 1 % e ≥ 3 vídeos com seguidores > 0.
+- O que passar vira série; um elemento que falhe duas vezes sai, com uma entrada nova aqui.
+
+**Não muda:** o formato Sofá, as vozes (Burn = Talis, Mana = Erik), a regra de que as vozes só se geram com autorização, a regra de nunca publicar, e os episódios publicados.
+
 ## 09/12/2026 · MB-ESP06 (especial Frank Miller): termina na carta, sem scanner nem fecho padrão
 
 **O quê:** o especial v2 (40 s) acaba na carta Fight to the Death com o nome e as datas; sem `outro_binder_916.mp4` e sem scanner.
