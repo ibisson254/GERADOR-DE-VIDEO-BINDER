@@ -9,7 +9,7 @@
 ## Ficha técnica (prompt §10.5)
 | | |
 |---|---|
-| Duração | 22,77 s de corpo + 3,87 s de fecho = 26,63 s (tempos estimados a 11,8 car/s; confere-se com a voz) |
+| Duração | 20,48 s de corpo + 3,87 s de fecho = 24,33 s (tempos estimados a 11,8 car/s com pausas; confere-se com a voz) |
 | Previsão conferida | PR-PAU02-01 «Sneaky Snacker NÃO será banida no Pauper no anúncio de B&R de 30/11/2026» → **CONFIRMADA** (anúncio oficial: Pauper «No changes») |
 | Nova aposta | PR-PAU03-01 «Sneaky Snacker continua legal no Pauper a 31/03/2027», grau 3/5. Critério: confirma se for legal a 31/03/2027; refuta se for banida em qualquer anúncio até lá |
 | Data de conferência | 31/03/2027 |
@@ -67,12 +67,47 @@
 - O som fixo de «previsão registrada» e de «erro de sistema» ainda não está gravado em `oraculo/assets/`. Por agora usam-se os efeitos sintetizados `carimbo` e `ui`, que saem sempre iguais.
 - O ficheiro oficial do logo Magic ainda falta: a capa usa o recortado de 16/11.
 
+## Revisão final de retenção (10/12/2026, 00h40), pedido do fundador às 00:02
+**O que mudou:**
+1. Saiu a tarja de prévia: `previa: null`.
+2. A carta real Sneaky Snacker aparece no quadro 0, à direita do TUBO, que fica inteiro. O fundo do recorte do TUBO é transparente (`aposta.carta_q0`).
+3. Compreensão para quem chega agora:
+   - o veredito diz «A SNACKER NÃO FOI BANIDA» (antes «FICOU»);
+   - selo «PREVISÃO PÚBLICA DE 23/11 · CONFIRMADA»;
+   - o bloco «EU DISSE» explica «não vai ser banida»;
+   - título «PLACAR DAS PREVISÕES DO TUBO»;
+   - «VOLTO DIA 31/03/2027».
+4. Consequência nova, falada e na legenda: «Se você joga de Snacker, não precisa tirar a carta do deck por causa deste anúncio.» A caixa não repete a frase. Mostra «CONTINUA LEGAL NO PAUPER / nada muda na sua lista» e, aos 2,6 s do bloco, «PRÓXIMO ANÚNCIO: COMEÇO DE 2027» (`consequencia_extra`), para o bloco não ficar parado.
+5. O placar segue 2·1·5 → 3·1·4 → 3·1·5, sem mudanças. A votação A CAI / B FICA e a data 31/03/2027 ficam.
+6. Duração: o corpo passa de 22,77 para 20,48 s (−2,3 s), cortando texto e não o ritmo da voz («Wizards, trinta de novembro» passa a «Pauper: sem mudanças», com a data no ecrã; sai «Volto dia trinta e um de março» da fala, que fica no ecrã). Total com o fecho: **24,33 s**. Payoff («FICOU») aos 3,6 s.
+7. A legenda do topo corta em três linhas, por isso a consequência foi dividida em duas legendas.
+8. Capa: «ACERTEI. / A SNACKER NÃO FOI BANIDA.», com o TUBO a 40 px da borda (`capa_tubo_x`) e o resto do modelo v3 igual.
+
+**BINDER no fim:** não existe gravação real do app a ler a Sneaky Snacker (procurei em `comum/outro/` e `comum/outro/scan/`). Ficou o fecho aprovado (Iron Man Armor), sem montar nenhuma ligação falsa entre as cartas. A narração não fala do scanner. Para trocar, é preciso gravar o app a ler a Snacker e passar por `comum/outro/gerar_fecho.py`.
+
+**QC (10/12/2026):**
+- `qc_video.py --frente tubo`: 24,33 s; P1 «quadros pretos 22,0–22,5 s», que é a transição do próprio fecho padrão. Nada mais.
+- Conferido a olho na folha `folha_contacto_previa.png`:
+  - o quadro 0 percebe-se sem áudio;
+  - a Snacker é identificável;
+  - o TUBO está inteiro;
+  - não há tarja;
+  - carta e narração batem certo;
+  - o placar está certo e a votação lê-se;
+  - o fecho clássico está lá.
+- Regressão dos episódios antigos: igual.
+
 ## Estilo clássico (09/12/2026, 23h55)
 - No motor, `CLASSICO` (com `aposta.estilo = "classico"`) põe nas cenas novas a chuva de código (`fundo(t)`) e a legenda da fala (`topo_fala`). Tira o glitch e o loop; o loop só existe com `sem_fecho`. O placar desce 110 px para dar lugar à legenda, e a consequência usa `consequencia_classico` («PRÓXIMO ANÚNCIO: / começo de 2027»), para a caixa não repetir a legenda.
 - A capa volta ao modelo v3 anterior: o TUBO aparece desconfiado e sem texto no ecrã (sem `capa_tela` nem `capa_tubo_x`).
 - QC (`--frente tubo`): o fecho está presente a olho. O preto aos 24,3–24,8 s é a transição do próprio fecho padrão. O P2 (26,6 s > 25 s) aparece porque o perfil novo do TUBO não conta com o fecho. Regressão: os 8 episódios antigos saem iguais.
 
-## Handoff (09/12/2026, 23h55)
+## Handoff (10/12/2026, 00h40)
+1. O fundador vê a prévia revista e autoriza (ou não) a voz (`faixa_elevenlabs.txt`).
+2. Com a voz: `mc_voz.py` → `voz_tempos` medidos (6 legendas, a 3.ª e a 4.ª da mesma frase); `mc_render.py … final`; QC ≤ 25 s.
+3. Confirmar se o estilo clássico vale para a série toda.
+
+## Handoff (09/12/2026, 23h55) · substituído
 1. O fundador vê a prévia no estilo clássico e autoriza (ou não) a voz.
 2. Com a voz: `mc_voz.py`, `mc_render.py … final`, QC; retirar `previa`.
 3. Confirmar se o estilo clássico vale para a série toda (aí `PROMPT_MESTRE_MONTAGEM.md` e `qc/perfis` mudam) ou só para o MC-PAU03.

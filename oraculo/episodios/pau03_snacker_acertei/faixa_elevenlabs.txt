@@ -1,8 +1,10 @@
-MC-PAU03 · locução do TUBO (por gerar; precisa de autorização do fundador). Antonio de Jesus (MK5tXPmT83J5SUlpUo4K), eleven_v4, uma geração; atempo 1,10 na montagem (mc_voz.py).
-Texto (245 caracteres, números por extenso; estimativa 22,8 s com pausas):
-Acertei. A Snacker ficou.
-Wizards, trinta de novembro: Pauper sem mudanças.
-Quem joga com ela, segue jogando.
-Placar: três acertos, um erro. Nova aposta: ela fica até trinta e um de março.
-Cai ou fica? Comenta A ou B. Volto dia trinta e um de março.
-Custo: correr estimate_only antes; referência MC-PAU02 (≈ 390 caracteres) = 416 créditos → este ≈ 260–300 créditos.
+MC-PAU03 · locução do TUBO (revisão de 10/12/2026; por gerar; precisa de autorização do fundador). Antonio de Jesus (MK5tXPmT83J5SUlpUo4K), eleven_v4, uma geração; atempo 1,10 na montagem (mc_voz.py), sem acelerar mais.
+Texto (233 caracteres, números por extenso; estimativa 20,5 s de corpo + 3,87 s de fecho = 24,3 s):
+Acertei: a Snacker não foi banida.
+Pauper: sem mudanças.
+Se você joga de Snacker, não precisa tirar a carta do deck por causa deste anúncio.
+Três acertos, um erro. Nova aposta: legal até trinta e um de março.
+Cai ou fica? Comenta A ou B.
+Na montagem, a terceira frase dá duas legendas (corte depois de «Snacker,»), como em dados/episodio.json.
+Se a voz real passar de 21,1 s de corpo, o total passa de 25 s: corta-se na montagem (pausas) e não no ritmo da voz.
+Custo: correr estimate_only antes; estimativa ≈ 250–280 créditos.

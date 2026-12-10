@@ -1,9 +1,9 @@
 {
- "_leia": "MC-PAU03 · prestação de contas da PR-PAU02-01 (CONFIRMADA) + nova aposta PR-PAU03-01. Formato «aposta» (PROMPT_MESTRE_MONTAGEM.md, 08/12/2026). Prévia: voz_tempos estimados a 11,8 caracteres/s (texto lido por extenso); com a voz, mc_voz.py substitui-os. Estilo clássico (fundador 09/12/2026 23:44): chuva de código, legenda da fala no topo e fecho do scanner; sem glitch nem loop.",
+ "_leia": "MC-PAU03 · prestação de contas da PR-PAU02-01 (CONFIRMADA) + nova aposta PR-PAU03-01. Estrutura «aposta», estilo clássico (fundador 09/12/2026 23:44). Revisão de retenção de 10/12/2026 00:02: carta no quadro 0, consequência nova, corpo ≤ 21,1 s (+ fecho 3,87 s ≤ 25 s), sem tarja de prévia. voz_tempos estimados a 11,8 car/s (com pausas); com a voz, mc_voz.py substitui-os.",
  "confirmado": true,
  "formato": "aposta",
  "ducking_db": 20,
- "previa": "PRÉVIA SEM VOZ · NÃO PUBLICAR",
+ "previa": null,
  "faixa": "META EM CURTO · PAUPER #4",
  "carta_A": "cartas/sneaky_snacker.png",
  "carta_B": "cartas/sneaky_snacker.png",
@@ -15,15 +15,15 @@
   ],
   "veredito": [
    "ACERTEI.",
-   "A SNACKER FICOU."
+   "A SNACKER NÃO FOI BANIDA."
   ],
-  "selo": "PREVISÃO DE 23/11 · CONFIRMADA",
+  "selo": "PREVISÃO PÚBLICA DE 23/11 · CONFIRMADA",
   "rodape": "META EM CURTO · PAUPER #4",
   "confronto": {
    "a": [
     "EU DISSE · 23/11",
     "FICA",
-    "previsão registrada",
+    "não vai ser banida",
     "pendente"
    ],
    "a_depois": "acerto",
@@ -74,33 +74,45 @@
    ]
   ],
   "volto": [
-   "VOLTO DIA 31/03",
+   "VOLTO DIA 31/03/2027",
    "PARA PRESTAR CONTAS"
   ],
   "loop": 0.35,
   "estilo": "classico",
   "consequencia_classico": [
-   "PRÓXIMO ANÚNCIO:",
-   "começo de 2027"
-  ]
+   "CONTINUA LEGAL NO PAUPER",
+   "nada muda na sua lista"
+  ],
+  "carta_q0": true,
+  "carta_q0_w": 430,
+  "carta_q0_tubo": 0.86,
+  "veredito_y": 1110,
+  "veredito_size": 106,
+  "consequencia_extra": [
+   2.6,
+   "PRÓXIMO ANÚNCIO: COMEÇO DE 2027"
+  ],
+  "placar_titulo": "PLACAR DAS PREVISÕES DO TUBO"
  },
  "frases": [
-  "ACERTEI. A SNACKER FICOU.",
-  "WIZARDS, 30 DE NOVEMBRO: PAUPER SEM MUDANÇAS.",
-  "QUEM JOGA COM ELA, SEGUE JOGANDO.",
-  "PLACAR: 3 ACERTOS, 1 ERRO. NOVA APOSTA: ELA FICA ATÉ 31 DE MARÇO.",
-  "CAI OU FICA? COMENTA A OU B. VOLTO DIA 31 DE MARÇO."
+  "ACERTEI: A SNACKER NÃO FOI BANIDA.",
+  "PAUPER: SEM MUDANÇAS.",
+  "SE VOCÊ JOGA DE SNACKER,",
+  "NÃO PRECISA TIRAR A CARTA DO DECK POR CAUSA DESTE ANÚNCIO.",
+  "3 ACERTOS, 1 ERRO. NOVA APOSTA: LEGAL ATÉ 31 DE MARÇO.",
+  "CAI OU FICA? COMENTA A OU B."
  ],
  "lidas": [
-  "Acertei. A Snacker ficou.",
-  "Wizards, trinta de novembro: Pauper sem mudanças.",
-  "Quem joga com ela, segue jogando.",
-  "Placar: três acertos, um erro. Nova aposta: ela fica até trinta e um de março.",
-  "Cai ou fica? Comenta A ou B. Volto dia trinta e um de março."
+  "Acertei: a Snacker não foi banida.",
+  "Pauper: sem mudanças.",
+  "Se você joga de Snacker,",
+  "não precisa tirar a carta do deck por causa deste anúncio.",
+  "Três acertos, um erro. Nova aposta: legal até trinta e um de março.",
+  "Cai ou fica? Comenta A ou B."
  ],
  "voz_cfg": {
   "atempo": 1.1,
-  "alvo_s": 22.0,
+  "alvo_s": 20.5,
   "pausa": 0.3,
   "pausa_min": 0.15
  },
@@ -113,32 +125,37 @@
  "voz_tempos": [
   [
    0.1,
-   2.22,
-   "ACERTEI. A SNACKER FICOU."
+   2.98,
+   "ACERTEI: A SNACKER NÃO FOI BANIDA."
   ],
   [
-   2.52,
-   6.67,
-   "WIZARDS, 30 DE NOVEMBRO: PAUPER SEM MUDANÇAS."
+   3.08,
+   4.86,
+   "PAUPER: SEM MUDANÇAS."
   ],
   [
-   6.97,
-   9.77,
-   "QUEM JOGA COM ELA, SEGUE JOGANDO."
+   4.96,
+   6.99,
+   "SE VOCÊ JOGA DE SNACKER,"
   ],
   [
-   10.07,
-   16.68,
-   "PLACAR: 3 ACERTOS, 1 ERRO. NOVA APOSTA: ELA FICA ATÉ 31 DE MARÇO."
+   7.01,
+   11.93,
+   "NÃO PRECISA TIRAR A CARTA DO DECK POR CAUSA DESTE ANÚNCIO."
   ],
   [
-   16.98,
-   22.06,
-   "CAI OU FICA? COMENTA A OU B. VOLTO DIA 31 DE MARÇO."
+   12.03,
+   17.71,
+   "3 ACERTOS, 1 ERRO. NOVA APOSTA: LEGAL ATÉ 31 DE MARÇO."
+  ],
+  [
+   17.81,
+   20.18,
+   "CAI OU FICA? COMENTA A OU B."
   ]
  ],
  "beats": {
-  "END": 22.76,
+  "END": 20.48,
   "DIF": 99
  },
  "seq": [
@@ -150,31 +167,31 @@
   [
    "@1-0.1",
    "confronto",
-   "@1+1.9"
+   "@1+0.55"
   ],
   [
    "@2-0.1",
    "consequencia"
   ],
   [
-   "@3-0.1",
+   "@4-0.1",
    "placar",
-   "@3+0.3",
-   "@3+2.5"
+   "@4+0.3",
+   "@4+2.0"
   ],
   [
-   "@4-0.1",
+   "@5-0.1",
    "ab",
-   "@4+2.3"
+   "@5+1.0"
   ]
  ],
  "abalos": [
   [
-   "@1+1.9",
+   "@1+0.55",
    6
   ],
   [
-   "@3+2.5",
+   "@4+2.0",
    5
   ]
  ],
@@ -185,17 +202,12 @@
    0.9
   ],
   [
-   0.06,
-   "ui",
-   0.5
-  ],
-  [
    "@1-0.1",
    "woosh",
    0.5
   ],
   [
-   "@1+1.9",
+   "@1+0.55",
    "carimbo",
    0.7
   ],
@@ -205,27 +217,32 @@
    0.5
   ],
   [
-   "@3-0.1",
+   "@2+2.5",
+   "tique",
+   0.5
+  ],
+  [
+   "@4-0.1",
    "woosh",
    0.5
   ],
   [
-   "@3+0.3",
+   "@4+0.3",
    "tique",
    0.6
   ],
   [
-   "@3+2.5",
+   "@4+2.0",
    "carimbo",
    0.8
   ],
   [
-   "@4-0.1",
+   "@5-0.1",
    "ui",
    0.5
   ],
   [
-   "@4+2.3",
+   "@5+1.0",
    "tique",
    0.5
   ]
@@ -234,9 +251,10 @@
  "capa_magic": true,
  "capa_parceiro": null,
  "capa_l1": "ACERTEI.",
- "capa_l2": "A SNACKER FICOU.",
+ "capa_l2": "A SNACKER NÃO FOI BANIDA.",
  "capa_foco": "3 × 1",
  "capa_unidade": "ACERTOS × ERROS · PLACAR DO TUBO",
  "saida": "MC_PAU03_FINAL.mp4",
- "saida_previa": "MC_PAU03_PREVIA_SEM_VOZ.mp4"
+ "saida_previa": "MC_PAU03_PREVIA_SEM_VOZ.mp4",
+ "capa_tubo_x": 40
 }

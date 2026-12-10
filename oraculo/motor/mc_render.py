@@ -1400,8 +1400,19 @@ def _tubo_perto(t, t0, expr, tela, z0=1.3, z1=1.24):
 def cena_veredito(t, i):
     """Quadro 0: TUBO a reagir em plano próximo + veredito dominante (AP['veredito'] = [linha grande, linha 2], AP['estado'])."""
     p = SEQ[i]; est = p[2] if len(p) > 2 else AP.get('estado', 'acerto'); col = _cor(est); tl = AP.get('tela', ['ACERTEI'])
-    im = _tubo_perto(t, p[0], 'confiante' if est != 'erro' else 'desconfiado', [(tl[0], 56, col)] + [(x, 32, WHITE) for x in tl[1:]])
-    caixa_cinza(im, AP.get('veredito', ['ACERTEI']), 1130, [est, 'neutro'], 118)
+    tela = [(tl[0], 56, col)] + [(x, 32, WHITE) for x in tl[1:]]
+    if AP.get('carta_q0'):                                             # MC-PAU03 (10/12/2026): a carta real já no quadro 0, ao lado do TUBO inteiro
+        tb = tubo_falando(t, 'confiante' if est != 'erro' else 'desconfiado', tela=tela).crop((200, 130, 860, 1450))
+        sc = AP.get('carta_q0_tubo', .86); tb = tb.resize((int(tb.width * sc), int(tb.height * sc)), Image.LANCZOS)
+        a = np.asarray(tb.convert('RGB')).astype(np.int16); bg = a[8:40, 8:40].reshape(-1, 3).mean(0)   # fundo da imagem-mestra → transparente
+        dist = np.abs(a - bg).sum(2); al = np.clip((dist - 18) * 9, 0, 255).astype(np.uint8)
+        m = Image.new('L', tb.size, 0); ImageDraw.Draw(m).rounded_rectangle((10, 10, tb.width - 10, tb.height - 10), 50, fill=255)
+        m = Image.fromarray(np.minimum(al, np.asarray(m.filter(ImageFilter.GaussianBlur(10)))))
+        im = fundo(t) if CLASSICO else fundo_aposta(t); im.paste(tb.convert('RGB'), (10, 210), m)
+        k = 1.0; cw = AP.get('carta_q0_w', 430); c = card_img('A', cw)   # parada desde o quadro 0 (sem salto)
+        c = c.rotate(-4, resample=Image.BICUBIC, expand=True); im.alpha_composite(c, (int(1080 - c.width - 22), int(400 + 20 * (1 - k))))
+    else: im = _tubo_perto(t, p[0], 'confiante' if est != 'erro' else 'desconfiado', tela)
+    caixa_cinza(im, AP.get('veredito', ['ACERTEI']), AP.get('veredito_y', 1130), [est, 'neutro'], AP.get('veredito_size', 118))
     d = ImageDraw.Draw(im, 'RGBA'); s = AP.get('selo', '')
     if s:
         f = fit(d, s, INTB, 34, 700); wd = d.textlength(s, font=f) + 44
@@ -1435,7 +1446,12 @@ def cena_consequencia(t, i):
     """Consequência na mesa: a carta grande e uma frase em caixa cinza (AP['consequencia'] = linhas, AP['consequencia_cor'])."""
     p = SEQ[i]; im = fundo_aposta(t); k = eio((t - p[0]) / .35); w = 470 + 40 * ease((t - p[0]) / 3)
     c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 430))
-    caixa_cinza(im, AP.get('consequencia_classico' if CLASSICO else 'consequencia', AP.get('consequencia', [])), 1140, AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
+    yb = caixa_cinza(im, AP.get('consequencia_classico' if CLASSICO else 'consequencia', AP.get('consequencia', [])), 1140, AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
+    ex = AP.get('consequencia_extra')                                  # segundo dado a meio do bloco (o bloco não fica parado)
+    if ex and t >= p[0] + ex[0]:
+        ke = eio((t - p[0] - ex[0]) / .3); de = ImageDraw.Draw(im, 'RGBA'); fe = fit(de, ex[1], INTB, 40, 860); we = de.textlength(ex[1], font=fe) + 50
+        de.rounded_rectangle((540 - we / 2, yb + 26, 540 + we / 2, yb + 92), 16, fill=(30, 22, 4, int(240 * ke)), outline=AMBER + (int(255 * ke),), width=3)
+        de.text((540, yb + 59), ex[1], font=fe, fill=AMBER + (int(255 * ke),), anchor='mm')
     rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
 def cena_placar(t, i):
     """Placar acumulado (AP['placar'] = {'antes': [a, e, p], 'meio': [...], 'depois': [...]}, tirado de ciclo.py placar) e a nova aposta.
