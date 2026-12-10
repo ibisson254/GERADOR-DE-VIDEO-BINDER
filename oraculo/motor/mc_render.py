@@ -1376,6 +1376,7 @@ def glitch(im, k, seed=0):
     return Image.fromarray(a)
 def rodape(im, txt=None):
     """Rodapé fixo da série (zona segura): META EM CURTO + ID da aposta."""
+    if 'rodape' in AP and not AP['rodape'] and not txt: return             # rodapé desligado (MC-PAU03, 10/12: texto redundante)
     d = ImageDraw.Draw(im, 'RGBA'); s = txt or AP.get('rodape', 'META EM CURTO')
     d.rounded_rectangle((80, 1500, 1000, 1556), 12, fill=(5, 10, 16, 225))
     d.text((540, 1528), s, font=fit(d, s, INTB, 34, 880), fill=(180, 196, 202), anchor='mm')
@@ -1423,13 +1424,31 @@ def cena_veredito(t, i):
     rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA'))
     k = 0.0 if t < 0.06 else max(0, 1 - (t - 0.06) / 0.3)            # glitch curto logo depois do quadro 0 (o quadro 0 fica limpo)
     return glitch(im, k, int(t * 30))
+def luz_atras(im, box, t, col=None):
+    """Contraluz: halo e raios suaves que saem de trás da carta (desenhar ANTES da carta). AP['luz'] = cor; pulsa devagar."""
+    if not AP.get('luz'): return
+    col = col or tuple(AP['luz']); x0, y0, x1, y1 = box; cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; w, h = x1 - x0, y1 - y0
+    pu = .85 + .15 * math.sin(t * 2.4); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    for k, a in ((1.55, 50), (1.28, 90), (1.1, 140)):
+        d.ellipse((cx - w * k / 2, cy - h * k / 2, cx + w * k / 2, cy + h * k / 2), fill=col + (int(a * pu),))
+    L = L.filter(ImageFilter.GaussianBlur(max(30, w / 7)))
+    R = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dr = ImageDraw.Draw(R); n = 14; rr = max(w, h) * 1.05; ang0 = t * 0.25
+    for j in range(n):
+        a1 = ang0 + j * 2 * math.pi / n; a2 = a1 + math.pi / n * .45
+        dr.polygon([(cx, cy), (cx + rr * math.cos(a1), cy + rr * math.sin(a1)), (cx + rr * math.cos(a2), cy + rr * math.sin(a2))], fill=col + (int(38 * pu),))
+    R = R.filter(ImageFilter.GaussianBlur(10)); im.alpha_composite(R); im.alpha_composite(L)
+def card_luz(im, w, x, y, t):
+    """Carta grande com contraluz; devolve a caixa ocupada."""
+    c = card_img('A', w); luz_atras(im, (x, y, x + c.width, y + c.height), t); im.alpha_composite(c, (int(x), int(y))); return (x, y, x + c.width, y + c.height)
 def cena_heroi(t, i):
     """Quadro 0 (MC-PAU03, 10/12/2026): a carta real gigante tem a hierarquia toda enquanto o TUBO fala (só voz);
     carimbo do veredito por cima (AP['carimbo']) e selo por baixo. A seguir, `tubo_abertura` leva a carta para o ecrã do TUBO."""
     p = SEQ[i]; im = fundo(t) if CLASSICO else fundo_aposta(t); est = AP.get('estado', 'acerto'); col = _cor(est)
     hx, hy, hw = AP.get('heroi', (150, 420, 780)); z = 1 + 0.03 * ease((t - p[0]) / 2.5); w = hw * z
-    c = card_img('A', w); im.alpha_composite(c, (int(hx + hw / 2 - c.width / 2), int(hy + (hw * 1040 / 745) / 2 - c.height / 2)))
-    glow_box(im, (int(hx), int(hy), int(hx + hw), int(hy + hw * 1040 / 745)))
+    c = card_img('A', w); cx0, cy0 = int(hx + hw / 2 - c.width / 2), int(hy + (hw * 1040 / 745) / 2 - c.height / 2)
+    if AP.get('luz'): luz_atras(im, (cx0, cy0, cx0 + c.width, cy0 + c.height), t)
+    im.alpha_composite(c, (cx0, cy0))
+    if not AP.get('luz'): glow_box(im, (int(hx), int(hy), int(hx + hw), int(hy + hw * 1040 / 745)))
     cb = AP.get('carimbo')
     if cb:                                                             # carimbo: já no quadro 0, assenta em 0,18 s
         ks = 1 + 0.18 * max(0, 1 - (t - p[0]) / .18); f = F(INTB, int(AP.get('carimbo_size', 150) * ks))
@@ -1446,7 +1465,10 @@ def cena_heroi(t, i):
 def cena_confronto(t, i):
     """Prova: a carta da aposta e dois blocos em confronto (AP['confronto'] = {'a': [rótulo, grande, sub, estado], 'b': [...]}); p[2] = entrada do B."""
     p = SEQ[i]; im = fundo_aposta(t); cf = AP.get('confronto', {}); tb = p[2] if len(p) > 2 else p[0] + 1.0
-    k = eio((t - p[0]) / .35); cw0 = AP.get('confronto_carta_w', 330); w = cw0 + 30 * k; c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), AP.get('confronto_carta_y', 440)))
+    k = eio((t - p[0]) / .35); cw0 = AP.get('confronto_carta_w', 330); w = cw0 + 30 * k; cy = AP.get('confronto_carta_y', 440)
+    if AP.get('luz'): card_luz(im, w, 540 - w / 2, cy, t)
+    else: c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), cy))
+    bh = AP.get('confronto_box_h', 330)
     by = AP.get('confronto_y', 960)
     d = ImageDraw.Draw(im, 'RGBA')
     for j, key in enumerate(('a', 'b')):
@@ -1455,21 +1477,24 @@ def cena_confronto(t, i):
         if kk <= 0: continue
         if j == 0 and t >= tb and cf.get('a_depois'): est = cf['a_depois']           # a previsão muda de cor quando chega o resultado
         col = _cor(est); x0 = 80 if j == 0 else 556; y0 = by + 30 * (1 - kk)
-        d.rounded_rectangle((x0, y0, x0 + 444, y0 + 330), 22, fill=(8, 14, 18, int(245 * kk)), outline=col + (int(255 * kk),), width=5)
-        d.text((x0 + 222, y0 + 52), rot, font=fit(d, rot, INTB, 34, 400), fill=(190, 205, 210, int(255 * kk)), anchor='mm')
-        d.text((x0 + 222, y0 + 165), big, font=fit(d, big, INTB, int(120 * (1.15 - .15 * kk)), 400), fill=col + (int(255 * kk),), anchor='mm')
-        d.text((x0 + 222, y0 + 272), sub, font=fit(d, sub, INTB, 30, 400), fill=WHITE + (int(255 * kk),), anchor='mm')
+        d.rounded_rectangle((x0, y0, x0 + 444, y0 + bh), 22, fill=(8, 14, 18, int(245 * kk)), outline=col + (int(255 * kk),), width=5)
+        d.text((x0 + 222, y0 + 52 * bh / 330), rot, font=fit(d, rot, INTB, 34, 400), fill=(190, 205, 210, int(255 * kk)), anchor='mm')
+        d.text((x0 + 222, y0 + (165 if sub else bh * .62)), big, font=fit(d, big, INTB, int(120 * (1.15 - .15 * kk)), 400), fill=col + (int(255 * kk),), anchor='mm')
+        if sub: d.text((x0 + 222, y0 + 272), sub, font=fit(d, sub, INTB, 30, 400), fill=WHITE + (int(255 * kk),), anchor='mm')
     if t >= tb + .2 and cf.get('meio'):
-        km = eio((t - tb - .2) / .2); s = cf['meio']; d.ellipse((540 - 44, by + 121 - 44, 540 + 44, by + 121 + 44), fill=(5, 10, 16, int(255 * km)), outline=PH + (int(255 * km),), width=4)
-        d.text((540, by + 121), s, font=F(INTB, 52), fill=PH + (int(255 * km),), anchor='mm')
+        km = eio((t - tb - .2) / .2); s = cf['meio']; d.ellipse((540 - 44, by + bh * .55 - 44, 540 + 44, by + bh * .55 + 44), fill=(5, 10, 16, int(255 * km)), outline=PH + (int(255 * km),), width=4)
+        d.text((540, by + bh * .55), s, font=F(INTB, 52), fill=PH + (int(255 * km),), anchor='mm')
     fc = AP.get('fonte_curta')                                         # fonte curta só no plano da prova; metodologia no comentário
     if fc: d.text((540, 330), fc, font=fit(d, fc, INTB, 34, 900), fill=(170, 186, 192), anchor='mm')
     rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
 def cena_consequencia(t, i):
     """Consequência na mesa: a carta grande e uma frase em caixa cinza (AP['consequencia'] = linhas, AP['consequencia_cor'])."""
     p = SEQ[i]; im = fundo_aposta(t); k = eio((t - p[0]) / .35); w = AP.get('consequencia_carta_w', 470) + 40 * ease((t - p[0]) / 3)
-    c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 430))
-    yb = caixa_cinza(im, AP.get('consequencia_classico' if CLASSICO else 'consequencia', AP.get('consequencia', [])), AP.get('consequencia_box_y', 1140), AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
+    if AP.get('luz'): bx = card_luz(im, w, 540 - w / 2, AP.get('consequencia_carta_y', 430), t)
+    else: c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 430))
+    linhas = AP.get('consequencia_classico' if CLASSICO else 'consequencia', AP.get('consequencia', []))
+    if not linhas: yb = AP.get('consequencia_box_y', 1140) - 26                 # sem caixa: só o dado extra (a legenda já diz a frase)
+    else: yb = caixa_cinza(im, linhas, AP.get('consequencia_box_y', 1140), AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
     ex = AP.get('consequencia_extra')                                  # segundo dado a meio do bloco (o bloco não fica parado)
     if ex and t >= p[0] + ex[0]:
         ke = eio((t - p[0] - ex[0]) / .3); de = ImageDraw.Draw(im, 'RGBA'); fe = fit(de, ex[1], INTB, 40, 860); we = de.textlength(ex[1], font=fe) + 50
@@ -1490,7 +1515,17 @@ def cena_placar(t, i):
         z = 1 + (0.22 * max(0, 1 - (t - t_m) / .35) if mud and t >= t_m else 0)
         d.text((x, 690 + dy), str(est[j]), font=F(INTB, int(190 * z)), fill=col, anchor='mm')
         d.text((x, 830 + dy), rot, font=fit(d, rot, INTB, 40, 290), fill=col, anchor='mm')
-    if t >= tn:
+    if t >= tn and AP.get('nova_carta'):                              # a nova aposta é sobre a carta: a carta entra grande com contraluz âmbar
+        kc = eio((t - tn) / .3); nw, ny = AP['nova_carta']; nv = AP.get('nova', [])
+        L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); x = 540 - nw / 2; yy = ny + 40 * (1 - kc)
+        c = card_img('A', nw); luz_atras(L, (x, yy, x + c.width, yy + c.height), t, AMBER); L.alpha_composite(c, (int(x), int(yy)))
+        dl = ImageDraw.Draw(L, 'RGBA')
+        if nv:
+            f = fit(dl, nv[0], INTB, 44, 860); wv = dl.textlength(nv[0], font=f) + 50; yv = yy - 78
+            dl.rounded_rectangle((540 - wv / 2, yv, 540 + wv / 2, yv + 64), 16, fill=(30, 22, 4, 245), outline=AMBER + (255,), width=4)
+            dl.text((540, yv + 32), nv[0], font=f, fill=AMBER, anchor='mm')
+        a_ = L.getchannel('A').point(lambda v: int(v * kc)); L.putalpha(a_); im.alpha_composite(L)
+    elif t >= tn:
         kc = eio((t - tn) / .3); nv = AP.get('nova', [])
         y = 980 + dy + 30 * (1 - kc); d.rounded_rectangle((90, y, 990, y + 80 + 78 * max(1, len(nv) - 1)), 22, fill=(30, 22, 4, int(245 * kc)), outline=AMBER + (int(255 * kc),), width=5)
         for j, s in enumerate(nv):

@@ -67,6 +67,17 @@
 - O som fixo de «previsão registrada» e de «erro de sistema» ainda não está gravado em `oraculo/assets/`. Por agora usam-se os efeitos sintetizados `carimbo` e `ui`, que saem sempre iguais.
 - O ficheiro oficial do logo Magic ainda falta: a capa usa o recortado de 16/11.
 
+## Contraluz, menos texto e carta sempre grande (10/12/2026, 01h20), pedido do fundador às 00:39
+- **Contraluz** (`luz_atras`, `aposta.luz`): halo e 14 raios suaves que saem de trás da carta e pulsam devagar. Aparece na carta-herói, no confronto e na consequência (verde) e na nova aposta (âmbar). Substitui o contorno verde.
+- **Texto redundante retirado:**
+  - selo «PREVISÃO DE 23/11» (o «confirmada» repetia o ACERTEI);
+  - no confronto saem as linhas pequenas «não vai ser banida» e «Pauper: sem mudanças», porque a legenda diz o mesmo; os blocos ficam com data + FICA / FICOU;
+  - na consequência sai a caixa «Continua legal / nada muda», que repetia a legenda; fica só «PRÓXIMO ANÚNCIO: COMEÇO DE 2027», que é informação nova;
+  - sai o rodapé «META EM CURTO · PAUPER #4» de todas as cenas (`rodape: null`), que fica na capa;
+  - o título do placar volta a «PLACAR DO TUBO».
+- **Carta maior:** 780 px na abertura, 560 px no confronto (blocos de 230 px mais abaixo), 670 px na consequência (abaixo da legenda de três linhas, sem tapar o nome) e 345 px na nova aposta, debaixo do placar, com «NOVA APOSTA · ATÉ 31/03/2027» (`nova_carta`).
+- QC: 24,33 s; só o P1 do fecho padrão.
+
 ## Carta-herói e mergulho (10/12/2026, 01h00), pedido do fundador às 00:23
 - **0–2,55 s · `heroi`:** a carta real ocupa o ecrã (780 px de largura). Leva o carimbo verde «ACERTEI» já no quadro 0, a assentar em 0,18 s, sobre a linha de tipo para não tapar a arte. Por baixo, o selo «PREVISÃO PÚBLICA DE 23/11 · CONFIRMADA». O TUBO só se ouve; a legenda da fala fica no topo.
 - **2,55–3,30 s · `tubo_abertura` (a cena antiga):** a carta encolhe para o lado do TUBO, que reage com os olhos («confiante»). Aos 2,7 s voa para o ecrã dele, com rasto e flash verde, e aos 3,05 s a câmara mergulha no terminal. O motor só ganhou o ramo «vem da carta-herói».

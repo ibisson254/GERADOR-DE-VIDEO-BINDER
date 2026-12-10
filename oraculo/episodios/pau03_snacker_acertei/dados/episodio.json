@@ -17,20 +17,20 @@
    "ACERTEI.",
    "A SNACKER NÃO FOI BANIDA."
   ],
-  "selo": "PREVISÃO PÚBLICA DE 23/11 · CONFIRMADA",
-  "rodape": "META EM CURTO · PAUPER #4",
+  "selo": "PREVISÃO DE 23/11",
+  "rodape": null,
   "confronto": {
    "a": [
     "EU DISSE · 23/11",
     "FICA",
-    "não vai ser banida",
+    "",
     "pendente"
    ],
    "a_depois": "acerto",
    "b": [
     "WIZARDS · 30/11",
     "FICOU",
-    "Pauper: sem mudanças",
+    "",
     "acerto"
    ],
    "meio": "="
@@ -57,8 +57,7 @@
    ]
   },
   "nova": [
-   "NOVA APOSTA · PR-PAU03-01",
-   "SNACKER LEGAL ATÉ 31/03/2027"
+   "NOVA APOSTA · ATÉ 31/03/2027"
   ],
   "tela_ab": [],
   "ab": [
@@ -77,17 +76,14 @@
   ],
   "loop": 0.35,
   "estilo": "classico",
-  "consequencia_classico": [
-   "CONTINUA LEGAL NO PAUPER",
-   "nada muda na sua lista"
-  ],
+  "consequencia_classico": [],
   "veredito_y": 1110,
   "veredito_size": 106,
   "consequencia_extra": [
    2.6,
    "PRÓXIMO ANÚNCIO: COMEÇO DE 2027"
   ],
-  "placar_titulo": "PLACAR DAS PREVISÕES DO TUBO",
+  "placar_titulo": "PLACAR DO TUBO",
   "heroi": [
    150,
    420,
@@ -96,13 +92,24 @@
   "carimbo": "ACERTEI",
   "carimbo_rot": 6,
   "carimbo_y": 0.555,
-  "confronto_carta_w": 420,
-  "confronto_carta_y": 400,
-  "confronto_y": 1030,
-  "consequencia_carta_w": 540,
-  "consequencia_box_y": 1215,
+  "confronto_carta_w": 560,
+  "confronto_carta_y": 360,
+  "confronto_y": 1190,
+  "consequencia_carta_w": 670,
+  "consequencia_box_y": 1450,
   "ab_expr": "confiante",
-  "carimbo_size": 128
+  "carimbo_size": 128,
+  "luz": [
+   120,
+   255,
+   150
+  ],
+  "confronto_box_h": 230,
+  "consequencia_carta_y": 475,
+  "nova_carta": [
+   345,
+   1125
+  ]
  },
  "frases": [
   "ACERTEI: A SNACKER NÃO FOI BANIDA.",
