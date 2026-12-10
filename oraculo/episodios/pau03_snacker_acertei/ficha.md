@@ -67,6 +67,12 @@
 - O som fixo de «previsão registrada» e de «erro de sistema» ainda não está gravado em `oraculo/assets/`. Por agora usam-se os efeitos sintetizados `carimbo` e `ui`, que saem sempre iguais.
 - O ficheiro oficial do logo Magic ainda falta: a capa usa o recortado de 16/11.
 
+## Brilho da referência e LED que fala (10/12/2026, 02h00), pedido do fundador às 01:14 (vídeo de referência)
+- **Brilho** (`luz_estilo: "borda"`, `luz: "auto"`): halo justo à borda da carta, na cor da moldura, tirada da própria carta (`cor_carta`; dourado na Snacker), sem raios. Substitui a contraluz com raios. A nova aposta continua cor de âmbar, que é a cor de pendente.
+- **Feedback visual na entrada** (como na referência): quando uma carta entra, o halo acende cerca de 2,4× e alarga, e a carta cresce 5–6 %, e tudo assenta em 0,3–0,45 s. Acontece no quadro 0, no confronto (3,3 s), na consequência e na nova aposta. O quadro 0 já lê bem com o impulso.
+- **LED do TUBO:** no v2 acende e apaga com a fala. No render final usa o envelope da voz real (`ENV`, que já existia); na prévia usa um envelope de sílabas a cerca de 6,5 Hz nas falas (`led_previa: true`). Apagado vai a verde-escuro e no pico a verde-claro com halo.
+- QC: 24,33 s; só o P1 do fecho padrão. Regressão dos 8 episódios antigos: igual.
+
 ## TUBO novo e contraluz discreta (10/12/2026, 01h40), pedido do fundador às 00:57
 - **TUBO v2:** passa a ser o padrão. A geometria nova (ecrã 487–746 × 553–805, olhos e LED) ficou praticamente no mesmo sítio da v1, por isso as cenas, o voo para o ecrã, o mergulho e a capa encaixam sem mudar layouts. Conferi de perto: as pálpebras do «confiante» caem sobre os olhos novos e a chuva corre no vidro.
 - **Contraluz:** `luz_int` 0,42, `luz_raios` 0,3, `luz_alcance` 0,6, verde mais suave, pulso lento. É um halo baixo, sem raios marcados.

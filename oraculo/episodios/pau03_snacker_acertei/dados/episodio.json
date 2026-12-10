@@ -99,20 +99,15 @@
   "consequencia_box_y": 1450,
   "ab_expr": "confiante",
   "carimbo_size": 128,
-  "luz": [
-   150,
-   255,
-   190
-  ],
+  "luz": "auto",
   "confronto_box_h": 230,
   "consequencia_carta_y": 475,
   "nova_carta": [
    345,
    1125
   ],
-  "luz_int": 0.42,
-  "luz_raios": 0.3,
-  "luz_alcance": 0.6
+  "luz_int": 0.85,
+  "luz_estilo": "borda"
  },
  "frases": [
   "ACERTEI: A SNACKER NÃO FOI BANIDA.",
@@ -287,5 +282,6 @@
  "saida": "MC_PAU03_FINAL.mp4",
  "saida_previa": "MC_PAU03_PREVIA_SEM_VOZ.mp4",
  "capa_tubo_x": 40,
- "tubo": "v2"
+ "tubo": "v2",
+ "led_previa": true
 }

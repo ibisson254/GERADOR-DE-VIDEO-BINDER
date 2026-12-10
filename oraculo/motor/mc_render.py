@@ -97,7 +97,7 @@ MASTER = Image.open(K + 'oraculo/assets/tubo_mestra_916.png').convert('RGB')
 if D.get('tubo') == 'v2':                      # design novo do TUBO (fundador, 10/12/2026 00:57; padrão daqui para frente): mesma chuva e expressões
     MASTER = Image.open(K + 'oraculo/assets/tubo_mestra_v2_916.png').convert('RGB')
     _g = json.load(open(K + 'oraculo/assets/tubo_mestra_v2.json'))
-    SCR = tuple(_g['SCR']); SCX, SCY = (SCR[0] + SCR[2]) / 2, (SCR[1] + SCR[3]) / 2; EYES = [tuple(e) for e in _g['EYES']]; LED = tuple(_g['LED'])
+    SCR = tuple(_g['SCR']); SCX, SCY = (SCR[0] + SCR[2]) / 2, (SCR[1] + SCR[3]) / 2; EYES = [tuple(e) for e in _g['EYES']]; LED = tuple(int(round(x)) for x in _g['LED'])
 rain = [dict(x=x, y=rng.uniform(0, 300), v=rng.uniform(40, 90)) for x in range(500, 736, 14)]
 def tubo_frame(t, expr='analitico', zoom=1.0, tela=None):
     im = MASTER.copy(); d = ImageDraw.Draw(im, 'RGBA'); fs = F(MONO, 13)
@@ -570,6 +570,12 @@ ENV = None
 def _led(im, t):
     if ENV is None: return
     fi = int(t * FPS); a = min(1, float(ENV[fi])) if fi < len(ENV) else 0
+    if D.get('tubo') == 'v2':                                         # TUBO v2 (10/12/2026): o LED acende e apaga com a fala (sílabas)
+        dim, hi = (25, 70, 50), (190, 255, 220); c = tuple(int(dim[j] + (hi[j] - dim[j]) * a) for j in range(3))
+        g = Image.new('RGBA', (160, 160), (0, 0, 0, 0)); rr = 12 + 26 * a
+        ImageDraw.Draw(g).ellipse((80 - rr, 80 - rr, 80 + rr, 80 + rr), fill=(30, 230, 140, int(255 * a)))
+        g = g.filter(ImageFilter.GaussianBlur(12)); im.paste(g, (LED[0] - 80, LED[1] - 80), g)
+        ImageDraw.Draw(im).ellipse((LED[0] - 7, LED[1] - 7, LED[0] + 7, LED[1] + 7), fill=c); return
     if a < 0.04: return
     g = Image.new('RGBA', (120, 120), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((40, 40, 80, 80), fill=(16, 185, 129, int(220 * a)))
     g = g.filter(ImageFilter.GaussianBlur(14)); im.paste(g, (LED[0] - 60, LED[1] - 60), g)
@@ -1428,9 +1434,30 @@ def cena_veredito(t, i):
     rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA'))
     k = 0.0 if t < 0.06 else max(0, 1 - (t - 0.06) / 0.3)            # glitch curto logo depois do quadro 0 (o quadro 0 fica limpo)
     return glitch(im, k, int(t * 30))
-def luz_atras(im, box, t, col=None):
-    """Contraluz: halo e raios suaves que saem de trás da carta (desenhar ANTES da carta). AP['luz'] = cor; pulsa devagar."""
+_COR_CARTA = {}
+def cor_carta(lado='A'):
+    """Cor dominante da moldura da carta (anel entre 3 % e 9 % da borda, sem pretos), com mais saturação: para o halo."""
+    if lado in _COR_CARTA: return _COR_CARTA[lado]
+    a = np.asarray(card_img(lado, 300).convert('RGB')).astype(float); h, w = a.shape[:2]
+    m = np.zeros((h, w), bool); i0, i1 = int(w * .03), int(w * .09)
+    m[i0:h - i0, i0:i1] = m[i0:h - i0, w - i1:w - i0] = True
+    px = a[m]; px = px[px.sum(1) > 120]; c = np.median(px, 0) if len(px) else np.array([200, 200, 200])
+    g = c.mean(); c = np.clip(g + (c - g) * 1.6, 0, 255); c = c * (235 / max(1, c.max()))
+    _COR_CARTA[lado] = tuple(int(x) for x in c); return _COR_CARTA[lado]
+def luz_borda(im, box, t, col, t0=None):
+    """Brilho da referência do fundador (10/12/2026): halo justo à borda da carta, na cor da carta, sem raios; na entrada (t0)
+    acende forte e assenta em 0,45 s (feedback visual)."""
+    x0, y0, x1, y1 = box; w = x1 - x0; kp = max(0.0, 1 - (t - t0) / .45) if t0 is not None and t >= t0 else 0.0
+    fi = AP.get('luz_int', 1.0); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L); r = w * .05
+    for e, a, b in ((w * .07 + 40 * kp, 120, 34), (w * .025 + 14 * kp, 200, 10)):
+        d.rounded_rectangle((x0 - e, y0 - e, x1 + e, y1 + e), r + e, fill=col + (int(min(255, a * fi * (1 + 1.4 * kp))),))
+    L = L.filter(ImageFilter.GaussianBlur(max(10, w * .045))); im.alpha_composite(L)
+def luz_atras(im, box, t, col=None, t0=None):
+    """Contraluz: halo e raios suaves que saem de trás da carta (desenhar ANTES da carta). AP['luz'] = cor; pulsa devagar.
+    Com AP['luz_estilo'] = 'borda': brilho justo à borda, na cor da carta (AP['luz'] = 'auto'), com impulso na entrada."""
     if not AP.get('luz'): return
+    if AP.get('luz_estilo') == 'borda':
+        return luz_borda(im, box, t, col or (cor_carta() if AP['luz'] == 'auto' else tuple(AP['luz'])), t0)
     col = col or tuple(AP['luz']); x0, y0, x1, y1 = box; cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; w, h = x1 - x0, y1 - y0
     fi, fr, ex = AP.get('luz_int', 1.0), AP.get('luz_raios', 1.0), AP.get('luz_alcance', 1.0)   # 10/12: versão discreta por parâmetros
     pu = .85 + .15 * math.sin(t * 2.4) if fi >= 1 else .93 + .07 * math.sin(t * 1.6); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
@@ -1442,16 +1469,19 @@ def luz_atras(im, box, t, col=None):
         a1 = ang0 + j * 2 * math.pi / n; a2 = a1 + math.pi / n * .45
         if fr > 0: dr.polygon([(cx, cy), (cx + rr * math.cos(a1), cy + rr * math.sin(a1)), (cx + rr * math.cos(a2), cy + rr * math.sin(a2))], fill=col + (int(38 * pu * fr),))
     R = R.filter(ImageFilter.GaussianBlur(10 if fr >= 1 else 22)); im.alpha_composite(R); im.alpha_composite(L)
-def card_luz(im, w, x, y, t):
-    """Carta grande com contraluz; devolve a caixa ocupada."""
-    c = card_img('A', w); luz_atras(im, (x, y, x + c.width, y + c.height), t); im.alpha_composite(c, (int(x), int(y))); return (x, y, x + c.width, y + c.height)
+def card_luz(im, w, x, y, t, t0=None):
+    """Carta grande com contraluz; com t0, a entrada tem impulso de luz e de escala (+6 % → 0 em 0,3 s). Devolve a caixa ocupada."""
+    if t0 is not None and AP.get('luz_estilo') == 'borda' and t >= t0:
+        z = 1 + .06 * max(0.0, 1 - (t - t0) / .3); w2 = w * z; x, y = x - (w2 - w) / 2, y - (w2 - w) * 1040 / 745 / 2; w = w2
+    c = card_img('A', w); luz_atras(im, (x, y, x + c.width, y + c.height), t, t0=t0); im.alpha_composite(c, (int(x), int(y))); return (x, y, x + c.width, y + c.height)
 def cena_heroi(t, i):
     """Quadro 0 (MC-PAU03, 10/12/2026): a carta real gigante tem a hierarquia toda enquanto o TUBO fala (só voz);
     carimbo do veredito por cima (AP['carimbo']) e selo por baixo. A seguir, `tubo_abertura` leva a carta para o ecrã do TUBO."""
     p = SEQ[i]; im = fundo(t) if CLASSICO else fundo_aposta(t); est = AP.get('estado', 'acerto'); col = _cor(est)
     hx, hy, hw = AP.get('heroi', (150, 420, 780)); z = 1 + 0.03 * ease((t - p[0]) / 2.5); w = hw * z
+    if AP.get('luz_estilo') == 'borda': w *= 1 + .05 * max(0.0, 1 - (t - p[0]) / .3)    # impulso de entrada (o quadro 0 já lê bem)
     c = card_img('A', w); cx0, cy0 = int(hx + hw / 2 - c.width / 2), int(hy + (hw * 1040 / 745) / 2 - c.height / 2)
-    if AP.get('luz'): luz_atras(im, (cx0, cy0, cx0 + c.width, cy0 + c.height), t)
+    if AP.get('luz'): luz_atras(im, (cx0, cy0, cx0 + c.width, cy0 + c.height), t, t0=p[0])
     im.alpha_composite(c, (cx0, cy0))
     if not AP.get('luz'): glow_box(im, (int(hx), int(hy), int(hx + hw), int(hy + hw * 1040 / 745)))
     cb = AP.get('carimbo')
@@ -1471,7 +1501,7 @@ def cena_confronto(t, i):
     """Prova: a carta da aposta e dois blocos em confronto (AP['confronto'] = {'a': [rótulo, grande, sub, estado], 'b': [...]}); p[2] = entrada do B."""
     p = SEQ[i]; im = fundo_aposta(t); cf = AP.get('confronto', {}); tb = p[2] if len(p) > 2 else p[0] + 1.0
     k = eio((t - p[0]) / .35); cw0 = AP.get('confronto_carta_w', 330); w = cw0 + 30 * k; cy = AP.get('confronto_carta_y', 440)
-    if AP.get('luz'): card_luz(im, w, 540 - w / 2, cy, t)
+    if AP.get('luz'): card_luz(im, w, 540 - w / 2, cy, t, p[0])
     else: c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), cy))
     bh = AP.get('confronto_box_h', 330)
     by = AP.get('confronto_y', 960)
@@ -1495,7 +1525,7 @@ def cena_confronto(t, i):
 def cena_consequencia(t, i):
     """Consequência na mesa: a carta grande e uma frase em caixa cinza (AP['consequencia'] = linhas, AP['consequencia_cor'])."""
     p = SEQ[i]; im = fundo_aposta(t); k = eio((t - p[0]) / .35); w = AP.get('consequencia_carta_w', 470) + 40 * ease((t - p[0]) / 3)
-    if AP.get('luz'): bx = card_luz(im, w, 540 - w / 2, AP.get('consequencia_carta_y', 430), t)
+    if AP.get('luz'): bx = card_luz(im, w, 540 - w / 2, AP.get('consequencia_carta_y', 430), t, p[0])
     else: c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 430))
     linhas = AP.get('consequencia_classico' if CLASSICO else 'consequencia', AP.get('consequencia', []))
     if not linhas: yb = AP.get('consequencia_box_y', 1140) - 26                 # sem caixa: só o dado extra (a legenda já diz a frase)
@@ -1523,7 +1553,7 @@ def cena_placar(t, i):
     if t >= tn and AP.get('nova_carta'):                              # a nova aposta é sobre a carta: a carta entra grande com contraluz âmbar
         kc = eio((t - tn) / .3); nw, ny = AP['nova_carta']; nv = AP.get('nova', [])
         L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); x = 540 - nw / 2; yy = ny + 40 * (1 - kc)
-        c = card_img('A', nw); luz_atras(L, (x, yy, x + c.width, yy + c.height), t, AMBER); L.alpha_composite(c, (int(x), int(yy)))
+        c = card_img('A', nw); luz_atras(L, (x, yy, x + c.width, yy + c.height), t, AMBER, t0=tn); L.alpha_composite(c, (int(x), int(yy)))
         dl = ImageDraw.Draw(L, 'RGBA')
         if nv:
             f = fit(dl, nv[0], INTB, 44, 860); wv = dl.textlength(nv[0], font=f) + 50; yv = yy - 78
@@ -1752,6 +1782,11 @@ if __name__ == '__main__':
         _e = np.array([np.sqrt((_v[j * _h:(j + 1) * _h] ** 2).mean()) for j in range(len(_v) // _h)])
         ENV = _e / (np.percentile(_e[_e > 0.005], 95) if (_e > 0.005).any() else 1)
         render(D.get('saida', 'MC_FINAL.mp4'), audio_final(ARGS[0]))
+    elif MODO in ('stills', 'previa') and D.get('led_previa') and ENV is None:   # prévia sem voz: o LED pisca nas falas (sílabas ≈ 6,5 Hz)
+        _n = int((BEAT['END'] + 1) * FPS); _t = np.arange(_n) / FPS; ENV = np.zeros(_n)
+        for _a, _b, _s in TL:
+            _m = (_t >= _a) & (_t < _b); ENV[_m] = np.abs(np.sin(np.pi * 6.5 * (_t[_m] - _a))) ** 1.5 * (0.7 + 0.3 * np.sin(_t[_m] * 2.3))
+    if MODO == 'final': pass
     elif MODO == 'stills':
         for x in map(float, ARGS): frame(x).save(f'still_{x:05.2f}.png')
     elif MODO == 'previa': render(D.get('saida_previa', 'MC_PREVIA_SEM_VOZ.mp4'))
