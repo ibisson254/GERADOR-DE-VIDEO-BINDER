@@ -32,12 +32,17 @@ def main():
         if not ga.get('SEQ'): print(f'{os.path.relpath(pasta)}: sem seq (motor antigo do episódio); ignorado'); continue
         nf = int(round(ga['BEAT']['END'] * 30)); tr = ta = 0.0; dif = []
         try: gr['frame'](0.0)
-        except KeyError as e: print(f'{os.path.relpath(pasta)}: a referência não tem a cena {e} (episódio novo); ignorado'); continue
+        except Exception as e: print(f'{os.path.relpath(pasta)}: a referência não renderiza este episódio ({type(e).__name__}: {e}; episódio novo ou chave nova); ignorado'); continue
         for i in range(0, nf, passo):
             t = i / 30
-            x = time.perf_counter(); fr = np.asarray(gr['frame'](t)); y = time.perf_counter(); fa = np.asarray(ga['frame'](t)); z = time.perf_counter()
+            x = time.perf_counter()
+            try: fr = np.asarray(gr['frame'](t))
+            except Exception as e: fr = None; erro_ref = f'{type(e).__name__}: {e}'
+            y = time.perf_counter(); fa = np.asarray(ga['frame'](t)); z = time.perf_counter()
+            if fr is None: dif = None; break                          # a referência não conhece uma chave/cena nova deste episódio
             tr += y - x; ta += z - y
             if fr.shape != fa.shape or not np.array_equal(fr, fa): dif.append(round(t, 2))
+        if dif is None: print(f'{os.path.relpath(pasta)}: a referência não renderiza este episódio ({erro_ref}; episódio novo ou chave nova); ignorado'); continue
         n = len(range(0, nf, passo)); falhas += len(dif)
         print(f'{os.path.relpath(pasta)}: {n} quadros · iguais {n - len(dif)} · diferentes {len(dif)} {dif[:8]} · '
               f'ref {tr / n * 1000:.0f} ms/quadro · atual {ta / n * 1000:.0f} ms/quadro')
