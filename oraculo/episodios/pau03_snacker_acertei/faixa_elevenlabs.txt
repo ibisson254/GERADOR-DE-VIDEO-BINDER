@@ -1,10 +1,10 @@
-MC-PAU03 · locução do TUBO (revisão de 10/12/2026; por gerar; precisa de autorização do fundador). Antonio de Jesus (MK5tXPmT83J5SUlpUo4K), eleven_v4, uma geração; atempo 1,10 na montagem (mc_voz.py), sem acelerar mais.
-Texto (233 caracteres, números por extenso; estimativa 20,5 s de corpo + 3,87 s de fecho = 24,3 s):
+MC-PAU03 · locução do TUBO (refino de 10/12/2026 01:38; por gerar; precisa de autorização do fundador). Antonio de Jesus (MK5tXPmT83J5SUlpUo4K), eleven_v4, uma geração; atempo 1,10 na montagem (mc_voz.py).
+Texto (204 caracteres, números por extenso; estimativa 18,1 s de fala, 18,6 s com o loop):
 Acertei: a Snacker não foi banida.
 Pauper: sem mudanças.
-Se você joga de Snacker, não precisa tirar a carta do deck por causa deste anúncio.
-Três acertos, um erro. Nova aposta: legal até trinta e um de março.
+Se você joga de Snacker, não precisa tirar ela do deck.
+Três acertos, um erro.
+Nova aposta: ela fica até trinta e um de março.
 Cai ou fica? Comenta A ou B.
-Na montagem, a terceira frase dá duas legendas (corte depois de «Snacker,»), como em dados/episodio.json.
-Se a voz real passar de 21,1 s de corpo, o total passa de 25 s: corta-se na montagem (pausas) e não no ritmo da voz.
-Custo: correr estimate_only antes; estimativa ≈ 250–280 créditos.
+A legenda do topo da 1.ª frase é «A SNACKER NÃO FOI BANIDA.», porque o «ACERTEI» já está no carimbo (dados/episodio.json, frases).
+Custo: correr estimate_only antes; estimativa ≈ 220–250 créditos.

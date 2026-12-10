@@ -1400,10 +1400,16 @@ def caixa_cinza(im, linhas, y, cores=None, size=60, k=1.0):
         col = _cor((cores or [])[j]) if cores and j < len(cores) else WHITE
         d.text((540, cy + hs[j] / 2), l, font=f, fill=col + (int(255 * k),), anchor='mm'); cy += hs[j]
     return yy + h
-_FA = None
+_FA = None; _CM = None
 def fundo_aposta(t=0.0):
     """Fundo liso do terminal (sem chuva de código constante: CONTEXTO §0), com vinheta e linhas de CRT."""
-    global _FA
+    global _FA, _CM
+    if CLASSICO and AP.get('chuva') is not None:                       # MC-PAU03 (10/12 01:38): chuva baixa e só nas bordas; a carta é o mais limpo do frame
+        if _FA is None: _FA = term_finish(Image.new('RGB', (W, H), (8, 14, 20))).convert('RGBA')
+        if _CM is None:
+            x = np.abs(np.arange(W) - W / 2) / (W / 2); col = np.clip((x - .35) / .5, 0, 1) ** 1.2
+            _CM = Image.fromarray((np.tile(col, (H, 1)) * 255 * AP['chuva']).astype(np.uint8))
+        return Image.composite(fundo(t).convert('RGBA'), _FA, _CM)
     if CLASSICO: return fundo(t)
     if _FA is None: _FA = term_finish(Image.new('RGB', (W, H), (8, 14, 20))).convert('RGBA')
     return _FA.copy()
@@ -1435,9 +1441,15 @@ def cena_veredito(t, i):
     k = 0.0 if t < 0.06 else max(0, 1 - (t - 0.06) / 0.3)            # glitch curto logo depois do quadro 0 (o quadro 0 fica limpo)
     return glitch(im, k, int(t * 30))
 _COR_CARTA = {}
+COR_IDENTIDADE = {'W': (255, 232, 196), 'U': (70, 145, 255), 'B': (140, 90, 190), 'R': (240, 72, 52), 'G': (60, 205, 110),
+                  'M': (226, 186, 92), 'C': (205, 210, 220)}                  # regra permanente (fundador, 10/12/2026 01:38)
 def cor_carta(lado='A'):
-    """Cor dominante da moldura da carta (anel entre 3 % e 9 % da borda, sem pretos), com mais saturação: para o halo."""
+    """Cor do brilho: pela identidade de cor (AP['cores'], ex. "UB"; várias = dourado contido; "" ou "C" = prateado), ou, sem ela,
+    a cor dominante da moldura da carta (anel entre 3 % e 9 % da borda, sem pretos), com mais saturação."""
     if lado in _COR_CARTA: return _COR_CARTA[lado]
+    if 'cores' in AP:
+        c = AP['cores'].upper().replace('C', ''); k = 'C' if not c else (c if len(c) == 1 else 'M')
+        _COR_CARTA[lado] = COR_IDENTIDADE[k]; return _COR_CARTA[lado]
     a = np.asarray(card_img(lado, 300).convert('RGB')).astype(float); h, w = a.shape[:2]
     m = np.zeros((h, w), bool); i0, i1 = int(w * .03), int(w * .09)
     m[i0:h - i0, i0:i1] = m[i0:h - i0, w - i1:w - i0] = True
@@ -1448,9 +1460,10 @@ def luz_borda(im, box, t, col, t0=None):
     """Brilho da referência do fundador (10/12/2026): halo justo à borda da carta, na cor da carta, sem raios; na entrada (t0)
     acende forte e assenta em 0,45 s (feedback visual)."""
     x0, y0, x1, y1 = box; w = x1 - x0; kp = max(0.0, 1 - (t - t0) / .45) if t0 is not None and t >= t0 else 0.0
-    fi = AP.get('luz_int', 1.0); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L); r = w * .05
+    fi = AP.get('luz_int', 1.0) * (.72 if col in (COR_IDENTIDADE['W'], COR_IDENTIDADE['M'], COR_IDENTIDADE['C']) else 1.0)
+    pz = AP.get('luz_pulso', 1.4); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L); r = w * .05
     for e, a, b in ((w * .07 + 40 * kp, 120, 34), (w * .025 + 14 * kp, 200, 10)):
-        d.rounded_rectangle((x0 - e, y0 - e, x1 + e, y1 + e), r + e, fill=col + (int(min(255, a * fi * (1 + 1.4 * kp))),))
+        d.rounded_rectangle((x0 - e, y0 - e, x1 + e, y1 + e), r + e, fill=col + (int(min(255, a * fi * (1 + pz * kp))),))
     L = L.filter(ImageFilter.GaussianBlur(max(10, w * .045))); im.alpha_composite(L)
 def luz_atras(im, box, t, col=None, t0=None):
     """Contraluz: halo e raios suaves que saem de trás da carta (desenhar ANTES da carta). AP['luz'] = cor; pulsa devagar.
@@ -1506,6 +1519,19 @@ def cena_confronto(t, i):
     bh = AP.get('confronto_box_h', 330)
     by = AP.get('confronto_y', 960)
     d = ImageDraw.Draw(im, 'RGBA')
+    if AP.get('confronto_linha'):                                      # MC-PAU03 (10/12 01:38): «FICA = FICOU» numa linha curta + selo pequeno
+        y = by; ka = eio((t - p[0] - .2) / .25); kb = eio((t - tb) / .25); ca = _cor(cf['a'][3] if t < tb else cf.get('a_depois', cf['a'][3])); cb_ = _cor(cf['b'][3])
+        f = F(INTB, 150)
+        if ka > 0: d.text((300, y), cf['a'][1], font=f, fill=ca + (int(255 * ka),), anchor='mm')
+        if kb > 0:
+            d.text((540, y), '=', font=f, fill=WHITE + (int(255 * kb),), anchor='mm')
+            d.text((790, y), cf['b'][1], font=fit(d, cf['b'][1], INTB, 150, 420), fill=cb_ + (int(255 * kb),), anchor='mm')
+        sl = AP.get('confronto_selo')
+        if sl and ka > 0:
+            fs_ = fit(d, sl, INTB, 34, 860); wd = d.textlength(sl, font=fs_) + 44
+            d.rounded_rectangle((540 - wd / 2, y + 110, 540 + wd / 2, y + 166), 14, fill=(8, 16, 20, int(235 * ka)))
+            d.text((540, y + 138), sl, font=fs_, fill=(190, 205, 210, int(255 * ka)), anchor='mm')
+        rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
     for j, key in enumerate(('a', 'b')):
         if key not in cf: continue
         rot, big, sub, est = cf[key]; t0 = p[0] + .25 if j == 0 else tb; kk = eio((t - t0) / .28)
@@ -1543,7 +1569,7 @@ def cena_placar(t, i):
     est = pl['antes'] if t < ta else (pl.get('meio', pl['depois']) if t < tn else pl['depois'])
     dy = 110 if CLASSICO else 0                                        # estilo clássico: espaço para a legenda no topo
     d = ImageDraw.Draw(im, 'RGBA'); d.rounded_rectangle((70, 440 + dy, 1010, 900 + dy), 26, fill=(5, 10, 16, 232))
-    d.text((540, 500 + dy), AP.get('placar_titulo', 'PLACAR DO TUBO'), font=F(INTB, 44), fill=(190, 205, 210), anchor='mm')
+    if AP.get('placar_titulo', 'PLACAR DO TUBO'): d.text((540, 500 + dy), AP.get('placar_titulo', 'PLACAR DO TUBO'), font=F(INTB, 44), fill=(190, 205, 210), anchor='mm')
     ant = pl['antes'] if t < tn else pl.get('meio', pl['antes'])
     for j, (rot, col) in enumerate((('ACERTOS', PH), ('ERROS', RED), ('PENDENTES', AMBER))):
         x = 230 + 310 * j; mud = est[j] != (pl['antes'][j] if t < tn else pl.get('meio', pl['antes'])[j]); t_m = ta if t < tn else tn
@@ -1572,16 +1598,18 @@ def cena_ab(t, i):
     """Participação: TUBO + A/B do mesmo peso (AP['ab'] = [[letra, texto], [letra, texto]]) e, em p[2], «VOLTO DIA …» (AP['volto']).
     Últimos AP['loop'] s: volta ao quadro 0 com glitch (loop, sem fecho)."""
     p = SEQ[i]; tv = p[2] if len(p) > 2 else p[0] + 1.5; tl = AP.get('tela_ab', ['A OU B?'])      # tela_ab vazio: só as expressões do TUBO
-    im = tubo_falando(t, AP.get('ab_expr', 'confiante'), zoom=1.0 + 0.04 * ease((t - p[0]) / 3), tela=[(tl[0], 56, AMBER)] if tl else None)
+    if AP.get('ab_carta'):                                             # MC-PAU03 (10/12 01:38): nova aposta = a carta + data + A/B (sem o TUBO)
+        im = fundo_aposta(t); cw, cy = AP['ab_carta']; card_luz(im, cw, 540 - cw / 2, cy, t, p[0])
+    else: im = tubo_falando(t, AP.get('ab_expr', 'confiante'), zoom=1.0 + 0.04 * ease((t - p[0]) / 3), tela=[(tl[0], 56, AMBER)] if tl else None)
     d = ImageDraw.Draw(im, 'RGBA')
     for j, (l, s) in enumerate(AP.get('ab', [])):
-        kk = eio((t - p[0] - .15 - .1 * j) / .25); x0 = 80 + 476 * j; y0 = 1000 + 20 * (1 - kk)
+        kk = eio((t - p[0] - .15 - .1 * j) / .25); x0 = 80 + 476 * j; y0 = AP.get('ab_y', 1000) + 20 * (1 - kk)
         d.rounded_rectangle((x0, y0, x0 + 444, y0 + 200), 22, fill=(8, 14, 18, int(245 * kk)), outline=WHITE + (int(255 * kk),), width=5)
         d.text((x0 + 60, y0 + 100), l, font=F(INTB, 110), fill=AMBER + (int(255 * kk),), anchor='mm')
         d.text((x0 + 270, y0 + 100), s, font=fit(d, s, INTB, 62, 300), fill=WHITE + (int(255 * kk),), anchor='mm')
     if t >= tv:
         kv = eio((t - tv) / .3); vt = AP.get('volto', ['VOLTO DIA [DATA]', 'PARA PRESTAR CONTAS'])
-        caixa_cinza(im, vt, 1250, ['pendente', 'neutro'], 64, kv)
+        caixa_cinza(im, vt, AP.get('volto_y', 1250), ['pendente', 'neutro'], AP.get('volto_size', 64), kv)
     rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); out = im.convert('RGB')
     lp = AP.get('loop', .35); te = BEAT['END']
     if D.get('sem_fecho') and t >= te - lp:                                                   # loop: funde com o quadro 0 e o glitch do veredito

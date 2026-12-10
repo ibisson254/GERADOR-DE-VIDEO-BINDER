@@ -2,6 +2,20 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 10/12/2026 (01:38 UTC) · TUBO: brilho por cor da carta (permanente), scanner só limpo, loop
+
+**Fundador (10/12/2026 01:38), prompt do montador para o MC-PAU03:**
+- regra nova permanente: cada carta tem brilho atrás, na cor da própria carta (as cores estão no `oraculo/CONTEXTO.md`);
+- scanner só com gravação limpa (carta identificada + valor, nunca «BUSCANDO» ou estados internos); senão, corta-se;
+- final em loop ou na pergunta A/B, com logo no máximo 0,7 s;
+- chuva só nas bordas, com opacidade baixa;
+- um recado por cena;
+- placar e nova aposta em cenas separadas;
+- cores de estado fixas (verde, vermelho, âmbar);
+- 15–20 s.
+
+**Decisão:** aplicado ao MC-PAU03 e posto como padrão do TUBO (`oraculo/CONTEXTO.md`). Para o MC-PAU03 não há gravação limpa da Snacker, por isso sai o fecho e entra o loop. Isto substitui, quando não há gravação limpa, o «fecho do scanner» do estilo clássico (09/12 23:44).
+
 ## 10/12/2026 (00:57 UTC) · TUBO: design novo como padrão; contraluz mais discreta
 
 **Fundador (10/12/2026 00:57), com a imagem do design novo:** «Esse é o novo designer do Binder, use esse e torne padrão dos episódios daqui para frente com a mesma chuva de código no ecrã e expressões que ele já tem. Diminua o brilho atrás da carta, deixe mais elegante.»
