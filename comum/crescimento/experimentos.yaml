@@ -108,11 +108,13 @@ experimentos:
       Abrir com um conflito social de mesa (alguém contra a mesa) em vez de um número retém mais e gera mais
       partilhas. Sinais a favor na amostra pública: «Pagou 3. A mesa inteira levantou.» (5,2 mil) e
       «Ele come terreno. Depois a mesa fica sem jogar.» (1,4 mil, 55 curtidas por 1.000 plays, a maior da amostra).
+      Análise do Muse (10/12, `nucleo/auditorias/2026-12-10_analises_muse.md`): nos 28 MB, número no início quase não
+      mexeu na taxa de saltos (42,1 % com × 44,9 % sem); conflito antes da explicação é o padrão das contas fortes.
     teste_da_missao: "1 · conflito social no primeiro segundo"
     frente: Mana & Burn
     variavel: abertura (conflito social × número/paradoxo), com o resto do formato igual ao Paradoxo V3
     controlo: mediana dos MB-EP31 a MB-EP35
-    tratamento: MB-EP36 (depois da leitura do teste de 5; não entra no teste para não juntar variáveis)
+    tratamento: MB-EP33 a MB-EP35 se o fundador aprovar a D12 (EP31–32 com número como controlo); senão MB-EP36
     metrica_principal: partilhas por 1.000 visualizadores
     metricas_apoio: [taxa de saltos, comentários por 1.000]
     janela: 7 dias

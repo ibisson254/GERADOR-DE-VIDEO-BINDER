@@ -12,7 +12,7 @@ Legenda de afirmações: **F** facto observado (com fonte) · **C** cálculo nos
 
 1. **Onde estamos.** A conta cresceu de 182 para 880 seguidores em ~6 semanas e tem alcance real fora dos seguidores. O ritmo de seguidores novos abrandou nas últimas 3 semanas e a mediana de plays dos Reels publicados entre 03 e 09/12 é menos de metade da semana anterior (com a ressalva da idade das peças).
 2. **O que trava o crescimento** não é falta de conteúdo: são três coisas. (a) O estúdio não vê o número que interessa (seguidores e partilhas por peça): 89 de 106 publicados não têm métricas e o vidIQ da @binder_vision não está autorizado. (b) Mudam-se demasiadas variáveis ao mesmo tempo (9 decisões de formato no Mana & Burn e no TUBO entre 05 e 10/12), por isso nenhum resultado ensina nada. (c) Publica-se muito e ao mesmo tempo (1,36 Reels por dia; 9 dias com 2 ou 3 Reels; o mesmo tema três vezes no mesmo dia).
-3. **As oportunidades mais fortes** são as que já deram sinais: aposta e prestação de contas do TUBO (o Reel com mais plays públicos da amostra), situações de mesa e de gente real (collab, react, «a mesa inteira levantou»), e a próxima semana tem um gatilho perfeito: o Commander update de 14/12 responde a uma pergunta que a nossa audiência já votou no MB-EP25.
+3. **As oportunidades mais fortes** são as que já deram sinais (e a análise do Muse às 5 contas de referência confirma: conflito antes da explicação, objeto amplo, payoff cedo): aposta e prestação de contas do TUBO (o Reel com mais plays públicos da amostra), situações de mesa e de gente real (collab, react, «a mesa inteira levantou»), e a próxima semana tem um gatilho perfeito: o Commander update de 14/12 responde a uma pergunta que a nossa audiência já votou no MB-EP25.
 4. **Proposta para 14 dias:** 12 peças (9 Reels + 3 carrosséis), no máximo uma por dia, cada uma a testar uma hipótese. Mana & Burn faz aquisição; TUBO faz hábito e autoridade; Cojac & Bizonho faz partilha e identificação; Lambe-lambe fica como laboratório.
 5. **Primeira ação, 5 minutos, sem custo:** autorizar a @binder_vision no vidIQ por OAuth. Sem isso o plano mede-se às cegas.
 
@@ -28,7 +28,7 @@ Dados novos recolhidos (15 créditos vidIQ, saldo 130 → 115): os **34 Reels p�
 - **Insights privados** (alcance, seguidores, partilhas, taxa de saltos por Reel): a @binder_vision está ligada no vidIQ só como «manual», inativa (F: `vidiq_social_account_list`, 10/12). É o bloqueio número um.
 - **Confirmar os números da missão** (880 seguidores, 155.855 visualizações em 28 dias, 48.958 espectadores, 10.685 interações, 3.671 visitas ao perfil): não estão em nenhum ficheiro do repositório nem do Binder Dados. Usam-se como dados do fundador, sem data exata do print.
 - **Confirmar o impulso do MB-EP13**: a 22/11 o fundador confirmou a semana toda como orgânica (19.688 views, 64 seguidores). A missão diz que o Reel chegou a 44.805 e 205 seguidores **com tráfego pago**. Conclusão: o impulso veio depois de 22/11; a leitura de 22/11 é a única orgânica e é a que serve de base.
-- **Análise das 5 contas de referência (377 Reels)**: só existe a síntese da missão; não há tabela no repositório. Usa-se como hipótese, como pede a missão.
+- **Análise das 5 contas de referência (377 Reels)** e leitura audiovisual: feitas pelo fundador com o Muse (Meta AI) e enviadas às 17:42; guardadas em `nucleo/auditorias/2026-12-10_analises_muse.md`. Usam-se como hipóteses (likes como proxy; correlação, não causa).
 
 ## 2. Onde estamos
 
@@ -62,7 +62,7 @@ Por ordem de impacto estimado (I/H):
 1. **Cegueira de medição (F + I).** Sem seguidores, partilhas e taxa de saltos por peça, o estúdio otimiza o que vê (plays e gosto próprio). A missão pede seguidores por alcance: hoje não existe para 89 dos 106 publicados.
 2. **Variáveis demais ao mesmo tempo (F + I).** Entre 05 e 10/12 houve 9 decisões de formato: Mana & Burn caixa cinza em vez de painéis (05/12), «Narração» (05/12), dois formatos com nome (08/12), Paradoxo V3 (09/12), «na sala» (09/12); TUBO prompt mestre (08/12), regresso ao estilo antigo (09/12), design v2 (10/12), brilho por cor (10/12). Cada peça muda várias coisas; nenhum resultado é atribuível a uma delas.
 3. **Volume e colisões (F + H).** 1,36 Reels por dia e 9 dias com 2–3 Reels. A 08/12, o MB-EP30 fez 3,1 mil e duas peças do mesmo tema 375 e 324. H: duas peças no mesmo dia dividem a mesma janela de distribuição; a segunda raramente compensa.
-4. **Muito «explicar», pouco «mandar a um amigo» (F + I).** As peças explicativas (combos, regras) são guardadas (MB-EP13: 25,8 guardados por 1.000), mas o que mais circula tem gente real, mesa, aposta ou notícia: prestação de contas do Mundial (8,3 mil), react em collab com criador (5,4 mil), «Pagou 3. A mesa inteira levantou.» (5,2 mil), torneio em collab com organizador (3,3 mil), notícia Star Wars (3,1 mil). Nas contas brasileiras pequenas que estouraram nos últimos 90 dias (vidIQ, 10/12) o padrão é o mesmo: arquétipos e situações sociais («deck para a parceira», «o cara pro que fica 0-2 e para na tua mesa», «ensinando Magic para pessoas aleatórias»).
+4. **Muito «explicar», pouco «mandar a um amigo» (F + I).** As peças explicativas (combos, regras) são guardadas (MB-EP13: 25,8 guardados por 1.000), mas o que mais circula tem gente real, mesa, aposta ou notícia: prestação de contas do Mundial (8,3 mil), react em collab com criador (5,4 mil), «Pagou 3. A mesa inteira levantou.» (5,2 mil), torneio em collab com organizador (3,3 mil), notícia Star Wars (3,1 mil). A análise do Muse às 5 contas de referência chega ao mesmo sítio (conflito ou consequência antes da explicação, objeto amplo de Commander, payoff demonstrável) e acrescenta um dado interno: nos 28 MB, abrir com número quase não mudou a taxa de saltos (42,1 % com número contra 44,9 % sem). Nas contas brasileiras pequenas que estouraram nos últimos 90 dias (vidIQ, 10/12) o padrão é o mesmo: arquétipos e situações sociais («deck para a parceira», «o cara pro que fica 0-2 e para na tua mesa», «ensinando Magic para pessoas aleatórias»).
 5. **Ponte do app em quase todas as legendas (F + H).** Pelo menos 11 das 34 legendas públicas (as que o excerto público mostra até ao segundo parágrafo) pedem para escanear no BINDER Vision a meio do texto, além do fecho obrigatório. O único post de produto da amostra (LL-ECO01) teve 4,1 curtidas por 1.000 plays, contra 30–40 nos outros (n = 1). H: na fase de audiência, a ponte a meio da legenda faz a conta parecer anúncio e não ajuda a seguir.
 6. **Registo incompleto (F).** 9 Reels públicos sem ID: não entram em nenhuma comparação, e um deles (Pokémon TCG) está fora do território da conta.
 
@@ -90,6 +90,8 @@ Contexto da plataforma (fontes externas, não dados nossos): o Instagram diz que
 | **Lambe-lambe** | Laboratório e utilidade: agenda, chamadas à comunidade, experiências baratas | — (não é série; não se transforma) | 1 peça (LL-CMD01) | Guardados/1.000 |
 | Conde de Manaforte | Mantém-se como série; fora dos 14 dias até haver Insights que mostrem a sua função | — | 0 (decisão D2) | — |
 | Vince, Lisa Marie, Órbita, Expedição | Fora dos 14 dias (em desenvolvimento ou sazonais); a Expedição volta com as prévias de Nauctis | — | 0 | — |
+
+**Cada personagem com uma função fixa em cena** (Muse; coincide com as bíblias): o Mana corrige («Lê a carta»), o Burn acusa, o TUBO aposta e presta contas, o Conde julga. Sem essa função a personagem vira apresentadora. Não muda identidade: é critério de revisão do roteiro.
 
 Territórios que competiam entre si: notícias e anúncios oficiais apareciam no Mana & Burn, no Lambe-lambe e em peças sem ID no mesmo dia (Star Wars ×3 a 08/12). R: uma notícia = uma peça, na frente dona do território (notícia/reação → Mana & Burn; competição → TUBO).
 
@@ -120,7 +122,9 @@ Detalhe completo, com controlo, critérios de repetir/melhorar/abandonar e estad
 | H1-CONFLITO-SOCIAL | 1 | abertura com conflito de mesa | mediana do teste de 5 | partilhas/1.000 | proposta (30 dias) |
 | P1-UM-POR-DIA | método | máx. 1 Reel/dia | 16/11–10/12 | mediana por Reel aos 7 dias | proposta |
 
-O teste 1 (conflito social) fica para depois do teste de 5 para não juntar duas variáveis no mesmo Reel.
+O teste 1 (conflito social) era para depois do teste de 5. **Com a análise do Muse sobe de prioridade**: o número sozinho mexeu pouco na taxa de saltos (42,1 % × 44,9 %) e o conflito primeiro é o padrão mais repetido nas contas fortes. Proposta D12: dentro do teste de 5, o EP31 e o EP32 abrem com número (já produzidos) e o EP33 a EP35 abrem com conflito ou arquétipo, com o resto igual. Fica um A/B limpo de abertura (2 × 3) sem peças extra.
+
+Fila para os 30 dias (do Muse): lista curta quantificada de Commander em 25–35 s; pergunta A/B antes do scanner × só no comentário; horário (teste nosso, nunca cópia).
 
 ## 9. Plano de 14 dias (11 a 24/12/2026)
 
@@ -134,7 +138,7 @@ O teste 1 (conflito social) fica para depois do teste de 5 para não juntar duas
 | Seg 14/12 (noite) | MB-EP36* «A mesa votou. A Wizards respondeu.» | Mana & Burn | Conversa + aquisição | H4 | resultado do update para a Rhystic, com os comentários reais do MB-EP25 (print, foto, @) | o veredito da Wizards frente ao placar da audiência até 7 s | A/B novo | comentários/1.000 | MB-EP24, MB-EP30 | pauta BLOQUEADA por objeto (MB-EP25): falta liberação do fundador; vozes no próprio dia |
 | Ter 15/12 | Sem feed | — | Stories: enquete sobre a live de 15/12; leitura de 24 h | — | — | — | — | — | — | — |
 | Qua 16/12 | MB-EP32 «40 de vida. Morto?» | Mana & Burn | Aquisição | H5 #2 | Blightsteel: 11 de veneno num ataque | aos 7,07 s | A/B | taxa de saltos | mediana dos 28 MB | prévia na sala pronta; falta vozes |
-| Qui 17/12 | MC-PAU04* «A aposta do TUBO» | Meta em Curto | Hábito | H7 (1/2) | uma aposta verificável sobre o fim de semana do Pauper (MTGO), registada em `registo.yaml` | a aposta e o placar 3-1 no quadro 0 | «aposte você também» (A/B) | seguidores/1.000 (par) | MC-EP09, MC-EP10 | pauta BLOQUEADA por palavra (MC-EP03): falta liberação; voz ~200–300 |
+| Qui 17/12 | MC-PAU04* «A aposta do TUBO» | Meta em Curto | Hábito | H7 (1/2) | uma aposta verificável com objeto amplo (Commander de preferência, ex.: ranking semanal de comandantes do EDHREC, a confirmar que a fonte mostra a semana com data; Pauper como alternativa), registada em `registo.yaml` | a aposta e o placar 3-1 no quadro 0 | «aposte você também» (A/B) | seguidores/1.000 (par) | MC-EP09, MC-EP10 | pauta BLOQUEADA por palavra (MC-EP03): falta liberação; voz ~200–300 |
 | Sex 18/12 | CB-T02 | Cojac & Bizonho | Identificação | H6 | continua a T01 | consequência nova | ver a anterior | visitas ao perfil/1.000 | CB-T01 | falta aprovação e ajuste do texto |
 | Sáb 19/12 | MB-EP33 «4 jogadores. 0 vencedores.» | Mana & Burn | Aquisição | H5 #3 | Earthquake empata a mesa | ≤ 7 s | A/B | taxa de saltos | mediana dos 28 MB | IDEIA: produzir |
 | Dom 20/12 | Sem feed | — | Rotina de domingo (Insights da semana) | — | — | — | — | — | — | — |
@@ -182,6 +186,10 @@ Sucesso dos 14 dias, no conjunto (H, a confirmar com o fundador): seguidores lí
 | D8 | — (ação) | Autorizar as vozes do MB-EP31 e MB-EP32 (~550 créditos cada) e confirmar se a «sala» vale para EP31 e EP33–35 | Teste de 5 já decidido, parado à espera de voz | O teste começa a 11/12 |
 | D9 | — (ação, 5 min) | Autorizar a @binder_vision no vidIQ por OAuth (link na resposta desta sessão) | Desbloqueia seguidores, partilhas e saltos por peça | Fim da cegueira de medição |
 | D10 | — (dados) | Identificar os 9 Reels sem ID (`crescimento.py lacunas`), dizer o que foi o Reel de Pokémon TCG e confirmar MC-EP08 × MC-EP08B e MB-EP26 | Sem ID, as peças não entram em comparação | Registo completo |
+| D12 | `nucleo/DECISOES.md` (entrada nova) + fichas MB-EP33 a 35 | «No teste de 5 do Paradoxo V3, EP31–32 abrem com número e EP33–35 abrem com conflito ou arquétipo social; o resto do formato fica igual.» | Análise do Muse: número quase não mexeu na taxa de saltos; conflito primeiro é o padrão das contas fortes | A/B de abertura sem produzir peças a mais |
+| D13 | `nucleo/DECISOES.md` 09/12 | Escolher o critério de sucesso do teste de 5: o registado a 09/12 (≥ 3 vídeos com seguidores > 0) ou o do scorecard citado pelo Muse (seguidores total ≥ 50 e plays medianos ≥ 2.500) | Os dois documentos divergem; o Muse diz que o segundo ainda depende de aprovação | Leitura do teste sem ambiguidade |
+| D14 | — (identidade, só o fundador) | «Cortar moldura» e «personagem pequeno a reagir» (Muse) chocam com «na sala» (09/12 16:42) e «proibido cortar a TV» (preferência do fundador). Nada muda sem decisão | Evitar que uma recomendação externa altere a identidade | — |
+| D15 | — (pacotes de 11/12) | Onde estão o TUBO das 16:15 e o Mana & Burn das 21:15? O ajuste do Muse («2 DE VIDA. NÃO MORREU.» + Burn «Esse jogador não morre nunca!») é texto (0 créditos) + 1 fala nova (voz: autorização) | Os pacotes não estão no repositório | Aplicar o ajuste a tempo das 21:15 |
 | D11 | — (perfil) | Bio e 3 Reels fixados: um Mana & Burn com payoff rápido, a prestação de contas do TUBO (MC-EP08) e a primeira tira Cojac | 3.671 visitas ao perfil em 28 dias: é aí que o espectador decide seguir | Mais seguidores por visita (H; medir antes/depois) |
 
 ## 13. Melhorias técnicas implementadas nesta sessão
