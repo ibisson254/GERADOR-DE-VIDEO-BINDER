@@ -60,9 +60,7 @@
    "NOVA APOSTA · PR-PAU03-01",
    "SNACKER LEGAL ATÉ 31/03/2027"
   ],
-  "tela_ab": [
-   "A OU B?"
-  ],
+  "tela_ab": [],
   "ab": [
    [
     "A",
@@ -83,16 +81,28 @@
    "CONTINUA LEGAL NO PAUPER",
    "nada muda na sua lista"
   ],
-  "carta_q0": true,
-  "carta_q0_w": 430,
-  "carta_q0_tubo": 0.86,
   "veredito_y": 1110,
   "veredito_size": 106,
   "consequencia_extra": [
    2.6,
    "PRÓXIMO ANÚNCIO: COMEÇO DE 2027"
   ],
-  "placar_titulo": "PLACAR DAS PREVISÕES DO TUBO"
+  "placar_titulo": "PLACAR DAS PREVISÕES DO TUBO",
+  "heroi": [
+   150,
+   420,
+   780
+  ],
+  "carimbo": "ACERTEI",
+  "carimbo_rot": 6,
+  "carimbo_y": 0.555,
+  "confronto_carta_w": 420,
+  "confronto_carta_y": 400,
+  "confronto_y": 1030,
+  "consequencia_carta_w": 540,
+  "consequencia_box_y": 1215,
+  "ab_expr": "confiante",
+  "carimbo_size": 128
  },
  "frases": [
   "ACERTEI: A SNACKER NÃO FOI BANIDA.",
@@ -161,11 +171,16 @@
  "seq": [
   [
    0,
-   "veredito",
-   "acerto"
+   "heroi"
   ],
   [
-   "@1-0.1",
+   2.55,
+   "tubo_abertura",
+   2.7,
+   3.05
+  ],
+  [
+   3.3,
    "confronto",
    "@1+0.55"
   ],
@@ -202,8 +217,13 @@
    0.9
   ],
   [
-   "@1-0.1",
+   2.7,
    "woosh",
+   0.6
+  ],
+  [
+   3.05,
+   "ui",
    0.5
   ],
   [

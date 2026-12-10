@@ -589,6 +589,8 @@ def cena_tubo_abertura(t, i):
         if t < t0 + .45:                                              # o número e a pergunta saem a desvanecer
             kf = 1 - k; tl = tile_num(370, 420, D['grade'].get('numero', ''), D['grade'].get('unidade', ''), D['grade'].get('contexto', ''), PH, 0, D['grade'].get('rotulo', ''))
             a = tl.getchannel('A').point(lambda v: int(v * kf)); tl.putalpha(a); im.alpha_composite(tl, (650, int(440 - 80 * k)))
+    elif i > 0 and SEQ[i - 1][1] == 'heroi':                         # MC-PAU03 (10/12/2026): a carta gigante encolhe para o lado do TUBO e voa para o ecrã
+        hx, hy, hw = D.get('aposta', {}).get('heroi', (150, 420, 780)); pos = {'A': [(hx, hy, hw), (800, 610, 250)]}
     elif i > 0 and SEQ[i - 1][1] == 'mosaico':                       # MC-EP09 v3: as duas cartas do campeão saem do mosaico
         pos = {'A': [(85, 560, 430), (80, 560, 220)], 'C': [(565, 560, 430), (820, 600, 180)]}
     else:
@@ -1421,32 +1423,53 @@ def cena_veredito(t, i):
     rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA'))
     k = 0.0 if t < 0.06 else max(0, 1 - (t - 0.06) / 0.3)            # glitch curto logo depois do quadro 0 (o quadro 0 fica limpo)
     return glitch(im, k, int(t * 30))
+def cena_heroi(t, i):
+    """Quadro 0 (MC-PAU03, 10/12/2026): a carta real gigante tem a hierarquia toda enquanto o TUBO fala (só voz);
+    carimbo do veredito por cima (AP['carimbo']) e selo por baixo. A seguir, `tubo_abertura` leva a carta para o ecrã do TUBO."""
+    p = SEQ[i]; im = fundo(t) if CLASSICO else fundo_aposta(t); est = AP.get('estado', 'acerto'); col = _cor(est)
+    hx, hy, hw = AP.get('heroi', (150, 420, 780)); z = 1 + 0.03 * ease((t - p[0]) / 2.5); w = hw * z
+    c = card_img('A', w); im.alpha_composite(c, (int(hx + hw / 2 - c.width / 2), int(hy + (hw * 1040 / 745) / 2 - c.height / 2)))
+    glow_box(im, (int(hx), int(hy), int(hx + hw), int(hy + hw * 1040 / 745)))
+    cb = AP.get('carimbo')
+    if cb:                                                             # carimbo: já no quadro 0, assenta em 0,18 s
+        ks = 1 + 0.18 * max(0, 1 - (t - p[0]) / .18); f = F(INTB, int(AP.get('carimbo_size', 150) * ks))
+        tmp = Image.new('RGBA', (1000, 360), (0, 0, 0, 0)); dt = ImageDraw.Draw(tmp); tw = dt.textlength(cb, font=f)
+        dt.rounded_rectangle((500 - tw / 2 - 40, 180 - f.size * .62, 500 + tw / 2 + 40, 180 + f.size * .62), 26, fill=(5, 12, 8, 215), outline=col + (255,), width=10)
+        dt.text((500, 180), cb, font=f, fill=col + (255,), anchor='mm'); tmp = tmp.rotate(AP.get('carimbo_rot', 8), resample=Image.BICUBIC)
+        im.alpha_composite(tmp, (40, int(hy + hw * 1040 / 745 * AP.get('carimbo_y', .33) - 180)))
+    d = ImageDraw.Draw(im, 'RGBA'); sl = AP.get('selo', '')
+    if sl:
+        f = fit(d, sl, INTB, 38, 900); wd = d.textlength(sl, font=f) + 50; y = hy + hw * 1040 / 745 + 22
+        d.rounded_rectangle((540 - wd / 2, y, 540 + wd / 2, y + 62), 14, fill=(8, 16, 20, 235), outline=col + (255,), width=3)
+        d.text((540, y + 31), sl, font=f, fill=col + (255,), anchor='mm')
+    topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
 def cena_confronto(t, i):
     """Prova: a carta da aposta e dois blocos em confronto (AP['confronto'] = {'a': [rótulo, grande, sub, estado], 'b': [...]}); p[2] = entrada do B."""
     p = SEQ[i]; im = fundo_aposta(t); cf = AP.get('confronto', {}); tb = p[2] if len(p) > 2 else p[0] + 1.0
-    k = eio((t - p[0]) / .35); w = 330 + 30 * k; c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 440))
+    k = eio((t - p[0]) / .35); cw0 = AP.get('confronto_carta_w', 330); w = cw0 + 30 * k; c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), AP.get('confronto_carta_y', 440)))
+    by = AP.get('confronto_y', 960)
     d = ImageDraw.Draw(im, 'RGBA')
     for j, key in enumerate(('a', 'b')):
         if key not in cf: continue
         rot, big, sub, est = cf[key]; t0 = p[0] + .25 if j == 0 else tb; kk = eio((t - t0) / .28)
         if kk <= 0: continue
         if j == 0 and t >= tb and cf.get('a_depois'): est = cf['a_depois']           # a previsão muda de cor quando chega o resultado
-        col = _cor(est); x0 = 80 if j == 0 else 556; y0 = 960 + 30 * (1 - kk)
+        col = _cor(est); x0 = 80 if j == 0 else 556; y0 = by + 30 * (1 - kk)
         d.rounded_rectangle((x0, y0, x0 + 444, y0 + 330), 22, fill=(8, 14, 18, int(245 * kk)), outline=col + (int(255 * kk),), width=5)
         d.text((x0 + 222, y0 + 52), rot, font=fit(d, rot, INTB, 34, 400), fill=(190, 205, 210, int(255 * kk)), anchor='mm')
         d.text((x0 + 222, y0 + 165), big, font=fit(d, big, INTB, int(120 * (1.15 - .15 * kk)), 400), fill=col + (int(255 * kk),), anchor='mm')
         d.text((x0 + 222, y0 + 272), sub, font=fit(d, sub, INTB, 30, 400), fill=WHITE + (int(255 * kk),), anchor='mm')
     if t >= tb + .2 and cf.get('meio'):
-        km = eio((t - tb - .2) / .2); s = cf['meio']; d.ellipse((540 - 44, 1081 - 44, 540 + 44, 1081 + 44), fill=(5, 10, 16, int(255 * km)), outline=PH + (int(255 * km),), width=4)
-        d.text((540, 1081), s, font=F(INTB, 52), fill=PH + (int(255 * km),), anchor='mm')
+        km = eio((t - tb - .2) / .2); s = cf['meio']; d.ellipse((540 - 44, by + 121 - 44, 540 + 44, by + 121 + 44), fill=(5, 10, 16, int(255 * km)), outline=PH + (int(255 * km),), width=4)
+        d.text((540, by + 121), s, font=F(INTB, 52), fill=PH + (int(255 * km),), anchor='mm')
     fc = AP.get('fonte_curta')                                         # fonte curta só no plano da prova; metodologia no comentário
     if fc: d.text((540, 330), fc, font=fit(d, fc, INTB, 34, 900), fill=(170, 186, 192), anchor='mm')
     rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
 def cena_consequencia(t, i):
     """Consequência na mesa: a carta grande e uma frase em caixa cinza (AP['consequencia'] = linhas, AP['consequencia_cor'])."""
-    p = SEQ[i]; im = fundo_aposta(t); k = eio((t - p[0]) / .35); w = 470 + 40 * ease((t - p[0]) / 3)
+    p = SEQ[i]; im = fundo_aposta(t); k = eio((t - p[0]) / .35); w = AP.get('consequencia_carta_w', 470) + 40 * ease((t - p[0]) / 3)
     c = card_img('A', w); im.alpha_composite(c, (int(540 - c.width / 2), 430))
-    yb = caixa_cinza(im, AP.get('consequencia_classico' if CLASSICO else 'consequencia', AP.get('consequencia', [])), 1140, AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
+    yb = caixa_cinza(im, AP.get('consequencia_classico' if CLASSICO else 'consequencia', AP.get('consequencia', [])), AP.get('consequencia_box_y', 1140), AP.get('consequencia_cor'), 58, eio((t - p[0] - .3) / .3))
     ex = AP.get('consequencia_extra')                                  # segundo dado a meio do bloco (o bloco não fica parado)
     if ex and t >= p[0] + ex[0]:
         ke = eio((t - p[0] - ex[0]) / .3); de = ImageDraw.Draw(im, 'RGBA'); fe = fit(de, ex[1], INTB, 40, 860); we = de.textlength(ex[1], font=fe) + 50
@@ -1478,8 +1501,8 @@ def cena_placar(t, i):
 def cena_ab(t, i):
     """Participação: TUBO + A/B do mesmo peso (AP['ab'] = [[letra, texto], [letra, texto]]) e, em p[2], «VOLTO DIA …» (AP['volto']).
     Últimos AP['loop'] s: volta ao quadro 0 com glitch (loop, sem fecho)."""
-    p = SEQ[i]; tv = p[2] if len(p) > 2 else p[0] + 1.5; tl = AP.get('tela_ab', ['A OU B?'])
-    im = tubo_falando(t, 'confiante', zoom=1.0 + 0.04 * ease((t - p[0]) / 3), tela=[(tl[0], 56, AMBER)])
+    p = SEQ[i]; tv = p[2] if len(p) > 2 else p[0] + 1.5; tl = AP.get('tela_ab', ['A OU B?'])      # tela_ab vazio: só as expressões do TUBO
+    im = tubo_falando(t, AP.get('ab_expr', 'confiante'), zoom=1.0 + 0.04 * ease((t - p[0]) / 3), tela=[(tl[0], 56, AMBER)] if tl else None)
     d = ImageDraw.Draw(im, 'RGBA')
     for j, (l, s) in enumerate(AP.get('ab', [])):
         kk = eio((t - p[0] - .15 - .1 * j) / .25); x0 = 80 + 476 * j; y0 = 1000 + 20 * (1 - kk)
@@ -1494,7 +1517,7 @@ def cena_ab(t, i):
     if D.get('sem_fecho') and t >= te - lp:                                                   # loop: funde com o quadro 0 e o glitch do veredito
         k = (t - (te - lp)) / lp; out = Image.blend(out, frame(0.0), eio(k)); out = glitch(out, math.sin(math.pi * k) * .8, int(t * 30))
     return out
-CENAS.update(veredito=cena_veredito, confronto=cena_confronto, consequencia=cena_consequencia, placar=cena_placar, ab=cena_ab)
+CENAS.update(heroi=cena_heroi, veredito=cena_veredito, confronto=cena_confronto, consequencia=cena_consequencia, placar=cena_placar, ab=cena_ab)
 
 # ---------- áudio da prévia: trilha do TUBO + SFX do ESP01 (sem voz) ----------
 OUTRO = None

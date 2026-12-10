@@ -67,6 +67,15 @@
 - O som fixo de «previsão registrada» e de «erro de sistema» ainda não está gravado em `oraculo/assets/`. Por agora usam-se os efeitos sintetizados `carimbo` e `ui`, que saem sempre iguais.
 - O ficheiro oficial do logo Magic ainda falta: a capa usa o recortado de 16/11.
 
+## Carta-herói e mergulho (10/12/2026, 01h00), pedido do fundador às 00:23
+- **0–2,55 s · `heroi`:** a carta real ocupa o ecrã (780 px de largura). Leva o carimbo verde «ACERTEI» já no quadro 0, a assentar em 0,18 s, sobre a linha de tipo para não tapar a arte. Por baixo, o selo «PREVISÃO PÚBLICA DE 23/11 · CONFIRMADA». O TUBO só se ouve; a legenda da fala fica no topo.
+- **2,55–3,30 s · `tubo_abertura` (a cena antiga):** a carta encolhe para o lado do TUBO, que reage com os olhos («confiante»). Aos 2,7 s voa para o ecrã dele, com rasto e flash verde, e aos 3,05 s a câmara mergulha no terminal. O motor só ganhou o ramo «vem da carta-herói».
+- **Dentro do TUBO:** a carta cresce na prova (420 px, blocos mais abaixo) e na consequência (540 px), sempre em destaque.
+- **A/B:** o ecrã do TUBO mostra só as expressões (`tela_ab: []`); A e B ficam fora dele.
+- O veredito antigo (TUBO + caixa) sai. A carta-herói passa a ser o quadro 0.
+- Duração igual: 24,33 s com o fecho. O payoff («FICOU») entra aos 3,85 s.
+- QC: só o P1 do fecho padrão (preto aos 22,0–22,5 s). O resto foi conferido a olho na folha. O TUBO aparece inteiro em todos os planos, exceto nos 0,25 s do mergulho, que é a transição antiga da série.
+
 ## Revisão final de retenção (10/12/2026, 00h40), pedido do fundador às 00:02
 **O que mudou:**
 1. Saiu a tarja de prévia: `previa: null`.
