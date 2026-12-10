@@ -134,50 +134,50 @@
  ],
  "voz_cfg": {
   "atempo": 1.1,
-  "alvo_s": 20.5,
+  "alvo_s": 17.0,
   "pausa": 0.3,
   "pausa_min": 0.15
  },
  "voz": {
-  "arquivo": "por gerar (autorização do fundador)",
+  "arquivo": "ElevenLabs flow mioFlysKIrGoBvLRdVE5, geração YK56CyYyN098Qeg8n7lt (212 créditos)",
   "atempo": 1.1,
   "lead": 0.1,
   "pausas": []
  },
  "voz_tempos": [
   [
-   0.1,
-   2.98,
+   0.0,
+   2.27,
    "A SNACKER NÃO FOI BANIDA."
   ],
   [
-   3.08,
-   4.86,
+   2.57,
+   4.05,
    "PAUPER: SEM MUDANÇAS."
   ],
   [
-   4.96,
-   9.62,
+   4.35,
+   7.06,
    "SE VOCÊ JOGA DE SNACKER, NÃO PRECISA TIRAR ELA DO DECK."
   ],
   [
-   9.72,
-   11.59,
+   7.36,
+   8.84,
    "3 ACERTOS, 1 ERRO."
   ],
   [
-   11.69,
-   15.67,
+   9.14,
+   11.79,
    "NOVA APOSTA: ELA FICA ATÉ 31/03."
   ],
   [
-   15.77,
-   18.14,
+   12.09,
+   14.38,
    "CAI OU FICA? COMENTA A OU B."
   ]
  ],
  "beats": {
-  "END": 18.59,
+  "END": 15.4,
   "DIF": 99
  },
  "seq": [

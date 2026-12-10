@@ -4,7 +4,7 @@
 - **Formato (refino de 10/12/2026 01:38, o que vale):** 15–20 s (18,6 s), loop sem fecho, chuva só nas bordas, brilho na cor da carta. Ver a secção «Refino do montador».
 - **Formato (histórico):** estrutura «aposta» (`oraculo/PROMPT_MESTRE_MONTAGEM.md`, 08/12/2026: veredito → prova → consequência → placar/nova aposta → A/B) com o **estilo visual de antes** (fundador, 09/12/2026 23:44: «Tem como nós mudarmos esse estilo para o que tínhamos antes?»). Tem chuva de código ao fundo, a legenda da fala no topo e o fecho do scanner no fim. Não tem glitch nem loop. Chave: `aposta.estilo = "classico"`.
 - **Versão anterior (arquivo):** fundo liso, sem legenda, glitch e loop sem fecho, entregue às 17h50 e substituída.
-- **Estado:** EM PRODUÇÃO. Prévia sem voz feita; falta autorizar a voz (Antonio de Jesus, cerca de 260–300 créditos, uma geração).
+- **Estado:** vozes autorizadas pelo fundador a 10/12/2026 01:46 («Pode colocar a voz»), o que pela regra de 28/11 conta como publicado (`eventos.py vozes`). Render final com voz: `MC_PAU03_FINAL.mp4` (15,40 s, fora do Git).
 - **Pauta:** `memoria.py pauta --objeto "Sneaky Snacker"` dá BLOQUEIO contra o MC-PAU02 (mesmo objeto). Avancei mesmo assim porque é a conferência que o próprio PAU02 prometeu («prepara o PAU03 do backlog») e o ciclo obriga a ela (`CICLO_SEMANAL.md` §3). Não há tema novo. Nota: o MC-PAU02 foi publicado a 23/11 e apagado três horas e meia depois, mas a previsão foi dita em público.
 
 ## Ficha técnica (prompt §10.5)
@@ -67,6 +67,22 @@
   - o fundo liso nas cenas de dados.
 - O som fixo de «previsão registrada» e de «erro de sistema» ainda não está gravado em `oraculo/assets/`. Por agora usam-se os efeitos sintetizados `carimbo` e `ui`, que saem sempre iguais.
 - O ficheiro oficial do logo Magic ainda falta: a capa usa o recortado de 16/11.
+
+## Voz e render final (10/12/2026, 02h50)
+- **Voz:** Antonio de Jesus (`MK5tXPmT83J5SUlpUo4K`), eleven_v4, **uma geração, 212 créditos** (flow ElevenLabs `mioFlysKIrGoBvLRdVE5`, geração `YK56CyYyN098Qeg8n7lt`). MP3 de 16,04 s → `mc_voz.py` (atempo 1,10, pausas de 0,30 s) → 14,38 s, com as seis frases detetadas pelas pausas.
+- **Tempos medidos** (`voz_tempos`):
+  - A SNACKER NÃO FOI BANIDA. — 0,00–2,27 s
+  - PAUPER: SEM MUDANÇAS. — 2,57–4,05 s
+  - SE VOCÊ JOGA DE SNACKER… — 4,35–7,06 s
+  - 3 ACERTOS, 1 ERRO. — 7,36–8,84 s
+  - NOVA APOSTA… — 9,14–11,79 s
+  - CAI OU FICA? — 12,09–14,38 s
+- `END` 15,40 s: 1 s para ler o A/B e o «VOLTO DIA», com o loop nos últimos 0,4 s. O LED do TUBO segue o envelope da voz real.
+- **QC final:**
+  - `qc_video.py --frente tubo`: 15,40 s, −14,0 LUFS, pico −3,1 dBTP, sem problemas. Só o P2 do perfil antigo (18–25 s), que não se aplica: o fundador fixou 15–20 s a 10/12 01:38.
+  - Voz acima da música: trecho com fala a −13,1 dB RMS, fim só com música a −18,4 dB, com ducking de 20 dB sob a voz.
+  - Folha: `folha_contacto_final.png`.
+- **Para recriar:** descarregar a geração → `mc_voz.py <pasta> voz.mp3` → pôr `beats.END = 15.4` → `mc_render.py <raiz> <pasta> final voz_montada.wav`.
 
 ## Refino do montador (10/12/2026, 02h30), prompt do fundador às 01:38
 **Estrutura (18,6 s, loop para o quadro 0):**
@@ -162,7 +178,12 @@
 - A capa volta ao modelo v3 anterior: o TUBO aparece desconfiado e sem texto no ecrã (sem `capa_tela` nem `capa_tubo_x`).
 - QC (`--frente tubo`): o fecho está presente a olho. O preto aos 24,3–24,8 s é a transição do próprio fecho padrão. O P2 (26,6 s > 25 s) aparece porque o perfil novo do TUBO não conta com o fecho. Regressão: os 8 episódios antigos saem iguais.
 
-## Handoff (10/12/2026, 02h30)
+## Handoff (10/12/2026, 02h50)
+1. O fundador publica (vídeo, capa, legenda, comentário fixado e texto alternativo nesta pasta). UTM: `utm_campaign=MC-PAU03`.
+2. Conferir a PR-PAU03-01 a 31/03/2027 (`ciclo.py continuacao`).
+3. Se surgir uma gravação limpa do app a ler a Snacker, pode entrar numa versão para os Stories.
+
+## Handoff (10/12/2026, 02h30) · substituído
 1. O fundador autoriza (ou não) a voz (`faixa_elevenlabs.txt`, cerca de 220–250 créditos).
 2. Com a voz: `mc_voz.py` → `voz_tempos` medidos; `mc_render.py … final`; QC (voz clara acima da música, −14 LUFS, 15–20 s).
 3. Se houver gravação limpa do app a ler a Snacker (carta identificada + valor, sem «BUSCANDO»), entra no fim, 2 s no máximo, antes do loop.
