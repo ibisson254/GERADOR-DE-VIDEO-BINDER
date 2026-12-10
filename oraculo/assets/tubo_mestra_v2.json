@@ -1,0 +1,33 @@
+{
+ "_leia": "Geometria da imagem-mestra v2 do TUBO (design novo enviado pelo fundador a 10/12/2026 00:57; padrão daqui para frente). Medida no original 1600x1600 (vidro, olhos, LED) e transformada para 1080x1920 (escala 0,74, centro do ecrã no mesmo ponto da v1).",
+ "fonte": "oraculo/assets/tubo_v2_original.webp",
+ "escala": 0.74,
+ "desvio": [
+  -55.2,
+  398.5
+ ],
+ "SCR": [
+  487.2,
+  553.2,
+  745.5,
+  804.8
+ ],
+ "EYES": [
+  [
+   522.0,
+   614.6,
+   593.8,
+   698.2
+  ],
+  [
+   641.9,
+   618.3,
+   718.1,
+   704.2
+  ]
+ ],
+ "LED": [
+  587.1,
+  847.0
+ ]
+}

@@ -94,6 +94,10 @@ if D.get('vo'): VO = [tuple(x) for x in D['vo']]   # texto final vem dos dados a
 
 # ---------- TUBO (imagem-mestra, sem alterações) ----------
 MASTER = Image.open(K + 'oraculo/assets/tubo_mestra_916.png').convert('RGB')
+if D.get('tubo') == 'v2':                      # design novo do TUBO (fundador, 10/12/2026 00:57; padrão daqui para frente): mesma chuva e expressões
+    MASTER = Image.open(K + 'oraculo/assets/tubo_mestra_v2_916.png').convert('RGB')
+    _g = json.load(open(K + 'oraculo/assets/tubo_mestra_v2.json'))
+    SCR = tuple(_g['SCR']); SCX, SCY = (SCR[0] + SCR[2]) / 2, (SCR[1] + SCR[3]) / 2; EYES = [tuple(e) for e in _g['EYES']]; LED = tuple(_g['LED'])
 rain = [dict(x=x, y=rng.uniform(0, 300), v=rng.uniform(40, 90)) for x in range(500, 736, 14)]
 def tubo_frame(t, expr='analitico', zoom=1.0, tela=None):
     im = MASTER.copy(); d = ImageDraw.Draw(im, 'RGBA'); fs = F(MONO, 13)
@@ -1428,15 +1432,16 @@ def luz_atras(im, box, t, col=None):
     """Contraluz: halo e raios suaves que saem de trás da carta (desenhar ANTES da carta). AP['luz'] = cor; pulsa devagar."""
     if not AP.get('luz'): return
     col = col or tuple(AP['luz']); x0, y0, x1, y1 = box; cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; w, h = x1 - x0, y1 - y0
-    pu = .85 + .15 * math.sin(t * 2.4); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    fi, fr, ex = AP.get('luz_int', 1.0), AP.get('luz_raios', 1.0), AP.get('luz_alcance', 1.0)   # 10/12: versão discreta por parâmetros
+    pu = .85 + .15 * math.sin(t * 2.4) if fi >= 1 else .93 + .07 * math.sin(t * 1.6); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     for k, a in ((1.55, 50), (1.28, 90), (1.1, 140)):
-        d.ellipse((cx - w * k / 2, cy - h * k / 2, cx + w * k / 2, cy + h * k / 2), fill=col + (int(a * pu),))
+        k = 1 + (k - 1) * ex; d.ellipse((cx - w * k / 2, cy - h * k / 2, cx + w * k / 2, cy + h * k / 2), fill=col + (int(a * pu * fi),))
     L = L.filter(ImageFilter.GaussianBlur(max(30, w / 7)))
     R = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dr = ImageDraw.Draw(R); n = 14; rr = max(w, h) * 1.05; ang0 = t * 0.25
     for j in range(n):
         a1 = ang0 + j * 2 * math.pi / n; a2 = a1 + math.pi / n * .45
-        dr.polygon([(cx, cy), (cx + rr * math.cos(a1), cy + rr * math.sin(a1)), (cx + rr * math.cos(a2), cy + rr * math.sin(a2))], fill=col + (int(38 * pu),))
-    R = R.filter(ImageFilter.GaussianBlur(10)); im.alpha_composite(R); im.alpha_composite(L)
+        if fr > 0: dr.polygon([(cx, cy), (cx + rr * math.cos(a1), cy + rr * math.sin(a1)), (cx + rr * math.cos(a2), cy + rr * math.sin(a2))], fill=col + (int(38 * pu * fr),))
+    R = R.filter(ImageFilter.GaussianBlur(10 if fr >= 1 else 22)); im.alpha_composite(R); im.alpha_composite(L)
 def card_luz(im, w, x, y, t):
     """Carta grande com contraluz; devolve a caixa ocupada."""
     c = card_img('A', w); luz_atras(im, (x, y, x + c.width, y + c.height), t); im.alpha_composite(c, (int(x), int(y))); return (x, y, x + c.width, y + c.height)

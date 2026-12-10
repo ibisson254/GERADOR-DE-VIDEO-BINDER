@@ -41,7 +41,8 @@ Regra do fundador: **`oraculo/PROMPT_MESTRE_MONTAGEM.md`** (texto integral, sem 
 
 ## 2. Visual definitivo
 
-Imagem-mestra: `assets/tubo_mestra_916.png` (1080×1920). Feita por edição da ilustração original — **não se regenera o personagem**.
+Imagem-mestra **v2 (padrão desde 10/12/2026)**: `assets/tubo_mestra_v2_916.png` (1080×1920), feita a partir do design novo enviado pelo fundador (`assets/tubo_v2_original.webp`, 1600×1600). Geometria do ecrã, dos olhos e do LED em `assets/tubo_mestra_v2.json`. A chuva de código no ecrã e as expressões continuam as mesmas, desenhadas pelo motor por cima da mestra. Ativa-se com `"tubo": "v2"` no `episodio.json`, que já vem no `motor/episodio_modelo.json`. **Não se regenera o personagem.**
+Imagem-mestra v1 (até ao MC-PAU08): `assets/tubo_mestra_916.png`. Fica para os episódios já publicados, que não se reabrem.
 
 - Fundo #0F172A; corpo bege levemente dessaturado; contraluz verde #10B981 na silhueta.
 - Ecrã #050A10 com chuva de código fósforo (#00FF41) e scanlines; código escurecido atrás dos olhos.

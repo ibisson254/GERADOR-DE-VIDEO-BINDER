@@ -67,6 +67,11 @@
 - O som fixo de «previsão registrada» e de «erro de sistema» ainda não está gravado em `oraculo/assets/`. Por agora usam-se os efeitos sintetizados `carimbo` e `ui`, que saem sempre iguais.
 - O ficheiro oficial do logo Magic ainda falta: a capa usa o recortado de 16/11.
 
+## TUBO novo e contraluz discreta (10/12/2026, 01h40), pedido do fundador às 00:57
+- **TUBO v2:** passa a ser o padrão. A geometria nova (ecrã 487–746 × 553–805, olhos e LED) ficou praticamente no mesmo sítio da v1, por isso as cenas, o voo para o ecrã, o mergulho e a capa encaixam sem mudar layouts. Conferi de perto: as pálpebras do «confiante» caem sobre os olhos novos e a chuva corre no vidro.
+- **Contraluz:** `luz_int` 0,42, `luz_raios` 0,3, `luz_alcance` 0,6, verde mais suave, pulso lento. É um halo baixo, sem raios marcados.
+- QC: 24,33 s; só o P1 do fecho padrão.
+
 ## Contraluz, menos texto e carta sempre grande (10/12/2026, 01h20), pedido do fundador às 00:39
 - **Contraluz** (`luz_atras`, `aposta.luz`): halo e 14 raios suaves que saem de trás da carta e pulsam devagar. Aparece na carta-herói, no confronto e na consequência (verde) e na nova aposta (âmbar). Substitui o contorno verde.
 - **Texto redundante retirado:**

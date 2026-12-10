@@ -2,6 +2,15 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 10/12/2026 (00:57 UTC) · TUBO: design novo como padrão; contraluz mais discreta
+
+**Fundador (10/12/2026 00:57), com a imagem do design novo:** «Esse é o novo designer do Binder, use esse e torne padrão dos episódios daqui para frente com a mesma chuva de código no ecrã e expressões que ele já tem. Diminua o brilho atrás da carta, deixe mais elegante.»
+**Decisão:**
+- O TUBO passa a usar a imagem-mestra v2 (`oraculo/assets/tubo_mestra_v2_916.png` + `tubo_mestra_v2.json`) em todos os episódios novos (`"tubo": "v2"` no modelo).
+- A chuva de código e as expressões não mudam: o motor desenha-as por cima, com a geometria medida no design novo.
+- Os episódios publicados ficam com a v1 e não se reabrem.
+- A contraluz atrás da carta fica discreta (`luz_int`, `luz_raios`, `luz_alcance`).
+
 ## 09/12/2026 (23:44 UTC) · MC-PAU03: volta o estilo visual de antes do TUBO
 
 **Fundador (09/12/2026 23:44), ao ver a prévia do MC-PAU03 no formato «aposta»:** «Tem como nós mudarmos esse estilo para o que tínhamos antes?»
