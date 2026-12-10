@@ -19,6 +19,10 @@ Copiar para a pasta do episódio (`<pasta da frente>/episodios/epNN_<slug>/ficha
 - Se bloqueada: decisão do fundador que liberta (data em `nucleo/DECISOES.md`) e porque o ângulo é novo:
 - Relações com conteúdos anteriores (IDs): 
 
+## Teste de crescimento (opcional, desde 10/12/2026)
+- Hipótese (`comum/crescimento/experimentos.yaml`): ID · variável única · peça de controlo
+- Métrica principal e janela (24 h / 7 dias); leitura com a ficha de `comum/crescimento/ACOMPANHAMENTO.md` §3
+
 ## Pesquisa de pauta* (`nucleo/SHOWRUNNER.md` §2.4)
 - Reação-alvo da personagem: 
 - Candidatos (≥ 3 em série/especial; ≥ 2 em Lambe-lambe/Órbita; ≥ 2 ângulos se o tema veio do fundador), cada um com os 9 campos: 

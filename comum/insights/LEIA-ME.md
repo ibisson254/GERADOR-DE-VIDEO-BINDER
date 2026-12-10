@@ -10,6 +10,7 @@ Sistema permanente de métricas do Instagram. Criado a 01/11/2026 (`nucleo/DECIS
 | `registo_conta.csv` | Totais da conta por snapshot (Visão geral, seguidores). Só se acrescentam linhas |
 | `semanas/AAAA-MM-DD.md` | Relatório de cada snapshot (data = último dia do período do print). Um ficheiro novo por domingo; nunca se reescreve um anterior |
 | `MODELO_SEMANAL.md` | Modelo do relatório |
+| `publico/` | Snapshots do perfil público por Reel (plays, data exata), desde 10/12/2026; não são Insights (`publico/LEIA-ME.md`) |
 
 ## Rotina de domingo (prints do fundador)
 

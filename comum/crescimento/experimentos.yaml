@@ -1,0 +1,141 @@
+# Matriz de hipóteses do sistema de crescimento (missão de 10/12/2026).
+# Documento de trabalho: estas hipóteses NÃO são regras. Uma regra nova só nasce de padrão em 2+ semanas
+# ou de decisão do fundador registada em nucleo/DECISOES.md (constituição §12).
+# Validação: python3 comum/ferramentas/crescimento.py validar · Leitura: ... experimentos
+#
+# Métricas: as do Insights (vidIQ com a @binder_vision ligada por OAuth, ou prints). As taxas por 1.000
+# visualizadores são CALCULADAS pela ferramenta e nunca gravadas no CSV. Leitura a 24 h e a 7 dias.
+# Linhas de base: as do nosso histórico (comum/crescimento/ACOMPANHAMENTO.md §2), nunca médias de mercado.
+# Estados: proposta · aprovada · em curso · lida · repetir · melhorar · abandonada · pausada
+
+experimentos:
+
+  - id: H5-PARADOXO
+    hipotese: >-
+      Um payoff visual até 7 s, com número ou paradoxo no quadro 0 e 18–25 s de duração, baixa a taxa de
+      saltos e sobe o tempo médio do Mana & Burn face à mediana dos 28 Reels analisados a 09/12.
+    teste_da_missao: "5 · recompensa visual rápida (com 3 · números em situação concreta)"
+    frente: Mana & Burn
+    variavel: fórmula Paradoxo V3 (decidida pelo fundador a 09/12; não se mexe durante o teste)
+    controlo: mediana dos 28 Reels de MB a 09/12 (taxa de saltos 43,5 %, 17,5 s em 47,5 s, 3 seguidores)
+    tratamento: MB-EP31 a MB-EP35, na sala (DECISOES 09/12 16:42; confirmar se vale para EP31 e EP33–35)
+    metrica_principal: taxa de saltos (mediana dos 5)
+    metricas_apoio: [tempo médio ÷ duração, guardados por 1.000 visualizadores, seguidores por 1.000 visualizadores]
+    janela: 7 dias por peça; leitura do conjunto quando a 5.ª tiver 7 dias
+    repetir_se: critérios de DECISOES 09/12 cumpridos (saltos < 35 %, tempo médio > ½ duração, guardados ≥ 1 %, ≥ 3 vídeos com seguidores > 0)
+    melhorar_se: saltos < 43,5 % mas algum dos outros critérios falha
+    abandonar_se: um elemento falha duas vezes (regra do fundador de 09/12)
+    estado: aprovada
+    pecas: [MB-EP31, MB-EP32, MB-EP33, MB-EP34, MB-EP35]
+
+  - id: H4-REACAO-CONTINUA
+    hipotese: >-
+      Uma notícia oficial vira conversa quando o vídeo responde a uma pergunta que a própria audiência já
+      votou antes (o A/B do MB-EP25 sobre a Rhystic Study teve a melhor taxa de comentários da amostra
+      pública), mostrando os comentários reais com foto e @.
+    teste_da_missao: "4 · notícia como reação editorial (com 6 · continuidade)"
+    frente: Mana & Burn
+    variavel: reação que fecha uma votação anterior da audiência × reação a notícia sem votação prévia
+    controlo: MB-EP24 (B&R de 30/11, reação sem votação prévia) e MB-EP30 (teaser Star Wars)
+    tratamento: React ao Commander update de 14/12 com o resultado do A/B do MB-EP25 (pauta por abrir)
+    metrica_principal: comentários por 1.000 visualizadores
+    metricas_apoio: [partilhas por 1.000 visualizadores, seguidores por 1.000 visualizadores]
+    janela: 24 h e 7 dias
+    repetir_se: comentários/1.000 acima dos dois controlos e seguidores/1.000 ≥ mediana de MB
+    melhorar_se: comentários sobem mas seguidores ficam abaixo da mediana (rever o motivo para seguir no fim)
+    abandonar_se: abaixo dos dois controlos em comentários
+    estado: proposta
+    pecas: []
+
+  - id: H2-ARQUETIPOS
+    hipotese: >-
+      Tiras com um arquétipo de jogador que o leitor reconhece na própria mesa são enviadas a amigos
+      (partilhas) mais do que os Reels explicativos, com custo de produção muito menor.
+    teste_da_missao: "2 · arquétipos reconhecíveis"
+    frente: Cojac & Bizonho
+    variavel: formato tira-carrossel com arquétipo de mesa
+    controlo: mediana de partilhas/1.000 dos Reels de MB com Insights (ler no scorecard quando houver ≥ 3)
+    tratamento: CB-T01 (depois do «sim» do fundador ao lote e ao modelo de carrossel)
+    metrica_principal: partilhas por 1.000 contas alcançadas
+    metricas_apoio: [guardados por 1.000, seguidores por 1.000, percentagem de não seguidores]
+    janela: 24 h e 7 dias
+    repetir_se: partilhas/1.000 ≥ mediana de MB
+    melhorar_se: guardados altos e partilhas baixas (arquétipo pouco «marcável»)
+    abandonar_se: duas tiras seguidas abaixo de metade da mediana de MB em partilhas
+    estado: proposta
+    pecas: []
+
+  - id: H6-CONTINUIDADE-TIRAS
+    hipotese: >-
+      Uma tira que continua a anterior (mesma situação, consequência nova) traz mais visitas ao perfil por
+      alcance do que uma tira isolada, porque dá motivo para ver a anterior e esperar a seguinte.
+    teste_da_missao: "6 · continuidade narrativa"
+    frente: Cojac & Bizonho
+    variavel: tira em continuidade × tira isolada
+    controlo: CB-T01 (isolada)
+    tratamento: CB-T02 escrita como continuação da T01 (se o fundador aprovar o ajuste no texto)
+    metrica_principal: visitas ao perfil por 1.000 contas alcançadas
+    metricas_apoio: [seguidores por 1.000, partilhas por 1.000]
+    janela: 7 dias
+    repetir_se: visitas/1.000 da continuação > isolada e seguidores/1.000 não piora
+    melhorar_se: visitas sobem e seguidores não (rever o gancho para a próxima tira)
+    abandonar_se: duas continuações abaixo da isolada
+    estado: proposta
+    pecas: []
+
+  - id: H7-APOSTA-PRESTACAO
+    hipotese: >-
+      Uma aposta verificável do TUBO com conferência marcada para dias depois cria um motivo para seguir
+      («segue para ver se acertei»); o ciclo aposta → prestação de contas gera mais seguidores por alcance
+      do que um episódio de torneio isolado. Sinal a favor: a prestação de contas do Mundial é o Reel com
+      mais plays públicos da amostra (8,3 mil).
+    teste_da_missao: "7 · perguntas que obrigam a prever (com 6 · continuidade)"
+    frente: Meta em Curto
+    variavel: par aposta (quinta) → prestação de contas (segunda) × episódio de torneio isolado
+    controlo: MC-EP09 e MC-EP10 (torneio isolado, Insights de 01/12)
+    tratamento: TUBO quinta 17/12 (aposta sobre o fim de semana) → TUBO segunda 21/12 (conferência)
+    metrica_principal: seguidores por 1.000 visualizadores (soma do par ÷ soma dos visualizadores)
+    metricas_apoio: [comentários por 1.000 (apostas da audiência), tempo médio ÷ duração]
+    janela: 7 dias após a prestação de contas
+    repetir_se: seguidores/1.000 do par > MC-EP09 (4,2) e MC-EP10 (2,3)
+    melhorar_se: comentários sobem mas seguidores não
+    abandonar_se: par abaixo dos dois controlos em seguidores/1.000 duas vezes
+    estado: proposta
+    pecas: []
+
+  - id: H1-CONFLITO-SOCIAL
+    hipotese: >-
+      Abrir com um conflito social de mesa (alguém contra a mesa) em vez de um número retém mais e gera mais
+      partilhas. Sinais a favor na amostra pública: «Pagou 3. A mesa inteira levantou.» (5,2 mil) e
+      «Ele come terreno. Depois a mesa fica sem jogar.» (1,4 mil, 55 curtidas por 1.000 plays, a maior da amostra).
+    teste_da_missao: "1 · conflito social no primeiro segundo"
+    frente: Mana & Burn
+    variavel: abertura (conflito social × número/paradoxo), com o resto do formato igual ao Paradoxo V3
+    controlo: mediana dos MB-EP31 a MB-EP35
+    tratamento: MB-EP36 (depois da leitura do teste de 5; não entra no teste para não juntar variáveis)
+    metrica_principal: partilhas por 1.000 visualizadores
+    metricas_apoio: [taxa de saltos, comentários por 1.000]
+    janela: 7 dias
+    repetir_se: partilhas/1.000 acima da mediana do teste de 5 sem piorar a taxa de saltos
+    melhorar_se: partilhas sobem e saltos pioram
+    abandonar_se: duas peças abaixo da mediana do teste de 5 em partilhas
+    estado: proposta
+    pecas: []
+
+  - id: P1-UM-POR-DIA
+    hipotese: >-
+      Publicar no máximo um Reel por dia no feed evita que duas peças dividam a mesma janela de distribuição
+      (ex.: 08/12, MB-EP30 com 3,1 mil e duas peças do mesmo tema com 375 e 324).
+    teste_da_missao: "procedimento (melhoria do método)"
+    frente: todas
+    variavel: frequência máxima de 1 Reel/dia
+    controlo: 16/11–10/12 (34 Reels públicos em 25 dias; 9 dias com 2 ou 3 Reels)
+    tratamento: 11–24/12 (plano de 14 dias)
+    metrica_principal: mediana de visualizadores por Reel aos 7 dias
+    metricas_apoio: [seguidores líquidos por semana (conta)]
+    janela: 14 dias
+    repetir_se: mediana por Reel ≥ controlo e seguidores líquidos semanais não caem
+    melhorar_se: mediana sobe mas seguidores semanais caem (volume a menos)
+    abandonar_se: mediana por Reel não melhora e seguidores semanais caem
+    estado: proposta
+    pecas: []
