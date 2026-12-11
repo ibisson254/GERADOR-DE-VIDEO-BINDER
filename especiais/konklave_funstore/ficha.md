@@ -126,3 +126,16 @@ Tarefas pendentes:
 
 Próximo passo concreto: com o roteiro aprovado e os materiais recebidos, montar o quadro de teste (cinema + fliper recortado + dupla + TUBO na tela) e o mapa, sem créditos; depois vozes.
 ```
+
+## Revisão de direção (v2 · 11/12/2026, revisão R3 do Diretor de Narrativa Visual)
+- **Ficheiro:** `MB_ESP07_Konklave_916_v2.mp4`, 153,54 s (149,67 s + fecho), entregue na conversa do projeto claude.ai a 11/12/2026; não versionado. O v1 fica preservado e passa a **não publicável**.
+- **Estado de publicação:** **NÃO PUBLICÁVEL** até a autorização escrita do Moana Raphael (post de pré-release, logo e avatar) estar em `especiais/konklave_funstore/autorizacoes/` (item 0, do fundador).
+- **Alterações (motor `render.py` / `audio.py`):**
+  1. Som do fecho: a trilha do Mana & Burn continua por baixo do scanner, ao nível da pergunta final, com fade linear de 0,8 s (`audio.py`).
+  2. Abertura: carta parada até `T_AB` = fim de «competitivo» (2,17 s), zoom de saída de 1,0 s; caixa «KONKLAVE FUNSTORE / NOVA IGUAÇU · RJ» (48/46 px) entre a legenda e a carta, com o selo do especial dentro; nada abaixo de y 1540 (`frame`, nova `gancho_full`, `ecra`).
+  3. Planos na tela nas janelas da lista TELA (falas 9, 13, 17–19, 22, 24), entrada e saída de 0,45 s, conteúdo em alta resolução colado no ecrã ampliado (`zoom_tela` com `ecra_hd`, `u_tela`); Ken Burns 1,00→1,06 no Moana.
+  4. Textos do ecrã escalam com a resolução; «sub» e o nome do Moana só em plano fechado (`texto_tela`, `ecra`).
+  5. «CREDIT 1» até ao fim do corpo. 6. Sem páginas de legenda com uma palavra. 7. Burn: falas 24 (encolher de ombros) e 32 (a apontar o fliper), sem braços no ar. 8. Rótulo do mapa 90 px acima (ficha do endereço 35 px acima para não colidir).
+- **Aceitação (medido):** QC sem problemas (`qc_v2.json`): −14,2 LUFS, pico −1,2 dBTP, `silencios_s` vazio. Ecrã nas janelas: 1.080 px (u 1,0) e 935 px (u 0,8). Maior intervalo sem mudança visual: 5,0 s (v1: 7,3 s); **22 trechos ainda acima de 3 s**, 7 deles no mapa e no terminal (invariantes) e os outros nas réplicas em plano geral, que a direção manda manter. Carta da abertura com **649 px** de largura (pedido: 760–860), máximo possível com a legenda, a caixa de 44+ px e o limite de y 1540. Textos do ecrã nas janelas: maiúsculas ≥ 38 px.
+- **Ficou abaixo de 28 px de maiúscula:** «TRAZ DE VOLTA» no ecrã em plano geral nas falas 14–16 (26 px); o selo do especial na caixa da abertura (22 px); os rótulos TUBO/BURN/MANA das legendas (22 px, como no v1).
+- **Ferramentas:** `motor/medir_mudanca.py` (método da revisão) e `motor/proxy.py` (medição a 10 fps antes do render).

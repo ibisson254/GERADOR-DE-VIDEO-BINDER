@@ -33,6 +33,33 @@ T_CONT0 = lin(31)['t1'] + 0.60                                       # «CONTINU
 T_PERG0 = lin(32)['t1'] + 0.35                                       # pergunta final
 TOTAL = T_PERG0 + 3.6
 DIVE = 0.45
+T_AB = min(2.5, [w['e'] for w in LIN[0]['palavras'] if w['w'].lower().startswith('competitivo')][0])   # v2 (item 2)
+TELA = [   # v2 (item 3): (t0, t1, u_alvo, ken_burns)
+    (lin(9)['t0'], lin(9)['t1'], 1.0, False),
+    (wt(13, 'tubo'), wt(13, 'burn'), 0.8, False),
+    (wt(13, 'burn'), lin(13)['t1'], 0.8, False),
+    (lin(17)['t0'], lin(18)['t1'], 1.0, False),
+    (lin(19)['t0'], lin(19)['t1'], 1.0, True),
+    (lin(22)['t0'], lin(22)['t1'], 1.0, False),
+    (lin(24)['t0'], lin(24)['t1'], 1.0, False),
+]
+def _junta(js):
+    out = []
+    for j in sorted(js):
+        if out and j[0] - out[-1][1] < 0.6: out[-1] = [out[-1][0], max(out[-1][1], j[1]), out[-1][2] + [j]]
+        else: out.append([j[0], j[1], [j]])
+    return out
+BLOCOS = _junta(TELA)
+def u_tela(t):
+    """u do plano na tela (0 = geral) e se há Ken Burns, com entrada e saída de DIVE pelo centro do ecrã."""
+    for a, b, js in BLOCOS:
+        if a - 0 <= t < b:
+            cur = [j for j in js if j[0] <= t < j[1]] or [min(js, key=lambda j: abs(j[0] - t))]
+            ua = cur[0][2]
+            u = ua * min(smooth((t - a) / DIVE), smooth((b - t) / DIVE))
+            kb = 1.0 + 0.06 * (t - cur[0][0]) / max(0.1, cur[0][1] - cur[0][0]) if cur[0][3] else 1.0
+            return u, kb
+    return 0.0, 1.0
 
 # ---------------- cenário ----------------
 cin = Image.open(D / 'src/cinema.jpg').convert('RGB')
@@ -101,13 +128,13 @@ def nivel(t):
 
 # estado da dupla por linha (sprites: choque, manafala, quer, calma, olha, genial, desconf)
 ESTADO = {1: 'quer', 4: 'quer', 7: 'desconf', 9: 'quer', 11: 'genial', 14: 'quer', 18: 'genial', 22: 'calma',
-          24: 'genial', 29: 'desconf', 32: 'genial'}
+          24: 'desconf', 29: 'desconf', 32: 'quer'}   # v2 (item 7): 24 e 32 sem braços no ar
 def estado_dupla(t):
     l = falante(t)
     if l is None:
         prev = [x for x in LIN if x['t1'] <= t]
         if prev and prev[-1]['quem'] == 'burn' and t - prev[-1]['t1'] < 0.5: return ESTADO.get(prev[-1]['i'], 'olha'), None
-        return ('genial' if t > T_CONT0 else 'olha'), None
+        return ('quer' if t > wt(32, 'ficha') else ('genial' if t > T_CONT0 else 'olha')), None
     if l['quem'] == 'burn': return ESTADO.get(l['i'], 'quer'), 'burn'
     if l['quem'] == 'mana': return 'manafala' if l['i'] in (13, 15, 17, 19, 21, 23, 26, 28, 30, 31) else 'calma', 'mana'
     return 'olha', None
@@ -127,7 +154,8 @@ def moana(r):
     M = Image.open(D / 'src/moana_fb.jpg').convert('RGB').crop((540 - 212, 580 - 212, 540 + 212, 580 + 212)).resize((2 * r, 2 * r), Image.LANCZOS)
     m = Image.new('L', (2 * r, 2 * r), 0); ImageDraw.Draw(m).ellipse((0, 0, 2 * r - 1, 2 * r - 1), fill=255)
     o = M.convert('RGBA'); o.putalpha(m); return o
-MOANA = moana(95)
+MOANA = moana(300)
+KB = {}
 CT = Image.open(D / 'src/command_tower.png').convert('RGBA')
 PRE = Image.open(D / 'src/konklave_ig.jpg').convert('RGB').crop((726, 1737, 1080, 2212))
 BLOGO = Image.open(REPO / 'manaburn/logo/logo_mark.png').convert('RGBA')
@@ -159,17 +187,19 @@ def tubo_tela(t, w, h, expr='normal', v=0.0):
     return im
 
 def texto_tela(linhas, w, h, cor=AMARELO, sub=None, fundo=(12, 14, 24), logo=False, pisca=None, t=0):
+    z = w / SW                                     # v2: tudo escala com a resolução do conteúdo
+    if z < 1.5: sub = None                         # v2 (item 4): em plano geral o «sub» (pequeno demais) sai
     im = Image.new('RGB', (w, h), fundo); d = ImageDraw.Draw(im)
-    for y in range(0, h, 4): d.line((0, y, w, y), fill=tuple(max(0, c - 6) for c in fundo))
-    ys = h / 2 - (len(linhas) - 1) * 23 - (14 if sub else 0) + (20 if logo else 0)
+    for y in range(0, h, max(2, int(4 * z))): d.line((0, y, w, y), fill=tuple(max(0, c - 6) for c in fundo))
+    ys = h / 2 + z * (-(len(linhas) - 1) * 23 - (14 if sub else 0) + (20 if logo else 0))
     if logo:
-        lg = LOGO(34); im.paste(lg, (w // 2 - 34, int(ys - 95)), lg)
+        r = int(34 * z); lg = LOGO(r); im.paste(lg, (w // 2 - r, int(ys - 95 * z)), lg)
     for k, s in enumerate(linhas):
         if pisca and int(t * 3) % 2 == 1 and k == pisca - 1: continue
-        f = F(44 if len(s) <= 12 else (36 if len(s) <= 17 else 28), 'ExtraBold')
-        d.text((w / 2 + 2, ys + k * 48 + 3), s, font=f, fill=(0, 0, 0), anchor='mm')
-        d.text((w / 2, ys + k * 48), s, font=f, fill=cor, anchor='mm')
-    if sub: d.text((w / 2, h - 34), sub, font=F(20, 'SemiBold'), fill=(200, 200, 210), anchor='mm')
+        f = F(z * (44 if len(s) <= 12 else (36 if len(s) <= 17 else 28)), 'ExtraBold')
+        d.text((w / 2 + 2 * z, ys + k * 48 * z + 3 * z), s, font=f, fill=(0, 0, 0), anchor='mm')
+        d.text((w / 2, ys + k * 48 * z), s, font=f, fill=cor, anchor='mm')
+    if sub: d.text((w / 2, h - 34 * z), sub, font=F(20 * z, 'SemiBold'), fill=(200, 200, 210), anchor='mm')
     return im
 
 def imagem_tela(img, w, h, fundo=(10, 12, 18), cover=False):
@@ -194,11 +224,11 @@ def ecra(t, w=None, h=None):
     def T(expr='normal'): return tubo_tela(t, w, h, expr, vt)
     i = l['i'] if l else None
     # gancho: carta lida pelo TUBO
-    if t < lin(0)['t0'] + 1.3:
+    if t < T_AB + 1.5:
         im = imagem_tela(CT, w, h, fundo=(6, 10, 14)); d = ImageDraw.Draw(im, 'RGBA')
         y = int((t * 0.9 % 1) * h); d.rectangle((0, y, w, y + 3), fill=FOSF + (200,)); d.rectangle((0, 0, w, y), fill=(0, 255, 65, 28))
-        if t > lin(0)['t0'] + 0.8:
-            u = (t - lin(0)['t0'] - 0.8) / 0.5; im = Image.blend(im, T(), ease(u))
+        if t > T_AB + 1.0:
+            u = (t - T_AB - 1.0) / 0.5; im = Image.blend(im, T(), ease(u))
         return im
     if i in (0, 2, 5, 8, 12, 16, 27): return T('confiante' if i in (2, 8, 16) else ('contas' if i == 27 else 'normal'))
     if i == 10: return T('erro')
@@ -224,8 +254,13 @@ def ecra(t, w=None, h=None):
         return imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
     if i in (19, 20) or (l is None and lin(19)['t0'] < t < lin(21)['t0']):
         if i == 19 and t < wt(19, 'moana') - 0.1: return imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
-        im = Image.new('RGB', (w, h), (18, 18, 24)); im.paste(MOANA, (w // 2 - 95, 10), MOANA)
-        d = ImageDraw.Draw(im); d.text((w / 2, h - 44), 'MOANA RAPHAEL', font=F(26, 'ExtraBold'), fill=BRANCO, anchor='mm'); d.text((w / 2, h - 18), 'DONO DA KONKLAVE', font=F(18, 'Bold'), fill=AMARELO, anchor='mm'); return im
+        z = w / SW; im = Image.new('RGB', (w, h), (18, 18, 24))
+        kb = KB.get('moana', 1.0)                   # v2: Ken Burns 1,00→1,06 no plano fechado
+        r = int(95 * z * kb); M2 = MOANA.resize((2 * r, 2 * r), Image.LANCZOS); im.paste(M2, (w // 2 - r, int(10 * z) - (r - int(95 * z))), M2)
+        if z >= 1.5:   # v2 (item 4): nome só quando legível (≥ 28 px)
+            d = ImageDraw.Draw(im); d.text((w / 2, h - 44 * z), 'MOANA RAPHAEL', font=F(26 * z, 'ExtraBold'), fill=BRANCO, anchor='mm')
+            d.text((w / 2, h - 18 * z), 'DONO DA KONKLAVE', font=F(18 * z, 'Bold'), fill=AMARELO, anchor='mm')
+        return im
     if i == 21 or i == 23: return imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
     if i == 22:
         if t < wt(22, 'pré') - 0.05: return imagem_tela(BLOGO, w, h, fundo=(8, 20, 16))
@@ -233,21 +268,22 @@ def ecra(t, w=None, h=None):
         return texto_tela(['STANDARD'], w, h, cor=BRANCO, logo=True)
     if i == 24:
         if t < wt(24, 'binder') - 0.05: return imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
-        im = Image.new('RGB', (w, h), (8, 20, 16)); lg = LOGO(70); im.paste(lg, (w // 2 - 160, h // 2 - 70), lg)
-        b = BLOGO.resize((120, 120)); im.paste(b, (w // 2 + 40, h // 2 - 60), b)
-        ImageDraw.Draw(im).text((w / 2 - 10, h / 2), '×', font=F(50, 'ExtraBold'), fill=BRANCO, anchor='mm'); return im
+        z = w / SW; im = Image.new('RGB', (w, h), (8, 20, 16)); lg = LOGO(int(70 * z)); im.paste(lg, (int(w / 2 - 160 * z), int(h / 2 - 70 * z)), lg)
+        b = BLOGO.resize((int(120 * z), int(120 * z))); im.paste(b, (int(w / 2 + 40 * z), int(h / 2 - 60 * z)), b)
+        ImageDraw.Draw(im).text((w / 2 - 10 * z, h / 2), '×', font=F(50 * z, 'ExtraBold'), fill=BRANCO, anchor='mm'); return im
     if i == 25: return T('suave')
     if i in (26, 28, 29): return T('contas') if i != 29 else imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
     if i in (30, 31):
         return texto_tela(['DESAFIOS'] if i == 30 else ['MOTIVOS', 'PRA VOLTAR'], w, h, cor=VERDE if i == 30 else AMARELO, logo=True)
     if t >= T_CONT0:
         n = max(0, 9 - int((t - T_CONT0) / 0.55))
-        if i == 32 and t > wt(32, 'ficha') - 0.1: n_txt = 'CREDIT 1'
+        z = w / SW
+        if t > wt(32, 'ficha') - 0.1: n_txt = 'CREDIT 1'      # v2 (item 5): fica até ao fim do corpo
         else: n_txt = str(n)
         im = Image.new('RGB', (w, h), (8, 8, 14)); d = ImageDraw.Draw(im)
-        if int(t * 2.5) % 2 == 0 or n_txt.startswith('CREDIT'): d.text((w / 2, 52), 'CONTINUE?', font=F(50, 'ExtraBold'), fill=AMARELO, anchor='mm')
-        d.text((w / 2, 128), n_txt, font=F(64 if n_txt.isdigit() else 38, 'ExtraBold'), fill=BRANCO, anchor='mm')
-        lg = LOGO(24); im.paste(lg, (w // 2 - 24, h - 62), lg); return im
+        if int(t * 2.5) % 2 == 0 or n_txt.startswith('CREDIT'): d.text((w / 2, 52 * z), 'CONTINUE?', font=F(50 * z, 'ExtraBold'), fill=AMARELO, anchor='mm')
+        d.text((w / 2, 128 * z), n_txt, font=F((64 if n_txt.isdigit() else 42) * z, 'ExtraBold'), fill=BRANCO, anchor='mm')
+        lg = LOGO(int(24 * z)); im.paste(lg, (int(w / 2 - 24 * z), int(h - 62 * z)), lg); return im
     # entre falas: o que estava antes
     prev = [x for x in LIN if x['t1'] <= t]
     if prev: return ecra(prev[-1]['t1'] - 0.02, w, h)
@@ -261,6 +297,12 @@ def paginas(l):
         txt = ' '.join(x['w'] for x in cur)
         if (w['w'][-1] in '.!?…' and len(txt) > 18) or len(txt) > 52: ps.append(cur); cur = []
     if cur: ps.append(cur)
+    k = 0                                      # v2 (item 6): nenhuma página com uma só palavra
+    while k < len(ps):
+        if len(ps[k]) == 1 and len(ps) > 1:
+            if k > 0: ps[k - 1] += ps.pop(k); continue
+            ps[1] = ps[0] + ps[1]; ps.pop(0); continue
+        k += 1
     out = []
     for k, p in enumerate(ps):
         t1 = ps[k + 1][0]['s'] if k + 1 < len(ps) else l['t1'] + 0.25
@@ -370,20 +412,20 @@ def mapa(t):
     ativos = [n for k, n in niveis if t >= (wt(3, *k) if isinstance(k, tuple) else wt(3, k)) - 0.05]
     for k, n in enumerate(ativos[:-1] if t < wt(3, 'referência') - 0.1 else []): d.text((60, 440 + k * 44), '› ' + n, font=F(32, 'SemiBold'), fill=(70, 150, 110))
     if ativos:
-        d.text((540, 1580), ativos[-1], font=F(84, 'ExtraBold'), fill=BRANCO, anchor='mm')
+        d.text((540, 1490), ativos[-1], font=F(84, 'ExtraBold'), fill=BRANCO, anchor='mm')
     else:
-        d.text((540, 1560), 'COORDENADAS', font=F(70, 'ExtraBold'), fill=(120, 200, 160), anchor='mm')
+        d.text((540, 1490), 'COORDENADAS', font=F(70, 'ExtraBold'), fill=(120, 200, 160), anchor='mm')
     # alvo localizado: ficha do endereço
     ta = wt(3, 'alvo')
     if t > ta - 0.1:
         u = ease((t - ta) / 0.35)
         txt = ['KONKLAVE FUNSTORE', 'IGUAÇU CENTER · LOJA 241', 'NOVA IGUAÇU · RJ']
-        d.rounded_rectangle((90, 1205 + 40 * (1 - u), 990, 1475 + 40 * (1 - u)), 20, fill=(5, 20, 14, int(235 * u)), outline=FOSF + (int(255 * u),), width=3)
+        d.rounded_rectangle((90, 1170 + 40 * (1 - u), 990, 1430 + 40 * (1 - u)), 20, fill=(5, 20, 14, int(235 * u)), outline=FOSF + (int(255 * u),), width=3)
         nch = int((t - ta) * 40)
         k0 = 0
         for k, s in enumerate(txt):
             vis_s = s[:max(0, nch - k0)]; k0 += len(s)
-            d.text((130, 1240 + k * 70 + 40 * (1 - u)), vis_s, font=F(54 if k == 0 else 42, 'ExtraBold' if k == 0 else 'Bold'), fill=FOSF if k == 0 else BRANCO)
+            d.text((130, 1200 + k * 70 + 40 * (1 - u)), vis_s, font=F(54 if k == 0 else 42, 'ExtraBold' if k == 0 else 'Bold'), fill=FOSF if k == 0 else BRANCO)
     # referência local: a foto antiga do cinema numa janela do terminal
     tr = wt(3, 'referência')
     if t > tr - 0.1:
@@ -467,11 +509,17 @@ def frame(t):
         r = mergulho(t, ta, tb, fn)
         if r is not None:
             r = r.convert('RGBA'); legenda(r, t); return r.convert('RGB')
-    # gancho: começa dentro do ecrã e abre
-    if t < 1.2:
-        u = smooth(1 - t / 1.2); a = palco(t).convert('RGB'); b = crt(ecra(t, W, int(W * SH / SW)), t)
-        full = Image.new('RGB', (W, H), (4, 6, 10)); full.paste(b, (0, (H - b.height) // 2))
-        im = zoom_tela(a, full, u).convert('RGBA')
+    # gancho v2 (item 2): carta parada em tela cheia até T_AB, depois zoom de saída de 1,0 s
+    if t < T_AB + 1.0:
+        hook = gancho_full(t)
+        if t < T_AB: im = hook.convert('RGBA')
+        else:
+            u = smooth(1 - (t - T_AB) / 1.0); a = palco(t).convert('RGB')
+            im = zoom_tela(a, hook, u).convert('RGBA')
+    elif u_tela(t)[0] > 0.001:     # v2 (item 3): plano na tela
+        u, kb = u_tela(t); KB['moana'] = kb
+        hd = crt(ecra(t, W, int(W * SH / SW)), t); KB['moana'] = 1.0
+        im = zoom_tela(palco(t).convert('RGB'), None, u, ecra_hd=hd).convert('RGBA')
     else:
         im = palco(t)
         # micro push-in no grito do Burn (sem cortar o fliper: máx. 2 %)
@@ -488,19 +536,52 @@ def frame(t):
         caixa(im, ['A competição dá desafios.'] + (['A comunidade dá', 'motivos pra voltar.'] if t >= lin(31)['t0'] - 0.05 else []), 250, tam=58)
     else:
         legenda(im, t)
-    if t < 0.9:  # selo do especial no quadro 0
-        d = ImageDraw.Draw(im, 'RGBA'); d.rounded_rectangle((60, 1620, 1020, 1730), 24, fill=(28, 30, 36, 230))
-        d.text((540, 1675), 'MANA & BURN × TUBO · ESPECIAL', font=F(44, 'ExtraBold'), fill=AMARELO, anchor='mm')
     return im.convert('RGB')
 
-def zoom_tela(palco_img, tela_img, u):
-    """u=0 → palco inteiro; u=1 → o ecrã do fliper ocupa o quadro (mergulho)."""
+# v2 (item 2): quadro do gancho, carta inteira acima de y 1540, caixa «info» entre a legenda e a carta
+GH_LEG_FIM = None
+def gancho_full(t):
+    global GH_LEG_FIM
+    im = Image.new('RGBA', (W, H), (4, 6, 10, 255))
+    if GH_LEG_FIM is None:
+        l = LIN[0]; f = F(50, 'Bold'); n = len(quebra(paginas(l)[0][2], f, 860)); GH_LEG_FIM = 250 + 70 + 62 * n
+    iy0 = GH_LEG_FIM + 14; ih = 18 + 54 + 56 + 46 + 16; iy1 = iy0 + ih
+    cy0 = iy1 + 26; ch = 1540 - cy0; cw = int(ch * CT.width / CT.height)
+    card = CT.resize((cw, ch), Image.LANCZOS)
+    cx0 = (W - cw) // 2
+    im.alpha_composite(card, (cx0, cy0))
+    d = ImageDraw.Draw(im, 'RGBA')
+    y = cy0 + int(((t * 0.9) % 1) * ch); d.rectangle((cx0, y, cx0 + cw, y + 4), fill=FOSF + (200,))
+    ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); do = ImageDraw.Draw(ov); do.rectangle((cx0, cy0, cx0 + cw, y), fill=(0, 255, 65, 26)); im.alpha_composite(ov)
+    ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); do = ImageDraw.Draw(ov)
+    do.rounded_rectangle((60, iy0, 1020, iy1), 26, fill=(28, 30, 36, 225))
+    im.alpha_composite(ov); d = ImageDraw.Draw(im)
+    d.text((540, iy0 + 18 + 27), 'KONKLAVE FUNSTORE', font=F(48, 'ExtraBold'), fill=BRANCO, anchor='mm')
+    d.text((540, iy0 + 18 + 54 + 28), 'NOVA IGUAÇU · RJ', font=F(46, 'ExtraBold'), fill=BRANCO, anchor='mm')
+    d.text((540, iy0 + 18 + 54 + 56 + 22), 'MANA & BURN × TUBO · ESPECIAL', font=F(30, 'Bold'), fill=AMARELO, anchor='mm')
+    legenda(im, t)
+    return im.convert('RGB')
+
+def zoom_tela(palco_img, tela_img, u, ecra_hd=None):
+    """u=0 → palco inteiro; u=1 → o ecrã do fliper ocupa o quadro (mergulho).
+    v2: com ecra_hd (conteúdo do ecrã em alta resolução) cola-o no ecrã ampliado, sem fundido."""
     sx = W / SW; sc = 1 + (sx - 1) * u
     cx, cy = (SX0 + SX1) / 2, (SY0 + SY1) / 2
     M = np.array([[sc, 0, W / 2 - cx * sc + (cx - W / 2) * (1 - u) * sc / sc], [0, sc, H / 2 - cy * sc + (cy - H / 2) * (1 - u)]], np.float32)
     M[0, 2] = (1 - u) * 0 + u * (W / 2 - cx * sc) + (1 - u) * (cx - cx * sc) * 1
     M[1, 2] = u * (H / 2 - cy * sc) + (1 - u) * (cy - cy * sc)
     a = cv2.warpAffine(np.array(palco_img), M, (W, H), flags=cv2.INTER_LINEAR)
+    if ecra_hd is not None:
+        x0, y0 = M[0, 0] * SX0 + M[0, 2], M[1, 1] * SY0 + M[1, 2]; ww, hh = int(round(SW * sc)), int(round(SH * sc))
+        if ww > SW * 1.05:
+            e = ecra_hd.resize((ww, hh), Image.LANCZOS)
+            ar = np.array(e).astype(np.float32)
+            g = cv2.resize(GLARE[..., 0], (ww, hh))[..., None]; gr = cv2.resize(GLARE_RGB, (ww, hh))
+            ar = ar * (1 - g) + gr * g
+            m = SMASK.resize((ww, hh), Image.BILINEAR)
+            base = Image.fromarray(a); base.paste(Image.fromarray(ar.clip(0, 255).astype(np.uint8)), (int(round(x0)), int(round(y0))), m)
+            a = np.array(base)
+        return Image.fromarray(a)
     k = smooth((u - 0.55) / 0.45)
     return Image.fromarray(cv2.addWeighted(a, 1 - k, np.array(tela_img.convert('RGB')), k, 0))
 
