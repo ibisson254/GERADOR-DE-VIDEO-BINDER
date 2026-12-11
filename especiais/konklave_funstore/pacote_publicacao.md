@@ -32,7 +32,7 @@ Por trás do episódio:
 
 ## Texto alternativo
 
-Animação vertical. Ao fundo, uma foto antiga e granulada do corredor do Cinema Center, com as portas das salas Center 1 e Center 2. Na frente, um fliperama velho e surrado. A tela do fliper é o rosto do TUBO: olhos verdes sobre uma chuva de código. Na frente da máquina estão Mana e Burn. O TUBO mostra num mapa verde o caminho do Brasil até o Iguaçu Center, em Nova Iguaçu, onde fica a Konklave FunStore. Os três discutem se uma loja de Magic vale pelos torneios ou pela comunidade, enquanto a tela mostra fotos dos eventos da loja e o dono, Moana Raphael. No fim, a tela mostra «CONTINUE?» e a frase: a competição dá desafios, a comunidade dá motivos pra voltar.
+Animação vertical. Ao fundo, uma foto antiga e granulada do corredor do Cinema Center, com as portas das salas Center 1 e Center 2. Na frente, um fliperama velho e surrado. A tela do fliper é o rosto do TUBO: olhos verdes sobre uma chuva de código. Na frente da máquina estão Mana e Burn. O TUBO mostra num mapa verde o caminho do Brasil até o Iguaçu Center, em Nova Iguaçu, onde fica a Konklave FunStore. Os três discutem se uma loja de Magic vale pelos torneios ou pela comunidade, enquanto a chuva de código corre por trás de cada prova na tela. No fim, a tela mostra «CREDIT 1» e a frase: a competição dá desafios, a comunidade dá motivos pra voltar.
 
 ## Mensagem para o Moana (o fundador envia)
 
@@ -42,10 +42,9 @@ Lembra que eu tinha comentado que queria fazer um episódio sobre a Konklave? El
 
 Joguei muito pré-release e Standard aí, então quis fazer uma coisa à altura.
 
-Pra fechar o vídeo, preciso de três coisas suas:
-1. Uma foto sua que você goste e autorize usar no vídeo.
-2. Autorização pra usar algumas fotos e artes dos posts da Konklave (eventos, pré-release, Standard, Commander, recaps).
-3. Se topa publicar em collab com o @binder_vision.
+Pra fechar o vídeo, preciso de duas coisas suas:
+1. Autorização pra usar algumas fotos e artes dos posts da Konklave (eventos, pré-release, Standard, Commander, recaps).
+2. Se topa publicar em collab com o @binder_vision.
 
 Te mando o vídeo pronto antes de sair. Valeu demais por acompanhar e compartilhar o BINDER!
 

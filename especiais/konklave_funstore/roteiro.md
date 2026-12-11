@@ -160,7 +160,13 @@ Depois: fecho padrão do scanner (`comum/outro/outro_binder_916.mp4`), como mand
 | C5 | fala da partilha dos vídeos do BINDER | 24 (Burn) | ordem do fundador |
 | C6 | «Conclusão parcial: o BINDER também faz parte desta amostra.» | 25 (TUBO) | sem C5 ficava autopromoção |
 
-A foto do cinema continua como fundo de todas as cenas de palco, porque toda a Baixada a reconhece.
+| C7 | apresentação do proprietário («E toda loja tem alguém que segura a porta aberta…») e «Registro: proprietário. Função humana: indispensável.» | 19, 20 | ordem do fundador (v4, 20:32) |
+| C8 | «Você falou gritando.» e «Confirmo. Desde o primeiro segundo.» | 15, 16 | ordem do fundador (v4) |
+| C9 | «Mas foi isso que eu falei!» | 14 | sem C8 ficava sem resposta (corte proposto no v4, autorizado: «corte partes que não for necessário») |
+| C10 | pausa e contagem do «CONTINUE?» | — | ordem do fundador (v4); o ecrã passa a INSERT COIN → CREDIT 1 |
+| C11 | «Depois de campeão. Depois de campeão.» | 6 | repetição sem informação nova (corte proposto no v4) |
+
+A foto do cinema continua como fundo de todas as cenas de palco, porque toda a Baixada a reconhece. v4: pausas entre falas encurtadas ≈20 %.
 
 ## Direção de voz
 

@@ -52,18 +52,14 @@ put(bip(), 0.05); put(bip(), 0.35)
 for w in ('brasil', 'rio', 'nova', 'centro'): put(bip(), R.wt(3, w))
 put(tom(880, 0.5, 0.25, 4), R.wt(3, 'iguaçu', 1)); put(bip(), R.wt(3, 'alvo'))
 for w in ('standard', 'pré', 'circuito'): put(bip(), R.wt(6, w))
-for k in range(3): put(bip(), R.wt(6, 'campeão', k))
+put(bip(), R.wt(6, 'campeão'))
 put(glitch(), R.lin(10)['t0'] - 0.05); put(glitch(0.2), R.wt(10, 'variável'))
 put(ficha(), R.wt(9, 'fliper'), 0.9)
-put(ficha(), R.T_CONT0)
-for k in range(9):
-    t = R.T_CONT0 + 0.55 * (k + 1)
-    if t < R.wt(32, 'ficha') - 0.1: put(tom(660, 0.06, 0.12, 40), t)
 put(ficha(), R.wt(32, 'ficha'), 1.0)
 for i in (0, 1): pass
 mix = voz + mus + fx * vr / 0.25 * 0.6
 mix = mix[:int(TOTF * SR)]
 (np.clip(mix, -1, 1) * 32767).astype(np.int16).tofile(D / 'mix.raw')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', str(D / 'mix.raw'),
-                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '2', str(D / 'mix_v3.wav')], check=True)
+                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '2', str(D / 'mix_v4.wav')], check=True)
 print('ok', round(TOTF, 2))

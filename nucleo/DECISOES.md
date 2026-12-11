@@ -868,3 +868,9 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 - **TUBO = fliper:** o vidro do fliper passa a ser o rosto do TUBO (fundo #050A10, chuva de código, olhos #10B981, portado de `oraculo/motor/mc_render.py`); acaba o recorte da imagem-mestra dentro do vidro.
 - **Cortes C1–C6** (tabela em `especiais/konklave_funstore/roteiro.md`), sem voz nova. Planos GERAL/TUBO/TELA/CLOSE pela proposta do Diretor de Narrativa Visual.
 - **Aplicação:** só o MB-ESP07; nada muda nas séries.
+
+## 11/12/2026 20:32–20:37 · MB-ESP07 v4: chuva do fundador, sinal de fala, cortes
+- **Fundador (20:32):** «Corte a parte do proprietário. Corte a parte da contagem no Fliperama no final e corte a parte que o mana diz que o burn está gritando e o tubo do desde o início. Ao invés de usar a chuva de código que está usando no tudo usar essa que te enviei no ficheiro essa chuva de código tem que permanecer mesmo quando os olhos do tudo dão Lugar a informações no ecrã…»
+- **Fundador (20:37):** «V4 aceita, mas com um pequeno refino. Quando o [TUBO] estiver falando, deve piscar uma luz no mesmo ritmo do que ele está falando… E corte partes que não for necessário no vídeo…»
+- **Aplicação (só MB-ESP07):** chuva do vídeo do fundador sempre no ecrã (substitui a regra «sem chuva quando ouve» da v3); marquise do fliper e brilho da tela pulsam com a voz do TUBO; cortes C7–C11 e pausas mais curtas (`especiais/konklave_funstore/roteiro.md`).
+

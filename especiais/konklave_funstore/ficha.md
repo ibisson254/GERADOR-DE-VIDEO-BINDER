@@ -172,3 +172,12 @@ Próximo passo concreto: com o roteiro aprovado e os materiais recebidos, montar
 - **Fala 0:** fica em GERAL nos 0,43 s depois da abertura (a abertura v2 termina no GERAL; aproximar e cortar logo a seguir para o CLOSE da fala 1 seria um salto).
 - **Fala 10:** posta no plano TUBO (fala do TUBO sem prova), embora não estivesse na lista do diretor.
 - **Transições:** durante os 0,35 s de aproximação GERAL → TUBO/TELA a dupla acompanha a escala e pode tocar a borda; nos planos assentes não aparece.
+
+### v4 · 11/12/2026 (fundador 20:32 e 20:37)
+- **Ficheiro:** `MB_ESP07_Konklave_916_v4.mp4`, 107,38 s (corpo 103,5 s + fecho 3,87 s); `qc_v4.json`. Não versionado. A v3 fica preservada e **não publicável**.
+- **Estado de publicação:** **NÃO PUBLICÁVEL** até a autorização da loja (logo e post do pré-release) em `autorizacoes/`. O avatar do Moana saiu com o corte C7.
+- **Cortes C7–C11** (tabela no `roteiro.md`): proprietário (19–20), «Você falou gritando.»/«Confirmo…» (15–16), «Mas foi isso que eu falei!» (14), contagem do «CONTINUE?», repetição «Depois de campeão» (6); pausas ≈20 % mais curtas. Corpo 124,5 s → 103,5 s.
+- **Chuva de código do fundador** (`src/chuva_loop.npy`, gerado de `Vídeo_chuva_de_código.mp4`, 0–5,5 s, recorte 4:3, loop de 4,5 s com fundido de 1 s, sem som) como fundo permanente do ecrã: TUBO a falar 70–100 % (com a voz), a ouvir 40 %, provas 30 % por trás de uma faixa escura translúcida; escurecida à volta dos olhos; treme no erro (`render.py · chuva`, `sobre_chuva`, `tubo_face`, `ecra`).
+- **Sinal de fala do TUBO:** a marquise do fliper acende em verde e a tela intensifica até +22 %, no ritmo da voz (`render.py · marquise`, `compor`).
+- **Fim:** sem contagem; o ecrã mostra «INSERT COIN» a piscar até «ficha» e depois «CREDIT 1».
+- **QC:** −14,0 LUFS, pico −1,2 dBTP, sem silêncios, sem problemas. `medir_mudanca.py`: um trecho de 4,2 s a partir de 38,2 s (fala 10, «Calculando…»). É o erro do TUBO a tremer sem parar: a imagem muda em todos os quadros e o método regista isso como um único evento contínuo.
