@@ -23,7 +23,7 @@ vr = rms(voz[np.abs(voz) > 0.02]); mb *= vr / rms(mb); tb *= vr / rms(tb)
 mus = np.zeros(N, np.float32)
 mbl = np.tile(mb, int(N / len(mb)) + 1)[:N]
 tubo_mask = np.zeros(N, np.float32)
-for a, b in ((R.T_MAPA0, R.T_MAPA1), (R.T_DADOS0, R.T_DADOS1)):
+for a, b in ((R.T_MAPA0, R.T_TUBO1),):
     ia, ib = int(a * SR), int(b * SR); tubo_mask[ia:ib] = 1
     seg = np.tile(tb, int((ib - ia) / len(tb)) + 2)[:ib - ia + SR]
     tbl = np.zeros(N, np.float32); tbl[ia:ia + len(seg)] = seg[:N - ia]
@@ -50,7 +50,7 @@ def glitch(d=0.35):
     return n * (np.sin(np.arange(len(n)) / SR * 2 * np.pi * 37) > 0)
 put(bip(), 0.05); put(bip(), 0.35)
 for w in ('brasil', 'rio', 'nova', 'centro'): put(bip(), R.wt(3, w))
-put(tom(880, 0.5, 0.25, 4), R.wt(3, 'iguaçu', 1)); put(bip(), R.wt(3, 'alvo')); put(bip(), R.wt(3, 'referência'))
+put(tom(880, 0.5, 0.25, 4), R.wt(3, 'iguaçu', 1)); put(bip(), R.wt(3, 'alvo'))
 for w in ('standard', 'pré', 'circuito'): put(bip(), R.wt(6, w))
 for k in range(3): put(bip(), R.wt(6, 'campeão', k))
 put(glitch(), R.lin(10)['t0'] - 0.05); put(glitch(0.2), R.wt(10, 'variável'))
@@ -65,5 +65,5 @@ mix = voz + mus + fx * vr / 0.25 * 0.6
 mix = mix[:int(TOTF * SR)]
 (np.clip(mix, -1, 1) * 32767).astype(np.int16).tofile(D / 'mix.raw')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', str(D / 'mix.raw'),
-                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '2', str(D / 'mix_v2.wav')], check=True)
+                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '2', str(D / 'mix_v3.wav')], check=True)
 print('ok', round(TOTF, 2))

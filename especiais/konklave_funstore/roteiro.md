@@ -57,9 +57,9 @@ Tempos estimados pela leitura (~2,6 palavras/s, sem acelerar a locução). Dura�
 | 5 | T | Rio de Janeiro. Nova Iguaçu. Centro. | zoom progressivo; nome de cada nível em Inter, branco/cinza |
 | 6 | T | Iguaçu Center. | marcador verde acende no ponto real |
 | 7 | T | Alvo localizado. | terminal escreve: `KONKLAVE FUNSTORE · IGUAÇU CENTER · LOJA 241 · NOVA IGUAÇU · RJ` |
-| 8 | T | Referência local registrada: antigo Cinema Center. | o terminal «abre» a foto do cinema em baixa resolução, com rótulo `IGUAÇU CENTER · REGISTRO ANTIGO` (não é a fachada da loja) |
-| 9 | B | Registrada?! Meia Baixada tem lembrança desse corredor! | saída do tubo: volta ao cenário; a foto do cinema passa de ecrã a fundo |
-| 10 | T | Lembrança não entra no tubo. Só dado. | TUBO na tela do fliper |
+| 8 | T | ~~Referência local registrada: antigo Cinema Center.~~ | **CORTADO (C1, v3)** |
+| 9 | B | ~~Registrada?! Meia Baixada tem lembrança desse corredor!~~ | **CORTADO (C2, v3)** |
+| 10 | T | ~~Lembrança não entra no tubo. Só dado.~~ | **CORTADO (C3, v3)**; o terminal passa direto do mapa para os dados |
 
 ### CENA 3 · O argumento do TUBO · 0:26–0:46
 *Dentro do tubo. Cada dado aparece com a imagem real do post da Konklave (com autorização), carta grande e caixa cinza com texto branco.*
@@ -104,7 +104,7 @@ Tempos estimados pela leitura (~2,6 palavras/s, sem acelerar a locução). Dura�
 | # | Quem | Fala | Na tela do fliper |
 |---|---|---|---|
 | 31 | M | A Konklave tá aí desde 2012. Card game, board game, brinquedo. | logo da Konklave + «DESDE 2012» (bio do perfil) |
-| 32 | M | O Magic divide a casa com Pokémon, Yu-Gi-Oh!, Digimon, Riftbound… | posts de cada jogo em mosaico rápido |
+| 32 | M | ~~O Magic divide a casa com Pokémon, Yu-Gi-Oh!, Digimon, Riftbound… ~~|  posts de cada jogo em mosaico rápido |
 | 33 | B | Konklave. Conclave. Lugar onde todo mundo se reúne. O nome já entregou o jogo. | só o logo, grande |
 
 ### CENA 7 · O Moana · 1:40–1:50
@@ -122,8 +122,8 @@ Tempos estimados pela leitura (~2,6 palavras/s, sem acelerar a locução). Dura�
 | 36 | M | E a gente não tá falando de longe. | Mana de frente, olha para a câmara |
 | 37 | B | O criador do BINDER jogou ali. Pré-release. Standard. | tela: o fundador numa mesa da Konklave (se houver foto) ou o logo da Konklave |
 | 38 | M | Sentou nessas mesas e voltou. Várias vezes. | tela: mesa vazia de torneio |
-| 39 | B | E a Konklave ainda compartilha os vídeos do BINDER. Até os meus. | tela: print real de um partilhamento da Konklave (se houver) |
-| 40 | T | Conclusão parcial: o BINDER também faz parte desta amostra. | TUBO |
+| 39 | B | ~~(fala da partilha dos vídeos)~~ | **CORTADO (C5, v3)** |
+| 40 | T | ~~Conclusão parcial: o BINDER também faz parte desta amostra.~~ | **CORTADO (C6, v3)** |
 
 ### CENA 9 · Reconciliação · 2:06–2:24
 *Mana conduz. Os três no mesmo enquadramento: Mana e Burn na frente do fliper, TUBO na tela.*
@@ -147,6 +147,20 @@ Tempos estimados pela leitura (~2,6 palavras/s, sem acelerar a locução). Dura�
 Depois: fecho padrão do scanner (`comum/outro/outro_binder_916.mp4`), como manda o `AGENTS.md`. Se preferir acabar no «CONTINUE?», isso fica registado como exceção.
 
 ---
+
+
+## Alterações ao roteiro de origem (v3 · fundador 11/12/2026 19:37)
+
+| # | O que saiu | Fala (v2) | Porquê |
+|---|---|---|---|
+| C1 | «Referência local registrada: antigo Cinema Center.» | 3 (TUBO) | facto errado: a Konklave e o antigo Cinema Center não ficam no mesmo prédio |
+| C2 | «Registrada?! Meia Baixada tem lembrança desse corredor!» | 4 (Burn) | dependia de C1 |
+| C3 | «Lembrança não entra no tubo. Só dado.» | 5 (TUBO) | dependia de C2 |
+| C4 | «Card game, board game, brinquedo. O Magic divide a casa com Pokémon, Yu-Gi-Oh!, Digimon, Riftbound…» | 17 (Mana) | inventário que não serve a tese |
+| C5 | fala da partilha dos vídeos do BINDER | 24 (Burn) | ordem do fundador |
+| C6 | «Conclusão parcial: o BINDER também faz parte desta amostra.» | 25 (TUBO) | sem C5 ficava autopromoção |
+
+A foto do cinema continua como fundo de todas as cenas de palco, porque toda a Baixada a reconhece.
 
 ## Direção de voz
 
@@ -185,7 +199,7 @@ Regras de quadro: o fliper e os personagens sempre inteiros, sem corte lateral; 
 - Base cartográfica real (contornos do Brasil, do estado do RJ e do município de Nova Iguaçu, de fonte aberta: IBGE ou OpenStreetMap), desenhada em linhas verdes fósforo sobre #050A10.
 - Níveis: Brasil → Sudeste → Rio de Janeiro → Nova Iguaçu → Centro → Iguaçu Center.
 - **Coordenadas:** não foram obtidas nesta sessão (o serviço de geocodificação não abriu aqui). O ponto vai ser tirado do endereço da bio, Avenida Marechal Floriano Peixoto 1480, Centro, Nova Iguaçu, CEP 26220-060, numa fonte cartográfica aberta, e conferido por você antes do render. Nenhuma coordenada inventada.
-- O mapa acaba no **Iguaçu Center**, e a imagem real que aparece é a do cinema, rotulada como registro antigo do prédio. Nenhuma fachada da Konklave é mostrada ou inventada.
+- O mapa acaba no **Iguaçu Center** com a ficha do endereço («Alvo localizado.»). Nenhuma fachada da Konklave é mostrada ou inventada. (v3: a janela com a foto do cinema saiu do terminal; a foto fica só como fundo do palco.)
 
 ## Capa · três propostas
 

@@ -79,7 +79,7 @@ Fotos com pessoas identificáveis só com autorização (`especiais/konklave_fun
 - **Vozes:** ElevenLabs eleven_v4, flow «MB-ESP07 — A Baixada também tem sua mesa (Konklave)» (`bpLXfx9oAYFWKpar2h52`), uma geração por personagem: TUBO / Antonio de Jesus 531 créditos (57,4 s), Burn / Talis 464 (47,6 s), Mana / Erik 389 (45,1 s). **Total 1.384 créditos** (estimativa era ~1.950). Marcas de palavra pelo Scribe (0 créditos) para cortar as falas e paginar as legendas.
 - **Montagem:** `motor/timeline.py` (corte e sequência; TUBO com atempo 1,10, Burn e Mana sem aceleração), `motor/render.py` (cenário, ecrã do fliper, mapa, terminal, legendas), `motor/audio.py` (mistura), `motor/capa.py`. Sprites da dupla tirados do kit com `motor/sprites.py` (cópia do do MB-EP30).
 - **Cenário:** foto do Cinema Center ampliada sem IA (grão intencional), escurecida; foto do fliper recortada com rembg (isnet-general-use), sem retoque; o conteúdo entra no vidro da foto e o reflexo original fica por cima.
-- **Mapa:** contornos reais dos estados (click_that_hood) e dos municípios do RJ (geodata-br, base IBGE), descarregados do GitHub. Marcador no ponto de referência de Nova Iguaçu da Wikipedia (22°45′32″S 43°27′03″W), não no prédio exato (limitação: o serviço de geocodificação não abriu). Termina no Iguaçu Center, com a foto do cinema rotulada «IGUAÇU CENTER · REGISTRO ANTIGO». Nenhuma fachada mostrada.
+- **Mapa:** contornos reais dos estados (click_that_hood) e dos municípios do RJ (geodata-br, base IBGE), descarregados do GitHub. Marcador no ponto de referência de Nova Iguaçu da Wikipedia (22°45′32″S 43°27′03″W), não no prédio exato (limitação: o serviço de geocodificação não abriu). Termina no Iguaçu Center. (v1/v2 mostravam a foto do cinema como «registro antigo» do prédio: retirado na v3, facto corrigido pelo fundador a 11/12/2026 19:37.) Nenhuma fachada mostrada.
 - **Ecrã do fliper:** carta Command Tower (Scryfall, cmm 420, arte Ryan Yee) no quadro 0; TUBO v2 (imagem-mestra) com LED pela voz e expressões confiante / erro de sistema / prestando contas; textos arcade nos itens sem foto autorizada; post de pré-release da Konklave (recorte do print do perfil); logo da Konklave (recorte do print); avatar do Moana (perfil do Facebook, autorizado pelo fundador); logo BINDER.
 - **Som:** trilha do Mana & Burn (midnight_throttle) nas cenas do fliper, tema do TUBO dentro do tubo, troca em 0,3 s; ficha, bips e glitch sintetizados (nenhum efeito de outra série); música 24 dB abaixo da voz durante a fala.
 - **Fecho:** «CONTINUE?» com contagem → «a próxima ficha do fliper é minha!» → pergunta → fecho padrão do scanner (`comum/outro/outro_binder_916.mp4`).
@@ -139,3 +139,36 @@ Próximo passo concreto: com o roteiro aprovado e os materiais recebidos, montar
 - **Aceitação (medido):** QC sem problemas (`qc_v2.json`): −14,2 LUFS, pico −1,2 dBTP, `silencios_s` vazio. Ecrã nas janelas: 1.080 px (u 1,0) e 935 px (u 0,8). Maior intervalo sem mudança visual: 5,0 s (v1: 7,3 s); **22 trechos ainda acima de 3 s**, 7 deles no mapa e no terminal (invariantes) e os outros nas réplicas em plano geral, que a direção manda manter. Carta da abertura com **649 px** de largura (pedido: 760–860), máximo possível com a legenda, a caixa de 44+ px e o limite de y 1540. Textos do ecrã nas janelas: maiúsculas ≥ 38 px.
 - **Ficou abaixo de 28 px de maiúscula:** «TRAZ DE VOLTA» no ecrã em plano geral nas falas 14–16 (26 px); o selo do especial na caixa da abertura (22 px); os rótulos TUBO/BURN/MANA das legendas (22 px, como no v1).
 - **Ferramentas:** `motor/medir_mudanca.py` (método da revisão) e `motor/proxy.py` (medição a 10 fps antes do render).
+
+### v3 · 11/12/2026 (correções do fundador 19:37 e revisão do Diretor de Narrativa Visual)
+- **Ficheiro:** `MB_ESP07_Konklave_916_v3.mp4`, 128,33 s (corpo 124,47 s + fecho 3,87 s); `qc_v3.json`. Não versionado. A v2 fica preservada e **não publicável**.
+- **Estado de publicação:** **NÃO PUBLICÁVEL** até a autorização escrita do Moana Raphael em `especiais/konklave_funstore/autorizacoes/`.
+
+#### Alterações ao roteiro de origem
+| # | O que saiu | Fala (v2) | Junção na v3 |
+|---|---|---|---|
+| C1 | «Referência local registrada: antigo Cinema Center.» (facto errado: não fica no mesmo prédio) | 3 | 15,98 s: «Alvo localizado.» → cartão «AMOSTRA 39» (16,43 s), dentro do tubo |
+| C2 | «Registrada?! Meia Baixada tem lembrança desse corredor!» | 4 | idem |
+| C3 | «Lembrança não entra no tubo. Só dado.» | 5 | idem |
+| C4 | «Card game … Riftbound…» | 17 | 71,48 s «…dois mil e doze.» → 71,78 s «Konklave. Conclave.» |
+| C5 | fala da partilha dos vídeos do BINDER | 24 | 96,91 s «Várias vezes.» → 97,71 s «E então, TUBO?» |
+| C6 | «Conclusão parcial: o BINDER também faz parte desta amostra.» | 25 | idem |
+
+#### Alterações de imagem
+- **TUBO = fliper** (`render.py · tubo_face`, `ecra`): o vidro é o rosto do TUBO (fundo #050A10 + scanlines, 18 colunas de chuva fósforo com cauda de 5 glifos, olhos #10B981 com pupila, par a 58 % da largura, piscadela a 4,3 s); a voz mexe no brilho da chuva (× 0,6 → × 1,0) e num halo verde; quando o Burn ou a Mana falam sem prova, o TUBO ouve (sem chuva, pupilas 25 % à esquerda); erro na fala 10; expressões confiante/contas/suave. Acabou o recorte da imagem-mestra.
+- **Planos** (`compor`, `plano`, `close`, `frame`): GERAL com o ecrã a 420 px (centro em 620, 650) e a dupla 1,15× (rostos entre y ≈1057 e ≈1293); TUBO a 760 px e TELA a 800 px pelo centro do ecrã (centro em 540, 860; conteúdo até x 920/940); CLOSE com o sprite do kit a 1,9×, só quem fala, rosto em y ≈940–1160, fliper desfocado (4 px) atrás. Aproximação de 0,35 s entre GERAL/TUBO/TELA; corte seco para os CLOSE; regra dos 3 s com alternância.
+- **Figura e fundo:** fundo a 0,52, vinheta mais fechada, brilho verde do ecrã à direita dos sprites (≤ 12 %), sombra de contacto sob a dupla.
+- **Mapa:** sem a janela da foto do cinema e sem «REGISTRO ANTIGO»; mergulho único mapa → dados.
+- **Selo da abertura** com 39 px (maiúscula ≈28 px); carta com 642 px de largura.
+
+#### Aceitação (medida)
+- QC: −14,2 LUFS, pico −1,4 dBTP, `silencios_s` vazio, sem problemas.
+- Maior intervalo sem mudança visual no palco: ≤ 3,0 s; ficam só o mapa (11,5 s, 4,7 s) e o terminal (22,7 s, 3,2 s), invariantes.
+- Ecrã: 420 px (GERAL), 760 px (TUBO), 800 px (TELA); conteúdo em x ≤ 920 (TUBO) e ≤ 940 (TELA).
+
+#### Não cumprido / limitações
+- **Topo do fliper ≥ y 450:** não cumprido (topo em y ≈206). Com o ecrã a 420 px e os rostos entre 1050 e 1300, o fliper só desce até o ecrã ficar abaixo das caixas de 3 linhas (y 492). Mais abaixo, a cabeça do Burn passaria a tapar o painel de comandos. A marquise vazia fica atrás da legenda.
+- **Painel de comandos:** o boné do Burn sobrepõe-se ≈37 px ao rebordo inferior do painel, sem tapar joysticks nem botões.
+- **Fala 0:** fica em GERAL nos 0,43 s depois da abertura (a abertura v2 termina no GERAL; aproximar e cortar logo a seguir para o CLOSE da fala 1 seria um salto).
+- **Fala 10:** posta no plano TUBO (fala do TUBO sem prova), embora não estivesse na lista do diretor.
+- **Transições:** durante os 0,35 s de aproximação GERAL → TUBO/TELA a dupla acompanha a escala e pode tocar a borda; nos planos assentes não aparece.

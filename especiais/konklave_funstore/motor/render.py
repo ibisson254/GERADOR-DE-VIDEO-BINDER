@@ -19,63 +19,42 @@ NOME = {'tubo': 'TUBO', 'burn': 'BURN', 'mana': 'MANA'}
 
 def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
 def smooth(x): x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
-def lin(i): return LIN[i]
+_BYID = {l['i']: l for l in LIN}
+def lin(i): return _BYID[i]          # v3: i = número da fala na v2 (0–32)
 def wt(i, palavra, k=0):
     """tempo de início da k-ésima palavra que começa por `palavra` na linha i"""
-    c = [w['s'] for w in LIN[i]['palavras'] if w['w'].lower().strip('.,!?:;"«»…').startswith(palavra.lower())]
+    c = [w['s'] for w in lin(i)['palavras'] if w['w'].lower().strip('.,!?:;"«»…').startswith(palavra.lower())]
     return c[min(k, len(c) - 1)]
 
-# ---------------- tempos-chave ----------------
+# ---------------- tempos-chave (v3: recalculados do timeline.json com C1–C6) ----------------
 T_FIM_FALAS = TL['fim_falas']
-T_MAPA0, T_MAPA1 = lin(3)['t0'] - 0.40, lin(4)['t0'] - 0.10          # dentro do tubo (mapa)
-T_DADOS0, T_DADOS1 = lin(6)['t0'] - 0.40, lin(6)['t1'] + 0.25        # dentro do tubo (dados)
-T_CONT0 = lin(31)['t1'] + 0.60                                       # «CONTINUE?»
-T_PERG0 = lin(32)['t1'] + 0.35                                       # pergunta final
+T_MAPA0 = lin(3)['t0'] - 0.40                 # entra no tubo
+T_DADOS_CUT = lin(6)['t0'] - 0.20             # mapa → dados, dentro do tubo (C1: sem sair para o palco)
+T_TUBO1 = lin(6)['t1'] + 0.25                 # sai do tubo
+T_MAPA1, T_DADOS0, T_DADOS1 = T_DADOS_CUT, T_DADOS_CUT, T_TUBO1   # compatibilidade com audio.py
+T_CONT0 = lin(31)['t1'] + 0.60                # «CONTINUE?»
+T_PERG0 = lin(32)['t1'] + 0.35                # pergunta final
 TOTAL = T_PERG0 + 3.6
-DIVE = 0.45
-T_AB = min(2.5, [w['e'] for w in LIN[0]['palavras'] if w['w'].lower().startswith('competitivo')][0])   # v2 (item 2)
-TELA = [   # v2 (item 3): (t0, t1, u_alvo, ken_burns)
-    (lin(9)['t0'], lin(9)['t1'], 1.0, False),
-    (wt(13, 'tubo'), wt(13, 'burn'), 0.8, False),
-    (wt(13, 'burn'), lin(13)['t1'], 0.8, False),
-    (lin(17)['t0'], lin(18)['t1'], 1.0, False),
-    (lin(19)['t0'], lin(19)['t1'], 1.0, True),
-    (lin(22)['t0'], lin(22)['t1'], 1.0, False),
-    (lin(24)['t0'], lin(24)['t1'], 1.0, False),
-]
-def _junta(js):
-    out = []
-    for j in sorted(js):
-        if out and j[0] - out[-1][1] < 0.6: out[-1] = [out[-1][0], max(out[-1][1], j[1]), out[-1][2] + [j]]
-        else: out.append([j[0], j[1], [j]])
-    return out
-BLOCOS = _junta(TELA)
-def u_tela(t):
-    """u do plano na tela (0 = geral) e se há Ken Burns, com entrada e saída de DIVE pelo centro do ecrã."""
-    for a, b, js in BLOCOS:
-        if a - 0 <= t < b:
-            cur = [j for j in js if j[0] <= t < j[1]] or [min(js, key=lambda j: abs(j[0] - t))]
-            ua = cur[0][2]
-            u = ua * min(smooth((t - a) / DIVE), smooth((b - t) / DIVE))
-            kb = 1.0 + 0.06 * (t - cur[0][0]) / max(0.1, cur[0][1] - cur[0][0]) if cur[0][3] else 1.0
-            return u, kb
-    return 0.0, 1.0
+DIVE = 0.45; ZT = 0.35                        # mergulho no terminal; aproximação entre planos
+T_AB = min(2.5, [w['e'] for w in LIN[0]['palavras'] if w['w'].lower().startswith('competitivo')][0])
+REF = 357                                     # largura de referência da tipografia do ecrã (v1/v2)
 
 # ---------------- cenário ----------------
 cin = Image.open(D / 'src/cinema.jpg').convert('RGB')
 esc = H / cin.height
 BGBIG = cin.resize((int(cin.width * esc), H), Image.BILINEAR)      # ampliação simples: o grão é intencional
-BGBIG = ImageEnhance.Brightness(BGBIG).enhance(0.62)
+BGBIG = ImageEnhance.Brightness(BGBIG).enhance(0.52)   # v3: 0,62 → 0,52
 BGBIG = np.array(BGBIG)
-vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2 - 100), (720, 1150), 0, 0, 360, 1.0, -1)
+vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2 - 100), (640, 1050), 0, 0, 360, 1.0, -1)   # v3: vinheta mais fechada
 vig = cv2.GaussianBlur(vig, (0, 0), 220); vig = (0.45 + 0.55 * vig / vig.max())[..., None]
 BX_CENTRO = int(190 * esc - W / 2)                                  # «CINEMAS» ao centro
 BX_INI = int(60 * esc - W / 2) if 60 * esc - W / 2 > 0 else 0
 
 FL = Image.open(D / 'src/fliper_cut.png').convert('RGBA')
-FLS = 1340 / FL.height; FLW = int(FL.width * FLS)
-FLX, FLY = 300, 470
-FLIP = FL.resize((FLW, 1340), Image.LANCZOS)
+FLS = 420 / 160                                   # v3 (plano GERAL): ecrã com 420 px
+FLW, FLH = int(FL.width * FLS), int(FL.height * FLS)
+FLX, FLY = 620 - 177 * FLS, 650 - 182 * FLS      # centro do ecrã em (620, 650): ecrã abaixo das caixas de 3 linhas
+FLIP = FL.resize((FLW, FLH), Image.LANCZOS); FLX, FLY = int(round(FLX)), int(round(FLY))
 SX0, SY0, SX1, SY1 = [int(v) for v in (FLX + 97 * FLS, FLY + 122 * FLS, FLX + 257 * FLS, FLY + 242 * FLS)]
 SW, SH = SX1 - SX0, SY1 - SY0
 SMASK = Image.new('L', (SW, SH), 0); ImageDraw.Draw(SMASK).rounded_rectangle((0, 0, SW - 1, SH - 1), 26, fill=255)
@@ -89,8 +68,8 @@ def palco_base(bx):
     bg = BGBIG[:, bx:bx + W].astype(np.float32) * vig
     im = Image.fromarray(bg.astype(np.uint8)).convert('RGBA')
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
-    ds.ellipse((FLX + 40, FLY + 1290, FLX + FLW - 20, FLY + 1390), fill=(0, 0, 0, 150))
-    ds.ellipse((40, 1745, 700, 1840), fill=(0, 0, 0, 130))
+    ds.ellipse((FLX + int(40 * FLS), FLY + FLH - int(25 * FLS), FLX + FLW - int(20 * FLS), FLY + FLH + int(20 * FLS)), fill=(0, 0, 0, 150))
+    ds.ellipse((20, 1745, 780, 1820), fill=(0, 0, 0, 150))       # v3: sombra de contacto da dupla
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(22)))
     im.alpha_composite(FLIP, (FLX, FLY))
     return im
@@ -98,16 +77,38 @@ BASE_FIX = palco_base(BX_CENTRO)
 
 # ---------------- dupla (sprites do kit) ----------------
 SPR = {}
-SPS, SPDX, SPDY = 0.85, -10, 845
+SPS, SPDX, SPDY = 1.15, -118, 488      # v3: dupla 1,35× da v2; rostos entre y 1050 e 1300
 def sprite(nome):
     if nome not in SPR:
         im = Image.open(D / f'spr/{nome}.png').convert('RGBA')
         im = im.resize((int(W * SPS), int(H * SPS)), Image.LANCZOS)
         c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); c.alpha_composite(im.crop((0, 0, W - max(0, SPDX), H - SPDY)) if False else im, (SPDX if SPDX > 0 else 0, 0)) if False else None
-        full = Image.new('RGBA', (W, H + 1200), (0, 0, 0, 0)); full.alpha_composite(im, (max(0, SPDX), SPDY))
-        SPR[nome] = full.crop((0, 0, W, H))
+        full = Image.new('RGBA', (W, H), (0, 0, 0, 0)); full.alpha_composite(im, dest=(max(0, SPDX), SPDY), source=(max(0, -SPDX), 0))
+        SPR[nome] = verde(full)
     return SPR[nome]
 
+def verde(im, x0=100, x1=760):
+    """v3: brilho verde do ecrã no lado direito dos sprites (≤ 12 %)"""
+    a = np.array(im).astype(np.float32); al = a[..., 3:4] / 255
+    g = np.clip((np.arange(im.width) - x0) / (x1 - x0), 0, 1)[None, :, None] * 0.12
+    a[..., :3] = a[..., :3] * (1 - g * al) + np.array([0, 255, 120], np.float32) * g * al
+    return Image.fromarray(a.clip(0, 255).astype(np.uint8))
+SPLIT = 337                                         # coluna vazia entre a Mana (esq.) e o Burn (dir.) no sprite
+FACE = {'mana': (230, 552), 'burn': (485, 645)}     # centro do rosto no sprite 1080×1920 (medido pela cor da pele)
+CLS = 1.9
+CLOSE_CACHE = {}
+def sprite_close(nome, quem):
+    k = (nome, quem)
+    if k not in CLOSE_CACHE:
+        im = Image.open(D / f'spr/{nome}.png').convert('RGBA')
+        a = np.array(im); 
+        if quem == 'mana': a[:, SPLIT:, 3] = 0
+        else: a[:, :SPLIT, 3] = 0
+        im = Image.fromarray(a).resize((int(W * CLS), int(H * CLS)), Image.LANCZOS)
+        fx, fy = FACE[quem]; ox, oy = int(540 - fx * CLS), int(1050 - fy * CLS)
+        full = Image.new('RGBA', (W, H), (0, 0, 0, 0)); full.alpha_composite(im.crop((max(0, -ox), max(0, -oy), max(0, -ox) + W, max(0, -oy) + H)), (max(0, ox), max(0, oy)))
+        CLOSE_CACHE[k] = verde(full, 300, 1000)
+    return CLOSE_CACHE[k]
 # envelope das vozes (boca e LED)
 ENV = {}
 for l in LIN:
@@ -162,32 +163,73 @@ BLOGO = Image.open(REPO / 'manaburn/logo/logo_mark.png').convert('RGBA')
 TUBO_IMG = Image.open(REPO / 'oraculo/assets/tubo_mestra_v2_916.png').convert('RGB')
 TUBO_CROP = (200, 440, 860, 1000); TLED = (587.1, 847.0)
 
-def tubo_tela(t, w, h, expr='normal', v=0.0):
-    x0, y0, x1, y1 = TUBO_CROP
-    zoom = 1.0
-    if expr == 'confiante': zoom = 1.06
-    cw, ch = (x1 - x0) / zoom, (y1 - y0) / zoom; cx, cy = (x0 + x1) / 2, (y0 + y1) / 2 + (8 if expr == 'contas' else 0)
-    sc = min(w / cw, h / ch) if False else max(w / cw, h / ch)
-    cw2, ch2 = w / sc, h / sc
-    im = TUBO_IMG.crop((int(cx - cw2 / 2), int(cy - ch2 / 2), int(cx + cw2 / 2), int(cy + ch2 / 2))).resize((w, h), Image.BILINEAR)
-    d = ImageDraw.Draw(im, 'RGBA')
-    lx = (TLED[0] - (cx - cw2 / 2)) * sc; ly = (TLED[1] - (cy - ch2 / 2)) * sc
-    cor = (255, 50, 40) if expr == 'erro' else (40, 255, 120)
-    a = int(60 + 195 * v) if v > 0.02 else 50
-    for rr, aa in ((18, a // 4), (10, a // 2), (5, a)): d.ellipse((lx - rr, ly - rr, lx + rr, ly + rr), fill=cor + (aa,))
+_TG = json.load(open(REPO / 'oraculo/assets/tubo_mestra_v2.json'))
+_SCR = _TG['SCR']; _EYES = _TG['EYES']
+MONO = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'
+GLY = '0123456789ABCDEF#*+=<>/:'
+_rng = np.random.default_rng(503)
+RAIN = [dict(x=k / 17, y=_rng.uniform(0, 300), v=_rng.uniform(40, 90)) for k in range(18)]   # 18 colunas, como x=500..736 passo 14
+_FC = {}
+def tubo_face(t, w, h, expr='normal', v=0.0, ouvir=False):
+    """v3: o vidro do fliper é o rosto do TUBO: fundo #050A10 + scanlines, chuva de código fósforo, olhos #10B981.
+    Proporções de tubo_frame (mc_render.py) e de tubo_mestra_v2.json (EYES dentro de SCR), escaladas ao ecrã."""
+    sc = w / (_SCR[2] - _SCR[0])                       # escala = largura do ecrã ÷ largura do SCR da mestra
+    im = Image.new('RGB', (w, h), INK); d = ImageDraw.Draw(im, 'RGBA')
+    for y in range(0, h, max(2, int(4 * w / REF))): d.line((0, y, w, y), fill=(2, 5, 8))
+    # olhos: o par ocupa 58 % da largura, na geometria relativa da mestra
+    ex0 = min(e[0] for e in _EYES); ex1 = max(e[2] for e in _EYES); k = 0.58 * w / (ex1 - ex0)
+    cy = h * 0.47; ecy = (min(e[1] for e in _EYES) + max(e[3] for e in _EYES)) / 2
+    eyes = [((e[0] - ex0) * k + w * 0.21, (e[1] - ecy) * k + cy, (e[2] - ex0) * k + w * 0.21, (e[3] - ecy) * k + cy) for e in _EYES]
+    jit = 0
+    if expr == 'erro': jit = int(6 * sc * math.sin(t * 47))
+    # chuva de código (sem chuva quando ouve)
+    if not ouvir or expr == 'erro':
+        key = int(13 * sc)
+        if key not in _FC: _FC[key] = ImageFont.truetype(MONO, max(8, key))
+        fs = _FC[key]; vel = 1.5 if expr == 'confiante' else (0.5 if expr == 'suave' else 1.0)
+        ga = 0.6 + 0.4 * v                                 # voz: alfa × 0,6 → × 1,0
+        for c in RAIN:
+            x = 6 * sc + c['x'] * (w - 12 * sc)
+            yb = ((c['y'] * sc + t * c['v'] * sc * vel) % (h + 40 * sc)) - 20 * sc
+            for g in range(5):
+                yy = yb - g * 15 * sc
+                if 8 * sc < yy < h - 14 * sc and not any(e[0] - 6 * sc < x < e[2] + 6 * sc and e[1] - 8 * sc < yy < e[3] + 4 * sc for e in eyes):
+                    d.text((x, yy), GLY[int(t * 8 + g + c['x'] * 99) % len(GLY)], font=fs, fill=(0, 255, 65, int(150 * (1 - g / 5) * ga)))
+    # halo da voz (~12 px)
+    if v > 0.05 and not ouvir:
+        for e in eyes:
+            for r in range(1, 4):
+                d.rectangle((e[0] - 4 * r * sc / 2.6, e[1] - 4 * r * sc / 2.6, e[2] + 4 * r * sc / 2.6, e[3] + 4 * r * sc / 2.6), outline=(16, 185, 129, int(70 * v / r)), width=max(1, int(4 * sc / 2.6)))
+    lid = 0.0; bt = t % 4.3
+    if bt < 0.14: lid = math.sin(bt / 0.14 * math.pi)
+    if expr == 'confiante': lid = max(lid, 0.22)
+    if expr == 'contas': lid = max(lid, 0.5)
+    if expr == 'suave': lid = max(lid, 0.3)
+    px = -0.25 if ouvir else 0.0; py = 0.22 if expr == 'contas' else 0.0
+    def olhos(dd, cor, dx=0):
+        for i, e in enumerate(eyes):
+            x0, y0, x1, y1 = e[0] + dx + jit, e[1], e[2] + dx + jit, e[3]
+            ew, eh = x1 - x0, y1 - y0
+            dd.rectangle((x0, y0, x1, y1), fill=cor)
+            pw = ew * 0.30; cx = (x0 + x1) / 2 + px * ew; cyy = (y0 + y1) / 2 + py * eh
+            dd.rectangle((cx - pw / 2, cyy - pw / 2, cx + pw / 2, cyy + pw / 2), fill=(4, 18, 12, 255))
+            if lid > 0.01:
+                hh = (eh + 4 * sc) * lid
+                if expr == 'confiante' and lid < 0.5 and i == 1: hh *= 0.4
+                dd.rectangle((x0 - 3 * sc, y0 - 3 * sc, x1 + 3 * sc, y0 - 3 * sc + hh), fill=INK + (255,))
+                dd.line((x0 - 3 * sc, y0 - 3 * sc + hh, x1 + 3 * sc, y0 - 3 * sc + hh), fill=(16, 185, 129, 160), width=max(1, int(3 * sc)))
     if expr == 'erro':
-        arr = np.array(im); sh = 6 + int(4 * math.sin(t * 40))
-        arr[..., 0] = np.roll(arr[..., 0], sh, 1); arr[..., 1] = np.roll(arr[..., 1], -sh, 1)
-        arr = (arr * np.array([1.2, 0.75, 0.75])).clip(0, 255).astype(np.uint8)
-        im = Image.fromarray(arr)
+        lay = Image.new('RGBA', (w, h), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
+        olhos(dl, (255, 40, 40, 170), dx=8 * sc); olhos(dl, (0, 255, 65, 170), dx=-8 * sc)
+        im = Image.alpha_composite(im.convert('RGBA'), lay).convert('RGB')
         if int(t * 12) % 3 == 0:
-            y = random.Random(int(t * 30)).randint(0, h - 20); s = im.crop((0, y, w, y + 18)); im.paste(s, (14, y))
-    if expr == 'contas': im = ImageEnhance.Brightness(im).enhance(0.85)
-    if expr == 'suave': im = ImageEnhance.Brightness(im).enhance(1.05)
+            y = random.Random(int(t * 30)).randint(0, h - 20); s_ = im.crop((0, y, w, y + int(18 * sc))); im.paste(s_, (int(14 * sc), y))
+    else:
+        olhos(d, VERDE + (255,))
     return im
 
 def texto_tela(linhas, w, h, cor=AMARELO, sub=None, fundo=(12, 14, 24), logo=False, pisca=None, t=0):
-    z = w / SW                                     # v2: tudo escala com a resolução do conteúdo
+    z = w / REF                                    # v2: tudo escala com a resolução do conteúdo
     if z < 1.5: sub = None                         # v2 (item 4): em plano geral o «sub» (pequeno demais) sai
     im = Image.new('RGB', (w, h), fundo); d = ImageDraw.Draw(im)
     for y in range(0, h, max(2, int(4 * z))): d.line((0, y, w, y), fill=tuple(max(0, c - 6) for c in fundo))
@@ -221,7 +263,7 @@ def ecra(t, w=None, h=None):
     w = w or SW; h = h or SH
     l, v = nivel(t)
     vt = v if (l and l['quem'] == 'tubo') else 0.0
-    def T(expr='normal'): return tubo_tela(t, w, h, expr, vt)
+    def T(expr='normal', ouvir=False): return tubo_face(t, w, h, expr, vt, ouvir)
     i = l['i'] if l else None
     # gancho: carta lida pelo TUBO
     if t < T_AB + 1.5:
@@ -230,64 +272,53 @@ def ecra(t, w=None, h=None):
         if t > T_AB + 1.0:
             u = (t - T_AB - 1.0) / 0.5; im = Image.blend(im, T(), ease(u))
         return im
-    if i in (0, 2, 5, 8, 12, 16, 27): return T('confiante' if i in (2, 8, 16) else ('contas' if i == 27 else 'normal'))
-    if i == 10: return T('erro')
-    if i == 9:   # contra-ataque do Burn
-        ws = [('mes', ['MESÃO DE', 'COMMANDER']), ('guerra', ['GUERRA DE', 'ESTIRPES']), ('menozada', ['MENOZADA', 'DA KoN']), ('intervalo', ['INSERT', 'COIN'])]
-        cur = None
-        for p, txt in ws:
-            if t >= wt(9, p) - 0.05: cur = (p, txt)
-        if cur is None: return T()
-        if cur[0] == 'intervalo': return texto_tela(cur[1], w, h, cor=FOSF, pisca=2, t=t, sub='INTERVALO DA RODADA')
-        return texto_tela(cur[1], w, h, logo=True)
-    if i == 13:  # Mana
-        if t < wt(13, 'tubo') - 0.05: return T()
-        if t < wt(13, 'burn') - 0.05: return texto_tela(['TORNEIO', 'JUNTA A MESA'], w, h, cor=VERDE, sub='NO SÁBADO')
-        return texto_tela(['COMUNIDADE', 'TRAZ DE VOLTA'], w, h, cor=AMARELO, sub='NO SÁBADO SEGUINTE')
-    if i == 17:
-        if t < wt(17, 'card') - 0.05: return texto_tela(['DESDE', '2012'], w, h, logo=True, cor=BRANCO)
-        if t < wt(17, 'magic') - 0.05: return texto_tela(['CARD GAME', 'BOARD GAME', 'BRINQUEDO'], w, h, cor=BRANCO)
-        return texto_tela(['MAGIC · POKÉMON', 'YU-GI-OH!', 'DIGIMON · RIFTBOUND'], w, h, cor=AMARELO)
-    if i == 18:
-        if t < wt(18, 'conclave') - 0.05: return texto_tela(['KONKLAVE'], w, h, logo=True, cor=BRANCO)
-        if t < wt(18, 'lugar') - 0.05: return texto_tela(['CONCLAVE'], w, h, cor=AMARELO, sub='lugar de reunião')
-        return imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
-    if i in (19, 20) or (l is None and lin(19)['t0'] < t < lin(21)['t0']):
-        if i == 19 and t < wt(19, 'moana') - 0.1: return imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
-        z = w / SW; im = Image.new('RGB', (w, h), (18, 18, 24))
-        kb = KB.get('moana', 1.0)                   # v2: Ken Burns 1,00→1,06 no plano fechado
-        r = int(95 * z * kb); M2 = MOANA.resize((2 * r, 2 * r), Image.LANCZOS); im.paste(M2, (w // 2 - r, int(10 * z) - (r - int(95 * z))), M2)
-        if z >= 1.5:   # v2 (item 4): nome só quando legível (≥ 28 px)
-            d = ImageDraw.Draw(im); d.text((w / 2, h - 44 * z), 'MOANA RAPHAEL', font=F(26 * z, 'ExtraBold'), fill=BRANCO, anchor='mm')
-            d.text((w / 2, h - 18 * z), 'DONO DA KONKLAVE', font=F(18 * z, 'Bold'), fill=AMARELO, anchor='mm')
-        return im
-    if i == 21 or i == 23: return imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
-    if i == 22:
-        if t < wt(22, 'pré') - 0.05: return imagem_tela(BLOGO, w, h, fundo=(8, 20, 16))
-        if t < wt(22, 'standard') - 0.05: return texto_tela(['PRÉ-RELEASE'], w, h, cor=BRANCO, logo=True)
-        return texto_tela(['STANDARD'], w, h, cor=BRANCO, logo=True)
-    if i == 24:
-        if t < wt(24, 'binder') - 0.05: return imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
-        z = w / SW; im = Image.new('RGB', (w, h), (8, 20, 16)); lg = LOGO(int(70 * z)); im.paste(lg, (int(w / 2 - 160 * z), int(h / 2 - 70 * z)), lg)
-        b = BLOGO.resize((int(120 * z), int(120 * z))); im.paste(b, (int(w / 2 + 40 * z), int(h / 2 - 60 * z)), b)
-        ImageDraw.Draw(im).text((w / 2 - 10 * z, h / 2), '×', font=F(50 * z, 'ExtraBold'), fill=BRANCO, anchor='mm'); return im
-    if i == 25: return T('suave')
-    if i in (26, 28, 29): return T('contas') if i != 29 else imagem_tela(LOGO(110), w, h, fundo=(14, 40, 36))
-    if i in (30, 31):
-        return texto_tela(['DESAFIOS'] if i == 30 else ['MOTIVOS', 'PRA VOLTAR'], w, h, cor=VERDE if i == 30 else AMARELO, logo=True)
     if t >= T_CONT0:
         n = max(0, 9 - int((t - T_CONT0) / 0.55))
-        z = w / SW
+        z = w / REF
         if t > wt(32, 'ficha') - 0.1: n_txt = 'CREDIT 1'      # v2 (item 5): fica até ao fim do corpo
         else: n_txt = str(n)
         im = Image.new('RGB', (w, h), (8, 8, 14)); d = ImageDraw.Draw(im)
         if int(t * 2.5) % 2 == 0 or n_txt.startswith('CREDIT'): d.text((w / 2, 52 * z), 'CONTINUE?', font=F(50 * z, 'ExtraBold'), fill=AMARELO, anchor='mm')
         d.text((w / 2, 128 * z), n_txt, font=F((64 if n_txt.isdigit() else 42) * z, 'ExtraBold'), fill=BRANCO, anchor='mm')
         lg = LOGO(int(24 * z)); im.paste(lg, (int(w / 2 - 24 * z), int(h - 62 * z)), lg); return im
-    # entre falas: o que estava antes
-    prev = [x for x in LIN if x['t1'] <= t]
-    if prev: return ecra(prev[-1]['t1'] - 0.02, w, h)
-    return T()
+    if i is None:   # entre falas: o estado da fala anterior
+        prev = [x for x in LIN if x['t1'] <= t]
+        return ecra(prev[-1]['t1'] - 0.02, w, h) if prev else T()
+    if i == 10: return T('erro')
+    if i in (0, 2, 8, 12, 16, 20, 27):   # TUBO a falar (v3: o vidro é o rosto do TUBO)
+        return T('confiante' if i in (2, 8, 16) else ('suave' if i == 20 else ('contas' if i == 27 else 'normal')))
+    if i == 9:   # prova: contra-ataque do Burn
+        ws = [('mes', ['MESÃO DE', 'COMMANDER']), ('guerra', ['GUERRA DE', 'ESTIRPES']), ('menozada', ['MENOZADA', 'DA KoN']), ('intervalo', ['INSERT', 'COIN'])]
+        cur = None
+        for p, txt in ws:
+            if t >= wt(9, p) - 0.05: cur = (p, txt)
+        if cur is None: return T(ouvir=True)
+        if cur[0] == 'intervalo': return texto_tela(cur[1], w, h, cor=FOSF, pisca=2, t=t, sub='INTERVALO DA RODADA')
+        return texto_tela(cur[1], w, h, logo=True)
+    if i == 13 and t >= wt(13, 'tubo') - 0.05:
+        if t < wt(13, 'burn') - 0.05: return texto_tela(['TORNEIO', 'JUNTA A MESA'], w, h, cor=VERDE, sub='NO SÁBADO')
+        return texto_tela(['COMUNIDADE', 'TRAZ DE VOLTA'], w, h, cor=AMARELO, sub='NO SÁBADO SEGUINTE')
+    if i == 17: return texto_tela(['DESDE', '2012'], w, h, logo=True, cor=BRANCO)        # C4: só a data
+    if i == 18:
+        if t < wt(18, 'conclave') - 0.05: return texto_tela(['KONKLAVE'], w, h, logo=True, cor=BRANCO)
+        if t < wt(18, 'lugar') - 0.05: return texto_tela(['CONCLAVE'], w, h, cor=AMARELO, sub='lugar de reunião')
+        return imagem_tela(LOGO(int(110 * w / REF)), w, h, fundo=(14, 40, 36))
+    if i == 19:
+        if t < wt(19, 'moana') - 0.1: return imagem_tela(LOGO(int(110 * w / REF)), w, h, fundo=(14, 40, 36))
+        z = w / REF; im = Image.new('RGB', (w, h), (18, 18, 24))
+        kb = KB.get('moana', 1.0)
+        r = int(95 * z * kb); M2 = MOANA.resize((2 * r, 2 * r), Image.LANCZOS); im.paste(M2, (w // 2 - r, int(10 * z) - (r - int(95 * z))), M2)
+        if z >= 1.5:
+            d = ImageDraw.Draw(im); d.text((w / 2, h - 44 * z), 'MOANA RAPHAEL', font=F(26 * z, 'ExtraBold'), fill=BRANCO, anchor='mm')
+            d.text((w / 2, h - 18 * z), 'DONO DA KONKLAVE', font=F(18 * z, 'Bold'), fill=AMARELO, anchor='mm')
+        return im
+    if i == 22:
+        if t < wt(22, 'pré') - 0.05: return imagem_tela(BLOGO, w, h, fundo=(8, 20, 16))
+        if t < wt(22, 'standard') - 0.05: return texto_tela(['PRÉ-RELEASE'], w, h, cor=BRANCO, logo=True)
+        return texto_tela(['STANDARD'], w, h, cor=BRANCO, logo=True)
+    if i in (30, 31):
+        return texto_tela(['DESAFIOS'] if i == 30 else ['MOTIVOS', 'PRA VOLTAR'], w, h, cor=VERDE if i == 30 else AMARELO, logo=True)
+    return T(ouvir=True)   # Burn ou Mana a falar sem prova: o TUBO ouve (sem chuva, pupilas à esquerda)
 
 # ---------------- legendas (caixa cinza, texto branco) ----------------
 def paginas(l):
@@ -410,7 +441,7 @@ def mapa(t):
     # rótulos de nível (o atual em destaque, os anteriores em cima)
     niveis = [('brasil', 'BRASIL'), ('rio', 'RIO DE JANEIRO'), ('nova', 'NOVA IGUAÇU'), ('centro', 'CENTRO'), (('iguaçu', 1), 'IGUAÇU CENTER')]
     ativos = [n for k, n in niveis if t >= (wt(3, *k) if isinstance(k, tuple) else wt(3, k)) - 0.05]
-    for k, n in enumerate(ativos[:-1] if t < wt(3, 'referência') - 0.1 else []): d.text((60, 440 + k * 44), '› ' + n, font=F(32, 'SemiBold'), fill=(70, 150, 110))
+    for k, n in enumerate(ativos[:-1] if t < wt(3, 'alvo') - 0.1 else []): d.text((60, 440 + k * 44), '› ' + n, font=F(32, 'SemiBold'), fill=(70, 150, 110))
     if ativos:
         d.text((540, 1490), ativos[-1], font=F(84, 'ExtraBold'), fill=BRANCO, anchor='mm')
     else:
@@ -426,17 +457,6 @@ def mapa(t):
         for k, s in enumerate(txt):
             vis_s = s[:max(0, nch - k0)]; k0 += len(s)
             d.text((130, 1200 + k * 70 + 40 * (1 - u)), vis_s, font=F(54 if k == 0 else 42, 'ExtraBold' if k == 0 else 'Bold'), fill=FOSF if k == 0 else BRANCO)
-    # referência local: a foto antiga do cinema numa janela do terminal
-    tr = wt(3, 'referência')
-    if t > tr - 0.1:
-        u = ease((t - tr) / 0.4)
-        ph = cin.resize((780, int(780 * cin.height / cin.width)), Image.BILINEAR)
-        win = Image.new('RGBA', (820, ph.height + 100), (5, 20, 14, 245)); dw = ImageDraw.Draw(win)
-        dw.rectangle((0, 0, 819, ph.height + 99), outline=FOSF, width=3); dw.text((20, 18), 'IGUAÇU CENTER · REGISTRO ANTIGO', font=F(34, 'Bold'), fill=FOSF)
-        win.paste(ph, (20, 80))
-        win = win.resize((int(win.width * (0.85 + 0.15 * u)), int(win.height * (0.85 + 0.15 * u))))
-        win.putalpha(Image.eval(win.getchannel('A'), lambda a: int(a * u)))
-        im = im.convert('RGBA'); im.alpha_composite(win, ((W - win.width) // 2, 470)); im = im.convert('RGB')
     return im
 
 def dados(t):
@@ -474,60 +494,146 @@ def dados(t):
     for k, n in enumerate(feitos): d.text((60, 1440 + k * 46), '✓ ' + nomes[n], font=F(34, 'SemiBold'), fill=(80, 200, 140))
     return im.convert('RGB')
 
-# ---------------- composição ----------------
-def palco(t):
-    if t < 9.0:   # panorâmica lenta no início
-        bx = int(BX_INI + (BX_CENTRO - BX_INI) * smooth(t / 9.0)); im = palco_base(bx)
-    else: im = BASE_FIX.copy()
-    scr = crt(ecra(t), t).convert('RGB')
-    arr = np.array(scr).astype(np.float32)
-    arr = arr * (1 - GLARE) + GLARE_RGB * GLARE
-    scr = Image.fromarray(arr.clip(0, 255).astype(np.uint8))
-    im.paste(scr, (SX0, SY0), SMASK)
-    # brilho do ecrã no chão/rosto
-    est, quem = estado_dupla(t)
-    l, v = nivel(t)
-    mb = boca(v) if (l and l['quem'] == 'burn') else 'closed'; mm = boca(v) if (l and l['quem'] == 'mana') else 'closed'
-    if mb != 'closed' and mm != 'closed': mm = 'closed'
-    nome = f'{est}_{mb}_{mm}'
-    if not (D / f'spr/{nome}.png').exists(): nome = f'{est}_closed_closed'
-    im.alpha_composite(sprite(nome))
+# ---------------- composição (v3: planos GERAL / TUBO / TELA / CLOSE) ----------------
+SCX, SCY = (SX0 + SX1) / 2, (SY0 + SY1) / 2           # centro do ecrã no plano GERAL
+K_TUBO, K_TELA = 760 / SW, 800 / SW                   # ecrã com 760 / 800 px (≤ 940 em x)
+C_ZOOM = (540.0, 860.0)                               # centro do ecrã nos planos TUBO e TELA
+K_DIVE = W / SW                                       # mergulho: o ecrã enche a largura
+PLANO = {0: 'GERAL', 1: 'CB', 2: 'TUBO', 7: 'GERAL', 8: 'TUBO', 9: 'TELA', 10: 'TUBO', 11: 'CB', 12: 'TUBO',
+         13: 'GERAL', 14: 'GERAL', 15: 'CM', 16: 'TUBO', 17: 'TELA', 18: 'TELA', 19: 'TELA', 20: 'TUBO', 21: 'CM',
+         22: 'TELA', 23: 'CM', 26: 'CM', 27: 'TUBO', 28: 'CM', 29: 'CB', 30: 'CM', 31: 'CM', 32: 'CB'}
+FALANTE = {'CB': 'burn', 'CM': 'mana'}
+def _mudancas_tela():
+    """instantes em que o conteúdo de prova muda (contam como mudança visual)"""
+    m = [wt(9, p) for p in ('mes', 'guerra', 'menozada', 'intervalo')] + [wt(13, 'burn'), lin(18)['t0'], wt(18, 'lugar'),
+         wt(19, 'moana'), wt(22, 'pré'), wt(22, 'standard')]
+    return sorted(m)
+def _segmentos():
+    ordem = [l for l in LIN if l['i'] not in (3, 6)]
+    segs = []
+    for k, l in enumerate(ordem):
+        a = l['t0'] if k else T_AB + 1.0
+        b = ordem[k + 1]['t0'] if k + 1 < len(ordem) else TOTAL
+        if l['i'] == 2: b = T_MAPA0
+        if l['i'] == 7: a = T_TUBO1
+        pl = PLANO[l['i']]
+        if l['i'] == 13: segs += [(a, wt(13, 'tubo') - 0.05, 'GERAL'), (wt(13, 'tubo') - 0.05, b, 'TELA')]; continue
+        if l['i'] == 31: segs += [(a, T_CONT0, pl), (T_CONT0, b, 'GERAL')]; continue
+        if l['i'] == 32: segs += [(a, l['t1'] + 0.15, pl), (l['t1'] + 0.15, b, 'GERAL')]; continue
+        segs.append((a, b, pl))
+    # junta segmentos seguidos com o mesmo plano
+    out = []
+    for sg in segs:
+        if out and out[-1][2] == sg[2] and abs(out[-1][1] - sg[0]) < 1e-6: out[-1] = (out[-1][0], sg[1], sg[2])
+        else: out.append(sg)
+    # regra dos 3 s: alternar a meio (TUBO/CLOSE → GERAL; GERAL → close de quem fala ou TUBO; TELA só onde a prova está parada)
+    muda = _mudancas_tela(); fin = []
+    for a, b, pl in out:
+        if pl == 'TELA':
+            pts = [a] + [m for m in muda if a + 0.3 < m < b - 0.3] + [b]; cur = a
+            for x, y in zip(pts, pts[1:]):
+                if y - x > 2.4:
+                    m = math.ceil((y - x) / 2.4) - 1
+                    for q in range(1, m + 1):
+                        mid = x + (y - x) * q / (m + 1); fin += [(cur, mid - 0.45, 'TELA'), (mid - 0.45, mid + 0.45, 'GERAL')]; cur = mid + 0.45
+            fin.append((cur, b, 'TELA')); continue
+        n = 1 if b - a <= 2.9 else math.ceil((b - a) / 2.8)
+        if n == 1: fin.append((a, b, pl)); continue
+        if pl == 'GERAL':
+            l = falante((a + b) / 2); alt = {'burn': 'CB', 'mana': 'CM'}.get(l['quem'] if l else '', 'TUBO')
+        else: alt = 'GERAL'
+        for q in range(n):
+            fin.append((a + (b - a) * q / n, a + (b - a) * (q + 1) / n, pl if q % 2 == 0 else alt))
+    return fin
+SEGS = _segmentos()
+ZFAM = ('GERAL', 'TUBO', 'TELA')
+def _kc(pl):
+    return (1.0, (SCX, SCY)) if pl == 'GERAL' else ((K_TUBO if pl == 'TUBO' else K_TELA), C_ZOOM)
+def plano(t):
+    """(plano, k, centro): o plano do instante t; aproximação contínua de ZT s entre GERAL, TUBO e TELA."""
+    for n, (a, b, pl) in enumerate(SEGS):
+        if a <= t < b:
+            k, c = _kc(pl)
+            if pl in ZFAM and n and SEGS[n - 1][2] in ZFAM and SEGS[n - 1][2] != pl and t < a + ZT:
+                k0, c0 = _kc(SEGS[n - 1][2]); u = smooth((t - a) / ZT)
+                k = math.exp(math.log(k0) * (1 - u) + math.log(k) * u); c = (c0[0] + (c[0] - c0[0]) * u, c0[1] + (c[1] - c0[1]) * u)
+            return pl, k, c
+    return 'GERAL', 1.0, (SCX, SCY)
+
+def _warp(img, k, c, rgba=False):
+    M = np.array([[k, 0, c[0] - k * SCX], [0, k, c[1] - k * SCY]], np.float32)
+    return Image.fromarray(cv2.warpAffine(np.array(img), M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT,
+                                          borderValue=(0, 0, 0, 0) if rgba else (0, 0, 0)))
+
+def compor(t, k=1.0, c=None, dupla=True):
+    """cenário + fliper + ecrã (sempre renderizado à resolução final) + dupla, com aproximação k pelo centro do ecrã"""
+    c = c or (SCX, SCY)
+    if t < 9.0: base = palco_base(int(BX_INI + (BX_CENTRO - BX_INI) * smooth(t / 9.0))).convert('RGB')
+    else: base = BASE_FIX.convert('RGB')
+    if abs(k - 1) > 1e-4 or abs(c[0] - SCX) > 0.5 or abs(c[1] - SCY) > 0.5: base = _warp(base, k, c)
+    ww, hh = int(round(SW * k)), int(round(SH * k))
+    scr = crt(ecra(t, ww, hh), t)
+    ar = np.array(scr).astype(np.float32)
+    g = cv2.resize(GLARE[..., 0], (ww, hh))[..., None]; gr = cv2.resize(GLARE_RGB, (ww, hh))
+    ar = ar * (1 - g) + gr * g
+    x0, y0 = (SX0 - SCX) * k + c[0], (SY0 - SCY) * k + c[1]
+    base.paste(Image.fromarray(ar.clip(0, 255).astype(np.uint8)), (int(round(x0)), int(round(y0))), SMASK.resize((ww, hh), Image.BILINEAR))
+    im = base.convert('RGBA')
+    if dupla:
+        est, quem = estado_dupla(t)
+        l, v = nivel(t)
+        mb = boca(v) if (l and l['quem'] == 'burn') else 'closed'; mm = boca(v) if (l and l['quem'] == 'mana') else 'closed'
+        nome = f'{est}_{mb}_{mm}'
+        if not (D / f'spr/{nome}.png').exists(): nome = f'{est}_closed_closed'
+        sp = sprite(nome)
+        if abs(k - 1) > 1e-4: sp = _warp(sp, k, c, rgba=True)
+        im.alpha_composite(sp)
     return im
 
+def palco(t): return compor(t)
+
+def close(t, quem):
+    bg = compor(t, dupla=False).convert('RGB').filter(ImageFilter.GaussianBlur(4))
+    est, _ = estado_dupla(t); l, v = nivel(t)
+    b = boca(v) if (l and l['quem'] == quem) else 'closed'
+    nome = f'{est}_{b}_closed' if quem == 'burn' else f'{est}_closed_{b}'
+    if not (D / f'spr/{nome}.png').exists(): nome = f'{est}_closed_closed'
+    im = bg.convert('RGBA'); im.alpha_composite(sprite_close(nome, quem)); return im
+
+def no_tubo(t):
+    return mapa(t) if t < T_DADOS_CUT else dados(t)
+
 def frame(t):
-    # mergulhos: palco ↔ terminal
-    def mergulho(t, ta, tb, fn_in):
-        if ta <= t < ta + DIVE:   # entrada
-            u = smooth((t - ta) / DIVE); a = palco(t).convert('RGB'); b = fn_in(t)
-            return zoom_tela(a, b, u)
-        if tb - DIVE <= t < tb:   # saída
-            u = smooth((tb - t) / DIVE); a = palco(t).convert('RGB'); b = fn_in(t)
-            return zoom_tela(a, b, u)
-        if ta + DIVE <= t < tb - DIVE: return fn_in(t)
-        return None
-    for ta, tb, fn in ((T_MAPA0, T_MAPA1, mapa), (T_DADOS0, T_DADOS1, dados)):
-        r = mergulho(t, ta, tb, fn)
-        if r is not None:
-            r = r.convert('RGBA'); legenda(r, t); return r.convert('RGB')
-    # gancho v2 (item 2): carta parada em tela cheia até T_AB, depois zoom de saída de 1,0 s
+    # dentro do tubo (mapa → dados sem sair para o palco): mergulho a partir do plano em curso
+    if T_MAPA0 <= t < T_TUBO1:
+        if t < T_MAPA0 + DIVE or t >= T_TUBO1 - DIVE:
+            entrada = t < T_MAPA0 + DIVE
+            u = smooth((t - T_MAPA0) / DIVE) if entrada else smooth((T_TUBO1 - t) / DIVE)
+            pl, k0, c0 = plano(T_MAPA0 - 0.01) if entrada else ('GERAL', 1.0, (SCX, SCY))
+            k = math.exp(math.log(k0) * (1 - u) + math.log(K_DIVE) * u); c = (c0[0] + (W / 2 - c0[0]) * u, c0[1] + (H / 2 - c0[1]) * u)
+            a = compor(t, k, c, dupla=(k0 == 1.0)).convert('RGB'); kf = smooth((u - 0.55) / 0.45)
+            r = Image.blend(a, no_tubo(t), kf)
+        else: r = no_tubo(t)
+        r = r.convert('RGBA'); legenda(r, t); return r.convert('RGB')
+    # abertura (como na v2): carta parada até T_AB, zoom de saída de 1,0 s até ao plano GERAL
     if t < T_AB + 1.0:
         hook = gancho_full(t)
         if t < T_AB: im = hook.convert('RGBA')
         else:
-            u = smooth(1 - (t - T_AB) / 1.0); a = palco(t).convert('RGB')
-            im = zoom_tela(a, hook, u).convert('RGBA')
-    elif u_tela(t)[0] > 0.001:     # v2 (item 3): plano na tela
-        u, kb = u_tela(t); KB['moana'] = kb
-        hd = crt(ecra(t, W, int(W * SH / SW)), t); KB['moana'] = 1.0
-        im = zoom_tela(palco(t).convert('RGB'), None, u, ecra_hd=hd).convert('RGBA')
+            u = smooth(1 - (t - T_AB) / 1.0)
+            im = zoom_tela(palco(t).convert('RGB'), hook, u).convert('RGBA')
     else:
-        im = palco(t)
-        # micro push-in no grito do Burn (sem cortar o fliper: máx. 2 %)
-        p = 1.0
-        for i in (1, 11):
-            if lin(i)['t0'] <= t < lin(i)['t0'] + 0.25: p = 1 + 0.02 * math.sin(math.pi * (t - lin(i)['t0']) / 0.25)
-        if p > 1.0001:
-            im = im.resize((int(W * p), int(H * p)), Image.BILINEAR).crop((int(W * (p - 1) / 2), int(H * (p - 1) / 2), int(W * (p - 1) / 2) + W, int(H * (p - 1) / 2) + H))
+        pl, k, c = plano(t)
+        if pl in ('CB', 'CM'): im = close(t, FALANTE[pl])
+        else:
+            KB['moana'] = 1.0 + 0.06 * max(0.0, min(1.0, (t - wt(19, 'moana')) / max(0.1, lin(19)['t1'] - wt(19, 'moana')))) if pl == 'TELA' else 1.0
+            im = compor(t, k, c, dupla=(k < 1.02 or pl == 'GERAL' or (pl in ZFAM and k < 1.0001)))
+            if pl != 'GERAL' and k > 1.0001:
+                # transição GERAL → TUBO/TELA: a dupla acompanha a aproximação; no plano assente sai do quadro
+                prev = [sg for sg in SEGS if sg[1] <= t + 1e-6]
+                if k < (K_TUBO if pl == 'TUBO' else K_TELA) - 0.01 and prev and prev[-1][2] == 'GERAL':
+                    im = compor(t, k, c, dupla=True)
+            KB['moana'] = 1.0
     # textos
     if T_PERG0 <= t:
         u = ease((t - T_PERG0) / 0.4)
@@ -545,7 +651,7 @@ def gancho_full(t):
     im = Image.new('RGBA', (W, H), (4, 6, 10, 255))
     if GH_LEG_FIM is None:
         l = LIN[0]; f = F(50, 'Bold'); n = len(quebra(paginas(l)[0][2], f, 860)); GH_LEG_FIM = 250 + 70 + 62 * n
-    iy0 = GH_LEG_FIM + 14; ih = 18 + 54 + 56 + 46 + 16; iy1 = iy0 + ih
+    iy0 = GH_LEG_FIM + 14; ih = 18 + 54 + 56 + 56 + 14; iy1 = iy0 + ih
     cy0 = iy1 + 26; ch = 1540 - cy0; cw = int(ch * CT.width / CT.height)
     card = CT.resize((cw, ch), Image.LANCZOS)
     cx0 = (W - cw) // 2
@@ -558,7 +664,7 @@ def gancho_full(t):
     im.alpha_composite(ov); d = ImageDraw.Draw(im)
     d.text((540, iy0 + 18 + 27), 'KONKLAVE FUNSTORE', font=F(48, 'ExtraBold'), fill=BRANCO, anchor='mm')
     d.text((540, iy0 + 18 + 54 + 28), 'NOVA IGUAÇU · RJ', font=F(46, 'ExtraBold'), fill=BRANCO, anchor='mm')
-    d.text((540, iy0 + 18 + 54 + 56 + 22), 'MANA & BURN × TUBO · ESPECIAL', font=F(30, 'Bold'), fill=AMARELO, anchor='mm')
+    d.text((540, iy0 + 18 + 54 + 56 + 26), 'MANA & BURN × TUBO · ESPECIAL', font=F(39, 'Bold'), fill=AMARELO, anchor='mm')   # v3: maiúscula ≥ 28 px
     legenda(im, t)
     return im.convert('RGB')
 

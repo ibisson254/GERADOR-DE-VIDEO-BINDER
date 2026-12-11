@@ -28,11 +28,11 @@ Por trás do episódio:
 • A Konklave FunStore fica no Iguaçu Center, loja 241, Av. Marechal Floriano Peixoto 1480, Centro, Nova Iguaçu (endereço da bio da loja).
 • Na loja, desde 2012: card games, board games e brinquedos. Magic divide a casa com Pokémon, Yu-Gi-Oh!, Digimon e Riftbound.
 • Os «39 posts» do TUBO são a amostra que ele analisou do perfil da loja, não o tamanho da comunidade.
-• O cenário é uma foto antiga do Cinema Center, que ficava no mesmo prédio. Quem é da Baixada reconheceu?
+• O cenário é uma foto antiga do Cinema Center. Quem é da Baixada reconheceu?
 
 ## Texto alternativo
 
-Animação vertical. Ao fundo, uma foto antiga e granulada do corredor do Cinema Center, com as portas das salas Center 1 e Center 2. Na frente, um fliperama velho e surrado. Na tela do fliper aparece o TUBO, um monitor CRT de rosto verde, e na frente da máquina estão Mana e Burn. O TUBO mostra num mapa verde o caminho do Brasil até o Iguaçu Center, em Nova Iguaçu, onde fica a Konklave FunStore. Os três discutem se uma loja de Magic vale pelos torneios ou pela comunidade, enquanto a tela mostra fotos dos eventos da loja e o dono, Moana Raphael. No fim, a tela mostra «CONTINUE?» e a frase: a competição dá desafios, a comunidade dá motivos pra voltar.
+Animação vertical. Ao fundo, uma foto antiga e granulada do corredor do Cinema Center, com as portas das salas Center 1 e Center 2. Na frente, um fliperama velho e surrado. A tela do fliper é o rosto do TUBO: olhos verdes sobre uma chuva de código. Na frente da máquina estão Mana e Burn. O TUBO mostra num mapa verde o caminho do Brasil até o Iguaçu Center, em Nova Iguaçu, onde fica a Konklave FunStore. Os três discutem se uma loja de Magic vale pelos torneios ou pela comunidade, enquanto a tela mostra fotos dos eventos da loja e o dono, Moana Raphael. No fim, a tela mostra «CONTINUE?» e a frase: a competição dá desafios, a comunidade dá motivos pra voltar.
 
 ## Mensagem para o Moana (o fundador envia)
 

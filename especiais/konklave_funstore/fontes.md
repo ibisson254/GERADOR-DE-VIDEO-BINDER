@@ -10,7 +10,7 @@
 | Standard, pré-releases, Commander, Guerra de Estirpes e mesões, Circuito LigaMagic, recaps de campeões, Pokémon, Yu-Gi-Oh!, Riftbound, Digimon, «Menozada da KoN» | facto (amostra) | análise do Muse fornecida pelo fundador: 39 publicações | captura do perfil com 606 posts e 1.785 seguidores |
 | O fundador jogou pré-releases e Standard na loja | depoimento | fundador | 11/12/2026 |
 | A loja acompanha e partilha os conteúdos do BINDER | depoimento | fundador | 11/12/2026 |
-| O antigo Cinema Center ficava no mesmo prédio | depoimento | fundador (11/12/2026, 16:38); não encontrei registo público nesta sessão | 11/12/2026 |
+| ~~O antigo Cinema Center ficava no mesmo prédio~~ | CORRIGIDO pelo fundador a 11/12/2026 19:37: não fica no mesmo prédio; a foto entra só como cenário reconhecível da Baixada | fundador (11/12/2026, 19:37) | 11/12/2026 |
 | No intervalo dos campeonatos, os jogadores iam ao fliper | depoimento | fundador (11/12/2026, 16:44) | 11/12/2026 |
 
 ## Limitações
