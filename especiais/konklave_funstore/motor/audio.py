@@ -55,11 +55,17 @@ for w in ('standard', 'pré', 'circuito'): put(bip(), R.wt(6, w))
 put(bip(), R.wt(6, 'campeão'))
 put(glitch(), R.lin(10)['t0'] - 0.05); put(glitch(0.2), R.wt(10, 'variável'))
 put(ficha(), R.wt(9, 'fliper'), 0.9)
-put(ficha(), R.wt(32, 'ficha'), 1.0)
+# v5: clique de desligar CRT (sintetizado, ≤ 0,25 s), no início do desligar do fliper
+def clique():
+    n = int(0.22 * SR); tt = np.arange(n) / SR
+    x = np.random.default_rng(7).standard_normal(n).astype(np.float32) * np.exp(-tt * 40) * 0.5
+    x += np.sin(2 * np.pi * 70 * tt) * np.exp(-tt * 18) * 0.6 + np.sin(2 * np.pi * 9000 * tt * (1 - tt * 2)) * np.exp(-tt * 25) * 0.15
+    return x.astype(np.float32)
+put(clique(), R.T_DESL0, 0.5)
 for i in (0, 1): pass
 mix = voz + mus + fx * vr / 0.25 * 0.6
 mix = mix[:int(TOTF * SR)]
 (np.clip(mix, -1, 1) * 32767).astype(np.int16).tofile(D / 'mix.raw')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', str(D / 'mix.raw'),
-                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '2', str(D / 'mix_v4.wav')], check=True)
+                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '2', str(D / 'mix_v5.wav')], check=True)
 print('ok', round(TOTF, 2))

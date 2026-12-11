@@ -6,7 +6,7 @@
    "cena": "gancho",
    "t0": 0.35,
    "t1": 3.599,
-   "arq": "/home/claude/work/esp07/seg/v4_00_tubo.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_00_tubo.wav",
    "palavras": [
     {
      "w": "Analisando:",
@@ -47,7 +47,7 @@
    "cena": "gancho",
    "t0": 3.799,
    "t1": 6.256,
-   "arq": "/home/claude/work/esp07/seg/v4_01_burn.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_01_burn.wav",
    "palavras": [
     {
      "w": "Ponto?!",
@@ -88,7 +88,7 @@
    "cena": "gancho",
    "t0": 6.506,
    "t1": 9.507,
-   "arq": "/home/claude/work/esp07/seg/v4_02_tubo.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_02_tubo.wav",
    "palavras": [
     {
      "w": "Tudo",
@@ -144,7 +144,7 @@
    "cena": "mapa",
    "t0": 9.907,
    "t1": 15.93,
-   "arq": "/home/claude/work/esp07/seg/v4_03_tubo.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_03_tubo.wav",
    "palavras": [
     {
      "w": "Coordenadas.",
@@ -215,7 +215,7 @@
    "cena": "dados",
    "t0": 16.28,
    "t1": 23.596,
-   "arq": "/home/claude/work/esp07/seg/v4_06_tubo.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_06_tubo.wav",
    "palavras": [
     {
      "w": "Amostra",
@@ -316,7 +316,7 @@
    "cena": "palco",
    "t0": 23.946,
    "t1": 27.042,
-   "arq": "/home/claude/work/esp07/seg/v4_07_burn.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_07_burn.wav",
    "palavras": [
     {
      "w": "Tá...",
@@ -377,7 +377,7 @@
    "cena": "palco",
    "t0": 27.192,
    "t1": 28.392,
-   "arq": "/home/claude/work/esp07/seg/v4_08_tubo.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_08_tubo.wav",
    "palavras": [
     {
      "w": "Correção",
@@ -398,7 +398,7 @@
    "cena": "burn_ataque",
    "t0": 28.792,
    "t1": 37.886,
-   "arq": "/home/claude/work/esp07/seg/v4_09_burn.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_09_burn.wav",
    "palavras": [
     {
      "w": "Agora",
@@ -544,7 +544,7 @@
    "cena": "erro",
    "t0": 38.186,
    "t1": 42.243,
-   "arq": "/home/claude/work/esp07/seg/v4_10_tubo.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_10_tubo.wav",
    "palavras": [
     {
      "w": "Calculando...",
@@ -595,7 +595,7 @@
    "cena": "palco",
    "t0": 42.393,
    "t1": 45.069,
-   "arq": "/home/claude/work/esp07/seg/v4_11_burn.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_11_burn.wav",
    "palavras": [
     {
      "w": "Travou!",
@@ -626,7 +626,7 @@
    "cena": "palco",
    "t0": 45.269,
    "t1": 47.196,
-   "arq": "/home/claude/work/esp07/seg/v4_12_tubo.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_12_tubo.wav",
    "palavras": [
     {
      "w": "Não",
@@ -657,7 +657,7 @@
    "cena": "mana",
    "t0": 47.696,
    "t1": 59.873,
-   "arq": "/home/claude/work/esp07/seg/v4_13_mana.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_13_mana.wav",
    "palavras": [
     {
      "w": "Vocês",
@@ -838,7 +838,7 @@
    "cena": "historia",
    "t0": 60.323,
    "t1": 62.531,
-   "arq": "/home/claude/work/esp07/seg/v4_17_mana.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_17_mana.wav",
    "palavras": [
     {
      "w": "A",
@@ -894,7 +894,7 @@
    "cena": "historia",
    "t0": 62.781,
    "t1": 68.144,
-   "arq": "/home/claude/work/esp07/seg/v4_18_burn.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_18_burn.wav",
    "palavras": [
     {
      "w": "Konklave.",
@@ -975,7 +975,7 @@
    "cena": "binder",
    "t0": 68.694,
    "t1": 70.675,
-   "arq": "/home/claude/work/esp07/seg/v4_21_mana.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_21_mana.wav",
    "palavras": [
     {
      "w": "E",
@@ -1026,7 +1026,7 @@
    "cena": "binder",
    "t0": 70.925,
    "t1": 75.036,
-   "arq": "/home/claude/work/esp07/seg/v4_22_burn.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_22_burn.wav",
    "palavras": [
     {
      "w": "O",
@@ -1077,7 +1077,7 @@
    "cena": "binder",
    "t0": 75.286,
    "t1": 78.589,
-   "arq": "/home/claude/work/esp07/seg/v4_23_mana.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_23_mana.wav",
    "palavras": [
     {
      "w": "Sentou",
@@ -1123,7 +1123,7 @@
    "cena": "reconc",
    "t0": 79.139,
    "t1": 80.456,
-   "arq": "/home/claude/work/esp07/seg/v4_26_mana.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_26_mana.wav",
    "palavras": [
     {
      "w": "E",
@@ -1149,7 +1149,7 @@
    "cena": "reconc",
    "t0": 80.706,
    "t1": 84.184,
-   "arq": "/home/claude/work/esp07/seg/v4_27_tubo.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_27_tubo.wav",
    "palavras": [
     {
      "w": "Admito.",
@@ -1205,7 +1205,7 @@
    "cena": "reconc",
    "t0": 84.534,
    "t1": 84.922,
-   "arq": "/home/claude/work/esp07/seg/v4_28_mana.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_28_mana.wav",
    "palavras": [
     {
      "w": "Burn?",
@@ -1221,7 +1221,7 @@
    "cena": "reconc",
    "t0": 85.172,
    "t1": 89.595,
-   "arq": "/home/claude/work/esp07/seg/v4_29_burn.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_29_burn.wav",
    "palavras": [
     {
      "w": "Tá...",
@@ -1287,7 +1287,7 @@
    "cena": "frase",
    "t0": 90.045,
    "t1": 93.101,
-   "arq": "/home/claude/work/esp07/seg/v4_30_mana.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_30_mana.wav",
    "palavras": [
     {
      "w": "A",
@@ -1318,7 +1318,7 @@
    "cena": "frase",
    "t0": 93.551,
    "t1": 96.023,
-   "arq": "/home/claude/work/esp07/seg/v4_31_mana.wav",
+   "arq": "/home/claude/work/esp07/seg/v5_31_mana.wav",
    "palavras": [
     {
      "w": "A",
@@ -1352,68 +1352,7 @@
     }
    ],
    "texto": "A comunidade dá motivos pra voltar."
-  },
-  {
-   "i": 32,
-   "quem": "burn",
-   "cena": "fecho",
-   "t0": 96.623,
-   "t1": 99.563,
-   "arq": "/home/claude/work/esp07/seg/v4_32_burn.wav",
-   "palavras": [
-    {
-     "w": "Tá",
-     "s": 96.683,
-     "e": 96.729
-    },
-    {
-     "w": "bom.",
-     "s": 96.769,
-     "e": 97.302
-    },
-    {
-     "w": "Mas",
-     "s": 97.356,
-     "e": 97.409
-    },
-    {
-     "w": "a",
-     "s": 97.489,
-     "e": 97.569
-    },
-    {
-     "w": "próxima",
-     "s": 97.649,
-     "e": 98.049
-    },
-    {
-     "w": "ficha",
-     "s": 98.089,
-     "e": 98.289
-    },
-    {
-     "w": "do",
-     "s": 98.329,
-     "e": 98.369
-    },
-    {
-     "w": "fliper",
-     "s": 98.449,
-     "e": 98.689
-    },
-    {
-     "w": "é",
-     "s": 98.769,
-     "e": 98.849
-    },
-    {
-     "w": "minha!",
-     "s": 98.929,
-     "e": 99.649
-    }
-   ],
-   "texto": "Tá bom. Mas a próxima ficha do fliper é minha!"
   }
  ],
- "fim_falas": 99.563
+ "fim_falas": 96.023
 }

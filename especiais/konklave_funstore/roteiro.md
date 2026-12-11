@@ -31,7 +31,7 @@ Tempos estimados pela leitura (~2,6 palavras/s, sem acelerar a locução). Dura�
 4. **Som:** o bip de leitura do TUBO e, logo a seguir, o grito do Burn.
 5. **Descoberta até 3 s:** o TUBO chama a loja de «ponto competitivo», o Burn explode. Já existe briga antes de se saber de que loja se trata.
 6. **Promessa:** quem tem razão sobre o que uma loja vale, a máquina ou o coração?
-7. **Pagamento:** aos ~1 min 50 s, com a frase da Mana («A competição dá desafios. A comunidade dá motivos para voltar.») e, no fecho, «CONTINUE?» com os três.
+7. **Pagamento:** a frase da Mana («A competição dá desafios. A comunidade dá motivos para voltar.»); depois a pergunta à comunidade e o fliper a desligar num ponto verde (v5).
 
 **Carta do quadro 0:** por decidir com o fundador. A melhor opção é uma carta que você tenha aberto num pré-release da Konklave (autenticidade). Se não houver, proponho **Command Tower** (Scryfall), porque é a carta que todo jogador de Commander reconhece.
 
@@ -140,8 +140,8 @@ Tempos estimados pela leitura (~2,6 palavras/s, sem acelerar a locução). Dura�
 
 | # | Quem | Fala | No quadro |
 |---|---|---|---|
-| 46 | — | (silêncio, som de fliper) | a tela mostra **CONTINUE?** em estética arcade, contagem **9… 8… 7…**, logo da Konklave por baixo; os três no quadro |
-| 47 | B | Tá bom. Mas a próxima ficha do fliper é minha! | Burn mete a mão no bolso; som de ficha; a contagem para |
+| 46 | — | ~~(contagem «CONTINUE?»)~~ **CORTADO (C10, v4)** | a tela mostra **CONTINUE?** em estética arcade, contagem **9… 8… 7…**, logo da Konklave por baixo; os três no quadro |
+| 47 | B | ~~(fala da ficha do fliper)~~ | **CORTADO (C12, v5)** |
 | 48 | — | — | pergunta no ecrã: **«Você já jogou na Konklave? Qual é a sua melhor lembrança de lá?»** (fora da coluna de botões do Instagram) |
 
 Depois: fecho padrão do scanner (`comum/outro/outro_binder_916.mp4`), como manda o `AGENTS.md`. Se preferir acabar no «CONTINUE?», isso fica registado como exceção.
@@ -163,7 +163,8 @@ Depois: fecho padrão do scanner (`comum/outro/outro_binder_916.mp4`), como mand
 | C7 | apresentação do proprietário («E toda loja tem alguém que segura a porta aberta…») e «Registro: proprietário. Função humana: indispensável.» | 19, 20 | ordem do fundador (v4, 20:32) |
 | C8 | «Você falou gritando.» e «Confirmo. Desde o primeiro segundo.» | 15, 16 | ordem do fundador (v4) |
 | C9 | «Mas foi isso que eu falei!» | 14 | sem C8 ficava sem resposta (corte proposto no v4, autorizado: «corte partes que não for necessário») |
-| C10 | pausa e contagem do «CONTINUE?» | — | ordem do fundador (v4); o ecrã passa a INSERT COIN → CREDIT 1 |
+| C10 | pausa e contagem do «CONTINUE?» | — | ordem do fundador (v4) |
+| C12 | fala do Burn sobre a ficha do fliper, o texto de arcade do ecrã e o som da ficha no fim | 32 | ordem do fundador (v5, 20:55); o fim passa a: frase → pergunta → o fliper desliga num ponto verde → fecho do scanner |
 | C11 | «Depois de campeão. Depois de campeão.» | 6 | repetição sem informação nova (corte proposto no v4) |
 
 A foto do cinema continua como fundo de todas as cenas de palco, porque toda a Baixada a reconhece. v4: pausas entre falas encurtadas ≈20 %.

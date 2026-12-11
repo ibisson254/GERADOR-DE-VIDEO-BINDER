@@ -1,0 +1,63 @@
+{
+  "video": "MB_ESP07_Konklave_916_v5.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 103.733333,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 103.733333,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 103.722,
+    "mb": 41.3
+  },
+  "duracao_sem_fecho": 99.87,
+  "lufs": -14.1,
+  "pico_dbtp": -1.4,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      101.4,
+      101.87
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.07,
+    "inicio_s": 99.87
+  },
+  "cortes_s": [
+    6.53,
+    27.2,
+    45.3,
+    50.93,
+    68.7,
+    70.93,
+    75.3,
+    99.73,
+    99.87
+  ],
+  "quadros_na_folha": 104,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

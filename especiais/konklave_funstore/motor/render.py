@@ -32,9 +32,10 @@ T_MAPA0 = lin(3)['t0'] - 0.40                 # entra no tubo
 T_DADOS_CUT = lin(6)['t0'] - 0.20             # mapa → dados, dentro do tubo (C1: sem sair para o palco)
 T_TUBO1 = lin(6)['t1'] + 0.25                 # sai do tubo
 T_MAPA1, T_DADOS0, T_DADOS1 = T_DADOS_CUT, T_DADOS_CUT, T_TUBO1   # compatibilidade com audio.py
-T_CONT0 = lin(31)['t1'] + 0.30                # v4: sem contagem; o ecrã passa a INSERT COIN / CREDIT 1
-T_PERG0 = lin(32)['t1'] + 0.35                # pergunta final
-TOTAL = T_PERG0 + 3.6
+F_FIM = lin(31)['t1']                         # v5: fim da frase da Mana (C12: sem a fala 32)
+T_PERG0 = F_FIM + 0.40                        # pergunta da comunidade
+T_DESL0, T_DESL1, T_PONTO, TOTAL = F_FIM + 3.40, F_FIM + 3.58, F_FIM + 3.70, F_FIM + 3.85   # fliper desliga → ponto verde
+T_CONT0 = 1e9                                 # (v4) sem contagem nem ficha
 DIVE = 0.45; ZT = 0.35                        # mergulho no terminal; aproximação entre planos
 T_AB = min(2.5, [w['e'] for w in LIN[0]['palavras'] if w['w'].lower().startswith('competitivo')][0])
 REF = 357                                     # largura de referência da tipografia do ecrã (v1/v2)
@@ -129,13 +130,13 @@ def nivel(t):
 
 # estado da dupla por linha (sprites: choque, manafala, quer, calma, olha, genial, desconf)
 ESTADO = {1: 'quer', 4: 'quer', 7: 'desconf', 9: 'quer', 11: 'genial', 14: 'quer', 18: 'genial', 22: 'calma',
-          24: 'desconf', 29: 'desconf', 32: 'quer'}   # v2 (item 7): 24 e 32 sem braços no ar
+          24: 'desconf', 29: 'desconf'}   # v5: fala 32 cortada (C12)
 def estado_dupla(t):
     l = falante(t)
     if l is None:
         prev = [x for x in LIN if x['t1'] <= t]
         if prev and prev[-1]['quem'] == 'burn' and t - prev[-1]['t1'] < 0.5: return ESTADO.get(prev[-1]['i'], 'olha'), None
-        return ('quer' if t > wt(32, 'ficha') else ('genial' if t > T_CONT0 else 'olha')), None
+        return 'olha', None   # v5: depois da frase, Mana e Burn a olhar (estado «olha» do kit)
     if l['quem'] == 'burn': return ESTADO.get(l['i'], 'quer'), 'burn'
     if l['quem'] == 'mana': return 'manafala' if l['i'] in (13, 15, 17, 19, 21, 23, 26, 28, 30, 31) else 'calma', 'mana'
     return 'olha', None
@@ -169,9 +170,40 @@ MONO = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'
 GLY = '0123456789ABCDEF#*+=<>/:'
 _rng = np.random.default_rng(503)
 RAIN = [dict(x=k / 17, y=_rng.uniform(0, 300), v=_rng.uniform(40, 90)) for k in range(18)]   # 18 colunas, como x=500..736 passo 14
-RAINV = np.load(D / 'src/chuva_loop.npy', mmap_mode='r')   # v4: chuva do vídeo do fundador (0–5,5 s, loop de 4,5 s com fundido de 1 s)
+RAINV = np.load(D / 'src/chuva_loop.npy', mmap_mode='r')
+TILE_W, TILE_H, FEA = 540, 640, 40                     # v5: mosaico 2 × 3 (ladrilho 960×720 × 0,889 → glifos ≈18 px)
+_TW = np.ones((TILE_H + FEA, TILE_W + FEA), np.float32)
+_r = np.linspace(0, 1, FEA)
+_TW[:, :FEA] *= _r[None, :]; _TW[:, -FEA:] *= _r[::-1][None, :]; _TW[:FEA, :] *= _r[:, None]; _TW[-FEA:, :] *= _r[::-1][:, None]
+_OFF = [0.0, 1.7, 3.1, 0.9, 2.4, 3.8]
+def chuva_full(t, inten):
+    """v5: chuva do fundador em 1080×1920 sem esticar: mosaico 2 colunas × 3 linhas, com fundido de 40 px e desfasamento de tempo"""
+    acc = np.zeros((H + FEA, W + FEA, 3), np.float32); wsum = np.zeros((H + FEA, W + FEA), np.float32)
+    for q in range(6):
+        cx, cy = q % 2, q // 2
+        f = np.asarray(RAINV[ridx(t, _OFF[q])])
+        sc = max((TILE_W + FEA) / f.shape[1], (TILE_H + FEA) / f.shape[0])
+        r = cv2.resize(f, (int(f.shape[1] * sc) + 1, int(f.shape[0] * sc) + 1), interpolation=cv2.INTER_AREA)
+        oy, ox = (r.shape[0] - TILE_H - FEA) // 2, (r.shape[1] - TILE_W - FEA) // 2
+        tile = r[oy:oy + TILE_H + FEA, ox:ox + TILE_W + FEA].astype(np.float32)
+        y0, x0 = cy * TILE_H, cx * TILE_W
+        acc[y0:y0 + TILE_H + FEA, x0:x0 + TILE_W + FEA] += tile * _TW[..., None]
+        wsum[y0:y0 + TILE_H + FEA, x0:x0 + TILE_W + FEA] += _TW
+    out = acc / np.maximum(wsum, 1e-3)[..., None]
+    o = FEA // 2
+    return out[o:o + H, o:o + W] * inten   # v4: chuva do vídeo do fundador (0–5,5 s, loop de 4,5 s com fundido de 1 s)
+def _vel(t):
+    if T_MAPA0 <= t < T_DADOS_CUT: return 0.8          # mapa
+    if T_DADOS_CUT <= t < T_TUBO1: return 1.0          # dados
+    if t >= F_FIM: return 0.6                          # fim (suave)
+    l = falante(t)
+    return 1.4 if (l and l['i'] in (2, 8, 16)) else 1.0  # confiante
+_DT = 1 / 120
+_FASE = np.concatenate([[0.0], np.cumsum([_vel(k * _DT) * _DT for k in range(int((TOTAL + 2) / _DT))])])
+def fase(t): return _FASE[min(len(_FASE) - 1, max(0, int(t / _DT)))]
+def ridx(t, off=0.0): return int((fase(t) + off) * 24) % len(RAINV)
 def chuva(t, w, h, inten=1.0, vel=1.0, jit=0):
-    f = np.asarray(RAINV[int(t * 24 * vel) % len(RAINV)])
+    f = np.asarray(RAINV[ridx(t)])   # v5: fase contínua (a velocidade vem de _vel), igual no vidro e no terminal
     a = cv2.resize(f, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) * inten
     if jit: a = np.roll(a, jit, axis=1)
     return a
@@ -187,7 +219,7 @@ def sobre_chuva(cont, t, w, h, inten=0.30):
     base.alpha_composite(cont)
     return base.convert('RGB')
 _FC = {}
-def tubo_face(t, w, h, expr='normal', v=0.0, ouvir=False):
+def tubo_face(t, w, h, expr='normal', v=0.0, ouvir=False, inten_fix=None):
     """v3: o vidro do fliper é o rosto do TUBO: fundo #050A10 + scanlines, chuva de código fósforo, olhos #10B981.
     Proporções de tubo_frame (mc_render.py) e de tubo_mestra_v2.json (EYES dentro de SCR), escaladas ao ecrã."""
     sc = w / (_SCR[2] - _SCR[0])                       # escala = largura do ecrã ÷ largura do SCR da mestra
@@ -198,6 +230,7 @@ def tubo_face(t, w, h, expr='normal', v=0.0, ouvir=False):
     # v4: chuva do vídeo do fundador sempre por baixo (a falar: forte e a pulsar com a voz; a ouvir: ~40 %)
     vel = 1.4 if expr == 'confiante' else (0.6 if expr == 'suave' else 1.0)
     inten = 0.40 if (ouvir and expr != 'erro') else 0.70 + 0.30 * v
+    if inten_fix is not None: inten = inten_fix
     a = chuva(t, w, h, inten, vel, jit)
     m = np.zeros((h, w), np.float32)
     for e in eyes: cv2.rectangle(m, (int(e[0] - 10 * sc), int(e[1] - 10 * sc)), (int(e[2] + 10 * sc), int(e[3] + 8 * sc)), 1.0, -1)
@@ -285,9 +318,8 @@ def _ecra(t, w, h):
         if t > T_AB + 1.0:
             u = (t - T_AB - 1.0) / 0.5; im = Image.blend(im, T(), ease(u))
         return im
-    if t >= T_CONT0:   # v4: sem contagem; INSERT COIN até «ficha», depois CREDIT 1
-        if t < wt(32, 'ficha') - 0.1: return texto_tela(['INSERT', 'COIN'], w, h, cor=FOSF, pisca=2, t=t)
-        return texto_tela(['CREDIT 1'], w, h, cor=AMARELO, logo=True)
+    if t >= F_FIM:   # v5: depois da frase, o TUBO nos olhos, suave, a olhar para a câmara, chuva a 40 %
+        return tubo_face(t, w, h, 'suave', 0.0, ouvir=False, inten_fix=0.40)
     if i is None:   # entre falas: o estado da fala anterior
         prev = [x for x in LIN if x['t1'] <= t]
         return ecra(prev[-1]['t1'] - 0.02, w, h) if prev else T()
@@ -418,12 +450,12 @@ def mapa(t):
         if a <= t <= b: bbx = lerp_bb(A, B, (t - a) / max(0.01, b - a)) if A != B else A
         elif t > b: bbx = B
     P = projetar(bbx)
-    arr = np.array(TBASE).copy()
+    arr = np.zeros((H, W, 4), np.uint8)   # v5: camada transparente por cima da chuva
     def draw(rings, cor, esp, fill=None):
         for r in rings:
             pts = np.array([P(lo, la) for lo, la in r], np.float32)
-            if fill is not None: cv2.fillPoly(arr, [np.round(pts * 4).astype(np.int32)], fill, cv2.LINE_AA, shift=2)
-            cv2.polylines(arr, [np.round(pts * 4).astype(np.int32)], True, cor, esp, cv2.LINE_AA, shift=2)
+            if fill is not None: cv2.fillPoly(arr, [np.round(pts * 4).astype(np.int32)], tuple(fill) + (150,), cv2.LINE_AA, shift=2)
+            cv2.polylines(arr, [np.round(pts * 4).astype(np.int32)], True, tuple(cor) + (255,), esp, cv2.LINE_AA, shift=2)
     vis = lambda r: True
     draw([r for n, r in UF], (16, 120, 84), 2)
     if t > wt(3, 'rio') - 0.1:
@@ -436,10 +468,10 @@ def mapa(t):
     # grelha fina nos níveis próximos
     if t > wt(3, 'centro'):
         for k in range(-6, 7):
-            x = int(W / 2 + k * 90); cv2.line(arr, (x, MAPA_Y0), (x, MAPA_Y1), (10, 40, 30), 1)
+            x = int(W / 2 + k * 90); cv2.line(arr, (x, MAPA_Y0), (x, MAPA_Y1), (10, 40, 30, 255), 1)
             y = int((MAPA_Y0 + MAPA_Y1) / 2 + k * 90)
-            if MAPA_Y0 <= y <= MAPA_Y1: cv2.line(arr, (0, y), (W, y), (10, 40, 30), 1)
-    im = Image.fromarray(arr); d = ImageDraw.Draw(im, 'RGBA')
+            if MAPA_Y0 <= y <= MAPA_Y1: cv2.line(arr, (0, y), (W, y), (10, 40, 30, 255), 1)
+    im = Image.fromarray(arr, 'RGBA'); d = ImageDraw.Draw(im, 'RGBA')
     # marcador
     if t > wt(3, 'iguaçu', 1) - 0.2:
         px, py = P(*PIN); u = (t - wt(3, 'iguaçu', 1)) % 1.0
@@ -467,7 +499,7 @@ def mapa(t):
     return im
 
 def dados(t):
-    im = TBASE.copy().convert('RGBA'); d = ImageDraw.Draw(im, 'RGBA'); i = 6
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im, 'RGBA'); i = 6   # v5: camada transparente
     d.text((60, 260), 'DENTRO DO TUBO · @konklavefunstore', font=F(30, 'SemiBold'), fill=(70, 150, 110))
     passos = [('amostra', 'amostra'), ('standard', 'standard'), ('pré', 'pre'), ('circuito', 'circuito'), ('recap', 'recap')]
     cur = None
@@ -499,7 +531,7 @@ def dados(t):
     feitos = [k for p, k in passos if t >= wt(i, p) - 0.08 and k != 'amostra']
     nomes = {'standard': 'Standard', 'pre': 'Pré-release', 'circuito': 'Circuito LigaMagic', 'recap': 'Recaps'}
     for k, n in enumerate(feitos): d.text((60, 1440 + k * 46), '✓ ' + nomes[n], font=F(34, 'SemiBold'), fill=(80, 200, 140))
-    return im.convert('RGB')
+    return im
 
 # ---------------- composição (v3: planos GERAL / TUBO / TELA / CLOSE) ----------------
 SCX, SCY = (SX0 + SX1) / 2, (SY0 + SY1) / 2           # centro do ecrã no plano GERAL
@@ -508,13 +540,21 @@ C_ZOOM = (540.0, 860.0)                               # centro do ecrã nos plan
 K_DIVE = W / SW                                       # mergulho: o ecrã enche a largura
 PLANO = {0: 'GERAL', 1: 'CB', 2: 'TUBO', 7: 'GERAL', 8: 'TUBO', 9: 'TELA', 10: 'TUBO', 11: 'CB', 12: 'TUBO',
          13: 'GERAL', 14: 'GERAL', 15: 'CM', 16: 'TUBO', 17: 'TELA', 18: 'TELA', 19: 'TELA', 20: 'TUBO', 21: 'CM',
-         22: 'TELA', 23: 'CM', 26: 'CM', 27: 'TUBO', 28: 'CM', 29: 'CB', 30: 'CM', 31: 'CM', 32: 'CB'}
+         22: 'TELA', 23: 'CM', 26: 'CM', 27: 'TUBO', 28: 'CM', 29: 'CB', 30: 'TELA', 31: 'GERAL'}   # v5 (item 4)
 FALANTE = {'CB': 'burn', 'CM': 'mana'}
 def _mudancas_tela():
     """instantes em que o conteúdo de prova muda (contam como mudança visual)"""
     m = [wt(9, p) for p in ('mes', 'guerra', 'menozada', 'intervalo')] + [wt(13, 'burn'), lin(18)['t0'], wt(18, 'lugar'),
          wt(22, 'pré'), wt(22, 'standard')]
     return sorted(m)
+_PAL = sorted([(w['s'], w['e'], w['w']) for l in LIN for w in l['palavras']])
+def pausa(x, jan=0.6):
+    """v5 (item 3): o corte vai a meio da pausa (≥ 80 ms) mais próxima de x em ±0,6 s; sem pausa, no fim de palavra mais próximo"""
+    cand = [((e0 + s1) / 2) for (s0, e0, _), (s1, e1, _) in zip(_PAL, _PAL[1:]) if s1 - e0 >= 0.08 and abs((e0 + s1) / 2 - x) <= jan]
+    if cand: return min(cand, key=lambda c: abs(c - x))
+    dentro = [w for w in _PAL if w[0] < x < w[1]]
+    if not dentro: return x
+    return min((dentro[0][1], dentro[0][0]), key=lambda c: abs(c - x))
 def _segmentos():
     ordem = [l for l in LIN if l['i'] not in (3, 6)]
     segs = []
@@ -525,31 +565,36 @@ def _segmentos():
         if l['i'] == 7: a = T_TUBO1
         pl = PLANO[l['i']]
         if l['i'] == 13: segs += [(a, wt(13, 'tubo') - 0.05, 'GERAL'), (wt(13, 'tubo') - 0.05, b, 'TELA')]; continue
-        if l['i'] == 32: segs += [(a, l['t1'] + 0.15, pl), (l['t1'] + 0.15, b, 'GERAL')]; continue
+        if l['i'] == 30:   # v5: corte a meio da pausa entre as duas metades da tese
+            b = (l['palavras'][-1]['e'] + ordem[k + 1]['palavras'][0]['s']) / 2
+        if l['i'] == 31: a = (ordem[k - 1]['palavras'][-1]['e'] + l['palavras'][0]['s']) / 2
         segs.append((a, b, pl))
     # junta segmentos seguidos com o mesmo plano
     out = []
     for sg in segs:
-        if out and out[-1][2] == sg[2] and abs(out[-1][1] - sg[0]) < 1e-6: out[-1] = (out[-1][0], sg[1], sg[2])
+        if out and out[-1][2] == sg[2] and abs(out[-1][1] - sg[0]) < 1e-6 and sg[0] < lin(30)['t0'] - 0.1: out[-1] = (out[-1][0], sg[1], sg[2])
         else: out.append(sg)
     # regra dos 3 s: alternar a meio (TUBO/CLOSE → GERAL; GERAL → close de quem fala ou TUBO; TELA só onde a prova está parada)
     muda = _mudancas_tela(); fin = []
     for a, b, pl in out:
+        if a >= lin(30)['t0'] - 0.1: fin.append((a, b, pl)); continue      # v5: pagamento e fim fora da regra automática
         if pl == 'TELA':
             pts = [a] + [m for m in muda if a + 0.3 < m < b - 0.3] + [b]; cur = a
             for x, y in zip(pts, pts[1:]):
                 if y - x > 2.4:
                     m = math.ceil((y - x) / 2.4) - 1
                     for q in range(1, m + 1):
-                        mid = x + (y - x) * q / (m + 1); fin += [(cur, mid - 0.45, 'TELA'), (mid - 0.45, mid + 0.45, 'GERAL')]; cur = mid + 0.45
+                        mid = x + (y - x) * q / (m + 1); c0, c1 = pausa(mid - 0.45), pausa(mid + 0.45)
+                        fin += [(cur, c0, 'TELA'), (c0, c1, 'GERAL')]; cur = c1
             fin.append((cur, b, 'TELA')); continue
         n = 1 if b - a <= 2.9 else math.ceil((b - a) / 2.8)
         if n == 1: fin.append((a, b, pl)); continue
         if pl == 'GERAL':
             l = falante((a + b) / 2); alt = {'burn': 'CB', 'mana': 'CM'}.get(l['quem'] if l else '', 'TUBO')
         else: alt = 'GERAL'
+        cs = [a] + [pausa(a + (b - a) * q / n) for q in range(1, n)] + [b]
         for q in range(n):
-            fin.append((a + (b - a) * q / n, a + (b - a) * (q + 1) / n, pl if q % 2 == 0 else alt))
+            fin.append((cs[q], cs[q + 1], pl if q % 2 == 0 else alt))
     return fin
 SEGS = _segmentos()
 ZFAM = ('GERAL', 'TUBO', 'TELA')
@@ -582,6 +627,7 @@ def compor(t, k=1.0, c=None, dupla=True):
     ar = np.array(scr).astype(np.float32)
     lf, vf = nivel(t); vt = vf if (lf and lf['quem'] == 'tubo') else 0.0
     if vt > 0: ar *= 1 + 0.22 * vt                     # v4: a tela intensifica com a voz do TUBO
+    if t >= T_DESL0: ar = desligar(ar, t, ww, hh)
     g = cv2.resize(GLARE[..., 0], (ww, hh))[..., None]; gr = cv2.resize(GLARE_RGB, (ww, hh))
     ar = ar * (1 - g) + gr * g
     x0, y0 = (SX0 - SCX) * k + c[0], (SY0 - SCY) * k + c[1]
@@ -620,8 +666,23 @@ def close(t, quem):
     if not (D / f'spr/{nome}.png').exists(): nome = f'{est}_closed_closed'
     im = bg.convert('RGBA'); im.alpha_composite(sprite_close(nome, quem)); return im
 
+def terminal(t, camada, inten):
+    """v5: TBASE → chuva do fundador → scanlines → conteúdo; atrás de cada bloco a chuva desce para ≤ 30 %"""
+    base = np.array(TBASE).astype(np.float32)
+    rain = chuva_full(t, inten)
+    al = (np.array(camada.getchannel('A')) > 0).astype(np.uint8)
+    m = cv2.dilate(al, np.ones((65, 65), np.uint8)).astype(np.float32)          # margem ≈6 % do bloco
+    m = cv2.GaussianBlur(m, (0, 0), max(1, W // 120))
+    rain *= (1 - 0.75 * m)[..., None]
+    out = base + rain
+    out[::6] *= 0.7                                                            # scanlines
+    im = Image.fromarray(out.clip(0, 255).astype(np.uint8)).convert('RGBA'); im.alpha_composite(camada)
+    return im.convert('RGB')
+def env_tubo(t):
+    l, v = nivel(t); return v if (l and l['quem'] == 'tubo') else 0.0
 def no_tubo(t):
-    return mapa(t) if t < T_DADOS_CUT else dados(t)
+    if t < T_DADOS_CUT: return terminal(t, mapa(t), 0.14 + 0.06 * env_tubo(t))
+    return terminal(t, dados(t), 0.22 + 0.08 * env_tubo(t))
 
 def frame(t):
     # dentro do tubo (mapa → dados sem sair para o palco): mergulho a partir do plano em curso
@@ -655,13 +716,32 @@ def frame(t):
             KB['moana'] = 1.0
     # textos
     if T_PERG0 <= t:
-        u = ease((t - T_PERG0) / 0.4)
-        caixa(im, ['Você já jogou na Konklave?', 'Qual é a sua melhor', 'lembrança de lá?'], 250, tam=58, alfa=int(240 * u))
-    elif lin(30)['t0'] - 0.05 <= t < lin(32)['t0'] - 0.05:
+        u = ease((t - T_PERG0) / 0.4) * (1 - smooth((t - T_DESL0) / (T_DESL1 - T_DESL0)) if t > T_DESL0 else 1)
+        if u > 0.01:
+            cam = im.copy(); caixa(cam, ['Você já jogou na Konklave?', 'Qual é a sua melhor', 'lembrança de lá?'], 250, tam=58, alfa=240)
+            im = Image.blend(im.convert('RGBA'), cam.convert('RGBA'), u)
+    elif lin(30)['t0'] - 0.05 <= t < T_PERG0:
         caixa(im, ['A competição dá desafios.'] + (['A comunidade dá', 'motivos pra voltar.'] if t >= lin(31)['t0'] - 0.05 else []), 250, tam=58)
     else:
         legenda(im, t)
+    if t >= T_PONTO:   # v5: o quadro escurece para 0,6; o ponto verde fica
+        im = Image.fromarray((np.array(im.convert('RGB')).astype(np.float32) * 0.6).astype(np.uint8)).convert('RGBA')
+        d = ImageDraw.Draw(im); d.ellipse((SCX - 9, SCY - 9, SCX + 9, SCY + 9), fill=VERDE)
     return im.convert('RGB')
+
+def desligar(ar, t, ww, hh):
+    """v5: o vidro achata-se numa linha (T_DESL0→T_DESL1), a linha encolhe até um ponto verde (→T_PONTO)"""
+    out = np.zeros_like(ar)
+    if t < T_DESL1:
+        u = smooth((t - T_DESL0) / (T_DESL1 - T_DESL0)); lh = max(2, int(round(hh * (1 - u))))
+        sq = cv2.resize(ar, (ww, lh), interpolation=cv2.INTER_AREA) * (1 + 1.2 * u) + 120 * u
+        y0 = (hh - lh) // 2; out[y0:y0 + lh] = sq
+    elif t < T_PONTO:
+        u = smooth((t - T_DESL1) / (T_PONTO - T_DESL1)); lw = max(18, int(round(ww * (1 - u))))
+        x0 = (ww - lw) // 2; out[hh // 2 - 1:hh // 2 + 1, x0:x0 + lw] = (210, 255, 225)
+    else:
+        cv2.circle(out, (ww // 2, hh // 2), 9, (16, 185, 129), -1, cv2.LINE_AA)
+    return out
 
 # v2 (item 2): quadro do gancho, carta inteira acima de y 1540, caixa «info» entre a legenda e a carta
 GH_LEG_FIM = None

@@ -874,3 +874,8 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 - **Fundador (20:37):** «V4 aceita, mas com um pequeno refino. Quando o [TUBO] estiver falando, deve piscar uma luz no mesmo ritmo do que ele está falando… E corte partes que não for necessário no vídeo…»
 - **Aplicação (só MB-ESP07):** chuva do vídeo do fundador sempre no ecrã (substitui a regra «sem chuva quando ouve» da v3); marquise do fliper e brilho da tela pulsam com a voz do TUBO; cortes C7–C11 e pausas mais curtas (`especiais/konklave_funstore/roteiro.md`).
 
+## 11/12/2026 20:55 · MB-ESP07 v5: chuva também dentro do tubo; fim sem a ficha
+- **Fundador (20:55):** «Adicione a chuva de código que eu pedi para colocar no vídeo no fundo do tubo. Também nessa parte que eu enviei o print para você. No final do vídeo, antes antes do final da propaganda do Binder, fica uma parte de colocar a ficha. Corte essa parte também…» (print: 00:23 da v4, terminal «RECAP DE CAMPEÃO × 3»).
+- **Chuva no terminal (só MB-ESP07):** a chuva do vídeo do fundador fica no fundo de todo o terminal em tela cheia (mapa e dados), a 0,14–0,30, com máscara de legibilidade atrás do texto. Neste especial isto prevalece sobre a nota do `oraculo/CONTEXTO.md` («a chuva deixa de ser fundo constante das cenas de dados»). Nada muda nos episódios regulares do TUBO.
+- **Fim (C12):** sai a fala da ficha e o texto de arcade. O fim passa a: frase da Mana → pergunta à comunidade → o fliper desliga e vira o ponto verde (assinatura do Mana & Burn) → fecho do scanner.
+
