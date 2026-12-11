@@ -1,0 +1,13 @@
+MB-ESP07 · estimativa de créditos (11/12/2026) · nada gasto
+
+Contagem sobre roteiro.md (48 linhas, 45 falas):
+  TUBO  (Antonio de Jesus, MK5tXPmT83J5SUlpUo4K)  755 caracteres · 106 palavras
+  Burn  (Talis, E9a8LlXPNWtyvvSoZzrb)              630 caracteres · 115 palavras
+  Mana  (Erik, nfiLpQ54jEQninp3nNqL)               557 caracteres · 103 palavras
+  Total                                          1.942 caracteres · 324 palavras
+
+Base: eleven_v4 cobra perto de 1 crédito por caractere (MB-ESP05: 969 créditos para um roteiro de tamanho parecido; MC-EP12: 813).
+Estimativa: ~1.950 créditos, uma geração por personagem. Teto com margem (tags de emoção, pausas): ~2.300.
+
+Outros custos: 0 (mapa, cenário, recortes, montagem e capa feitos no estúdio; sem imagem nem vídeo gerados por IA; trilhas da biblioteca das duas séries).
+Duração estimada: ~2 min 05 s de falas e pausas + fecho do scanner (3,87 s).
