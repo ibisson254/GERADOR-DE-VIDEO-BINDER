@@ -1,7 +1,7 @@
 # MB-ESP07 · «A Baixada também tem sua mesa» · Roteiro definitivo (PROPOSTA)
 
 Crossover Mana & Burn × Meta em Curto (TUBO) · Konklave FunStore, Nova Iguaçu.
-Estado: **roteiro por aprovar** (11/12/2026). Nenhuma voz gerada, nenhum crédito gasto.
+Estado: **produzido** (11/12/2026, autorização do fundador às 17:16). Vozes: 1.384 créditos. Diferenças na gravação: a Mana fica no quadro desde o início, calada até à cena 5; duração final 153,5 s com o fecho.
 
 Legenda: **T** = TUBO (Antonio de Jesus) · **B** = Burn (Talis) · **M** = Mana (Erik).
 Tempos estimados pela leitura (~2,6 palavras/s, sem acelerar a locução). Duração total estimada: **~2 min 05 s** (+ fecho do scanner).

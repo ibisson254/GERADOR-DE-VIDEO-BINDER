@@ -2,8 +2,8 @@
 
 ## Identificação
 - ID editorial: **MB-ESP07** (próximo livre dos especiais Mana & Burn; MB-ESP06 é o Frank Miller; referência de produção MB-ESP05)
-- Estado no registo: **EM ANÁLISE** (roteiro por aprovar)
-- Aprovação do fundador: direção aprovada a 11/12/2026 (17:07, segundo briefing «A direção está aprovada…», projeto claude.ai). Roteiro, vozes e custo ainda por aprovar.
+- Estado no registo: **PUBLICADO** pela regra «vozes autorizadas = publicado» (`eventos.py vozes`, 11/12/2026); publicação real e aprovação final com o fundador
+- Aprovação do fundador: direção aprovada a 11/12/2026 (17:07); produção completa autorizada às 17:16 («Prossiga e comece o vídeo e só pare quando terminar»); imagem do perfil do Moana autorizada às 17:17 («Pode usar a imagem que tem na rede social do Moana como foto dele»).
 
 ## Classificação
 - Frente: especial pontual de crossover (constituição §14). Frentes: Mana & Burn e Meta em Curto (TUBO). Não cria série nem altera as identidades.
@@ -31,7 +31,21 @@
 - Tese: a competição dá desafios; a comunidade dá motivos para voltar.
 
 ## Gancho visual
-Os 7 campos estão em `roteiro.md` («Gancho visual»). Quadro 0 = carta de Magic na tela do fliper, com o cinema atrás; briga TUBO × Burn antes dos 3 s.
+Os 7 campos estão em `roteiro.md` («Gancho visual»). Quadro 0: carta Command Tower na tela do fliper, em plano fechado, com linha de leitura verde e selo «MANA & BURN × TUBO · ESPECIAL»; briga TUBO × Burn antes dos 4 s.
+
+## Rubrica de seleção e revisão narrativa (SHOWRUNNER §4.2)
+Pauta dada pelo fundador (loja e ângulo fixados no briefing); dois ângulos comparados na conversa: (A) cinema/fliper como eixo «Center 1 × Center 2», preterido pelo fundador às 16:38 porque tirava o foco da Konklave; (B) cenário só como memória e a discussão competição × comunidade como eixo → **escolhido**.
+| Critério | Resultado |
+|---|---|
+| Tese central | sim: «a competição dá desafios; a comunidade dá motivos para voltar» |
+| Originalidade | sim: `memoria.py pauta` LIVRE, 11/12/2026 |
+| Clareza | sim: carta de Magic + fliper + briga aos 3 s |
+| Progressão | sim: 10 cenas, cada uma com um argumento ou virada nova |
+| Evidência | parcial: dados com imagem real quando havia material autorizado; nos outros, cartões de texto (limitação declarada) |
+| Ritmo | sim: mudança visual ≤ 3 s, exceto falas longas da Mana com troca no ecrã |
+| Recompensa | sim: frase da Mana aos ~134 s e «CONTINUE?» |
+| Relevância | sim: collab com loja da Baixada |
+| CTA natural | sim: uma pergunta sobre lembranças da Konklave |
 
 ## Roteiro
 `roteiro.md` (48 linhas, 45 falas, ~2 min 05 s), com cenas, storyboard, direção de voz, plano de interação, plano geográfico e capas.
@@ -61,13 +75,28 @@ Fotos com pessoas identificáveis só com autorização (`especiais/konklave_fun
 ## Pacote de publicação
 `pacote_publicacao.md` (legenda, comentário fixado, texto alternativo, mensagem para o Moana, plano de collab). Publicar com `utm_campaign=MB-ESP07`.
 
+## Produção (11/12/2026)
+- **Vozes:** ElevenLabs eleven_v4, flow «MB-ESP07 — A Baixada também tem sua mesa (Konklave)» (`bpLXfx9oAYFWKpar2h52`), uma geração por personagem: TUBO / Antonio de Jesus 531 créditos (57,4 s), Burn / Talis 464 (47,6 s), Mana / Erik 389 (45,1 s). **Total 1.384 créditos** (estimativa era ~1.950). Marcas de palavra pelo Scribe (0 créditos) para cortar as falas e paginar as legendas.
+- **Montagem:** `motor/timeline.py` (corte e sequência; TUBO com atempo 1,10, Burn e Mana sem aceleração), `motor/render.py` (cenário, ecrã do fliper, mapa, terminal, legendas), `motor/audio.py` (mistura), `motor/capa.py`. Sprites da dupla tirados do kit com `motor/sprites.py` (cópia do do MB-EP30).
+- **Cenário:** foto do Cinema Center ampliada sem IA (grão intencional), escurecida; foto do fliper recortada com rembg (isnet-general-use), sem retoque; o conteúdo entra no vidro da foto e o reflexo original fica por cima.
+- **Mapa:** contornos reais dos estados (click_that_hood) e dos municípios do RJ (geodata-br, base IBGE), descarregados do GitHub. Marcador no ponto de referência de Nova Iguaçu da Wikipedia (22°45′32″S 43°27′03″W), não no prédio exato (limitação: o serviço de geocodificação não abriu). Termina no Iguaçu Center, com a foto do cinema rotulada «IGUAÇU CENTER · REGISTRO ANTIGO». Nenhuma fachada mostrada.
+- **Ecrã do fliper:** carta Command Tower (Scryfall, cmm 420, arte Ryan Yee) no quadro 0; TUBO v2 (imagem-mestra) com LED pela voz e expressões confiante / erro de sistema / prestando contas; textos arcade nos itens sem foto autorizada; post de pré-release da Konklave (recorte do print do perfil); logo da Konklave (recorte do print); avatar do Moana (perfil do Facebook, autorizado pelo fundador); logo BINDER.
+- **Som:** trilha do Mana & Burn (midnight_throttle) nas cenas do fliper, tema do TUBO dentro do tubo, troca em 0,3 s; ficha, bips e glitch sintetizados (nenhum efeito de outra série); música 24 dB abaixo da voz durante a fala.
+- **Fecho:** «CONTINUE?» com contagem → «a próxima ficha do fliper é minha!» → pergunta → fecho padrão do scanner (`comum/outro/outro_binder_916.mp4`).
+
+## Controlo de qualidade
+- `qc_video.py --frente manaburn`: 1080×1920, 30 fps, **153,53 s** (149,67 s + fecho), **−14,1 LUFS**, pico −1,2 dBTP, fecho presente, **sem problemas mensuráveis** (`qc.json`).
+- A olho (folha de contacto): fliper e personagens inteiros em todos os planos de palco (sem corte lateral); legendas na zona segura de cima, fora da coluna de botões; mergulhos no ecrã só nas cenas do TUBO.
+- Limitações: marcador do mapa no ponto de referência da cidade, não no prédio; fotos de eventos substituídas por cartões de texto onde não havia material autorizado (troca sem nova voz, 0 créditos).
+
+## Ficheiros finais
+`MB_ESP07_Konklave_916.mp4` (153,5 s) e `MB_ESP07_CAPA.jpg` (proposta A), entregues na conversa do projeto claude.ai a 11/12/2026. Não versionados.
+
 ## Depende do fundador
-1. Aprovar o roteiro (ou pedir alterações).
-2. Escolher a capa (A recomendada) e a carta do quadro 0.
-3. Decidir se o vídeo acaba com o fecho do scanner (padrão) ou no «CONTINUE?».
-4. Enviar a mensagem ao Moana e trazer: foto dele, autorização dos posts, logo original.
-5. Dizer a origem das fotos do cinema e do fliper.
-6. Autorizar as vozes (~1.950 créditos).
+1. Ver o vídeo e escrever «Aprovação final: MB-ESP07 · <data>» nesta ficha.
+2. Enviar a mensagem ao Moana (pacote_publicacao.md) e publicar em collab com `utm_campaign=MB-ESP07`.
+3. Se a loja mandar fotos de eventos, a troca nos cartões de texto é re-render sem voz (0 créditos).
+4. Dizer a origem das fotos do cinema e do fliper (para o registo).
 
 ## Handoff
 ```

@@ -1,0 +1,2003 @@
+{
+ "linhas": [
+  {
+   "i": 0,
+   "quem": "tubo",
+   "cena": "gancho",
+   "t0": 0.35,
+   "t1": 3.599,
+   "arq": "/home/claude/work/esp07/seg/00_tubo.wav",
+   "palavras": [
+    {
+     "w": "Analisando:",
+     "s": 0.405,
+     "e": 1.08
+    },
+    {
+     "w": "ponto",
+     "s": 1.225,
+     "e": 1.444
+    },
+    {
+     "w": "competitivo",
+     "s": 1.516,
+     "e": 2.171
+    },
+    {
+     "w": "da",
+     "s": 2.244,
+     "e": 2.316
+    },
+    {
+     "w": "Baixada",
+     "s": 2.353,
+     "e": 2.68
+    },
+    {
+     "w": "Fluminense.",
+     "s": 2.753,
+     "e": 3.48
+    }
+   ],
+   "texto": "Analisando: ponto competitivo da Baixada Fluminense."
+  },
+  {
+   "i": 1,
+   "quem": "burn",
+   "cena": "gancho",
+   "t0": 3.799,
+   "t1": 6.256,
+   "arq": "/home/claude/work/esp07/seg/01_burn.wav",
+   "palavras": [
+    {
+     "w": "Ponto?!",
+     "s": 3.859,
+     "e": 4.539
+    },
+    {
+     "w": "Isso",
+     "s": 4.739,
+     "e": 4.899
+    },
+    {
+     "w": "aqui",
+     "s": 4.979,
+     "e": 5.139
+    },
+    {
+     "w": "não",
+     "s": 5.192,
+     "e": 5.299
+    },
+    {
+     "w": "é",
+     "s": 5.379,
+     "e": 5.459
+    },
+    {
+     "w": "planilha!",
+     "s": 5.619,
+     "e": 6.139
+    }
+   ],
+   "texto": "Ponto?! Isso aqui não é planilha!"
+  },
+  {
+   "i": 2,
+   "quem": "tubo",
+   "cena": "gancho",
+   "t0": 6.506,
+   "t1": 9.507,
+   "arq": "/home/claude/work/esp07/seg/02_tubo.wav",
+   "palavras": [
+    {
+     "w": "Tudo",
+     "s": 6.561,
+     "e": 6.779
+    },
+    {
+     "w": "é",
+     "s": 6.815,
+     "e": 6.852
+    },
+    {
+     "w": "planilha.",
+     "s": 6.924,
+     "e": 7.652
+    },
+    {
+     "w": "Você",
+     "s": 7.797,
+     "e": 8.015
+    },
+    {
+     "w": "só",
+     "s": 8.088,
+     "e": 8.161
+    },
+    {
+     "w": "ainda",
+     "s": 8.234,
+     "e": 8.379
+    },
+    {
+     "w": "não",
+     "s": 8.415,
+     "e": 8.524
+    },
+    {
+     "w": "foi",
+     "s": 8.561,
+     "e": 8.67
+    },
+    {
+     "w": "tabulado.",
+     "s": 8.779,
+     "e": 9.397
+    }
+   ],
+   "texto": "Tudo é planilha. Você só ainda não foi tabulado."
+  },
+  {
+   "i": 3,
+   "quem": "tubo",
+   "cena": "mapa",
+   "t0": 9.957,
+   "t1": 18.957,
+   "arq": "/home/claude/work/esp07/seg/03_tubo.wav",
+   "palavras": [
+    {
+     "w": "Coordenadas.",
+     "s": 10.012,
+     "e": 10.666
+    },
+    {
+     "w": "Brasil.",
+     "s": 10.775,
+     "e": 11.357
+    },
+    {
+     "w": "Rio",
+     "s": 11.503,
+     "e": 11.648
+    },
+    {
+     "w": "de",
+     "s": 11.685,
+     "e": 11.721
+    },
+    {
+     "w": "Janeiro.",
+     "s": 11.794,
+     "e": 12.266
+    },
+    {
+     "w": "Nova",
+     "s": 12.375,
+     "e": 12.521
+    },
+    {
+     "w": "Iguaçu.",
+     "s": 12.594,
+     "e": 13.212
+    },
+    {
+     "w": "Centro.",
+     "s": 13.394,
+     "e": 13.866
+    },
+    {
+     "w": "Iguaçu",
+     "s": 13.975,
+     "e": 14.339
+    },
+    {
+     "w": "Center.",
+     "s": 14.412,
+     "e": 14.885
+    },
+    {
+     "w": "Alvo",
+     "s": 14.994,
+     "e": 15.212
+    },
+    {
+     "w": "localizado.",
+     "s": 15.321,
+     "e": 15.903
+    },
+    {
+     "w": "Referência",
+     "s": 16.012,
+     "e": 16.375
+    },
+    {
+     "w": "local",
+     "s": 16.448,
+     "e": 16.666
+    },
+    {
+     "w": "registrada:",
+     "s": 16.848,
+     "e": 17.466
+    },
+    {
+     "w": "antigo",
+     "s": 17.612,
+     "e": 17.903
+    },
+    {
+     "w": "Cinema",
+     "s": 17.975,
+     "e": 18.266
+    },
+    {
+     "w": "Center.",
+     "s": 18.339,
+     "e": 18.848
+    }
+   ],
+   "texto": "Coordenadas. Brasil. Rio de Janeiro. Nova Iguaçu. Centro. Iguaçu Center. Alvo localizado. Referência local registrada: antigo Cinema Center."
+  },
+  {
+   "i": 4,
+   "quem": "burn",
+   "cena": "mapa_saida",
+   "t0": 20.057,
+   "t1": 23.042,
+   "arq": "/home/claude/work/esp07/seg/04_burn.wav",
+   "palavras": [
+    {
+     "w": "Registrada?!",
+     "s": 20.117,
+     "e": 20.765
+    },
+    {
+     "w": "Meia",
+     "s": 20.965,
+     "e": 21.125
+    },
+    {
+     "w": "Baixada",
+     "s": 21.165,
+     "e": 21.525
+    },
+    {
+     "w": "tem",
+     "s": 21.605,
+     "e": 21.685
+    },
+    {
+     "w": "lembrança",
+     "s": 21.765,
+     "e": 22.165
+    },
+    {
+     "w": "desse",
+     "s": 22.245,
+     "e": 22.405
+    },
+    {
+     "w": "corredor!",
+     "s": 22.485,
+     "e": 22.925
+    }
+   ],
+   "texto": "Registrada?! Meia Baixada tem lembrança desse corredor!"
+  },
+  {
+   "i": 5,
+   "quem": "tubo",
+   "cena": "palco",
+   "t0": 23.292,
+   "t1": 25.727,
+   "arq": "/home/claude/work/esp07/seg/05_tubo.wav",
+   "palavras": [
+    {
+     "w": "Lembrança",
+     "s": 23.346,
+     "e": 23.797
+    },
+    {
+     "w": "não",
+     "s": 23.87,
+     "e": 23.943
+    },
+    {
+     "w": "entra",
+     "s": 24.015,
+     "e": 24.234
+    },
+    {
+     "w": "no",
+     "s": 24.306,
+     "e": 24.379
+    },
+    {
+     "w": "tubo.",
+     "s": 24.452,
+     "e": 24.888
+    },
+    {
+     "w": "Só",
+     "s": 25.034,
+     "e": 25.179
+    },
+    {
+     "w": "dado.",
+     "s": 25.215,
+     "e": 25.615
+    }
+   ],
+   "texto": "Lembrança não entra no tubo. Só dado."
+  },
+  {
+   "i": 6,
+   "quem": "tubo",
+   "cena": "dados",
+   "t0": 26.177,
+   "t1": 35.75,
+   "arq": "/home/claude/work/esp07/seg/06_tubo.wav",
+   "palavras": [
+    {
+     "w": "Amostra",
+     "s": 26.232,
+     "e": 26.474
+    },
+    {
+     "w": "analisada:",
+     "s": 26.547,
+     "e": 27.274
+    },
+    {
+     "w": "trinta",
+     "s": 27.311,
+     "e": 27.493
+    },
+    {
+     "w": "e",
+     "s": 27.565,
+     "e": 27.638
+    },
+    {
+     "w": "nove",
+     "s": 27.674,
+     "e": 27.784
+    },
+    {
+     "w": "publicações",
+     "s": 27.929,
+     "e": 28.438
+    },
+    {
+     "w": "da",
+     "s": 28.474,
+     "e": 28.511
+    },
+    {
+     "w": "loja.",
+     "s": 28.584,
+     "e": 28.984
+    },
+    {
+     "w": "Standard.",
+     "s": 29.093,
+     "e": 29.674
+    },
+    {
+     "w": "Pré-release",
+     "s": 29.747,
+     "e": 30.256
+    },
+    {
+     "w": "de",
+     "s": 30.293,
+     "e": 30.329
+    },
+    {
+     "w": "Magic.",
+     "s": 30.402,
+     "e": 30.947
+    },
+    {
+     "w": "Circuito",
+     "s": 31.056,
+     "e": 31.493
+    },
+    {
+     "w": "LigaMagic.",
+     "s": 31.565,
+     "e": 32.293
+    },
+    {
+     "w": "E",
+     "s": 32.329,
+     "e": 32.365
+    },
+    {
+     "w": "recap",
+     "s": 32.474,
+     "e": 32.729
+    },
+    {
+     "w": "de",
+     "s": 32.802,
+     "e": 32.838
+    },
+    {
+     "w": "campeão.",
+     "s": 32.874,
+     "e": 33.42
+    },
+    {
+     "w": "Depois",
+     "s": 33.529,
+     "e": 33.893
+    },
+    {
+     "w": "de",
+     "s": 33.929,
+     "e": 33.965
+    },
+    {
+     "w": "campeão.",
+     "s": 34.038,
+     "e": 34.62
+    },
+    {
+     "w": "Depois",
+     "s": 34.729,
+     "e": 34.984
+    },
+    {
+     "w": "de",
+     "s": 35.056,
+     "e": 35.129
+    },
+    {
+     "w": "campeão.",
+     "s": 35.202,
+     "e": 35.638
+    }
+   ],
+   "texto": "Amostra analisada: trinta e nove publicações da loja. Standard. Pré-release de Magic. Circuito LigaMagic. E recap de campeão. Depois de campeão. Depois de campeão."
+  },
+  {
+   "i": 7,
+   "quem": "burn",
+   "cena": "palco",
+   "t0": 36.2,
+   "t1": 39.296,
+   "arq": "/home/claude/work/esp07/seg/07_burn.wav",
+   "palavras": [
+    {
+     "w": "Tá...",
+     "s": 36.26,
+     "e": 36.816
+    },
+    {
+     "w": "tá",
+     "s": 36.87,
+     "e": 36.923
+    },
+    {
+     "w": "bom.",
+     "s": 36.963,
+     "e": 37.483
+    },
+    {
+     "w": "Os",
+     "s": 37.723,
+     "e": 37.803
+    },
+    {
+     "w": "caras",
+     "s": 37.883,
+     "e": 38.123
+    },
+    {
+     "w": "levam",
+     "s": 38.203,
+     "e": 38.323
+    },
+    {
+     "w": "o",
+     "s": 38.363,
+     "e": 38.443
+    },
+    {
+     "w": "jogo",
+     "s": 38.496,
+     "e": 38.603
+    },
+    {
+     "w": "a",
+     "s": 38.683,
+     "e": 38.763
+    },
+    {
+     "w": "sério.",
+     "s": 38.843,
+     "e": 39.183
+    }
+   ],
+   "texto": "Tá... tá bom. Os caras levam o jogo a sério."
+  },
+  {
+   "i": 8,
+   "quem": "tubo",
+   "cena": "palco",
+   "t0": 39.496,
+   "t1": 40.696,
+   "arq": "/home/claude/work/esp07/seg/08_tubo.wav",
+   "palavras": [
+    {
+     "w": "Correção",
+     "s": 39.55,
+     "e": 39.853
+    },
+    {
+     "w": "registrada.",
+     "s": 39.926,
+     "e": 40.58
+    }
+   ],
+   "texto": "Correção registrada."
+  },
+  {
+   "i": 9,
+   "quem": "burn",
+   "cena": "burn_ataque",
+   "t0": 41.246,
+   "t1": 50.34,
+   "arq": "/home/claude/work/esp07/seg/09_burn.wav",
+   "palavras": [
+    {
+     "w": "Agora",
+     "s": 41.306,
+     "e": 41.546
+    },
+    {
+     "w": "mede",
+     "s": 41.626,
+     "e": 41.786
+    },
+    {
+     "w": "isso",
+     "s": 41.813,
+     "e": 41.866
+    },
+    {
+     "w": "aqui,",
+     "s": 41.946,
+     "e": 42.226
+    },
+    {
+     "w": "robô.",
+     "s": 42.266,
+     "e": 42.946
+    },
+    {
+     "w": "Mesão",
+     "s": 42.986,
+     "e": 43.226
+    },
+    {
+     "w": "de",
+     "s": 43.306,
+     "e": 43.386
+    },
+    {
+     "w": "Commander.",
+     "s": 43.586,
+     "e": 44.066
+    },
+    {
+     "w": "Guerra",
+     "s": 44.106,
+     "e": 44.346
+    },
+    {
+     "w": "de",
+     "s": 44.426,
+     "e": 44.466
+    },
+    {
+     "w": "Estirpes.",
+     "s": 44.506,
+     "e": 45.266
+    },
+    {
+     "w": "A",
+     "s": 45.306,
+     "e": 45.346
+    },
+    {
+     "w": "Menozada",
+     "s": 45.386,
+     "e": 45.946
+    },
+    {
+     "w": "da",
+     "s": 46.026,
+     "e": 46.106
+    },
+    {
+     "w": "Kón.",
+     "s": 46.146,
+     "e": 46.597
+    },
+    {
+     "w": "E",
+     "s": 46.666,
+     "e": 46.693
+    },
+    {
+     "w": "o",
+     "s": 46.719,
+     "e": 46.746
+    },
+    {
+     "w": "intervalo",
+     "s": 46.986,
+     "e": 47.253
+    },
+    {
+     "w": "da",
+     "s": 47.279,
+     "e": 47.306
+    },
+    {
+     "w": "rodada,",
+     "s": 47.386,
+     "e": 47.826
+    },
+    {
+     "w": "quando",
+     "s": 47.866,
+     "e": 48.026
+    },
+    {
+     "w": "metade",
+     "s": 48.186,
+     "e": 48.506
+    },
+    {
+     "w": "da",
+     "s": 48.546,
+     "e": 48.586
+    },
+    {
+     "w": "galera",
+     "s": 48.666,
+     "e": 48.906
+    },
+    {
+     "w": "ia",
+     "s": 48.986,
+     "e": 49.066
+    },
+    {
+     "w": "pro",
+     "s": 49.146,
+     "e": 49.226
+    },
+    {
+     "w": "fliper!",
+     "s": 49.266,
+     "e": 50.226
+    }
+   ],
+   "texto": "Agora mede isso aqui, robô. Mesão de Commander. Guerra de Estirpes. A Menozada da Kón. E o intervalo da rodada, quando metade da galera ia pro fliper!"
+  },
+  {
+   "i": 10,
+   "quem": "tubo",
+   "cena": "erro",
+   "t0": 50.69,
+   "t1": 54.747,
+   "arq": "/home/claude/work/esp07/seg/10_tubo.wav",
+   "palavras": [
+    {
+     "w": "Calculando...",
+     "s": 50.744,
+     "e": 51.581
+    },
+    {
+     "w": "Variável",
+     "s": 51.69,
+     "e": 52.017
+    },
+    {
+     "w": "\"Menozada\":",
+     "s": 52.09,
+     "e": 52.962
+    },
+    {
+     "w": "unidade",
+     "s": 53.035,
+     "e": 53.399
+    },
+    {
+     "w": "de",
+     "s": 53.472,
+     "e": 53.508
+    },
+    {
+     "w": "medida",
+     "s": 53.544,
+     "e": 53.835
+    },
+    {
+     "w": "não",
+     "s": 53.908,
+     "e": 53.981
+    },
+    {
+     "w": "encontrada.",
+     "s": 54.053,
+     "e": 54.635
+    }
+   ],
+   "texto": "Calculando... Variável \"Menozada\": unidade de medida não encontrada."
+  },
+  {
+   "i": 11,
+   "quem": "burn",
+   "cena": "palco",
+   "t0": 54.897,
+   "t1": 57.573,
+   "arq": "/home/claude/work/esp07/seg/11_burn.wav",
+   "palavras": [
+    {
+     "w": "Travou!",
+     "s": 54.957,
+     "e": 55.877
+    },
+    {
+     "w": "O",
+     "s": 55.917,
+     "e": 55.957
+    },
+    {
+     "w": "robô",
+     "s": 55.997,
+     "e": 56.317
+    },
+    {
+     "w": "travou!",
+     "s": 56.397,
+     "e": 57.457
+    }
+   ],
+   "texto": "Travou! O robô travou!"
+  },
+  {
+   "i": 12,
+   "quem": "tubo",
+   "cena": "palco",
+   "t0": 57.823,
+   "t1": 59.75,
+   "arq": "/home/claude/work/esp07/seg/12_tubo.wav",
+   "palavras": [
+    {
+     "w": "Não",
+     "s": 57.878,
+     "e": 57.902
+    },
+    {
+     "w": "travei.",
+     "s": 57.975,
+     "e": 58.412
+    },
+    {
+     "w": "Estou",
+     "s": 58.557,
+     "e": 58.775
+    },
+    {
+     "w": "reprocessando.",
+     "s": 58.848,
+     "e": 59.639
+    }
+   ],
+   "texto": "Não travei. Estou reprocessando."
+  },
+  {
+   "i": 13,
+   "quem": "mana",
+   "cena": "mana",
+   "t0": 60.45,
+   "t1": 72.627,
+   "arq": "/home/claude/work/esp07/seg/13_mana.wav",
+   "palavras": [
+    {
+     "w": "Vocês",
+     "s": 60.51,
+     "e": 60.91
+    },
+    {
+     "w": "dois",
+     "s": 60.99,
+     "e": 61.39
+    },
+    {
+     "w": "tão",
+     "s": 61.47,
+     "e": 61.63
+    },
+    {
+     "w": "falando",
+     "s": 61.71,
+     "e": 62.03
+    },
+    {
+     "w": "da",
+     "s": 62.07,
+     "e": 62.11
+    },
+    {
+     "w": "mesma",
+     "s": 62.27,
+     "e": 62.59
+    },
+    {
+     "w": "loja.",
+     "s": 62.67,
+     "e": 63.15
+    },
+    {
+     "w": "TUBO,",
+     "s": 63.71,
+     "e": 64.35
+    },
+    {
+     "w": "o",
+     "s": 64.39,
+     "e": 64.43
+    },
+    {
+     "w": "torneio",
+     "s": 64.51,
+     "e": 64.99
+    },
+    {
+     "w": "é",
+     "s": 65.03,
+     "e": 65.07
+    },
+    {
+     "w": "o",
+     "s": 65.11,
+     "e": 65.15
+    },
+    {
+     "w": "que",
+     "s": 65.23,
+     "e": 65.31
+    },
+    {
+     "w": "coloca",
+     "s": 65.39,
+     "e": 65.63
+    },
+    {
+     "w": "todo",
+     "s": 65.79,
+     "e": 66.03
+    },
+    {
+     "w": "mundo",
+     "s": 66.11,
+     "e": 66.35
+    },
+    {
+     "w": "na",
+     "s": 66.43,
+     "e": 66.51
+    },
+    {
+     "w": "mesma",
+     "s": 66.59,
+     "e": 66.83
+    },
+    {
+     "w": "mesa",
+     "s": 66.91,
+     "e": 67.15
+    },
+    {
+     "w": "no",
+     "s": 67.23,
+     "e": 67.31
+    },
+    {
+     "w": "sábado.",
+     "s": 67.39,
+     "e": 68.07
+    },
+    {
+     "w": "Burn,",
+     "s": 68.35,
+     "e": 68.99
+    },
+    {
+     "w": "a",
+     "s": 69.03,
+     "e": 69.07
+    },
+    {
+     "w": "comunidade",
+     "s": 69.15,
+     "e": 69.87
+    },
+    {
+     "w": "é",
+     "s": 69.95,
+     "e": 70.03
+    },
+    {
+     "w": "o",
+     "s": 70.057,
+     "e": 70.083
+    },
+    {
+     "w": "que",
+     "s": 70.11,
+     "e": 70.19
+    },
+    {
+     "w": "faz",
+     "s": 70.23,
+     "e": 70.35
+    },
+    {
+     "w": "essa",
+     "s": 70.47,
+     "e": 70.59
+    },
+    {
+     "w": "galera",
+     "s": 70.67,
+     "e": 70.91
+    },
+    {
+     "w": "voltar",
+     "s": 70.99,
+     "e": 71.39
+    },
+    {
+     "w": "no",
+     "s": 71.47,
+     "e": 71.55
+    },
+    {
+     "w": "sábado",
+     "s": 71.63,
+     "e": 71.87
+    },
+    {
+     "w": "seguinte.",
+     "s": 71.95,
+     "e": 72.51
+    }
+   ],
+   "texto": "Vocês dois tão falando da mesma loja. TUBO, o torneio é o que coloca todo mundo na mesma mesa no sábado. Burn, a comunidade é o que faz essa galera voltar no sábado seguinte."
+  },
+  {
+   "i": 14,
+   "quem": "burn",
+   "cena": "palco",
+   "t0": 72.877,
+   "t1": 74.727,
+   "arq": "/home/claude/work/esp07/seg/14_burn.wav",
+   "palavras": [
+    {
+     "w": "Mas",
+     "s": 72.937,
+     "e": 72.99
+    },
+    {
+     "w": "foi",
+     "s": 73.07,
+     "e": 73.19
+    },
+    {
+     "w": "isso",
+     "s": 73.23,
+     "e": 73.39
+    },
+    {
+     "w": "que",
+     "s": 73.43,
+     "e": 73.47
+    },
+    {
+     "w": "eu",
+     "s": 73.51,
+     "e": 73.55
+    },
+    {
+     "w": "falei!",
+     "s": 73.63,
+     "e": 74.61
+    }
+   ],
+   "texto": "Mas foi isso que eu falei!"
+  },
+  {
+   "i": 15,
+   "quem": "mana",
+   "cena": "palco",
+   "t0": 74.927,
+   "t1": 76.465,
+   "arq": "/home/claude/work/esp07/seg/15_mana.wav",
+   "palavras": [
+    {
+     "w": "Você",
+     "s": 74.987,
+     "e": 75.227
+    },
+    {
+     "w": "falou",
+     "s": 75.307,
+     "e": 75.547
+    },
+    {
+     "w": "gritando.",
+     "s": 75.587,
+     "e": 76.347
+    }
+   ],
+   "texto": "Você falou gritando."
+  },
+  {
+   "i": 16,
+   "quem": "tubo",
+   "cena": "palco",
+   "t0": 76.715,
+   "t1": 78.422,
+   "arq": "/home/claude/work/esp07/seg/16_tubo.wav",
+   "palavras": [
+    {
+     "w": "Confirmo.",
+     "s": 76.77,
+     "e": 77.039
+    },
+    {
+     "w": "Desde",
+     "s": 77.148,
+     "e": 77.366
+    },
+    {
+     "w": "o",
+     "s": 77.439,
+     "e": 77.475
+    },
+    {
+     "w": "primeiro",
+     "s": 77.511,
+     "e": 77.802
+    },
+    {
+     "w": "segundo.",
+     "s": 77.875,
+     "e": 78.311
+    }
+   ],
+   "texto": "Confirmo. Desde o primeiro segundo."
+  },
+  {
+   "i": 17,
+   "quem": "mana",
+   "cena": "historia",
+   "t0": 79.022,
+   "t1": 88.56,
+   "arq": "/home/claude/work/esp07/seg/17_mana.wav",
+   "palavras": [
+    {
+     "w": "A",
+     "s": 79.082,
+     "e": 79.162
+    },
+    {
+     "w": "Konklave",
+     "s": 79.242,
+     "e": 79.642
+    },
+    {
+     "w": "tá",
+     "s": 79.722,
+     "e": 79.802
+    },
+    {
+     "w": "aí",
+     "s": 79.842,
+     "e": 79.962
+    },
+    {
+     "w": "desde",
+     "s": 80.042,
+     "e": 80.282
+    },
+    {
+     "w": "dois",
+     "s": 80.362,
+     "e": 80.442
+    },
+    {
+     "w": "mil",
+     "s": 80.522,
+     "e": 80.602
+    },
+    {
+     "w": "e",
+     "s": 80.642,
+     "e": 80.682
+    },
+    {
+     "w": "doze.",
+     "s": 80.762,
+     "e": 81.162
+    },
+    {
+     "w": "Card",
+     "s": 81.482,
+     "e": 81.722
+    },
+    {
+     "w": "game,",
+     "s": 81.802,
+     "e": 82.202
+    },
+    {
+     "w": "board",
+     "s": 82.322,
+     "e": 82.442
+    },
+    {
+     "w": "game,",
+     "s": 82.522,
+     "e": 82.922
+    },
+    {
+     "w": "brinquedo.",
+     "s": 82.962,
+     "e": 83.642
+    },
+    {
+     "w": "O",
+     "s": 83.802,
+     "e": 83.842
+    },
+    {
+     "w": "Magic",
+     "s": 83.882,
+     "e": 84.202
+    },
+    {
+     "w": "divide",
+     "s": 84.282,
+     "e": 84.522
+    },
+    {
+     "w": "a",
+     "s": 84.562,
+     "e": 84.602
+    },
+    {
+     "w": "casa",
+     "s": 84.682,
+     "e": 84.922
+    },
+    {
+     "w": "com",
+     "s": 85.002,
+     "e": 85.082
+    },
+    {
+     "w": "Pokémon,",
+     "s": 85.162,
+     "e": 85.802
+    },
+    {
+     "w": "Yu-Gi-Oh,",
+     "s": 85.882,
+     "e": 86.522
+    },
+    {
+     "w": "Digimon,",
+     "s": 86.642,
+     "e": 87.322
+    },
+    {
+     "w": "Riftbound...",
+     "s": 87.362,
+     "e": 88.442
+    }
+   ],
+   "texto": "A Konklave tá aí desde dois mil e doze. Card game, board game, brinquedo. O Magic divide a casa com Pokémon, Yu-Gi-Oh, Digimon, Riftbound..."
+  },
+  {
+   "i": 18,
+   "quem": "burn",
+   "cena": "historia",
+   "t0": 88.86,
+   "t1": 94.223,
+   "arq": "/home/claude/work/esp07/seg/18_burn.wav",
+   "palavras": [
+    {
+     "w": "Konklave.",
+     "s": 88.92,
+     "e": 89.688
+    },
+    {
+     "w": "Conclave.",
+     "s": 89.768,
+     "e": 90.528
+    },
+    {
+     "w": "Lugar",
+     "s": 90.568,
+     "e": 90.808
+    },
+    {
+     "w": "onde",
+     "s": 90.968,
+     "e": 91.128
+    },
+    {
+     "w": "todo",
+     "s": 91.248,
+     "e": 91.368
+    },
+    {
+     "w": "mundo",
+     "s": 91.448,
+     "e": 91.608
+    },
+    {
+     "w": "se",
+     "s": 91.688,
+     "e": 91.768
+    },
+    {
+     "w": "reúne.",
+     "s": 91.888,
+     "e": 92.435
+    },
+    {
+     "w": "O",
+     "s": 92.461,
+     "e": 92.488
+    },
+    {
+     "w": "nome",
+     "s": 92.568,
+     "e": 92.648
+    },
+    {
+     "w": "já",
+     "s": 92.728,
+     "e": 92.781
+    },
+    {
+     "w": "entregou",
+     "s": 92.808,
+     "e": 93.128
+    },
+    {
+     "w": "o",
+     "s": 93.168,
+     "e": 93.208
+    },
+    {
+     "w": "jogo.",
+     "s": 93.248,
+     "e": 94.106
+    }
+   ],
+   "texto": "Konklave. Conclave. Lugar onde todo mundo se reúne. O nome já entregou o jogo."
+  },
+  {
+   "i": 19,
+   "quem": "mana",
+   "cena": "moana",
+   "t0": 94.773,
+   "t1": 99.629,
+   "arq": "/home/claude/work/esp07/seg/19_mana.wav",
+   "palavras": [
+    {
+     "w": "E",
+     "s": 94.833,
+     "e": 94.873
+    },
+    {
+     "w": "toda",
+     "s": 95.033,
+     "e": 95.193
+    },
+    {
+     "w": "loja",
+     "s": 95.353,
+     "e": 95.673
+    },
+    {
+     "w": "tem",
+     "s": 95.753,
+     "e": 95.833
+    },
+    {
+     "w": "alguém",
+     "s": 95.873,
+     "e": 96.073
+    },
+    {
+     "w": "que",
+     "s": 96.113,
+     "e": 96.153
+    },
+    {
+     "w": "segura",
+     "s": 96.233,
+     "e": 96.393
+    },
+    {
+     "w": "a",
+     "s": 96.473,
+     "e": 96.513
+    },
+    {
+     "w": "porta",
+     "s": 96.553,
+     "e": 96.753
+    },
+    {
+     "w": "aberta.",
+     "s": 96.793,
+     "e": 97.393
+    },
+    {
+     "w": "Na",
+     "s": 97.593,
+     "e": 97.673
+    },
+    {
+     "w": "Konklave,",
+     "s": 97.753,
+     "e": 98.473
+    },
+    {
+     "w": "é",
+     "s": 98.513,
+     "e": 98.553
+    },
+    {
+     "w": "o",
+     "s": 98.593,
+     "e": 98.633
+    },
+    {
+     "w": "Moana",
+     "s": 98.713,
+     "e": 98.953
+    },
+    {
+     "w": "Raphael.",
+     "s": 98.993,
+     "e": 99.513
+    }
+   ],
+   "texto": "E toda loja tem alguém que segura a porta aberta. Na Konklave, é o Moana Raphael."
+  },
+  {
+   "i": 20,
+   "quem": "tubo",
+   "cena": "moana",
+   "t0": 100.029,
+   "t1": 103.189,
+   "arq": "/home/claude/work/esp07/seg/20_tubo.wav",
+   "palavras": [
+    {
+     "w": "Registro:",
+     "s": 100.083,
+     "e": 100.313
+    },
+    {
+     "w": "proprietário.",
+     "s": 100.386,
+     "e": 101.077
+    },
+    {
+     "w": "Função",
+     "s": 101.186,
+     "e": 101.477
+    },
+    {
+     "w": "humana:",
+     "s": 101.55,
+     "e": 102.132
+    },
+    {
+     "w": "indispensável.",
+     "s": 102.241,
+     "e": 103.077
+    }
+   ],
+   "texto": "Registro: proprietário. Função humana: indispensável."
+  },
+  {
+   "i": 21,
+   "quem": "mana",
+   "cena": "binder",
+   "t0": 103.989,
+   "t1": 105.97,
+   "arq": "/home/claude/work/esp07/seg/21_mana.wav",
+   "palavras": [
+    {
+     "w": "E",
+     "s": 104.049,
+     "e": 104.089
+    },
+    {
+     "w": "a",
+     "s": 104.129,
+     "e": 104.169
+    },
+    {
+     "w": "gente",
+     "s": 104.209,
+     "e": 104.449
+    },
+    {
+     "w": "não",
+     "s": 104.489,
+     "e": 104.609
+    },
+    {
+     "w": "tá",
+     "s": 104.689,
+     "e": 104.849
+    },
+    {
+     "w": "falando",
+     "s": 104.929,
+     "e": 105.249
+    },
+    {
+     "w": "de",
+     "s": 105.289,
+     "e": 105.329
+    },
+    {
+     "w": "longe.",
+     "s": 105.409,
+     "e": 105.856
+    }
+   ],
+   "texto": "E a gente não tá falando de longe."
+  },
+  {
+   "i": 22,
+   "quem": "burn",
+   "cena": "binder",
+   "t0": 106.27,
+   "t1": 110.381,
+   "arq": "/home/claude/work/esp07/seg/22_burn.wav",
+   "palavras": [
+    {
+     "w": "O",
+     "s": 106.33,
+     "e": 106.383
+    },
+    {
+     "w": "criador",
+     "s": 106.437,
+     "e": 106.73
+    },
+    {
+     "w": "do",
+     "s": 106.81,
+     "e": 106.89
+    },
+    {
+     "w": "BINDER",
+     "s": 106.93,
+     "e": 107.21
+    },
+    {
+     "w": "jogou",
+     "s": 107.29,
+     "e": 107.53
+    },
+    {
+     "w": "ali.",
+     "s": 107.85,
+     "e": 108.21
+    },
+    {
+     "w": "Pré-release.",
+     "s": 108.25,
+     "e": 109.25
+    },
+    {
+     "w": "Standard.",
+     "s": 109.29,
+     "e": 110.265
+    }
+   ],
+   "texto": "O criador do BINDER jogou ali. Pré-release. Standard."
+  },
+  {
+   "i": 23,
+   "quem": "mana",
+   "cena": "binder",
+   "t0": 110.681,
+   "t1": 113.984,
+   "arq": "/home/claude/work/esp07/seg/23_mana.wav",
+   "palavras": [
+    {
+     "w": "Sentou",
+     "s": 110.741,
+     "e": 110.941
+    },
+    {
+     "w": "nessas",
+     "s": 111.021,
+     "e": 111.261
+    },
+    {
+     "w": "mesas",
+     "s": 111.341,
+     "e": 111.821
+    },
+    {
+     "w": "e",
+     "s": 111.901,
+     "e": 111.981
+    },
+    {
+     "w": "voltou.",
+     "s": 112.141,
+     "e": 112.741
+    },
+    {
+     "w": "Várias",
+     "s": 113.021,
+     "e": 113.341
+    },
+    {
+     "w": "vezes.",
+     "s": 113.421,
+     "e": 113.868
+    }
+   ],
+   "texto": "Sentou nessas mesas e voltou. Várias vezes."
+  },
+  {
+   "i": 24,
+   "quem": "burn",
+   "cena": "binder",
+   "t0": 114.334,
+   "t1": 118.36,
+   "arq": "/home/claude/work/esp07/seg/24_burn.wav",
+   "palavras": [
+    {
+     "w": "E",
+     "s": 114.394,
+     "e": 114.434
+    },
+    {
+     "w": "a",
+     "s": 114.474,
+     "e": 114.554
+    },
+    {
+     "w": "Konklave",
+     "s": 114.634,
+     "e": 114.954
+    },
+    {
+     "w": "ainda",
+     "s": 115.034,
+     "e": 115.194
+    },
+    {
+     "w": "compartilha",
+     "s": 115.274,
+     "e": 115.674
+    },
+    {
+     "w": "os",
+     "s": 115.754,
+     "e": 115.834
+    },
+    {
+     "w": "vídeos",
+     "s": 115.874,
+     "e": 116.074
+    },
+    {
+     "w": "do",
+     "s": 116.154,
+     "e": 116.234
+    },
+    {
+     "w": "BINDER.",
+     "s": 116.274,
+     "e": 116.834
+    },
+    {
+     "w": "Até",
+     "s": 116.874,
+     "e": 117.074
+    },
+    {
+     "w": "os",
+     "s": 117.114,
+     "e": 117.194
+    },
+    {
+     "w": "meus.",
+     "s": 117.274,
+     "e": 118.245
+    }
+   ],
+   "texto": "E a Konklave ainda compartilha os vídeos do BINDER. Até os meus."
+  },
+  {
+   "i": 25,
+   "quem": "tubo",
+   "cena": "binder",
+   "t0": 118.71,
+   "t1": 122.077,
+   "arq": "/home/claude/work/esp07/seg/25_tubo.wav",
+   "palavras": [
+    {
+     "w": "Conclusão",
+     "s": 118.764,
+     "e": 119.128
+    },
+    {
+     "w": "parcial:",
+     "s": 119.201,
+     "e": 119.928
+    },
+    {
+     "w": "o",
+     "s": 119.964,
+     "e": 120.001
+    },
+    {
+     "w": "BINDER",
+     "s": 120.073,
+     "e": 120.437
+    },
+    {
+     "w": "também",
+     "s": 120.51,
+     "e": 120.801
+    },
+    {
+     "w": "faz",
+     "s": 120.873,
+     "e": 121.019
+    },
+    {
+     "w": "parte",
+     "s": 121.092,
+     "e": 121.273
+    },
+    {
+     "w": "desta",
+     "s": 121.31,
+     "e": 121.528
+    },
+    {
+     "w": "amostra.",
+     "s": 121.601,
+     "e": 121.964
+    }
+   ],
+   "texto": "Conclusão parcial: o BINDER também faz parte desta amostra."
+  },
+  {
+   "i": 26,
+   "quem": "mana",
+   "cena": "reconc",
+   "t0": 122.877,
+   "t1": 124.194,
+   "arq": "/home/claude/work/esp07/seg/26_mana.wav",
+   "palavras": [
+    {
+     "w": "E",
+     "s": 122.937,
+     "e": 122.963
+    },
+    {
+     "w": "então,",
+     "s": 122.99,
+     "e": 123.55
+    },
+    {
+     "w": "TUBO?",
+     "s": 123.71,
+     "e": 124.077
+    }
+   ],
+   "texto": "E então, TUBO?"
+  },
+  {
+   "i": 27,
+   "quem": "tubo",
+   "cena": "reconc",
+   "t0": 124.494,
+   "t1": 127.972,
+   "arq": "/home/claude/work/esp07/seg/27_tubo.wav",
+   "palavras": [
+    {
+     "w": "Admito.",
+     "s": 124.549,
+     "e": 125.058
+    },
+    {
+     "w": "Meus",
+     "s": 125.203,
+     "e": 125.349
+    },
+    {
+     "w": "dados",
+     "s": 125.421,
+     "e": 125.64
+    },
+    {
+     "w": "contam",
+     "s": 125.712,
+     "e": 125.931
+    },
+    {
+     "w": "torneios.",
+     "s": 126.003,
+     "e": 126.694
+    },
+    {
+     "w": "Não",
+     "s": 126.803,
+     "e": 126.949
+    },
+    {
+     "w": "contam",
+     "s": 127.021,
+     "e": 127.24
+    },
+    {
+     "w": "quem",
+     "s": 127.312,
+     "e": 127.385
+    },
+    {
+     "w": "volta.",
+     "s": 127.458,
+     "e": 128.04
+    }
+   ],
+   "texto": "Admito. Meus dados contam torneios. Não contam quem volta."
+  },
+  {
+   "i": 28,
+   "quem": "mana",
+   "cena": "reconc",
+   "t0": 128.422,
+   "t1": 128.81,
+   "arq": "/home/claude/work/esp07/seg/28_mana.wav",
+   "palavras": [
+    {
+     "w": "Burn?",
+     "s": 128.482,
+     "e": 128.695
+    }
+   ],
+   "texto": "Burn?"
+  },
+  {
+   "i": 29,
+   "quem": "burn",
+   "cena": "reconc",
+   "t0": 129.11,
+   "t1": 133.533,
+   "arq": "/home/claude/work/esp07/seg/29_burn.wav",
+   "palavras": [
+    {
+     "w": "Tá...",
+     "s": 129.17,
+     "e": 129.77
+    },
+    {
+     "w": "sem",
+     "s": 129.81,
+     "e": 129.97
+    },
+    {
+     "w": "campeonato,",
+     "s": 130.05,
+     "e": 130.717
+    },
+    {
+     "w": "muita",
+     "s": 130.743,
+     "e": 130.97
+    },
+    {
+     "w": "gente",
+     "s": 131.01,
+     "e": 131.25
+    },
+    {
+     "w": "nem",
+     "s": 131.303,
+     "e": 131.41
+    },
+    {
+     "w": "tinha",
+     "s": 131.45,
+     "e": 131.73
+    },
+    {
+     "w": "vindo",
+     "s": 131.81,
+     "e": 131.97
+    },
+    {
+     "w": "da",
+     "s": 132.01,
+     "e": 132.05
+    },
+    {
+     "w": "primeira",
+     "s": 132.17,
+     "e": 132.37
+    },
+    {
+     "w": "vez.",
+     "s": 132.45,
+     "e": 133.416
+    }
+   ],
+   "texto": "Tá... sem campeonato, muita gente nem tinha vindo da primeira vez."
+  },
+  {
+   "i": 30,
+   "quem": "mana",
+   "cena": "frase",
+   "t0": 134.083,
+   "t1": 137.139,
+   "arq": "/home/claude/work/esp07/seg/30_mana.wav",
+   "palavras": [
+    {
+     "w": "A",
+     "s": 134.143,
+     "e": 134.183
+    },
+    {
+     "w": "competição",
+     "s": 134.263,
+     "e": 135.143
+    },
+    {
+     "w": "dá",
+     "s": 135.543,
+     "e": 135.623
+    },
+    {
+     "w": "desafios.",
+     "s": 135.743,
+     "e": 137.023
+    }
+   ],
+   "texto": "A competição dá desafios."
+  },
+  {
+   "i": 31,
+   "quem": "mana",
+   "cena": "frase",
+   "t0": 137.689,
+   "t1": 140.161,
+   "arq": "/home/claude/work/esp07/seg/31_mana.wav",
+   "palavras": [
+    {
+     "w": "A",
+     "s": 137.749,
+     "e": 137.765
+    },
+    {
+     "w": "comunidade",
+     "s": 137.845,
+     "e": 138.565
+    },
+    {
+     "w": "dá",
+     "s": 138.805,
+     "e": 138.885
+    },
+    {
+     "w": "motivos",
+     "s": 139.045,
+     "e": 139.365
+    },
+    {
+     "w": "pra",
+     "s": 139.445,
+     "e": 139.525
+    },
+    {
+     "w": "voltar.",
+     "s": 139.605,
+     "e": 140.245
+    }
+   ],
+   "texto": "A comunidade dá motivos pra voltar."
+  },
+  {
+   "i": 32,
+   "quem": "burn",
+   "cena": "fecho",
+   "t0": 142.761,
+   "t1": 145.701,
+   "arq": "/home/claude/work/esp07/seg/32_burn.wav",
+   "palavras": [
+    {
+     "w": "Tá",
+     "s": 142.821,
+     "e": 142.867
+    },
+    {
+     "w": "bom.",
+     "s": 142.907,
+     "e": 143.44
+    },
+    {
+     "w": "Mas",
+     "s": 143.494,
+     "e": 143.547
+    },
+    {
+     "w": "a",
+     "s": 143.627,
+     "e": 143.707
+    },
+    {
+     "w": "próxima",
+     "s": 143.787,
+     "e": 144.187
+    },
+    {
+     "w": "ficha",
+     "s": 144.227,
+     "e": 144.427
+    },
+    {
+     "w": "do",
+     "s": 144.467,
+     "e": 144.507
+    },
+    {
+     "w": "fliper",
+     "s": 144.587,
+     "e": 144.827
+    },
+    {
+     "w": "é",
+     "s": 144.907,
+     "e": 144.987
+    },
+    {
+     "w": "minha!",
+     "s": 145.067,
+     "e": 145.787
+    }
+   ],
+   "texto": "Tá bom. Mas a próxima ficha do fliper é minha!"
+  }
+ ],
+ "fim_falas": 145.701
+}

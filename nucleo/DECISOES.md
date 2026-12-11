@@ -857,3 +857,8 @@ Testes de coerência (28/10/2026), sem produzir vídeos:
 - **Mantém-se:** vozes, modelos mestres e personalidades canónicas; nenhum facto inventado; fecho do scanner por defeito (o fundador pode trocar pelo «CONTINUE?», que então se regista aqui).
 - **Aplicação:** só o MB-ESP07 (`especiais/konklave_funstore/ficha.md`). Nada muda nas séries.
 
+## 11/12/2026 (17:16) · MB-ESP07: produção autorizada e imagem do Moana
+- **Fundador (17:16):** «Prossiga e comece o vídeo e só pare quando terminar» → roteiro e vozes autorizados (1.384 créditos, uma geração por personagem). Pendências tomadas pelos padrões propostos: capa A, Command Tower no quadro 0, fecho do scanner depois do «CONTINUE?».
+- **Fundador (17:17):** «Pode usar a imagem que tem na rede social do Moana como foto dele» → avatar ilustrado do perfil do Facebook na cena do Moana.
+- **Ajustes de produção (só no MB-ESP07):** Mana no quadro desde o início, calada até à sua entrada (os sprites do kit mostram a dupla junta); o marcador do mapa usa o ponto de referência de Nova Iguaçu (Wikipedia) por falta de geocodificação.
+
