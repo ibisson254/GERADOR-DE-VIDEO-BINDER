@@ -55,3 +55,29 @@ Pronúncias: «Necropotence» (fala 2), «Wrath of God» (fala 6), «Decree of P
 
 ## Estado
 Vozes autorizadas no pedido → PUBLICADO pela regra de 28/11 (`eventos.py vozes`). Falta o fundador ver, publicar e escrever a aprovação final.
+
+## Revisão de direção (v1 → v2, ordem R3 do fundador, 14/12/2026 19:28 UTC)
+
+**Estado:** v2 = versão a publicar (`/mnt/project-files/manaburn/vitrine/01-doomsdrop/v2/ManaBurn_Vitrine01_Doomsdrop_v2.mp4`). A v1 fica guardada e **NÃO PUBLICÁVEL** (`v1_NAO_PUBLICAVEL.txt`). 0 créditos; vozes, trilha, mistura, roteiro e tempos das falas iguais (áudio idêntico à v1, `comparar_videos.py --audio`).
+
+**Problemas da v1 (relatório R3):** sem som, o «mais jogada do Commander» não mostrava o Sol Ring; o A/B tapava o texto do Sol Ring; crédito pequeno demais; gancho escrito («a melhor») desalinhado da fala («a mais jogada»); legenda por cima do nome no punch-in da arte.
+
+**Alterações por timecode (só `render/plano.py` e `render/render.py`):**
+- 0,00–3,00 s · gancho, 2.ª linha «A MAIS JOGADA FOI PRUM **ESQUILO?**» (887 px a 76 px; margem ≥ 96 px de cada lado). Quadro 0 continua a ser a Necropotence (capa nova: `v2/capa_v2.png`).
+- 2,75–5,43 s · insert do Sol Ring inteiro (de «mais» na fala 1 até 0,12 s antes da fala 2), aura prata a 60 %, sem punch-in nem sheen, com crédito; flash prata na entrada e violeta na volta (`EV.ins_sol_ini`, `EV.ins_sol_fim`).
+- 29,24–33,38 s · punch-in da arte do Sol Ring com foco (0,50; 0,09) em vez de (0,50; 0,33): a barra do nome fica ≈ 545 px abaixo do topo, sob a legenda; esquilos continuam no enquadramento.
+- 34,95–35,28 s · a carta encolhe para 0,66 (607 px), topo fixo em 392 (substitui a redução de 12 % que começava no logótipo).
+- 35,3–42,2 s · crédito logo abaixo da carta; caixas A/B por baixo (96 px, intervalo 16, 860 px, Bangers 54); logótipo (190 px) por baixo das caixas.
+- Todo o vídeo · crédito em Geist-Medium **28 px** (ordem pedia 26; a 26 px a letra «Ag» mede 22 px, abaixo do critério de 24 px), entrelinha 33; parte em duas linhas se passar de 1000 px (nenhuma das quatro passa: a mais longa, Necropotence, tem 912 px).
+- Todo o vídeo · **correção técnica encontrada na revisão:** a semente da aura vinha de `hash()` do Python, que muda por processo; na v1 o fumo e as partículas mudavam de padrão nos limites dos 4 blocos de render (10,5 s, 21,1 s, 31,6 s). Agora a semente é fixa por carta (render determinista, conferido com `PYTHONHASHSEED` diferente).
+
+**Aceitação, item a item:**
+1. Insert: 2,9, 4,0 e 5,3 s mostram o Sol Ring inteiro; 5,6 s mostra a Necropotence. Trocas entre 0 e 14,87 s: 2,75 → 3,00 (gancho sai) → 5,43 → 7,51 → 8,85 → 11,33 → 13,63 → 14,88; nenhum intervalo > 6 s. ✓
+2. A/B: carta até y ≈ 1262 (com flutuação e inclinação); caixa A começa em 1334, caixa B acaba em 1542 (< 1600). Nenhuma sobreposição de 35,0 a 42,2 s; carta inteira e legível; último quadro corta seco para o quadro 0 (loop). ✓ O logótipo fica em 1556–1689 e entra em parte na zona da interface do Reels (a ordem manda pô-lo por baixo das caixas).
+3. Crédito: 28 px, cabe na largura nas quatro cartas e nunca toca no A/B. ✓
+4. Gancho: cabe a 76 px com margem ≥ 96 px. ✓
+5. Nome do Sol Ring a 29,5 e 31 s lê-se inteiro, sem legenda por cima; esquilos visíveis. ✓
+
+**QC:** `qc_video.py --frente manaburn --sem-fecho` → sem problemas mensuráveis (42,2 s, 1.266 quadros, −14,0 LUFS, −1,8 dBTP, sem silêncios nem pretos; `qc_v2.json`). `comparar_videos.py v1 v2` → todos os quadros diferentes, como esperado: o crédito (maior) está em todos os quadros e a correção da semente muda o fumo e as partículas em todo o vídeo; não é possível isolar as janelas pedidas com tolerância 0. Áudio: igual.
+
+**Não feito / limites:** o crédito continua na posição de repouso durante os punch-ins (fica por cima da carta ampliada, como na v1; fora do âmbito da ordem). O relatório `REVISAO_MB-VIT01_R3.md` não estava nos ficheiros do projeto; segui a ordem tal como veio.

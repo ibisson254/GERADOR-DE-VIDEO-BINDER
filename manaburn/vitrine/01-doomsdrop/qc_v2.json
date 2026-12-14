@@ -1,0 +1,57 @@
+{
+  "video": "ManaBurn_Vitrine01_Doomsdrop_v2.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 42.2,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 42.2,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 42.197,
+    "mb": 36.0
+  },
+  "duracao_sem_fecho": 42.2,
+  "lufs": -14.0,
+  "pico_dbtp": -1.8,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
+  },
+  "cortes_s": [
+    2.77,
+    2.8,
+    5.43,
+    14.87,
+    14.9,
+    18.5,
+    21.23,
+    23.8
+  ],
+  "quadros_na_folha": 42,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

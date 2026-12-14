@@ -20,15 +20,17 @@ CARTAS = {
 }
 CW = 920; TOPO = 392  # largura da carta (85 %) e topo da carta em repouso
 _AUR = {}
+SEMENTE = {"necro": 7, "wrath": 11, "decree": 13, "solring": 17}
 def aura(k):
     if k not in _AUR:
-        c = CARTAS[k]; _AUR[k] = AuraCarta(f"{WK}/cards/{c['png']}.png", c["tipo"], CW, denso=c["denso"], seed=hash(k) % 97)
+        c = CARTAS[k]; _AUR[k] = AuraCarta(f"{WK}/cards/{c['png']}.png", c["tipo"], CW, denso=c["denso"], seed=SEMENTE[k])  # v2: semente fixa (hash() mudava por processo)
     return _AUR[k]
 
 def ease(u): u = min(max(u, 0), 1); return u * u * (3 - 2 * u)
 def ramp(t, t0, n_quadros): return ease((t - t0) * FPS / n_quadros)
 
 def carta_em(t):
+    if EV["ins_sol_ini"] <= t < EV["ins_sol_fim"]: return "solring", EV["ins_sol_ini"]  # v2: insert na fala 1
     if t < EV["corte_wrath"]: return "necro", 0.0
     if t < EV["corte_decree"]: return "wrath", EV["corte_wrath"]
     if t < EV["corte_sol"]: return "decree", EV["corte_decree"]
@@ -39,7 +41,7 @@ PI = {
  "necro": [(EV["pi_necro_nome"], EV["pi_necro_pay"], (0.30, 0.062), 1.5), (EV["pi_necro_pay"], EV["necro_out"], (0.50, 0.785), 1.5)],
  "wrath": [(EV["pi_wrath_txt"], 99, (0.50, 0.755), 1.5)],
  "decree": [(EV["pi_decree_nome"], EV["pi_decree_txt"], (0.32, 0.062), 1.5), (EV["pi_decree_txt"], 99, (0.50, 0.715), 1.5)],
- "solring": [(EV["pi_sol_arte"], EV["sol_out"], (0.50, 0.33), 1.35)],
+ "solring": [(EV["pi_sol_arte"], EV["sol_out"], (0.50, 0.09), 1.35)],  # v2: foco alto para o nome ficar abaixo da legenda
 }
 def camera(k, t):
     """(zoom, foco_frac, peso) — interpola entre repouso e o punch-in ativo; troca direta entre punch-ins seguidos."""
@@ -96,7 +98,8 @@ def gancho(img, t):
     if t >= EV["gancho_fim"]: return
     al = 1 - ramp(t, EV["gancho_fim"] - 0.2, 6)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); f = F("Bangers.ttf", 76)
-    linhas = [[("17", AM), (" CARTAS PRO DESTINO.", BR)], [("A MELHOR FOI PRUM ", BR), ("ESQUILO?", AM)]]
+    linhas = [[("17", AM), (" CARTAS PRO DESTINO.", BR)], [("A MAIS JOGADA FOI PRUM ", BR), ("ESQUILO?", AM)]]
+    if max(d.textlength("".join(p for p, _ in l), font=f) for l in linhas) > 980: f = F("Bangers.ttf", 70)  # v2
     for li, partes in enumerate(linhas):
         tw = sum(d.textlength(p, font=f) for p, _ in partes); x = (W - tw) / 2; y = 196 + li * 88
         for p, c in partes:
@@ -152,23 +155,28 @@ def legenda(img, t):
             x += d.textlength(w + " ", font=fn)
 
 def credito(img, k, cy):
-    c = CARTAS[k]; d = ImageDraw.Draw(img); fn = F("Geist-Medium.ttf", 22)
-    l1 = f"{c['nome']} · Secret Lair x Marvel · Arte: {c['art']}"; l2 = "© Wizards of the Coast · Marvel"
-    for i, l in enumerate((l1, l2)):
-        d.text((W / 2, cy + i * 27), l, font=fn, fill=(200, 200, 208, 215), anchor="mt", stroke_width=2, stroke_fill=(0, 0, 0, 160))
+    """v2: Geist-Medium 28 px (letra ≥ 24 px de altura), entrelinha 33; parte a 1.ª linha em duas se passar de 1000 px. Devolve o n.º de linhas."""
+    c = CARTAS[k]; d = ImageDraw.Draw(img); fn = F("Geist-Medium.ttf", 28)
+    l1 = f"{c['nome']} · Secret Lair x Marvel · Arte: {c['art']}"
+    linhas = [l1] if d.textlength(l1, font=fn) <= 1000 else [f"{c['nome']} · Secret Lair x Marvel", f"Arte: {c['art']}"]
+    linhas.append("© Wizards of the Coast · Marvel")
+    for i, l in enumerate(linhas):
+        d.text((W / 2, cy + i * 33), l, font=fn, fill=(205, 205, 212, 225), anchor="mt", stroke_width=2, stroke_fill=(0, 0, 0, 170))
+    return len(linhas)
 
-def ab(img, t):
+def ab(img, t, y0):
+    """v2: caixas por baixo do crédito (96 px, intervalo 16), fora da carta."""
     if t < EV["ab_A"]: return
-    d = ImageDraw.Draw(img); fn = F("Bangers.ttf", 60)
-    itens = [(EV["ab_A"], "A", " · NECRO DO DESTINO", (0xB8, 0x92, 0xFF), (0x6B, 0x3F, 0xA0), 1230),
-             (EV["ab_B"], "B", " · SOL RING DO ESQUILO", (0xE6, 0xEA, 0xF0), (0xC9, 0xCE, 0xD6), 1362)]
+    d = ImageDraw.Draw(img); fn = F("Bangers.ttf", 54)
+    itens = [(EV["ab_A"], "A", " · NECRO DO DESTINO", (0xB8, 0x92, 0xFF), (0x6B, 0x3F, 0xA0), y0),
+             (EV["ab_B"], "B", " · SOL RING DO ESQUILO", (0xE6, 0xEA, 0xF0), (0xC9, 0xCE, 0xD6), y0 + 112)]
     for t0, L, txt, cl, co, y in itens:
         if t < t0: continue
         u = ramp(t, t0 - 0.05, 6); yy = y + (1 - u) * 40
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
-        dl.rounded_rectangle((110, yy, 970, yy + 112), 22, fill=(14, 14, 16, 225), outline=co + (255,), width=6)
+        dl.rounded_rectangle((110, yy, 970, yy + 96), 20, fill=(14, 14, 16, 225), outline=co + (255,), width=6)
         tw = dl.textlength(L + txt, font=fn); x = (W - tw) / 2
-        dl.text((x, yy + 56), L, font=fn, fill=cl, anchor="lm"); dl.text((x + dl.textlength(L, font=fn), yy + 56), txt, font=fn, fill=BR, anchor="lm")
+        dl.text((x, yy + 48), L, font=fn, fill=cl, anchor="lm"); dl.text((x + dl.textlength(L, font=fn), yy + 48), txt, font=fn, fill=BR, anchor="lm")
         if u < 1:
             a = np.asarray(lay.split()[3], np.float32) * u; lay.putalpha(Image.fromarray(a.astype(np.uint8)))
         img.alpha_composite(lay)
@@ -179,8 +187,9 @@ def quadro(i):
     k, t_in = carta_em(t); A = aura(k)
     z, foco, u = camera(k, t)
     # fecho: carta encolhe e sobe para o logótipo entrar por baixo
-    uf = ramp(t, EV["logo"], 10) if k == "solring" else 0
-    esc = 1 - 0.12 * uf
+    # v2: a partir do A/B a carta encolhe para 0,66 em 10 quadros (topo fixo), para o A/B ficar por baixo
+    uf = ramp(t, EV["ab_A"] - 0.40, 10) if (k == "solring" and t >= EV["corte_sol"]) else 0
+    esc = 1 - 0.34 * uf
     ch = A.ch * esc
     # posição base do canto da carta (repouso) + flutuação
     flut = 6 * math.sin(2 * math.pi * (t - t_in) / 3.0)
@@ -210,17 +219,19 @@ def quadro(i):
     tr = lay.transform((W, H), Image.PERSPECTIVE, tuple(coef), Image.BILINEAR)
     img.alpha_composite(tr)
     # flash de 2 quadros na cor da carta nova
-    for tc, kk in ((EV["corte_wrath"], "wrath"), (EV["corte_decree"], "decree"), (EV["corte_sol"], "solring")):
+    for tc, kk in ((EV["ins_sol_ini"], "solring"), (EV["ins_sol_fim"], "necro"), (EV["corte_wrath"], "wrath"), (EV["corte_decree"], "decree"), (EV["corte_sol"], "solring")):
         n = i - round(tc * FPS)
         if n in (0, 1):
             fl = Image.new("RGBA", (W, H), CARTAS[kk]["flash"] + (int(255 * (0.55 if n == 0 else 0.25)),)); img.alpha_composite(fl)
     # crédito por baixo da carta (posição de repouso, sem acompanhar o punch-in)
-    credito(img, k, TOPO + A.ch * esc + 14)
-    ab(img, t)
+    cy = TOPO + A.ch * esc + 14
+    nl = credito(img, k, cy)
+    y_ab = int(cy + nl * 33 + 14)
+    ab(img, t, y_ab)
     if t >= EV["logo"]:
         ul = ramp(t, EV["logo"], 8); lw = 190; lk = LOCK.resize((lw, round(LOCK.height * lw / LOCK.width)), Image.LANCZOS)
         a = np.asarray(lk.split()[3], np.float32) * ul; lk.putalpha(Image.fromarray(a.astype(np.uint8)))
-        img.alpha_composite(lk, ((W - lw) // 2, int(TOPO + A.ch * esc + 78)))
+        img.alpha_composite(lk, ((W - lw) // 2, y_ab + 112 + 96 + 14))
     else:
         marca_agua(img)
     gancho(img, t)

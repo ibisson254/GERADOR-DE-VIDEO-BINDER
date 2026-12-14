@@ -59,6 +59,9 @@ ev = {
  "ab_A": round(pal("F10", "A:")[1], 3),
  "ab_B": round(pal("F10", "B:")[1], 3),
  "logo": round(F["F11"]["ini"], 3),
+ # v2 (revisão R3, 14/12/2026): insert do Sol Ring na fala 1, de «mais» até 0,12 s antes da fala 2
+ "ins_sol_ini": round(pal("F1", "mais")[1], 3),
+ "ins_sol_fim": round(F["F2"]["ini"] - 0.12, 3),
 }
 json.dump({"total": TOT, "falas": falas, "eventos": ev}, open(f"{WK}/plano.json", "w"), ensure_ascii=False, indent=1)
 for f in falas: print(f["id"], f["voz"], f["ini"], f["fim"], " ".join(p[0] for p in f["palavras"]))
