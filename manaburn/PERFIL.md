@@ -39,6 +39,8 @@ Formato derivado **Giro de domingo**: três notícias da semana na TV SAL, reaç
 
 ### Os dois formatos da série (fundador, 08/12/2026 00:12–00:28; `nucleo/DECISOES.md`)
 
+> **Qual usar (fundador, 14/12/2026 19:54):** «mana burn» → **Sofá** (`padroes/sofa/`); «vitrine» → **Vitrine** (`padroes/vitrine/`, só cartas + vozes off); Paradoxo só quando pedido pelo nome. Índice: `padroes/README.md`.
+
 Cada episódio diz na ficha, no registo e na faixa da capa qual dos dois formatos usa. A numeração MB-EPNN é a mesma para os dois.
 
 - **Mana & Burn · Sofá** (o formato com personagens, intocado): sala, sofá, TV SAL, quadro do Conde, bate-volta (molde MB-EP11/EP15), «Comenta aí». Inclui o Giro de domingo e os React.

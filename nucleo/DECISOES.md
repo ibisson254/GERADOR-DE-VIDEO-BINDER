@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 14/12/2026 (19:54 UTC) · Mana & Burn: pasta `padroes/` e qual formato usar em cada pedido
+- **Fundador (14/12/2026 19:54):** «O padrão vitrine e esse agora faça uma pasta no Github para deixar salva esse padrão quando eu pedir vitrine e esse quando eu pedir mana burn e eles no sofá. Refine essa idéia».
+- **Regra:** pedido «vitrine» → formato **Vitrine** (`padroes/vitrine/`, `MB-VITNN`); pedido «mana burn» (ou «manaburn», «eles no sofá», «na sala») → formato **Sofá** (`padroes/sofa/`, `MB-EPNN`). O **Paradoxo V3** só entra quando é pedido pelo nome. Substitui, na escolha por defeito, o «novo padrão dos Reels» de 08/12 e o «prevalece nos episódios novos» de 09/12 10:40; as regras do Paradoxo não mudam.
+- **Pasta `padroes/`:** `README.md` (palavra do pedido → padrão) e, por padrão, `PADRAO.md` (ponteiros para as regras, estrutura e pipeline), `QC.md` (checklist medível) e `FICHA_MODELO.md`. Não duplica regras: aponta para esta página, `manaburn/PERFIL.md`, `manaburn/LEIA-ME.md` e os episódios de referência (Sofá: MB-EP15 e MB-EP25; Vitrine: MB-VIT01 v2). Regra nova muda na fonte; em `padroes/` só se atualiza o ponteiro.
+- **Impacto:** `AGENTS.md` §1 (tabela de palavras), `manaburn/PERFIL.md` («Os dois formatos»). Episódios publicados e em curso (MB-EP31–35) não mudam.
+
 ## 14/12/2026 (18:39 UTC) · Mana & Burn: formato **Vitrine** (só cartas + vozes off) e as suas exceções
 - **Fundador (prompt «Mana & Burn · Vitrine #01 "Doomsdrop"», 14/12/2026 18:39, transmitido pelo coordenador do projeto):** episódio especial fora da numeração, «só aparecem as cartas, em tamanho grande, com uma aura na cor de cada carta. Mana e Burn não aparecem: só se ouvem as vozes.» Exceções ao Padrão v3 «autorizadas pelo Ibisson a 14/12/2026», a registar «válidas só para o formato Vitrine».
 - **Exceções (só no formato Vitrine, IDs `MB-VITNN`):** sem personagens visíveis (vozes do Burn e do Mana em off, mesma sala acústica); sem cenário fixo (quadro do Conde, calendário, sala); sem TV SAL; com loop, sem o fecho do scanner nem o `outro_binder_916.mp4` (regra v3 n.º 8): o logótipo BINDER entra por baixo da última carta (≤ 18 % da largura) e fica até ao fim; marca d'água BINDER no canto (≤ 6 %, 50 %).

@@ -15,7 +15,9 @@ Ponto de entrada para qualquer agente (Claude, ChatGPT ou outro). As instruçõe
 
    | Palavra | Frente | Tipo | Ler |
    |---|---|---|---|
-   | `manaburn` | Mana & Burn | Série | `manaburn/PERFIL.md` → doc da série no Drive / skill `binder-mana-burn-episodio` → `manaburn/LEIA-ME.md` |
+   | `manaburn` / `mana burn` | Mana & Burn · **Sofá** (padrão quando se pede «mana burn», desde 14/12) | Série | `padroes/README.md` → `padroes/sofa/PADRAO.md` → `manaburn/PERFIL.md` → skill `binder-mana-burn-episodio` → `manaburn/LEIA-ME.md` |
+   | `vitrine` | Mana & Burn · **Vitrine** (só cartas + vozes off, `MB-VITNN`) | Série | `padroes/README.md` → `padroes/vitrine/PADRAO.md` → `nucleo/DECISOES.md` 14/12/2026 |
+   | `paradoxo` | Mana & Burn · Paradoxo V3 (só quando pedido pelo nome) | Série | `manaburn/PERFIL.md` → `manaburn/paradoxo_v3/PROMPT.md` |
    | `tubo` / `meta` / `oraculo` | Meta em Curto | Série | `oraculo/PERFIL.md` → `oraculo/PROMPT_MESTRE_MONTAGEM.md` (montagem desde 08/12/2026, prevalece) → `oraculo/CONTEXTO.md` |
    | `tubo segunda` / `tubo quinta` | Meta em Curto · ciclo semanal | Série | `oraculo/CICLO_SEMANAL.md` → `python3 -I oraculo/previsoes/ciclo.py segunda` ou `quinta` |
    | `conde` | Conde de Manaforte | Série | `conde/PERFIL.md` → `conde/CONTEXTO.md` |
