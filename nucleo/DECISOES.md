@@ -2,6 +2,13 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 14/12/2026 (18:39 UTC) · Mana & Burn: formato **Vitrine** (só cartas + vozes off) e as suas exceções
+- **Fundador (prompt «Mana & Burn · Vitrine #01 "Doomsdrop"», 14/12/2026 18:39, transmitido pelo coordenador do projeto):** episódio especial fora da numeração, «só aparecem as cartas, em tamanho grande, com uma aura na cor de cada carta. Mana e Burn não aparecem: só se ouvem as vozes.» Exceções ao Padrão v3 «autorizadas pelo Ibisson a 14/12/2026», a registar «válidas só para o formato Vitrine».
+- **Exceções (só no formato Vitrine, IDs `MB-VITNN`):** sem personagens visíveis (vozes do Burn e do Mana em off, mesma sala acústica); sem cenário fixo (quadro do Conde, calendário, sala); sem TV SAL; com loop, sem o fecho do scanner nem o `outro_binder_916.mp4` (regra v3 n.º 8): o logótipo BINDER entra por baixo da última carta (≤ 18 % da largura) e fica até ao fim; marca d'água BINDER no canto (≤ 6 %, 50 %).
+- **Regras do formato:** fundo único carvão #0E0E10 com grão e vinheta; uma carta de cada vez (~85 % da largura), aura atrás da carta na cor dela (tabela no componente `manaburn/kit/vitrine/aura_carta.py`: preto = fumo + contorno violeta #6B3FA0; branco = #FFF4D6 + franja #E8C36A + raios; incolor = prata #C9CED6 + sheen), base 60 %, 100 % só nos momentos marcados; só corte seco com flash de 2 quadros, punch-in (máx. 2 por carta), sheen e A/B; imagem só da versão da carta tratada (nunca outra impressão); crédito da arte por baixo da carta; troca de plano ≤ 6 s.
+- **Mistura:** o pedido diz «música −22 LUFS sob a voz». Aplicado como −22 LUFS nas pausas e ≥ 20 dB abaixo da voz durante a fala, para manter a regra da série (tradução automática do Instagram, Paradoxo n.º 8). Se o fundador quiser a música mais alta, muda aqui.
+- **Aplicação:** MB-VIT01 (`manaburn/vitrine/01-doomsdrop/`) e Vitrines seguintes. Nada muda nos formatos Sofá e Paradoxo.
+
 ## 10/12/2026 (01:38 UTC) · TUBO: brilho por cor da carta (permanente), scanner só limpo, loop
 
 **Fundador (10/12/2026 01:38), prompt do montador para o MC-PAU03:**

@@ -1,0 +1,7 @@
+{
+ "LUFS_integrado": -14.0,
+ "true_peak_dBTP": -1.75,
+ "musica_LUFS_sozinha": -22.0,
+ "voz_menos_musica_dB_durante_fala": 20.5,
+ "duracao_s": 42.219
+}
