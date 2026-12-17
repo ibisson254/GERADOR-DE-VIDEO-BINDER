@@ -1,0 +1,294 @@
+[
+ {
+  "ficheiro": "atraxa_praetors_voice.png",
+  "nome": "Atraxa, Praetors' Voice",
+  "set": "2XM",
+  "numero": "190",
+  "colecao": "Double Masters",
+  "artista": "Victor Adame Minguez",
+  "data": "2020-08-07",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Phyrexian Angel Horror",
+  "cores": [
+   "B",
+   "G",
+   "U",
+   "W"
+  ],
+  "url": "https://scryfall.com/card/2xm/190/atraxa-praetors-voice"
+ },
+ {
+  "ficheiro": "edgar_markov.png",
+  "nome": "Edgar Markov",
+  "set": "INR",
+  "numero": "234",
+  "colecao": "Innistrad Remastered",
+  "artista": "Volkan Baǵa",
+  "data": "2025-01-24",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Vampire Knight",
+  "cores": [
+   "B",
+   "R",
+   "W"
+  ],
+  "url": "https://scryfall.com/card/inr/234/edgar-markov"
+ },
+ {
+  "ficheiro": "yuriko_the_tiger_s_shadow.png",
+  "nome": "Yuriko, the Tiger's Shadow",
+  "set": "CMM",
+  "numero": "364",
+  "colecao": "Commander Masters",
+  "artista": "Yongjae Choi",
+  "data": "2023-08-04",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Human Ninja",
+  "cores": [
+   "B",
+   "U"
+  ],
+  "url": "https://scryfall.com/card/cmm/364/yuriko-the-tigers-shadow"
+ },
+ {
+  "ficheiro": "korvold_fae_cursed_king.png",
+  "nome": "Korvold, Fae-Cursed King",
+  "set": "PLST",
+  "numero": "EOC-120",
+  "colecao": "The List",
+  "artista": "Wisnu Tan",
+  "data": "2026-10-19",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Dragon Noble",
+  "cores": [
+   "B",
+   "G",
+   "R"
+  ],
+  "url": "https://scryfall.com/card/plst/EOC-120/korvold-fae-cursed-king"
+ },
+ {
+  "ficheiro": "miirym_sentinel_wyrm.png",
+  "nome": "Miirym, Sentinel Wyrm",
+  "set": "CLB",
+  "numero": "284",
+  "colecao": "Commander Legends: Battle for Baldur's Gate",
+  "artista": "Kekai Kotaki",
+  "data": "2022-06-10",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Dragon Spirit",
+  "cores": [
+   "G",
+   "R",
+   "U"
+  ],
+  "url": "https://scryfall.com/card/clb/284/miirym-sentinel-wyrm"
+ },
+ {
+  "ficheiro": "giada_font_of_hope.png",
+  "nome": "Giada, Font of Hope",
+  "set": "J25",
+  "numero": "60",
+  "colecao": "Foundations Jumpstart",
+  "artista": "Hisashi Momose",
+  "data": "2024-11-15",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Angel",
+  "cores": [
+   "W"
+  ],
+  "url": "https://scryfall.com/card/j25/60/giada-font-of-hope"
+ },
+ {
+  "ficheiro": "talrand_sky_summoner.png",
+  "nome": "Talrand, Sky Summoner",
+  "set": "OTC",
+  "numero": "116",
+  "colecao": "Outlaws of Thunder Junction Commander",
+  "artista": "Svetlin Velinov",
+  "data": "2024-04-19",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Merfolk Wizard",
+  "cores": [
+   "U"
+  ],
+  "url": "https://scryfall.com/card/otc/116/talrand-sky-summoner"
+ },
+ {
+  "ficheiro": "k_rrik_son_of_yawgmoth.png",
+  "nome": "K'rrik, Son of Yawgmoth",
+  "set": "MH3",
+  "numero": "274",
+  "colecao": "Modern Horizons 3",
+  "artista": "Chase Stone",
+  "data": "2024-06-14",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Phyrexian Horror Minion",
+  "cores": [
+   "B"
+  ],
+  "url": "https://scryfall.com/card/mh3/274/krrik-son-of-yawgmoth"
+ },
+ {
+  "ficheiro": "etali_primal_storm.png",
+  "nome": "Etali, Primal Storm",
+  "set": "FDN",
+  "numero": "194",
+  "colecao": "Foundations",
+  "artista": "Raymond Swanland",
+  "data": "2024-11-15",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Elder Dinosaur",
+  "cores": [
+   "R"
+  ],
+  "url": "https://scryfall.com/card/fdn/194/etali-primal-storm"
+ },
+ {
+  "ficheiro": "ghalta_primal_hunger.png",
+  "nome": "Ghalta, Primal Hunger",
+  "set": "J25",
+  "numero": "77",
+  "colecao": "Foundations Jumpstart",
+  "artista": "Kemonomichi",
+  "data": "2024-11-15",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Elder Dinosaur",
+  "cores": [
+   "G"
+  ],
+  "url": "https://scryfall.com/card/j25/77/ghalta-primal-hunger"
+ },
+ {
+  "ficheiro": "meren_of_clan_nel_toth.png",
+  "nome": "Meren of Clan Nel Toth",
+  "set": "CMM",
+  "numero": "346",
+  "colecao": "Commander Masters",
+  "artista": "Mark Winters",
+  "data": "2023-08-04",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Human Shaman",
+  "cores": [
+   "B",
+   "G"
+  ],
+  "url": "https://scryfall.com/card/cmm/346/meren-of-clan-nel-toth"
+ },
+ {
+  "ficheiro": "isshin_two_heavens_as_one.png",
+  "nome": "Isshin, Two Heavens as One",
+  "set": "NEO",
+  "numero": "224",
+  "colecao": "Kamigawa: Neon Dynasty",
+  "artista": "Ryan Pancoast",
+  "data": "2022-02-18",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Human Samurai",
+  "cores": [
+   "B",
+   "R",
+   "W"
+  ],
+  "url": "https://scryfall.com/card/neo/224/isshin-two-heavens-as-one"
+ },
+ {
+  "ficheiro": "sythis_harvest_s_hand.png",
+  "nome": "Sythis, Harvest's Hand",
+  "set": "PLST",
+  "numero": "MH2-214",
+  "colecao": "The List",
+  "artista": "Ryan Yee",
+  "data": "2023-09-08",
+  "commander": "legal",
+  "tipo": "Legendary Enchantment Creature — Nymph",
+  "cores": [
+   "G",
+   "W"
+  ],
+  "url": "https://scryfall.com/card/plst/MH2-214/sythis-harvests-hand"
+ },
+ {
+  "ficheiro": "gishath_sun_s_avatar.png",
+  "nome": "Gishath, Sun's Avatar",
+  "set": "LCI",
+  "numero": "229",
+  "colecao": "The Lost Caverns of Ixalan",
+  "artista": "Zack Stella",
+  "data": "2023-11-17",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Dinosaur Avatar",
+  "cores": [
+   "G",
+   "R",
+   "W"
+  ],
+  "url": "https://scryfall.com/card/lci/229/gishath-suns-avatar"
+ },
+ {
+  "ficheiro": "wilhelt_the_rotcleaver.png",
+  "nome": "Wilhelt, the Rotcleaver",
+  "set": "MIC",
+  "numero": "2",
+  "colecao": "Midnight Hunt Commander",
+  "artista": "Chris Rallis",
+  "data": "2021-09-24",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Zombie Warrior",
+  "cores": [
+   "B",
+   "U"
+  ],
+  "url": "https://scryfall.com/card/mic/2/wilhelt-the-rotcleaver"
+ },
+ {
+  "ficheiro": "the_gitrog_monster.png",
+  "nome": "The Gitrog Monster",
+  "set": "EOC",
+  "numero": "117",
+  "colecao": "Edge of Eternities Commander",
+  "artista": "Jason Kang",
+  "data": "2025-08-01",
+  "commander": "legal",
+  "tipo": "Legendary Creature — Frog Horror",
+  "cores": [
+   "B",
+   "G"
+  ],
+  "url": "https://scryfall.com/card/eoc/117/the-gitrog-monster"
+ },
+ {
+  "ficheiro": "breya_etherium_shaper.png",
+  "nome": "Breya, Etherium Shaper",
+  "set": "MH3",
+  "numero": "289",
+  "colecao": "Modern Horizons 3",
+  "artista": "Tiffany Turrill",
+  "data": "2024-06-14",
+  "commander": "legal",
+  "tipo": "Legendary Artifact Creature — Human",
+  "cores": [
+   "B",
+   "R",
+   "U",
+   "W"
+  ],
+  "url": "https://scryfall.com/card/mh3/289/breya-etherium-shaper"
+ },
+ {
+  "ficheiro": "the_locust_god.png",
+  "nome": "The Locust God",
+  "set": "MOC",
+  "numero": "335",
+  "colecao": "March of the Machine Commander",
+  "artista": "Lius Lasahido",
+  "data": "2023-04-21",
+  "commander": "legal",
+  "tipo": "Legendary Creature — God",
+  "cores": [
+   "R",
+   "U"
+  ],
+  "url": "https://scryfall.com/card/moc/335/the-locust-god"
+ }
+]

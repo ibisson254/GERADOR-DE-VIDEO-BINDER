@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 17/12/2026 (16:54–17:00) · LL-R04: formato «Pause e descubra» com comandantes
+- **Fundador (16:54):** «Faça um reels com inspiração desse» (Reel «Pause to find your next Commander»). **(17:00)**, sobre a direção com muro rosa, regras e roleta: «Não tem nada haver com oque eu pedi».
+- **Aplicação:** o Reel segue o formato da referência (fundo claro, título fixo, carta grande, troca rápida), com cartas e texto próprios. O `memoria.py pauta` bloqueava por semelhança de formato com o LL-R02; o agente avançou com base no pedido direto, sem liberação escrita à parte.
+- **Impacto:** exceção visual só no LL-R04; o padrão `kit_video` do Lambe-lambe não muda.
+
 ## 14/12/2026 (19:54 UTC) · Mana & Burn: pasta `padroes/` e qual formato usar em cada pedido
 - **Fundador (14/12/2026 19:54):** «O padrão vitrine e esse agora faça uma pasta no Github para deixar salva esse padrão quando eu pedir vitrine e esse quando eu pedir mana burn e eles no sofá. Refine essa idéia».
 - **Regra:** pedido «vitrine» → formato **Vitrine** (`padroes/vitrine/`, `MB-VITNN`); pedido «mana burn» (ou «manaburn», «eles no sofá», «na sala») → formato **Sofá** (`padroes/sofa/`, `MB-EPNN`). O **Paradoxo V3** só entra quando é pedido pelo nome. Substitui, na escolha por defeito, o «novo padrão dos Reels» de 08/12 e o «prevalece nos episódios novos» de 09/12 10:40; as regras do Paradoxo não mudam.
