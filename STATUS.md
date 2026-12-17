@@ -6,7 +6,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**LL-R04 «Pause e descubra seu próximo comandante» (Lambe-lambe, pedido do fundador 17/12/2026 16:54)**: 18 comandantes em troca rápida, no formato do Reel enviado; v2 de 16,47 s com fecho, sem som, QC sem problemas, zero créditos. **Falta o fundador** ver, escolher a música, publicar e escrever a aprovação final. Ficha: `lambe-lambe/episodios/ll-r04_pause_comandante/ficha.md`.
+**LL-R04 «Pause e descubra seu próximo comandante» (Lambe-lambe, pedido do fundador 17/12/2026 16:54)**: 18 comandantes em troca rápida, no formato do Reel enviado; v3 de 12 s em loop, sem fecho, sem som, QC sem problemas, zero créditos. **Falta o fundador** ver, escolher a música, publicar e escrever a aprovação final. Ficha: `lambe-lambe/episodios/ll-r04_pause_comandante/ficha.md`.
 
 **MB-VIT02 «Vitrine #02 · Baniram o elfo» (Mana & Burn · Vitrine, pedido do fundador 17/12/2026 09:19)**: o Pauper baniu o Seeker of Skybreak por causa do Hawkeye's Bow; com Silver Myr + Freed from the Real o infinito continua, no turno 4. Vozes 462 créditos → PUBLICADO por `eventos.py vozes`. Vídeo final 50,27 s, −14,0 LUFS, QC sem problemas. **Falta o fundador ouvir as pronúncias (Silver Myr, Freed from the Real, Pauper, Wizards), publicar, fixar o comentário e escrever a aprovação final.** Ficha: `manaburn/vitrine/02-baniram-o-elfo/ficha.md`.
 

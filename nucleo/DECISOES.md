@@ -5,6 +5,7 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 ## 17/12/2026 (16:54–17:00) · LL-R04: formato «Pause e descubra» com comandantes
 - **Fundador (16:54):** «Faça um reels com inspiração desse» (Reel «Pause to find your next Commander»). **(17:00)**, sobre a direção com muro rosa, regras e roleta: «Não tem nada haver com oque eu pedi».
 - **Aplicação:** o Reel segue o formato da referência (fundo claro, título fixo, carta grande, troca rápida), com cartas e texto próprios. O `memoria.py pauta` bloqueava por semelhança de formato com o LL-R02; o agente avançou com base no pedido direto, sem liberação escrita à parte.
+- **Fundador (17:04):** «Tire o vídeo de propaganda do Binder no final […] quero que pareça um loop infinito»; **(17:05)** «Deixa 18 mesmo e só que mais rápido». Exceção ao fecho obrigatório só no LL-R04.
 - **Impacto:** exceção visual só no LL-R04; o padrão `kit_video` do Lambe-lambe não muda.
 
 ## 14/12/2026 (19:54 UTC) · Mana & Burn: pasta `padroes/` e qual formato usar em cada pedido
