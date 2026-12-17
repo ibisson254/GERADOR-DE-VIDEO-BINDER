@@ -1,0 +1,59 @@
+{
+  "video": "ManaBurn_Vitrine02_Baniram_o_Elfo.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 50.266667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 50.266667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 50.266,
+    "mb": 38.2
+  },
+  "duracao_sem_fecho": 50.27,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
+  },
+  "cortes_s": [
+    0.9,
+    1.83,
+    14.87,
+    19.63,
+    23.27,
+    23.3,
+    32.47,
+    39.73,
+    43.27,
+    44.67
+  ],
+  "quadros_na_folha": 50,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

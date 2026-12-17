@@ -1,6 +1,6 @@
 # MB-VIT02 · «Vitrine #02 · Baniram o elfo» (Mana & Burn · Vitrine)
 
-- **ID:** MB-VIT02 · **Estado:** EM PRODUÇÃO (prévia sem voz entregue; vozes por autorizar).
+- **ID:** MB-VIT02 · **Estado:** PUBLICADO pela regra de 28/11 (vozes autorizadas pelo fundador a 17/12/2026 09:36: «Coloque a voz»). Falta publicar e escrever a aprovação final.
 - **Pedido:** fundador, 17/12/2026 09:19 (Lisboa): «Faça um episódio inspirado nesse vídeo», com gravação de ecrã de um Reel de @mtg_paradise (40 s, só cartas + voz, texto «ESSE COMBO VAI TE GANHAR O JOGO DA VIRADA 3»: Hawkeye's Bow + Silver Myr + Freed from the Real).
 - **Frente:** Mana & Burn · Vitrine. Porquê: combo curioso (território da série) e referência feita só de cartas com voz off, que é este formato.
 - **Classe / estratégia:** combo (padrão recorrente de 26/11) · verificação rápida com fonte primária.
@@ -58,15 +58,17 @@ Arco = vermelho, Seeker = verde, Freed = azul (tipos novos em `kit/vitrine/aura_
 - No loop a carta desce a 65 % e vira 90°, para nunca sair do quadro; a conta das manas e o contador «EXEMPLO» ficam por baixo da carta.
 - Zoom a 1,28 (não 1,5), para o texto citado caber inteiro na largura.
 
-## Produção e controlo de qualidade (prévia)
-- 1080×1920, 30 fps, 51,07 s, −14,0 LUFS, −1,4 dBTP; `qc_video.py --frente manaburn --sem-fecho`: sem problemas (`qc_previa.json`). Cortes: 0,8 · 1,5 · 8,6 · 15,1 · 19,8 · 23,6 · 33,0 · 40,9 · 44,5 · 46,1 s; entre cortes há zoom, carimbo, loop ou painel (nenhum intervalo > 6 s parado).
-- Tempos das falas **estimados** (16 caracteres/s); com as vozes, `plano.py` recoloca tudo pelas marcas de palavra.
-- Vozes: 606 caracteres, estimativa 400–450 créditos (MB-VIT01: 404). Nada gasto.
+## Produção e controlo de qualidade (versão final com voz)
+- 1080×1920, 30 fps, 50,27 s, −14,0 LUFS, −1,4 dBTP; trilha 20,5 dB abaixo da voz na fala; `qc_video.py --frente manaburn --sem-fecho`: sem problemas (`qc.json`; a prévia está em `qc_previa.json`).
+- Vozes: ElevenLabs eleven_v4, flow «Mana & Burn — MB-VIT02 (Baniram o elfo)» (`YI0rWPWoo1I6Ci8YfNoJ`), uma tomada cada. Burn: Talis (`E9a8LlXPNWtyvvSoZzrb`), 168,5 créditos, 18,7 s. Mana: Erik (`nfiLpQ54jEQninp3nNqL`), 293,5 créditos, 34,1 s. **Total 462** (estimativa dada: 400–450).
+- Grafia fonética só na voz: Páuper, Sílver Mír, Frid from dê Ríal, Uízards, Á, Bê.
+- Corte: as marcas do ElevenLabs vinham até 0,18 s atrasadas no ataque da fala; `plano.py` recua até ao silêncio e nivela cada fala (a última estava ~15 dB abaixo).
+- Legenda sincronizada pelas marcas de palavra. Pronúncia **não ouvida** nesta sessão (sem audição nem transcrição).
 - Pronúncias a ouvir: Silver Myr («mír»), Freed from the Real, Pauper, Wizards.
 - Easter egg: nenhum.
 
 ## Ficheiros finais
-Prévia sem voz `MB_VIT02_previa_sem_voz.mp4` e capa `ManaBurn_Vitrine02_capa.png`: entregues ao fundador na conversa de 17/12/2026. Não versionados.
+`ManaBurn_Vitrine02_Baniram_o_Elfo.mp4` (50,27 s) e `ManaBurn_Vitrine02_capa.png`: entregues ao fundador na conversa de 17/12/2026. Não versionados.
 
 ## Próximo passo
-Fundador aprova roteiro e autoriza as vozes → uma geração por personagem → `audio/words.json` → `plano.py`, `render.py`, `audio.py` → QC → `eventos.py vozes`.
+Fundador ouve as pronúncias, publica, fixa o comentário e escreve a aprovação final nesta ficha.

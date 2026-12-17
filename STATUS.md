@@ -6,7 +6,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**MB-VIT02 «Vitrine #02 · Baniram o elfo» (Mana & Burn · Vitrine, pedido do fundador 17/12/2026 09:19)**: o Pauper baniu o Seeker of Skybreak por causa do Hawkeye's Bow; com Silver Myr + Freed from the Real o infinito continua, no turno 4. Prévia sem voz de 51,07 s, QC sem problemas, capa, legenda, comentário e alt prontos; 0 créditos. **Falta o fundador aprovar o roteiro e autorizar as vozes (~400–450 créditos, uma geração por personagem).** Ficha: `manaburn/vitrine/02-baniram-o-elfo/ficha.md`.
+**MB-VIT02 «Vitrine #02 · Baniram o elfo» (Mana & Burn · Vitrine, pedido do fundador 17/12/2026 09:19)**: o Pauper baniu o Seeker of Skybreak por causa do Hawkeye's Bow; com Silver Myr + Freed from the Real o infinito continua, no turno 4. Vozes 462 créditos → PUBLICADO por `eventos.py vozes`. Vídeo final 50,27 s, −14,0 LUFS, QC sem problemas. **Falta o fundador ouvir as pronúncias (Silver Myr, Freed from the Real, Pauper, Wizards), publicar, fixar o comentário e escrever a aprovação final.** Ficha: `manaburn/vitrine/02-baniram-o-elfo/ficha.md`.
 
 **Padrões guardados em `padroes/` (fundador, 14/12/2026 19:54)**: «vitrine» → `padroes/vitrine/`; «mana burn» → `padroes/sofa/` (Sofá); Paradoxo só pelo nome. Cada padrão com `PADRAO.md`, `QC.md` e `FICHA_MODELO.md`, só com ponteiros para as regras (DECISOES 14/12 19:54).
 

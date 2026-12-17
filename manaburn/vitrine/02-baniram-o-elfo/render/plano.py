@@ -25,13 +25,25 @@ pos = {"burn": 0, "mana": 0}; t = 0.12; falas = []; segs = []
 def corta(f, a, b):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", f"{WK}/audio/{f}.mp3", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout
     x = np.frombuffer(raw, np.float32).copy(); n = int(0.01 * SR); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n); return x
+_fx = {}
+def ataque(voz, t0, limite):
+    """início real da fala: recua da marca do ElevenLabs até ao último silêncio (< −45 dB) antes dela (as marcas podem vir atrasadas)."""
+    if voz not in _fx: _fx[voz] = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f"{WK}/audio/{voz}.mp3", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout, np.float32)
+    x = _fx[voz]; h = int(0.01 * SR); k = int(t0 * 100)
+    while k / 100 > limite and np.sqrt(np.mean(x[k * h:(k + 1) * h] ** 2)) > 10 ** (-45 / 20): k -= 1
+    return max(limite, k / 100 - 0.02)
+def nivela(x):
+    """aproxima as falas de −21 dB RMS (80 % da diferença, entre −5 e +14 dB)"""
+    a = x[np.abs(x) > 0.004]; g = np.clip(0.8 * (-21 - 20 * np.log10(np.sqrt(np.mean(a ** 2)))), -5, 14); return x * 10 ** (g / 20)
 for fid, voz, txt, antes, depois in L:
     ws = txt.split(); t += antes; pal = []
     if tem_voz:
         mk = Wd[voz][pos[voz]:pos[voz] + len(ws)]; pos[voz] += len(ws)
-        norm = lambda s: re.sub(r"\W", "", s).lower()
+        fon = {"páuper": "pauper", "sílver": "silver", "mír": "myr", "frid": "freed", "dê": "the", "ríal": "real", "uízards": "wizards", "á": "a", "bê": "b"}  # grafia fonética da voz → legenda
+        norm = lambda s: (lambda x: fon.get(x, x))(re.sub(r"\W", "", s).lower())
         assert [norm(m[0]) for m in mk] == [norm(w) for w in ws], (fid, mk)
-        a = mk[0][1] - 0.05; b = mk[-1][2] + 0.10; x = corta(voz, a, b); segs.append((t, x)); dur = len(x) / SR
+        ant = Wd[voz][pos[voz] - len(ws) - 1][2] + 0.12 if pos[voz] > len(ws) else 0.0
+        a = ataque(voz, mk[0][1], ant); b = mk[-1][2] + 0.10; x = nivela(corta(voz, a, b)); print(f"{fid} ataque {mk[0][1] - a:+.2f} s antes da marca"); segs.append((t, x)); dur = len(x) / SR
         for w, m in zip(ws, mk): pal.append([w.replace("*", ""), round(t + m[1] - a, 3), round(t + m[2] - a, 3), "*" in w])
     else:
         c = t + 0.05
