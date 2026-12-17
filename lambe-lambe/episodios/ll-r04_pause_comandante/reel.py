@@ -6,7 +6,7 @@ import sys, os, json, random, subprocess, asyncio
 AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.normpath(os.path.join(AQUI, '../../..'))
 sys.path.insert(0, os.path.join(RAIZ, 'lambe-lambe/kit_video'))
 import cv2, numpy as np, motor_video as V
-SAIDA = os.path.abspath(sys.argv[1]); W, H, FPS, PASSO, VOLTAS = 1080, 1920, 30, 2, 10   # 12 s
+SAIDA = os.path.abspath(sys.argv[1]); W, H, FPS, PASSO, VOLTAS = 1080, 1920, 30, 2, 5   # 6 s
 LARG, TOPO = 860, 410
 CRED = json.load(open(os.path.join(AQUI, 'cartas/creditos.json')))
 assert all(c['commander'] == 'legal' and 'Legendary' in c['tipo'] for c in CRED)
