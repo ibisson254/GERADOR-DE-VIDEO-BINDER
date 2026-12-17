@@ -1,0 +1,10 @@
+A ou B? A = fica o arco · B = volta o elfo
+
+O combo, passo a passo:
+1. Arco equipado no Silver Myr, Freed from the Real encantando o Myr (o Myr já sem enjoo).
+2. Vira o Myr: gera uma azul e o arco dá 1 de dano em cada oponente.
+3. Gasta essa azul no Freed e desvira o Myr. Repete.
+
+A conta do turno 3: 3 terrenos + Myr = 4 manas. Equipar (1) + Freed (3) + desvirar (1) = 5. Com uma mana extra, tipo Lotus Petal, fecha no 3.
+
+Como parar: mate o Myr em resposta. O Freed vai junto.

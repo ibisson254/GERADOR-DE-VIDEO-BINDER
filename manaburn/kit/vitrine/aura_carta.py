@@ -3,6 +3,7 @@ Componente reutilizável: AuraCarta(png, tipo, largura) e .camada(t, intensidade
 com a carta já composta. Tipos (tabela do formato, nucleo/DECISOES.md 14/12/2026):
   preto  → fumo escuro a subir das bordas, núcleo #1A1020, contorno violeta #6B3FA0 (denso=True: Decree, mais denso e a pulsar)
   branco → brilho branco-quente #FFF4D6, franja dourada #E8C36A, raios suaves a partir do topo
+  vermelho, azul, verde → névoa da cor a subir devagar + contorno claro (MB-VIT02)
   incolor→ prata perolada #C9CED6 + sheen metálico (varrimento único, sheen(t0, dur))
 Cálculo pesado a 1/4 da resolução; partículas leves; sem dependências além de numpy e Pillow."""
 import numpy as np
@@ -12,6 +13,10 @@ TIPOS = {
     "preto":   {"nucleo": (0x1A, 0x10, 0x20), "contorno": (0x6B, 0x3F, 0xA0), "part": (0x8E, 0x5C, 0xD0)},
     "branco":  {"nucleo": (0xFF, 0xF4, 0xD6), "contorno": (0xE8, 0xC3, 0x6A), "part": (0xFF, 0xF0, 0xC0)},
     "incolor": {"nucleo": (0xC9, 0xCE, 0xD6), "contorno": (0xE6, 0xEA, 0xF0), "part": (0xF2, 0xF4, 0xF8)},
+    # MB-VIT02 (17/12/2026): cores do jogo em falta; mesmo desenho (névoa a subir + contorno), sem mexer nos três tipos de cima
+    "vermelho": {"nucleo": (0xC8, 0x2A, 0x1C), "contorno": (0xFF, 0x6A, 0x3C), "part": (0xFF, 0xA0, 0x60)},
+    "azul":     {"nucleo": (0x1E, 0x62, 0xC8), "contorno": (0x5C, 0xB4, 0xFF), "part": (0xA8, 0xD8, 0xFF)},
+    "verde":    {"nucleo": (0x1E, 0x8A, 0x46), "contorno": (0x62, 0xD8, 0x7E), "part": (0xB0, 0xF0, 0xB8)},
 }
 Q = 4  # fator de redução do cálculo da aura
 
@@ -88,6 +93,15 @@ class AuraCarta:
             quente = np.array(c["nucleo"], np.float32); ouro = np.array(c["contorno"], np.float32)
             w = np.clip(a_fr / (a + 1e-4), 0, 1)[..., None]
             rgb = quente * (1 - w) + ouro * w
+            return rgb, a * k
+        if self.tipo in ("vermelho", "azul", "verde"):
+            off = int((t * (30 if self.tipo == "vermelho" else 16) / Q) % qh)
+            n1 = self.noise[qh - off:2 * qh - off]
+            nev = np.clip(n1 * 1.7 - 0.45, 0, 1)
+            a_nev = np.clip((self.g_longe * 1.1 + self.g_meio * 0.45) * (0.45 + 0.75 * nev), 0, 1)
+            a_fr = np.clip(self.g_perto * 1.2 + self.g_meio * 0.25, 0, 1)
+            a = np.clip(a_nev * 0.9 + a_fr, 0, 1); w = np.clip(a_fr / (a + 1e-4), 0, 1)[..., None]
+            rgb = np.array(c["nucleo"], np.float32) * (1 - w) + np.array(c["contorno"], np.float32) * w
             return rgb, a * k
         # incolor
         n1 = self.noise[:qh]

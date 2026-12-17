@@ -32,6 +32,6 @@ Copiar `manaburn/vitrine/01-doomsdrop/render/` para `manaburn/vitrine/NN-<slug>/
 ## Cuidados técnicos
 
 - **Sementes fixas por carta** no fumo e nas partículas. Nunca `hash()` do Python (muda por processo e o padrão salta entre blocos de render).
-- **Cor ainda sem aura:** o componente só tem `preto`, `branco` e `incolor`. Carta vermelha, verde, azul, multicolor ou terreno → acrescentar o tipo a `TIPOS` em `aura_carta.py` (sem mudar os três que existem) e registar a cor na ficha.
+- **Cor ainda sem aura:** o componente tem `preto`, `branco`, `incolor`, `vermelho`, `azul` e `verde` (os três últimos desde o MB-VIT02). Carta multicolor ou terreno → acrescentar o tipo a `TIPOS` em `aura_carta.py` (sem mudar os três que existem) e registar a cor na ficha.
 - Legenda gerada das marcas de palavra no mesmo plano que coloca o áudio (desvio 0 quadros); nunca por cima do texto que a fala cita.
 - Sem logótipos de terceiros (Magic, Marvel…) fora das próprias cartas.
