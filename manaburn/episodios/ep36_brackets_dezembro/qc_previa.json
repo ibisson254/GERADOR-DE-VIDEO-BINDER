@@ -1,0 +1,83 @@
+{
+  "video": "MB_EP36_previa_sem_voz_com_fecho.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 52.366667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 52.366667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 52.346,
+    "mb": 19.4
+  },
+  "duracao_sem_fecho": 48.5,
+  "lufs": -16.4,
+  "pico_dbtp": -2.0,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [
+    [
+      45.22,
+      47.8
+    ]
+  ],
+  "pretos_s": [
+    [
+      48.2,
+      48.53
+    ],
+    [
+      50.03,
+      50.5
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.07,
+    "inicio_s": 48.5
+  },
+  "cortes_s": [
+    6.9,
+    9.07,
+    13.43,
+    19.9,
+    26.2,
+    29.23,
+    34.73,
+    37.23,
+    41.33,
+    45.2,
+    48.0
+  ],
+  "quadros_na_folha": 52,
+  "problemas": [
+    [
+      "P1",
+      "loudness -16.4 LUFS, alvo -14.0 ± 1.0"
+    ],
+    [
+      "P2",
+      "silêncio no corpo (≥ 1.5 s abaixo de -50 dB): 45.22–47.8 s; conferir se é intencional"
+    ]
+  ],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

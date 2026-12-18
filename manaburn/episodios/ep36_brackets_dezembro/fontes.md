@@ -1,0 +1,8 @@
+# Fontes · MB-EP36 (consultadas a 18/12/2026)
+
+- Wizards of the Coast, «Commander Brackets Beta Update – December 14, 2026» (magic.wizards.com/…/commander-brackets-beta-update-december-14-2026): nomes dos cinco brackets; Clash = até 3 Game Changers, sem Game Changers de fast mana, sem combos de duas cartas, sem encadear turnos extras, sem destruição em massa de terrenos; High-Power = até 6 Game Changers, no máximo 3 de Permanent Fast Mana, combos e turnos extras permitidos; Unlimited junta os antigos 4 e 5 e inclui o cEDH sem se limitar a ele; categorias de Game Changers (Disruption, Tutors, Resource Advantage, Permanent Fast Mana, Combo Pieces); referência a «Bracket 3.5»/«high threes»; Griselbrand e Sylvan Primordial desbanidos e Game Changers; 8 Game Changers adicionados e 4 retirados.
+- iCv2, «Two Powerhouse 'Magic: The Gathering' Commander Cards Unbanned» (14/12/2026): B&R de 14/12/2026 e nomes novos dos brackets.
+- Scryfall (api.scryfall.com, 18/12/2026): Griselbrand (INR 115, arte Igor Kieryluk), Oracle «Flying, lifelink / Pay 7 life: Draw seven cards.», legal no Commander, Game Changer; Sylvan Primordial (GTC 136, arte Stephan Martiniere), Oracle «When this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way…», legal no Commander, Game Changer.
+- Repercussão (contexto, não citada no vídeo): EDHREC (Nick Wolf, 14/12/2026), Draftsim (14/12/2026), PC Games (12/2026).
+
+Limitações: EDHREC (json.edhrec.com) bloqueado na cloud, por isso não há putômetro com Salt; o medidor da TV mostra o teto de Game Changers (Clash 3 · High-Power 6).

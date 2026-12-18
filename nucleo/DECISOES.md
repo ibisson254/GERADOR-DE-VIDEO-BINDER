@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 18/12/2026 (16:27 Lisboa) · MB-EP36: pauta liberada e roteiro do ChatGPT corrigido
+- **Contexto:** pauta «Seu deck mudou de bracket?» proposta pelo ChatGPT (18/12/2026). `memoria.py pauta` → **BLOQUEADA** por objeto (Sol Ring: MB-EP23, MB-EP30, MB-VIT01, LL-R03; Game Changers: MB-EP25). Com o objeto «Griselbrand; Sylvan Primordial; nova divisão dos cinco brackets» → **LIVRE**.
+- **Fundador (18/12/2026 16:27 Lisboa, projeto claude.ai «Binder Marketing»):** «Prossiga», em resposta à auditoria que propunha liberar a pauta com o objeto sem Sol Ring e aprovar o roteiro corrigido.
+- **Correções ao roteiro (SHOWRUNNER §4.3):** falas 5–6 do Sol Ring trocadas por «Meu deck 3 tem um combo de duas cartas!» / «No Clash, combo de duas cartas não é esperado. Esse deck agora é High-Power.»; fala 10 com o texto da Sylvan Primordial; fala 12 «fast mana da lista» em vez de «mana rápida permanente»; Sol Ring fora da legenda.
+- **Impacto:** só o MB-EP36. Game Changers entram como contexto, não como objeto. Vozes continuam por autorizar.
+
 ## 14/12/2026 (19:54 UTC) · Mana & Burn: pasta `padroes/` e qual formato usar em cada pedido
 - **Fundador (14/12/2026 19:54):** «O padrão vitrine e esse agora faça uma pasta no Github para deixar salva esse padrão quando eu pedir vitrine e esse quando eu pedir mana burn e eles no sofá. Refine essa idéia».
 - **Regra:** pedido «vitrine» → formato **Vitrine** (`padroes/vitrine/`, `MB-VITNN`); pedido «mana burn» (ou «manaburn», «eles no sofá», «na sala») → formato **Sofá** (`padroes/sofa/`, `MB-EPNN`). O **Paradoxo V3** só entra quando é pedido pelo nome. Substitui, na escolha por defeito, o «novo padrão dos Reels» de 08/12 e o «prevalece nos episódios novos» de 09/12 10:40; as regras do Paradoxo não mudam.

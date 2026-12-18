@@ -1,0 +1,32 @@
+{
+ "schema": 2,
+ "versao": "MB-EP36 · Seu deck mudou de bracket? (18/12/2026): atualização dos Commander Brackets de 14/12/2026",
+ "chamada": "seu deck mudou de bracket?",
+ "falas": [
+  {"quem": "B", "tags": "[shouting]", "legenda": "Seu deck *não mudou*. Mas o *bracket* dele pode ter mudado!", "tts": "Seu deck não mudou. Mas o bréquet dele pode ter mudado!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "A Wizards atualizou os *Commander Brackets* no dia *14 de dezembro*.", "tts": "A Uízards atualizou os Comânder Bréquets no dia quatorze de dezembro."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Então agora meu deck é *três e meio*?!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Não. São *cinco* faixas: Exhibition, Battlecruiser, *Clash*, *High-Power* e Unlimited.", "tts": "Não. São cinco faixas: Ecsibíshon, Bátel-crúzer, Clésh, Rai-Páuer e Ânlimited."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "Meu deck *3* tem um combo de *duas cartas*!", "tts": "Meu deck três tem um combo de duas cartas!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "No *Clash*, combo de duas cartas *não é esperado*. Esse deck agora é *High-Power*.", "tts": "No Clésh, combo de duas cartas não é esperado. Esse deck agora é Rai-Páuer."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "E o *Griselbrand* voltou! Vou colocar em *qualquer* deck!", "tts": "E o Grízelbrand voltou! Vou colocar em qualquer deck!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Voltou, mas agora é *Game Changer*. A *Sylvan Primordial* também.", "tts": "Voltou, mas agora é Gueim Tchêindjer. A Sílvan Primórdial também."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Peraí. O demônio paga *sete* de vida e compra *sete* cartas?!", "tts": "Peraí. O demônio paga sete de vida e compra sete cartas?!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Lê a carta:* exato. E a Sylvan destrói um *não-criatura* de cada oponente e busca uma *Floresta* por cada um.", "tts": "Lê a carta: exato. E a Sílvan destrói um não-criatura de cada oponente e busca uma Floresta por cada um."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Tá. O que eu tenho que *conferir* no meu deck?"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Game Changers*, *fast mana* da lista, combos de *duas cartas* e *turnos extras*.", "tts": "Gueim Tchêindjers, fést mana da lista, combos de duas cartas e turnos extras."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "*A:* vou revisar meus decks. *B:* vou fingir que não vi essa atualização!"},
+  {"quem": "M", "tags": "[bored]", "legenda": "Comenta aí."}
+ ],
+ "gap": [0, 0.0, -0.06, 0.0, -0.08, 0.02, -0.08, 0.02, -0.08, 0.02, -0.06, 0.02, 0.0, 0.38],
+ "ins": [[2, 0.1], [4, 0.1], [6, 0.1], [8, 0.1], [10, 0.1], [12, 0.1]],
+ "respiro_max": 0.1,
+ "tempo": {"B": 1.1, "M": 1.15},
+ "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+ "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+ "outro": {"scanner": 0, "hold": 2.75},
+ "abertura": {"ate": 0.30},
+ "sfx_flip": [[1, 0.035], [3, 0.035], [5, 0.035], [7, 0.035], [7, 0.5], [9, 0.035], [9, 0.4], [11, 0.035]],
+ "sfx_destaque": [[3, 0.3], [5, 0.5], [7, 0.1], [7, 0.55], [9, 0.1], [9, 0.45], [11, 0.1]],
+ "music": {"file": "musica.mp3", "body_start": 77.2, "slam_src": 126.3, "stop_len": 2.75, "snap": false}
+}
