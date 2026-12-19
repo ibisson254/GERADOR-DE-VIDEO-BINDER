@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 19/12/2026 (09:54 UTC) · MB-VIT03: pauta Sylvan Primordial liberada ao lado do MB-EP36
+- **Contexto:** roteiro do fundador «Sylvan Primordial liberado» (story de 22 s, 19/12/2026 09:50 UTC). `memoria.py pauta --objeto "Sylvan Primordial"` → **BLOQUEADA** por objeto (MB-EP36, EM ANÁLISE, Sylvan Primordial GTC 136).
+- **Fundador (19/12/2026 09:54 UTC, cartão de decisão no projeto claude.ai):** «Liberar, os dois seguem».
+- **Regra só deste episódio:** MB-VIT03 fala do preço e da carta; o MB-EP36 continua com a Sylvan como Game Changer. Sugestão de ordem: MB-EP36 primeiro. Exceções ao formato Vitrine pedidas pelo roteiro (só no MB-VIT03): preço na tela com fonte e data (Draftsim, 16/12/2026), selo LIBERADO e fecho com o scanner real (`comum/outro/outro_binder_916.mp4` inteiro) com a última fala por cima.
+- **Impacto:** só o MB-VIT03. Vozes por autorizar.
+
 ## 18/12/2026 (16:27 Lisboa) · MB-EP36: pauta liberada e roteiro do ChatGPT corrigido
 - **Contexto:** pauta «Seu deck mudou de bracket?» proposta pelo ChatGPT (18/12/2026). `memoria.py pauta` → **BLOQUEADA** por objeto (Sol Ring: MB-EP23, MB-EP30, MB-VIT01, LL-R03; Game Changers: MB-EP25). Com o objeto «Griselbrand; Sylvan Primordial; nova divisão dos cinco brackets» → **LIVRE**.
 - **Fundador (18/12/2026 16:27 Lisboa, projeto claude.ai «Binder Marketing»):** «Prossiga», em resposta à auditoria que propunha liberar a pauta com o objeto sem Sol Ring e aprovar o roteiro corrigido.

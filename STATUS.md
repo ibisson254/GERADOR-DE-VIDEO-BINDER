@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-VIT03 «Liberaram a Sylvan. O preço disparou.» (Mana & Burn · Vitrine, story de 22 s; roteiro do fundador 19/12/2026 09:50 UTC)**: pauta bloqueada pelo MB-EP36 e liberada pelo fundador (DECISOES 19/12). Factos conferidos (Draftsim 16/12: ~US$ 2 → média US$ 14,45; Oracle). Prévia sem voz 20,5 s com scanner real no fim, capa e folha. **Falta o fundador ver a prévia e autorizar as vozes (~110–150 créditos).** Ficha: `manaburn/vitrine/03-sylvan-liberado/ficha.md`.
+
 **MB-EP36 «Seu deck mudou de bracket?» (Mana & Burn · Sofá, pauta do ChatGPT auditada; fundador 18/12/2026 16:27 Lisboa: «Prossiga»)**: atualização dos Commander Brackets de 14/12 (Clash/High-Power, Griselbrand e Sylvan como Game Changers, checklist). Pauta bloqueada por Sol Ring/Game Changers → liberada sem Sol Ring (DECISOES 18/12). Prévia sem voz 52,35 s com fecho, bordas e check_quadro OK, capa e pacote prontos. **Falta o fundador ver a prévia e autorizar as vozes (~1.150 créditos); publicar até 20/12.** Ficha: `manaburn/episodios/ep36_brackets_dezembro/ficha.md`.
 
 **MB-VIT02 «Vitrine #02 · Baniram o elfo» (Mana & Burn · Vitrine, pedido do fundador 17/12/2026 09:19)**: o Pauper baniu o Seeker of Skybreak por causa do Hawkeye's Bow; com Silver Myr + Freed from the Real o infinito continua, no turno 4. Vozes 462 créditos → PUBLICADO por `eventos.py vozes`. Vídeo final 50,27 s, −14,0 LUFS, QC sem problemas. **Falta o fundador ouvir as pronúncias (Silver Myr, Freed from the Real, Pauper, Wizards), publicar, fixar o comentário e escrever a aprovação final.** Ficha: `manaburn/vitrine/02-baniram-o-elfo/ficha.md`.
