@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 19/12/2026 (17:10 Lisboa) · Lisa Marie: fundo desenhado como TESTE no LM-EP02 (não é regra)
+- **Contexto:** brief v2 do LM-EP02 (fundador, 19/12/2026 17:10): piloto sem voz e sem créditos; fundo dos planos da Lisa desenhado no mesmo traço, a partir do `kf2_vinil.png`, desfocado e escurecido, «como teste deste episódio, não como regra».
+- **Aplicação:** a metade superior do kf2 tem a própria Lisa; usou-se a zona sem a personagem (discos e candeeiro), desfoque 8 px, −22 % de luz. Detalhe em `lisa-marie/episodios/lm-ep02_piloto_margaret_organ_kean/ficha.md`.
+- **Impacto:** só o LM-EP02. A filmagem urbana real (21/11/2026) continua a ser o fundo de referência até o fundador decidir depois de ver o piloto.
+
 ## 19/12/2026 (17:08 Lisboa) · Lisa Marie: kit personagem v2 e exceção de vídeo para as inserções-mestre
 - **Contexto:** a 19/12 foi gerada no ElevenLabs (Nano Banana Pro e Seedance 2.5 Flash) a personagem v2 da Lisa: mestre, 4 looks, grande plano 2K com bocas do Rhubarb (A–E; F rejeitada), expressões, 3 key frames e 2 inserções de vídeo de 4 s. Kit em `lisa-marie/kit/personagem_v2/` (commit 65790a9). Arte de IA, não é encomenda de ilustradora.
 - **Fundador (19/12/2026 17:08):** «O que for melhor para o projeto», perante a escolha entre versionar as inserções ou deixá-las fora do Git.

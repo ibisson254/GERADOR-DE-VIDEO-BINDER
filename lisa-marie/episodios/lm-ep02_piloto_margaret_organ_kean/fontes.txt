@@ -1,0 +1,35 @@
+LM-EP02 · fontes e verificação factual (brief §5)
+Consulta: Scryfall API, 19/12/2026 17:24 UTC
+  https://api.scryfall.com/cards/search?q=a:%22Margaret%20Organ-Kean%22&unique=prints&order=released&dir=asc
+  Resultado: 74 impressões (cópia em cartas_scryfall.json).
+
+FACTOS CONFIRMADOS (Scryfall)
+1. Primeiro set: Antiquities, 1994 (04/03/1994): Martyrs of Korlis, Amulet of Kroog, Ivory Tower.
+2. Ilustrações distintas (illustration_id) de 1994 a 1997: 27, em 26 cartas (Dwarven Trader tem duas artes).
+   Até Mirage (1996): 24. → «+20 CARTAS» confirmado (mais de 20).
+3. Última arte nova antes do regresso: Tranquility, Tempest, 14/10/1997 (também Hipparion e Broken Visage, Fifth Edition, 24/03/1997).
+   O brief dizia «Antiquities a Mirage»; o Scryfall mostra arte nova até Tempest (1997). No vídeo: «1994–1997».
+4. Regresso: Lorwyn Eclipsed, lançado a 23/01/2026: Kinsbaile Aspirant (ECL 21) e Sygg's Command (ECL 244; promo 244p).
+   Também em 2026: Thoughtweft's Call e Aquatic Subtlety (Alchemy: Lorwyn Eclipsed, digital, 03/02/2026) e Autumn Willow, Harmony
+   (Mystery Booster Commander Edition, 19/10/2026), arte nova.
+5. Intervalo entre a última arte nova (out/1997) e o regresso (jan/2026): 28 anos e 3 meses (≥ 28 → a regra do brief permite «30 ANOS»;
+   o vídeo usa «QUASE 30 ANOS» no gancho). «30 ANOS DEPOIS» refere-se à Lion's Eye Diamond (1996) → Sygg's Command (2026): exato.
+6. Houve reimpressões das artes dela entre 1997 e 2026 (Anthologies 1998, Classic Sixth 1999, Time Spiral Timeshifted 2006,
+   Masters Edition I–IV 2007–2011, Vintage Masters 2014, Tempest Remastered 2015, The List 2023). → o regresso é «voltou a ilustrar»;
+   a caixa «Aí ela sumiu do Magic» passou a «Aí ela parou de ilustrar Magic.».
+7. Lion's Eye Diamond, Mirage nº 307, lançada 08/10/1996, reserved: true → selo «LISTA RESERVADA» permitido.
+8. Cartas do vídeo (créditos «Illus. Margaret Organ-Kean» impressos em todas): Lion's Eye Diamond (MIR 307), Ivory Tower (ATQ 53),
+   Autumn Willow (HML 83), Tranquility (TMP 261), Sygg's Command (ECL 244).
+
+PONTOS DE PARTIDA DO BRIEF (não usados como fonte final)
+- https://mtg.wiki/page/Margaret_Organ-Kean (mais de 20 cartas; regresso em Lorwyn Eclipsed depois de quase três décadas)
+- https://mtg.wtf/artist/margaret_organ_kean (créditos em Lorwyn Eclipsed)
+- https://magic.wizards.com/en/news/magic-story/planeswalkers-guide-to-lorwyn-eclipsed (lançamento 23/01/2026; data coincide com o Scryfall)
+- manaburn/extras/ep1/legenda.txt (crédito da Lion's Eye Diamond)
+
+LEITURA DA LISA (rotulada no vídeo)
+- «Pra mim? Lenda não se aposenta.» (etiqueta «LEITURA DA LISA»).
+
+NÃO CONFIRMADO / FORA DO EPISÓDIO
+- Porque parou de ilustrar e o que fez entre 1997 e 2026: sem fonte; não se diz.
+- Preço, fotos, vida pessoal e citações da Margaret: fora por regra (brief §5.4).
