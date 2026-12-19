@@ -1,6 +1,6 @@
 # MB-VIT03 · «Liberaram a Sylvan. O preço disparou.» (Mana & Burn · Vitrine, story de 22 s)
 
-- **ID:** MB-VIT03 · **Estado:** EM ANÁLISE (prévia sem voz entregue a 19/12/2026; vozes por autorizar).
+- **ID:** MB-VIT03 · **Estado:** PUBLICADO pela regra de 28/11 (vozes autorizadas pelo fundador a 19/12/2026 10:40 Lisboa: «Coloque o áudio»). Falta publicar e escrever a aprovação final.
 - **Pedido:** fundador, 19/12/2026 09:50 UTC, «Roteiro corrigido (22s)» + «Abra uma produção nova». Roteiro do fundador (SHOWRUNNER §4.3): não se refaz; só ID, pauta, factos e encaixe no motor.
 - **Frente:** Mana & Burn · Vitrine (só a carta + vozes off). Porquê: o roteiro só tem a carta e as falas do Mana e do Burn. **Exceções pedidas pelo roteiro** (só neste episódio): preço na tela com fonte (a Vitrine diz «sem preços»), selo LIBERADO só na capa (R2), e fecho com o scanner real (`comum/outro/outro_binder_916.mp4` inteiro, sem mexer na tela do app) com a fala 5 por cima e a legenda acima do telemóvel.
 - **Originalidade:** `memoria.py pauta` 19/12/2026 → BLOQUEADA por objeto (MB-EP36, Sylvan Primordial GTC 136) → **liberada pelo fundador** (cartão de decisão, 19/12/2026 09:54 UTC: «Liberar, os dois seguem»; `nucleo/DECISOES.md` 19/12/2026). Ângulos diferentes: aqui o preço e o que a carta faz; no MB-EP36 a mudança de bracket. Sugestão: publicar o MB-EP36 primeiro.
@@ -41,8 +41,14 @@
 - **Ficou como estava:** o som de carimbo no quadro 0 (`audio.py`), que agora não tem selo à vista; sai na versão com voz se o fundador quiser.
 - **Pendente do fundador:** fala 3 «um permanente» → «uma permanente» (termo oficial) e a autorização das vozes.
 
+## Versão final com voz (19/12/2026)
+- Vozes: ElevenLabs eleven_v4, flow «Mana & Burn — MB-VIT03 (Liberaram a Sylvan)» (`NnUitSeF2KrbHtf5zs0b`), uma tomada cada. Burn: Talis (`E9a8LlXPNWtyvvSoZzrb`), 59 créditos, 8,6 s. Mana: Erik (`nfiLpQ54jEQninp3nNqL`), 110 créditos, 15,4 s. **Total 169** (estimativa dada: 110–150; o preço do ElevenLabs foi acima do que estimei).
+- Texto das falas igual ao roteiro (fala 3 continua «um permanente»; a troca para «uma permanente» não foi aprovada). Grafia só na voz: «Á», «Bê», «Báinder». Marcas de palavra do ElevenLabs em `audio/words.json`.
+- 1080×1920, 30 fps, **22,43 s**, −14,0 LUFS, −2,0 dBTP, trilha 20,9 dB abaixo da voz na fala. `qc_video.py --frente manaburn --sem-fecho`: só o P1 de pretos 19,87–20,17 s, que é o ponto do fecho BINDER (`qc.json`). O selo continua fora do vídeo (R2); o som de carimbo no quadro 0 ficou.
+- Pronúncias a ouvir: «Báinder», «Magic», «Á / Bê». Não ouvidas nesta sessão.
+
 ## Ficheiros (não versionados)
-`/mnt/project-files/manaburn/vitrine/03-sylvan-liberado/`: `MB_VIT03_PREVIA_SEM_VOZ.mp4` (v1), `MB_VIT03_PREVIA_SEM_VOZ_v2.mp4` (R2), `folha_contacto_previa_v2.png`, `MB_VIT03_CAPA.png`, `MB_VIT03_CAPA_grelha.png`, `folha_contacto_previa.png`.
+`/mnt/project-files/manaburn/vitrine/03-sylvan-liberado/`: `ManaBurn_Vitrine03_Sylvan_Liberado.mp4` (final, 22,43 s), `folha_contacto_final.png`, `MB_VIT03_PREVIA_SEM_VOZ.mp4` (v1), `MB_VIT03_PREVIA_SEM_VOZ_v2.mp4` (R2), `folha_contacto_previa_v2.png`, `MB_VIT03_CAPA.png`, `MB_VIT03_CAPA_grelha.png`, `folha_contacto_previa.png`.
 
 ## Próximo passo
-Fundador vê a prévia e autoriza as vozes → `eventos.py vozes` → render final → QC → aprovação final.
+Fundador ouve as pronúncias, publica (de preferência depois do MB-EP36), fixa o comentário e escreve «Aprovação final: <nome> · <data>» nesta ficha.

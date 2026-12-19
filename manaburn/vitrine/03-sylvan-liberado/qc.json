@@ -1,0 +1,65 @@
+{
+  "video": "ManaBurn_Vitrine03_Sylvan_Liberado.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 22.433333,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 22.433333,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 22.433,
+    "mb": 27.8
+  },
+  "duracao_sem_fecho": 22.43,
+  "lufs": -14.0,
+  "pico_dbtp": -2.0,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      19.87,
+      20.17
+    ]
+  ],
+  "fecho": {
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
+  },
+  "cortes_s": [
+    4.13,
+    7.87,
+    9.8,
+    14.27,
+    14.3,
+    18.33
+  ],
+  "quadros_na_folha": 22,
+  "problemas": [
+    [
+      "P1",
+      "quadros pretos no corpo: 19.87–20.17 s"
+    ]
+  ],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}
