@@ -1,5 +1,5 @@
 """MB-VIT03 «Liberaram a Sylvan» · render 1080×1920, 30 fps. Base: render da MB-VIT02 (formato Vitrine).
-Exceções do roteiro do fundador (19/12/2026): selo LIBERADO, painel de preço com fonte, A/B, e fecho com o scanner real
+Exceções do roteiro do fundador (19/12/2026): painel de preço com fonte, A/B, e fecho com o scanner real
 (comum/outro/outro_binder_916.mp4 inteiro, sem mexer na tela do app; só a legenda da fala 5 no topo, fora do telemóvel).
 Uso: render.py <trabalho> quadros <ini> <fim> <saida.mp4>  |  render.py <trabalho> still <t> <saida.png> ..."""
 import json, math, os, subprocess, sys
@@ -102,7 +102,7 @@ def selo(img, t, cx, cy, esc):
 def preco(img, t, y):
     """painel do preço (Draftsim, 16/12/2026, dados MTGStocks): antes ~US$ 2 → média depois US$ 14,45"""
     ua = ramp(t, EV["p_antes"] - 0.1, 6); ud = ramp(t, EV["p_depois"] - 0.1, 6)
-    lay, d = nova(); d.rounded_rectangle((90, y, 990, y + 330), 24, fill=(14, 14, 16, 235), outline=(60, 64, 72, 255), width=3)
+    lay, d = nova(); d.rounded_rectangle((90, y, 990, y + 380), 24, fill=(14, 14, 16, 235), outline=(60, 64, 72, 255), width=3)
     tc(d, (140, y + 40), "ANTES", F("Geist-Bold", 34), CZ, 0); tc(d, (940, y + 22), "~US$ 2", F("Bangers", 76), BR if t < EV["p_depois"] else CZ, 5, "ra")
     img.alpha_composite(alfa(lay, ua))
     if t >= EV["p_depois"] - 0.1:
@@ -113,6 +113,9 @@ def preco(img, t, y):
         tc(d, (940, y + 118), f"US$ {v:.2f}".replace(".", ","), F("Bangers", 112 if t > EV["p_depois"] + 0.7 else 104), VD, 6, "ra")
         d.text((W / 2, y + 288), "Fonte: Draftsim, 16/12/2026 (gráfico do MTGStocks)", font=F("Geist-Medium", 28), fill=(205, 205, 212, 235), anchor="mm")
         img.alpha_composite(alfa(lay, ud))
+    if t >= EV["p_depois"] + 0.3:  # R2 (19/12): razão do preço (Scryfall: GTC 136 rara; PIO 197 só digital)
+        lay, d = nova(); d.text((W / 2, y + 336), "Rara · só 1 impressão em papel (Gatecrash, 2013)", font=F("Geist-Medium", 28), fill=(205, 205, 212, 235), anchor="mm")
+        img.alpha_composite(alfa(lay, ramp(t, EV["p_depois"] + 0.3, 6)))
 _O = {}
 def outro(i):
     n = min(115, i - round(EV["c_outro"] * FPS)); return Image.open(f"{WK}/outro/{n + 1:03d}.jpg").convert("RGBA")
@@ -143,8 +146,7 @@ def quadro(i):
         if n in (0, 1): img.alpha_composite(Image.new("RGBA", (W, H), CARTA["flash"] + (int(255 * (0.40 if n == 0 else 0.18)),)))
     cy = TOPO + ch + 20
     if u < 0.5: credito(img, cy)
-    if modo == "n" and t < EV["c_preco"]: selo(img, t, W / 2, TOPO + ch * 0.42, 1.0)
-    if modo == "preco": selo(img, t, W / 2, TOPO + ch * 0.42, esc); preco(img, t, int(cy + 82))
+    if modo == "preco": preco(img, t, int(cy + 82))  # R2 (19/12): sem selo sobre a carta (PERFIL 05/12); o selo fica só na capa
     if modo == "fim":
         y2 = int(cy + 80)
         if t >= EV["ab_A"] - 0.05: caixa(img, y2, [("A", VD), (" · ENTRA", BR)], VD, ramp(t, EV["ab_A"] - 0.05, 6))

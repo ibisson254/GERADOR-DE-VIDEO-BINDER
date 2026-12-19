@@ -2,11 +2,11 @@
 
 - **ID:** MB-VIT03 · **Estado:** EM ANÁLISE (prévia sem voz entregue a 19/12/2026; vozes por autorizar).
 - **Pedido:** fundador, 19/12/2026 09:50 UTC, «Roteiro corrigido (22s)» + «Abra uma produção nova». Roteiro do fundador (SHOWRUNNER §4.3): não se refaz; só ID, pauta, factos e encaixe no motor.
-- **Frente:** Mana & Burn · Vitrine (só a carta + vozes off). Porquê: o roteiro só tem a carta e as falas do Mana e do Burn. **Exceções pedidas pelo roteiro** (só neste episódio): preço na tela com fonte (a Vitrine diz «sem preços»), selo LIBERADO, e fecho com o scanner real (`comum/outro/outro_binder_916.mp4` inteiro, sem mexer na tela do app) com a fala 5 por cima e a legenda acima do telemóvel.
+- **Frente:** Mana & Burn · Vitrine (só a carta + vozes off). Porquê: o roteiro só tem a carta e as falas do Mana e do Burn. **Exceções pedidas pelo roteiro** (só neste episódio): preço na tela com fonte (a Vitrine diz «sem preços»), selo LIBERADO só na capa (R2), e fecho com o scanner real (`comum/outro/outro_binder_916.mp4` inteiro, sem mexer na tela do app) com a fala 5 por cima e a legenda acima do telemóvel.
 - **Originalidade:** `memoria.py pauta` 19/12/2026 → BLOQUEADA por objeto (MB-EP36, Sylvan Primordial GTC 136) → **liberada pelo fundador** (cartão de decisão, 19/12/2026 09:54 UTC: «Liberar, os dois seguem»; `nucleo/DECISOES.md` 19/12/2026). Ângulos diferentes: aqui o preço e o que a carta faz; no MB-EP36 a mudança de bracket. Sugestão: publicar o MB-EP36 primeiro.
 
 ## Gancho (7 campos)
-1. Quadro 0: Sylvan inteira, aura verde a 100 %, selo LIBERADO · 14/12. 2. Objeto: a carta. 3. Ação: carimbo + boom no quadro 0. 4. Som: boom + carimbo. 5. Até 3 s: «LIBERADO 14/12 · O PREÇO DISPAROU.». 6. Promessa: quanto subiu e porquê. 7. Pagamento: US$ 14,45 aos ~4,7 s.
+1. Quadro 0: Sylvan inteira e limpa, aura verde a 100 % (o selo saiu do vídeo na R2; fica na capa). 2. Objeto: a carta. 3. Ação: carimbo + boom no quadro 0. 4. Som: boom + carimbo. 5. Até 3 s: «LIBERADO 14/12 · O PREÇO DISPAROU.». 6. Promessa: quanto subiu e porquê. 7. Pagamento: US$ 14,45 aos ~4,7 s.
 
 ## Roteiro (fundador; vozes das falas 4 e 5 escolhidas aqui: o roteiro não as dizia)
 | # | Tempo (prévia) | Voz | Tela | Fala |
@@ -22,6 +22,7 @@
 |---|---|---|---|
 | Sylvan Primordial desbanida no Commander a 14/12/2026 | facto | Draftsim (abaixo); Wizards, anúncio de Commander de 14/12/2026 (já usado no MB-EP36) | 14/12/2026 |
 | «valued around $2 four days ago» → média US$ 14,45 depois | dado de terceiros | https://draftsim.com/mtg-griselbrand-unban-price-spike/ (gráfico do MTGStocks) | 16/12/2026 |
+| Rara; só uma impressão em papel (GTC 136, 2013); a PIO 197 é só digital (MTGO) | facto | Scryfall API `cards/search?q=!"Sylvan Primordial"&unique=prints` | 19/12/2026 |
 | Texto: {5}{G}{G}, 6/8, alcance; ao entrar destrói, de cada oponente, uma permanente não criatura e busca florestas | facto | Scryfall API, GTC 136 | 19/12/2026 |
 
 **Limitações dos preços:** o mesmo artigo do Draftsim diz +834 %, o que não bate com ~US$ 2 → 14,45 (seria ~620 %): não se usa a percentagem. MTGRocks (15/12, TCGplayer) dá US$ 2,96 → 14,99; Scryfall a 19/12 dá US$ 16,37 (GTC). «Quatorze agora» é a média do Draftsim de 16/12, não o preço do dia; na tela diz «MÉDIA DEPOIS» com a data da fonte.
@@ -32,8 +33,16 @@
 - Vozes: Burn = Talis, Mana = Erik (`series.yaml`). Burn 80 caracteres, Mana 182; estimativa **~110–150 créditos** (uma geração por personagem). Só com autorização do fundador.
 - Pronúncias a ouvir: «BINDER» (grafia fonética «Báinder» só na voz, se preciso).
 
+## Revisão de direção
+### R2 · 19/12/2026 10:35 UTC (ordem de revisão do fundador sobre a prévia d4295b8) → prévia v2
+- **P1 resolvido:** sem selo sobre a carta em nenhum quadro (`manaburn/PERFIL.md`, 05/12: selos sobre a carta proibidos). Saíram as chamadas `selo(...)` dos modos `n` (0–3,46 s) e `preco` (3,46–6,73 s). O gancho escrito «LIBERADO 14/12 · O PREÇO DISPAROU.» fica; o selo fica só na capa. Conferido nos quadros 0; 1,5; 3,3; 4,0; 5,5.
+- **P2 feito:** linha «Rara · só 1 impressão em papel (Gatecrash, 2013)» por baixo da fonte no painel de preço (Geist-Medium 28, entra a ~5,0 s e fica até ao corte das 6,73 s); painel 330 → 380 px, acaba em y 1580.
+- **Invariantes:** falas, tempos, carta, aura, punch-ins, A/B, fecho e trilha iguais; 20,50 s; −14,1 LUFS, −1,5 dBTP; QC igual à v1 (o P1 de pretos 18,07–18,37 s é o fecho BINDER). `qc_previa_v2.json`.
+- **Ficou como estava:** o som de carimbo no quadro 0 (`audio.py`), que agora não tem selo à vista; sai na versão com voz se o fundador quiser.
+- **Pendente do fundador:** fala 3 «um permanente» → «uma permanente» (termo oficial) e a autorização das vozes.
+
 ## Ficheiros (não versionados)
-`/mnt/project-files/manaburn/vitrine/03-sylvan-liberado/`: `MB_VIT03_PREVIA_SEM_VOZ.mp4`, `MB_VIT03_CAPA.png`, `MB_VIT03_CAPA_grelha.png`, `folha_contacto_previa.png`.
+`/mnt/project-files/manaburn/vitrine/03-sylvan-liberado/`: `MB_VIT03_PREVIA_SEM_VOZ.mp4` (v1), `MB_VIT03_PREVIA_SEM_VOZ_v2.mp4` (R2), `folha_contacto_previa_v2.png`, `MB_VIT03_CAPA.png`, `MB_VIT03_CAPA_grelha.png`, `folha_contacto_previa.png`.
 
 ## Próximo passo
 Fundador vê a prévia e autoriza as vozes → `eventos.py vozes` → render final → QC → aprovação final.
