@@ -7,7 +7,7 @@ Verifica o que a máquina consegue verificar, sem alterar nada:
   A. series.yaml: todos os caminhos referidos existem (perfil, identidade, técnico, trilhas, referência, fecho).
   B. Sintaxe de todos os .py do repositório.
   C. Imports locais em falta (módulos do estúdio citados mas sem ficheiro ao lado).
-  D. Vídeos versionados fora da exceção do fecho (constituição §7: nunca commitar renders).
+  D. Vídeos versionados fora das exceções (fecho; inserções-mestre da Lisa, 19/12/2026) (constituição §7: nunca commitar renders).
   E. Ligações internas quebradas nos .md (apenas caminhos relativos para dentro do repositório).
   F. Padrões de segredos (chaves API, tokens) em ficheiros de texto. Nunca imprime o valor.
 
@@ -114,7 +114,8 @@ def main():
     for p in ficheiros:
         if p.suffix.lower() in {".mp4", ".mov", ".avi", ".mkv", ".webm"}:
             r = rel(p, raiz)
-            if r != "comum/outro/outro_binder_916.mp4":
+            # Exceções: o fecho de marca e as inserções-mestre do kit da Lisa (DECISOES 19/12/2026)
+            if r != "comum/outro/outro_binder_916.mp4" and not r.startswith("lisa-marie/kit/personagem_v2/insercoes/"):
                 add("P1", f"vídeo versionado fora da exceção do fecho: {r}")
 
     # E · ligações internas nos .md

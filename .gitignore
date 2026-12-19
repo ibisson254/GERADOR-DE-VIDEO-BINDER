@@ -48,3 +48,6 @@ lambe-lambe/kit_carrossel/fontes/
 # Expedição BINDER: PNG das cartas (descarregar com expedicao/template/baixar_cartas.py)
 expedicao/*/cards/*.png
 oraculo/episodios/*/voz*.mp3
+
+# Exceção: inserções-mestre do kit da Lisa Marie (nucleo/DECISOES.md, 19/12/2026), não são renders
+!lisa-marie/kit/personagem_v2/insercoes/*.mp4

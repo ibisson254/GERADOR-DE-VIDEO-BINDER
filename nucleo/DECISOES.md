@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 19/12/2026 (17:08 Lisboa) · Lisa Marie: kit personagem v2 e exceção de vídeo para as inserções-mestre
+- **Contexto:** a 19/12 foi gerada no ElevenLabs (Nano Banana Pro e Seedance 2.5 Flash) a personagem v2 da Lisa: mestre, 4 looks, grande plano 2K com bocas do Rhubarb (A–E; F rejeitada), expressões, 3 key frames e 2 inserções de vídeo de 4 s. Kit em `lisa-marie/kit/personagem_v2/` (commit 65790a9). Arte de IA, não é encomenda de ilustradora.
+- **Fundador (19/12/2026 17:08):** «O que for melhor para o projeto», perante a escolha entre versionar as inserções ou deixá-las fora do Git.
+- **Decisão:** as inserções em `lisa-marie/kit/personagem_v2/insercoes/` são assets-mestre do kit (como o fecho), não renders de episódio. Abre-se uma exceção só para essa pasta no `.gitignore` e em `validar_repo.py`. A regra «nunca versionar renders» continua igual.
+- **Impacto:** a regra vale só para esta pasta; qualquer vídeo novo do kit exige uma decisão nova. A personagem v2 é a base do LM-EP02; a aprovação como personagem-mestre oficial continua pendente do veredito do fundador sobre o piloto.
+
 ## 19/12/2026 (09:54 UTC) · MB-VIT03: pauta Sylvan Primordial liberada ao lado do MB-EP36
 - **Contexto:** roteiro do fundador «Sylvan Primordial liberado» (story de 22 s, 19/12/2026 09:50 UTC). `memoria.py pauta --objeto "Sylvan Primordial"` → **BLOQUEADA** por objeto (MB-EP36, EM ANÁLISE, Sylvan Primordial GTC 136).
 - **Fundador (19/12/2026 09:54 UTC, cartão de decisão no projeto claude.ai):** «Liberar, os dois seguem».
