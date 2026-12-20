@@ -1,0 +1,12 @@
+Qual é a sua cor? Comenta e marca o amigo que joga de azul.
+
+O que cada carta diz (Oracle, Scryfall, 20/12/2026):
+Branco · Elesh Norn, Grand Cenobite: as outras criaturas de quem a controla ganham +2/+2; as dos oponentes ganham −2/−2. Só morre quem tem resistência 2 ou menos.
+Azul · Jin-Gitaxias, Core Augur (custa 10): no início da etapa final de quem a controla, compra sete cartas. A mão máxima de cada oponente cai sete: de 7 para 0, e no fim do turno ele descarta o que sobrou.
+Preto · Griselbrand: «Pague 7 de vida: compre sete cartas». Tem voar e vínculo com a vida: 7 de dano causado = 7 de vida de volta.
+Vermelho · Ball Lightning: 6/1 com atropelar e ímpeto. No início da etapa final, é sacrificado.
+Verde · Ghalta, Primal Hunger: 12/12 com atropelar. Custa {X} a menos, onde X é o poder total das suas criaturas; o desconto só tira mana genérica, então nunca sai por menos de duas manas verdes.
+
+Putômetro da TV SAL: Salt Score do Jin-Gitaxias no EDHREC = 2,50 em 4 → 2,50 ÷ 4 = 63% (json.edhrec.com, 20/12/2026). É o mais alto dos cinco.
+
+Repare no relógio da TV SAL: tem um número ali que não está por acaso.

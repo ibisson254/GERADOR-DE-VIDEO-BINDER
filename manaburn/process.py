@@ -69,7 +69,9 @@ def level(seg, target=0.11):
 burn = [level(x) for x in burn]; mana = [level(x) for x in mana]
 order = []
 for k in range(len(TEXT['B'])):
-    order.append(('B', burn[k], TEXT['B'][k])); order.append(('M', mana[k], TEXT['M'][k]))
+    order.append(('B', burn[k], TEXT['B'][k]))
+    if k < len(TEXT['M']):   # MB-EP37: o Burn pode fechar (uma fala a mais)
+        order.append(('M', mana[k], TEXT['M'][k]))
 
 t = 0.35; lines = []
 for i, (who, seg, txt) in enumerate(order):

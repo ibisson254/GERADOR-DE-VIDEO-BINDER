@@ -1,0 +1,31 @@
+{
+ "schema": 2,
+ "versao": "MB-EP37 · Qual é a sua cor? Isso explica muita coisa! (20/12/2026): cinco cores, cinco cartas, cinco tipos de chato na mesa",
+ "chamada": "qual é a sua cor?",
+ "falas": [
+  {"quem": "B", "tags": "[shouting]", "legenda": "*Cinco* cores, *cinco* tipos de chato na mesa. Começa pelo *branco*: a Elesh Norn mata o seu time *inteiro*!", "tts": "Cinco cores, cinco tipos de chato na mesa. Começa pelo branco: a Élesh Nórn mata o seu time inteiro!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Lê a carta.* As suas perdem *dois*, as dele ganham *dois*. Regra igual pra todo mundo… *menos pra ele*.", "tts": "Lê a carta. As suas perdem dois, as dele ganham dois. Regra igual pra todo mundo... menos pra ele."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "*Azul!* *Dez* manas no Jin-Gitaxias só pra comprar *sete* cartas. Que desperdício!", "tts": "Azul! Dez manas no Djin Guitáxias só pra comprar sete cartas. Que desperdício!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "E a *sua* mão máxima vira *zero*. Ele compra sete, *você descarta tudo*.", "tts": "E a sua mão máxima vira zero. Ele compra sete, você descarta tudo."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "*Preto!* O Griselbrand paga *sete* de vida pra comprar sete. Ele vai se *matar*!", "tts": "Preto! O Grízelbrand paga sete de vida pra comprar sete. Ele vai se matar!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Tem *vínculo com a vida*. Bateu, recuperou. Ele não paga o preço. Ele *parcela*.", "tts": "Tem vínculo com a vida. Bateu, recuperou. Ele não paga o preço. Ele parcela."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "*Vermelho!* Ball Lightning, *seis* de dano toda rodada. Esse é o *meu povo*!", "tts": "Vermelho! Ból Láitinin, seis de dano toda rodada. Esse é o meu povo!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Uma* rodada. No fim do turno, *sacrifica*. Ele não tem plano pro turno seguinte. *Nem a criatura.*", "tts": "Uma rodada. No fim do turno, sacrifica. Ele não tem plano pro turno seguinte. Nem a criatura."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "*Verde!* Ghalta custa *doze* manas. Ninguém tem doze manas!", "tts": "Verde! Gálta custa doze manas. Ninguém tem doze manas!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Custa *X a menos*, X é o poder das suas criaturas. Pro verde, a solução de bicho grande é… *bicho maior*.", "tts": "Custa xis a menos, xis é o poder das suas criaturas. Pro verde, a solução de bicho grande é... bicho maior."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Agora seja sincero: qual dessas cores é a *sua*?"},
+  {"quem": "M", "tags": "[bored]", "legenda": "E qual dos seus amigos precisa *assistir a isso*?"},
+  {"quem": "B", "tags": "[shouting]", "legenda": "Manda pra ele. Principalmente se ele jogar de *azul*!"}
+ ],
+ "gap": [0, 0.02, -0.06, 0.02, -0.08, 0.02, -0.08, 0.02, -0.08, 0.02, -0.06, 0.02, 0.0],
+ "ins": [],
+ "respiro_max": 0.1,
+ "tempo": {"B": 1.1, "M": 1.15},
+ "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+ "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+ "outro": {"scanner": 0, "hold": 2.75},
+ "abertura": {"ate": 0.38},
+ "sfx_flip": [[1, 0.035], [1, 0.55], [3, 0.035], [3, 0.55], [5, 0.035], [5, 0.55], [7, 0.035], [7, 0.55], [9, 0.035], [9, 0.55], [11, 0.035]],
+ "sfx_destaque": [[1, 0.12], [3, 0.12], [5, 0.12], [7, 0.12], [9, 0.12]],
+ "music": {"file": "musica.mp3", "body_start": 77.2, "slam_src": 126.3, "stop_len": 3.3, "snap": false}
+}

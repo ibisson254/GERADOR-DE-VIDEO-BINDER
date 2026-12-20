@@ -28,3 +28,4 @@
 | 30/11/2026 | Mana & Burn · Ep. 24 (Seis caíram. Dois escaparam.) | relógio da TV SAL em "06:02" = seis cartas caíram, duas escaparam (anúncio de 30/11/2026) | canto inferior direito da TV, em todos os planos da TV |
 | 04/12/2026 | Mana & Burn · Ep. 25 (Paga um?) | relógio da TV SAL em "14:12" = data do Commander Check-In (14/12/2026) | canto inferior direito da TV, em todos os planos da TV |
 | 18/12/2026 | Mana & Burn · Ep. 36 (Seu deck mudou de bracket?) | relógio da TV SAL em "07:07" = Griselbrand: paga 7 de vida, compra 7 cartas | canto inferior direito da TV, em todos os planos da TV |
+| 20/12/2026 | Mana & Burn · Ep. 37 (Qual é a sua cor?) | relógio da TV SAL em "07:10" = o Jin-Gitaxias, Core Augur compra 7 cartas e custa 10 | canto inferior direito da TV, em todos os planos da TV |

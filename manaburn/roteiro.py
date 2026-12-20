@@ -73,8 +73,9 @@ def carrega(path='episode.json'):
         e['falas'] = falas
     for f in e['falas']:
         f['tts_final'] = ((f.get('tags') or '') + ' ' + fonetico(f.get('tts') or f['legenda'])).strip()
-    if len(e['B']) != len(e['M']):
-        raise SystemExit('o Burn e o Mana precisam do mesmo número de falas')
+    # MB-EP37 (20/12/2026, DECISOES): o Burn pode fechar o episódio (uma fala a mais que o Mana)
+    if len(e['B']) - len(e['M']) not in (0, 1):
+        raise SystemExit('o Burn e o Mana precisam do mesmo número de falas (ou o Burn com uma a mais, a fechar)')
     if len(e.get('gap', [])) not in (0, len(e['falas'])):
         raise SystemExit(f'gap tem {len(e["gap"])} valores para {len(e["falas"])} falas')
     return e

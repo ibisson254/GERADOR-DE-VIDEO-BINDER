@@ -2,6 +2,13 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 20/12/2026 (19:17 UTC) · MB-EP37: pauta liberada (Griselbrand, Elesh Norn) e três exceções ao molde MB-EP11
+- **Contexto:** roteiro v1 do fundador «Qual é a sua cor? Isso explica muita coisa!» (20/12/2026 19:15 UTC): cinco cores, cinco cartas (Elesh Norn, Grand Cenobite; Jin-Gitaxias, Core Augur; Griselbrand; Ball Lightning; Ghalta, Primal Hunger). `memoria.py pauta` → **BLOQUEADA** por objeto: Griselbrand (MB-EP36, EM ANÁLISE, ângulo dos brackets) e Elesh Norn (LL-ART12, LL-ART04, LL-R02).
+- **Fundador (20/12/2026 19:17 UTC, cartão de decisão no projeto claude.ai «Binder_original»):** «Liberar como está».
+- **Regra só deste episódio:** 13 falas em vez de 14, o Burn fecha («Manda pra ele. Principalmente se ele jogar de azul!») em vez do «Comenta aí» do Mana; pergunta final de cinco respostas em vez de A/B (1.ª linha do comentário fixado: «Qual é a sua cor? Comenta e marca o amigo que joga de azul.»); cinco cartas em vez de uma carta vilã. Sugestão de ordem: MB-EP36 antes do MB-EP37.
+- **Motor:** `manaburn/roteiro.py` e `manaburn/process.py` passam a aceitar uma fala a mais do Burn (a última); com o mesmo número de falas nada muda (regressão do MB-EP36: `data.js` e `trilha_final.wav` iguais byte a byte). O fecho do Burn pede `music.stop_len` maior que a sua última fala (3,3 s no MB-EP37).
+- **Impacto:** só o MB-EP37. O molde MB-EP11 continua o padrão do Sofá. Vozes por autorizar.
+
 ## 19/12/2026 (17:10 Lisboa) · Lisa Marie: fundo desenhado como TESTE no LM-EP02 (não é regra)
 - **Contexto:** brief v2 do LM-EP02 (fundador, 19/12/2026 17:10): piloto sem voz e sem créditos; fundo dos planos da Lisa desenhado no mesmo traço, a partir do `kf2_vinil.png`, desfocado e escurecido, «como teste deste episódio, não como regra».
 - **Aplicação:** a metade superior do kf2 tem a própria Lisa; usou-se a zona sem a personagem (discos e candeeiro), desfoque 8 px, −22 % de luz. Detalhe em `lisa-marie/episodios/lm-ep02_piloto_margaret_organ_kean/ficha.md`.
