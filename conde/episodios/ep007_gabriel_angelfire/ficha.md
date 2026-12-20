@@ -1,7 +1,7 @@
 # Ficha · Conde de Manaforte · CM-EP007 · Gabriel Angelfire: o anjo que não parece ter pressa
 
-**Estado: EM PRODUÇÃO.** Prévia sem voz a 19/12/2026 (~18h25 UTC). Falta o fundador ver a prévia e a tabela «Alterações ao roteiro de origem» e autorizar a voz (uma geração; referência do EP006: 832 créditos).
-Scripts: `conde/montar_ep007.py` (copiado de `montar_ep006.py`: abertura de objeto, mistura com o fundo 26 dB abaixo da voz, fecho), `conde/ep007/tempos_previa.py` (só prévia). Dados: `conde/ep007/`. Para a voz: copiar `encurtar_narracao_ep006.py` → `_ep007.py` (trocar a pasta).
+**Estado: PUBLICADO (regra de 28/11: vozes autorizadas).** Prévia sem voz a 19/12/2026 (~18h25 UTC). Voz autorizada pelo fundador a 20/12/2026 19:18 UTC, chat do projeto: «Coloque a voz no episódio do conde feito pô último» (o ano 1994 seguiu sem objeção). Render final 20/12 ~19h35 UTC. Falta publicar, ouvir a pronúncia e a «Aprovação final».
+Scripts: `conde/montar_ep007.py` (copiado de `montar_ep006.py`: abertura de objeto, mistura com o fundo 26 dB abaixo da voz, fecho), `conde/ep007/tempos_previa.py` (só prévia). Dados: `conde/ep007/`. Voz: `conde/encurtar_narracao_ep007.py` (atempo 1,15, pausas-alvo).
 
 ## Identificação
 - ID: CM-EP007 · Série: Conde de Manaforte · O Tribunal Estético · processo nº 007
@@ -45,7 +45,7 @@ Scripts: `conde/montar_ep007.py` (copiado de `montar_ep006.py`: abertura de obje
 
 Revisão narrativa (§4.2): a fórmula da bíblia está completa (abertura, nome, análise séria, insolência, facto, ferroada, veredito, fecho); duração estimada 45,8 s + fecho (referência 42–48 s); sem P1 de tom ou estrutura. Nota sem correção: «composição» aparece duas vezes seguidas na análise; fica, por ser estilo do roteiro aprovado.
 
-## Roteiro (para a voz, à espera de autorização)
+## Roteiro definitivo (voz gerada a 20/12/2026)
 1. **Abertura** · Meus caros apreciadores do duvidoso... O Tribunal recebe hoje um réu de 1994. Gabriel Angelfire.
 2. **Análise séria** · Observem: as asas abertas, a espada atravessando a composição e a figura central, sentada, quase contemplativa. Há uma solenidade interessante nesta composição.
 3. **A insolência** · Mas, senhores... estamos diante de um anjo de guerra ou de alguém aguardando o início da cerimônia?
@@ -56,11 +56,11 @@ Revisão narrativa (§4.2): a fórmula da bíblia está completa (abertura, nome
 
 100 palavras; narração estimada 44,5 s (`ep007/tempos_previa.py`, calibração do EP004).
 
-### Texto a enviar ao TTS (proposta; 1 geração, só com autorização)
+### Texto enviado ao TTS (1 geração, 20/12/2026)
 ```
 [calm, dry, aristocratic] Meus caros apreciadores do duvidoso... [pause] O Tribunal recebe hoje um réu de mil novecentos e noventa e quatro. Gabriél Êinjelfáier. [pause] Observem: as asas abertas, a espada atravessando a composição e a figura central, sentada, quase contemplativa. Há uma solenidade interessante nesta composição. [pause] [slow] Mas, senhores... estamos diante de um anjo de guerra... ou de alguém aguardando o início da cerimônia? [pause] Sua habilidade permite escolher, a cada manutenção, entre voar, iniciativa, atropelar ou rêmpeidj três. [pause] Sete manas, quatro possibilidades de combate... [deadpan] e o cavalheiro encontrou tempo para se sentar. [pause] Parecer: obra notável. A batalha pode esperar. [deadpan] A pose, aparentemente, não. [pause] Qual réu o Tribunal julga a seguir?
 ```
-Voz «Conde de Manaforte» (bbnQVGWT7UMdmoK4URLr), eleven_v4. Legendas com a grafia real (Gabriel Angelfire, 1994, rampage 3).
+Voz «Conde de Manaforte» (bbnQVGWT7UMdmoK4URLr), eleven_v4, **1 geração, 405 créditos**; flow ElevenLabs «Conde Ep007 · Gabriel Angelfire» (ugvvGVZmGqZtYRQ8rKbU), geração rFGRmkeFa4bRXyZyZfCi. Take bruto 58,4 s → narração 47,1 s. Tempos por palavra: alinhamento do próprio TTS (`ep007/audio/words_raw.json`). Pipeline: `cd conde/ep007/audio && python3 ../../encurtar_narracao_ep007.py` → `python3 conde/montar_ep007.py`. Legendas com a grafia real (Gabriel Angelfire, 1994, rampage 3); texto final = roteiro palavra a palavra.
 
 ## Camadas
 | Camada | No episódio |
@@ -69,7 +69,7 @@ Voz «Conde de Manaforte» (bbnQVGWT7UMdmoK4URLr), eleven_v4. Legendas com a gra
 | Interpretação | «quase contemplativa», «solenidade», «anjo de guerra ou… cerimônia?», «encontrou tempo para se sentar», «obra notável», «a pose não pode esperar» |
 | Facto | ano, coleção, nº, artista, custo e texto Oracle (Scryfall) |
 
-## Plano visual (prévia, tempos estimados)
+## Plano visual (tempos da prévia; no final tudo ~+2,5 s depois do 1.º bloco)
 | # | Trecho | Execução |
 |---|---|---|
 | 0 | 0–2,8 s | abertura de objeto: obra inteira, lupa nas pernas, «RÉU · 1994» + «Um anjo de guerra… sentado?»; recua para o Tribunal |
@@ -81,26 +81,34 @@ Voz «Conde de Manaforte» (bbnQVGWT7UMdmoK4URLr), eleven_v4. Legendas com a gra
 | 6 | 36,6–42,2 s | carta; «OBRA NOTÁVEL» na margem; arte destacada em «batalha», pernas em «pose» |
 | 7 | 42,2–45,8 s | Conde + «PARECER EMITIDO» + «Qual réu o Tribunal julga a seguir?»; depois `outro_binder_916.mp4` |
 
-## Controlo de qualidade (prévia sem voz, 19/12/2026)
+## Controlo de qualidade (ficheiro final, 20/12/2026)
 | Critério | Resultado |
 |---|---|
-| `qc_video.py --frente conde` | só o P1 de loudness (−23,1 LUFS): esperado na prévia muda (música no nível de ducking); a final normaliza a −14 |
-| Formato | 1080×1920, 30 fps, H.264 + AAC; 45,8 s + fecho = 49,67 s |
-| Fecho oficial | presente a partir de 45,8 s (dif. 0,06) |
-| Carta e arte inteiras, sem corte lateral | conferido na folha de contacto (1 quadro/s) |
-| Texto sobre a ilustração | nenhum: pergunta e carimbos no papel; na arte só elipses, seta, lupa e inserto do Conde na areia à esquerda (longe do rosto, das pernas e da assinatura «Gelon») |
-| Retenção | quadro 0 com a obra e a pergunta; mudança visual ≤ 3 s em todo o corpo; som no carimbo do quadro 0, em OBRA NOTÁVEL e PARECER EMITIDO |
-| Pagamento do gancho | ~12,1 s «sentada» (estimado); confirma-se com a voz |
+| `qc_video.py --frente conde` | sem problemas mensuráveis (`conde/ep007/qc.json`) |
+| Formato | 1080×1920, 30 fps, H.264 + AAC; 48,4 s + fecho = 52,27 s |
+| Loudness | −14,0 LUFS, pico −1,2 dBTP. O teto de pico deixava −15,1 LUFS; `montar_ep007.py` passou a usar um limitador só nos picos (−1,5 dBFS) em vez de baixar o ganho |
+| Voz/fundo | 24,8 dB (mediana) durante a fala; p10 15,6 dB; fundo sobe 8,4 dB nas pausas (`ep007/audio/mix_medidas.json`) |
+| Fecho oficial | presente a partir de 48,4 s (dif. 0,06) |
+| Carta e arte inteiras, sem corte lateral | conferido na folha de contacto final (1 quadro/s) |
+| Texto sobre a ilustração | nenhum: pergunta e carimbos no papel; na arte só elipses, seta, lupa e inserto do Conde na areia à esquerda (longe da assinatura «Gelon») |
+| Legendas | dentro da zona segura; texto igual ao roteiro |
+| Retenção | quadro 0 com a obra, a lupa nas pernas e «Um anjo de guerra… sentado?»; mudança visual ≤ 3 s; som no carimbo do quadro 0, em OBRA NOTÁVEL e PARECER EMITIDO |
+| Pagamento do gancho | ~15 s «sentada» (elipse nas pernas); ~29–32 s as quatro escolhas; ~39 s «tempo para se sentar» |
+| Pronúncia | não conferida de ouvido («Gabriel Angelfire», «rampage»): o fundador ouve antes de publicar |
 
-Rubrica prevista: Relevância 4 · Impacto 4 · Clareza 5 · Curiosidade 4 · Pagamento 4 · Identidade 5.
+Rubrica medida (folha de contacto sem som): Relevância 4 · Impacto 4 · Clareza 5 · Curiosidade 4 · Pagamento 4 · Identidade 5.
 
-## Ficheiros
-- Prévia: `/mnt/project-files/conde/cm-ep007/CM_EP007_PREVIA_SEM_VOZ.mp4` (não versionada; recria-se com `python3 conde/montar_ep007.py`).
-- Folha de contacto da prévia: `/mnt/project-files/conde/cm-ep007/CM_EP007_folha_contacto_previa.png`.
+## Ficheiros finais
+- Vídeo: `/mnt/project-files/conde/cm-ep007/CM_EP007_GABRIEL_ANGELFIRE_FINAL.mp4` (não versionado; recria-se com `python3 conde/montar_ep007.py` a partir de `ep007/audio/narracao_raw.mp3` do flow ElevenLabs).
 - Capa: `/mnt/project-files/conde/cm-ep007/CM_EP007_CAPA.png` (+ `_grelha.png`): `capa_cm.py --arte ep007/art.jpg --ano 1994 --frase "Cadê a batalha?" --foco CONTEMPLATIVO --expressao desconfiado --processo 7`.
+- Folha de contacto final: `/mnt/project-files/conde/cm-ep007/CM_EP007_folha_contacto_final.png`; prévia muda: `CM_EP007_PREVIA_SEM_VOZ.mp4`.
 
 ## Pacote de publicação
-`legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `fontes.md` nesta pasta. O texto alternativo descreve a prévia; confere-se depois do render final.
+`legenda.txt`, `comentario_fixado.txt`, `texto_alternativo.txt`, `fontes.md` nesta pasta. O texto alternativo foi conferido no render final.
+
+## Depois de publicar
+- Métrica principal: envios, respostas à pergunta e guardados; comparar reproduções em 7 dias com o CM-EP005 (289).
+- Aprovação final: (fundador escreve «Aprovação final: <nome> · <data>») → `python3 comum/ferramentas/eventos.py concluir CM-EP007 --qc conde/ep007/qc.json`.
 
 ## Handoff
-19/12/2026 ~18h30 UTC. Feito: pauta livre, factos no Scryfall (ano corrigido para 1994), revisão §4.3, motor `montar_ep007.py`, prévia sem voz 49,67 s, capa e pacote. Falta: fundador ver a prévia e a tabela de alterações e autorizar a voz → gerar (1 geração), `encurtar_narracao_ep007.py`, render final, QC, `eventos.py vozes CM-EP007`, entregar.
+20/12/2026 ~19h40 UTC. Feito: pauta livre, factos (1994), revisão §4.3, prévia, voz (405 créditos, 1 geração), render final 52,27 s com QC sem problemas, capa e pacote; registo PUBLICADO por `eventos.py vozes`. Falta: o fundador ouvir a pronúncia, publicar, fixar o comentário e escrever a aprovação final. A/B do EP006 continua aberto.

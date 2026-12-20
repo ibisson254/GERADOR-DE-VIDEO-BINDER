@@ -266,7 +266,7 @@ def credit(d, dy=0):
         d.text((W // 2, STAGE_Y + STAGE_H + 24 + i * 29 + dy), ln, font=F_CRED, fill=GREY, anchor="mm")
 
 # ------------------------------------------------------------------ legendas
-KEY = {"Angelfire.", "sentada,", "contemplativa.", "guerra", "cerimônia?", "voar,", "iniciativa,", "atropelar", "3.", "Sete", "quatro", "sentar.", "notável.", "esperar.", "não.", "réu"}
+KEY = {"Angelfire.", "sentada,", "contemplativa.", "guerra...", "cerimônia?", "voar,", "iniciativa,", "atropelar", "3.", "Sete", "quatro", "sentar.", "notável.", "esperar.", "não.", "réu"}
 
 def chunks():
     out, cur = [], []
@@ -325,7 +325,7 @@ T_SENT = wt("sentada,") - 0.05
 T_SOLENE = wt("Há") - 0.1
 T_MAS = wt("Mas,") - 0.1                  # a insolência
 T_ANJO = wt("anjo") - 0.05
-T_GUERRA = wt("guerra") - 0.05
+T_GUERRA = wt("guerra...") - 0.05
 T_SOLID = wt("solenidade") - 0.05
 T_CADA = wt("cada", 1) - 0.05
 T_ALGUEM = wt("alguém") - 0.05
@@ -655,8 +655,9 @@ def build_audio(path):
     log = subprocess.run(["ffmpeg", "-hide_banner", "-i", tmp, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     import re
     i_lufs = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1]); tp = float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", log)[-1])
-    g = min(-14.0 - i_lufs, -1.5 - tp)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"volume={g:.2f}dB", "-ar", str(SR), "-ac", "2", path], check=True)
+    g = -14.0 - i_lufs      # Ep. 007: o teto de pico deixava -15,1 LUFS; um limitador só nos picos (-1,5 dBFS) leva a -14
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"volume={g:.2f}dB,alimiter=limit=0.84:attack=2:release=60:level=disabled",
+                    "-ar", str(SR), "-ac", "2", path], check=True)
     # medição: voz vs fundo durante a fala, em janelas de 50 ms com voz presente
     if not PREVIA:
         W_ = int(0.05 * SR); dif = []
