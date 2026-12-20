@@ -9,7 +9,7 @@ WK, OUTP = sys.argv[1], sys.argv[3]; W, H = 1080, 1920
 img = R.FUNDOS[0].copy(); d = ImageDraw.Draw(img)
 cw = 312; ch = round(cw * 1040 / 745); x3 = [(W - 3 * cw - 2 * 28) // 2 + i * (cw + 28) for i in range(3)]; x2 = [W // 2 - cw - 14, W // 2 + 14]
 pos = [(x3[0], 500), (x3[1], 500), (x3[2], 500), (x2[0], 500 + ch + 28), (x2[1], 500 + ch + 28)]
-for k, (x, y) in zip(["bolt", "counter", "tutor", "swords", "elves"], pos):
+for k, (x, y) in zip(["bolt", "counter", "ritual", "akroma", "birds"], pos):
     c = Image.open(f"{WK}/cards/{k}.png").convert("RGBA").resize((cw, ch), Image.LANCZOS)
     m = Image.new("L", (cw, ch), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, ch - 1), 15, fill=255); c.putalpha(m)
     glow = Image.new("RGBA", (cw + 40, ch + 40), R.CARTAS[k]["flash"] + (0,)); ImageDraw.Draw(glow).rounded_rectangle((8, 8, cw + 32, ch + 32), 24, fill=R.CARTAS[k]["flash"] + (90,))

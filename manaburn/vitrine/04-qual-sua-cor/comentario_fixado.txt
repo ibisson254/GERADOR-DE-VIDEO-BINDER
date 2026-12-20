@@ -2,7 +2,7 @@ A: me achei aqui. B: lembrei de um amigo e vou mandar pra ele. Qual é a sua cor
 
 O que cada carta faz (Oracle, Scryfall, 20/12/2026):
 Vermelho · Lightning Bolt (Raio): 1 mana, instantânea, 3 de dano a qualquer alvo.
-Azul · Counterspell (Contramágica): 2 manas azuis, anule a mágica alvo.
-Preto · Demonic Tutor (Tutor Demoníaco): 2 manas, procure qualquer carta no seu grimório e coloque-a na mão.
-Branco · Swords to Plowshares (Espadas em Arados): 1 mana, exile a criatura alvo; o controlador dela ganha vida igual ao poder dela.
-Verde · Llanowar Elves (Elfos de Llanowar): 1 mana, vire para gerar uma mana verde (a partir do turno seguinte, por causa do enjoo de invocação).
+Azul · Counterspell (Contramágica): 2 manas azuis, anule a mágica alvo. A do vídeo é da Limited Edition Alpha, a primeira edição de Magic (1993), quando o tipo ainda era «Interrupt».
+Preto · Dark Ritual (Ritual Sombrio): 1 mana preta, instantânea, adiciona três manas pretas. A mana some no fim da etapa, por isso tem de gastar logo.
+Branco · Akroma, Angel of Wrath (Akroma, Anjo da Ira): 6/6 com voar, iniciativa, vigilância, atropelar, ímpeto e proteção contra preto e contra vermelho.
+Verde · Birds of Paradise (Aves do Paraíso): 1 mana, 0/1 voadora, vire para gerar uma mana de qualquer cor (a partir do turno seguinte, por causa do enjoo de invocação).

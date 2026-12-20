@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 20/12/2026 · MB-VIT04 v2: cartas do fundador no lugar das cartas mais famosas
+- **Fundador (20/12/2026, depois da prévia v1):** «COLOQUE AS CARTAS QUE EU TINHA RECOMENDADO: AKROMA BRANCA, RAIO VERMELHO, VERDE BIRD OF PARADISE, O CONTRAMÁGICA USE CARTA DA PRIMEIRA EDIÇÃO QUE FOI LANÇADA E O PRETO RITUAL SOMBRIO. REFAÇA O VÍDEO COM OS REFINOS NECESSÁRIOS.»
+- **Decisão:** MB-VIT04 passa a v2 com Lightning Bolt (FDC 163), Counterspell da Limited Edition Alpha (LEA 54, 1993), Dark Ritual (A25 82), Akroma, Angel of Wrath (DVD 1) e Birds of Paradise (FDC 191). Mesmo ID (ainda EM ANÁLISE, nada publicado); branco «justiceiro» em vez de «certinho»; falas do Mana F4–F10 refeitas pelo Oracle.
+- **Impacto:** só o MB-VIT04 (prévia sem voz v2 51,47 s). Vozes continuam por autorizar.
+
 ## 20/12/2026 (20:39 UTC) · MB-EP38 rejeitado; MB-VIT04 «A cor de Magic que você mais gosta» liberada no lugar dele
 - **Contexto:** pedido do fundador (20/12/2026 20:38 UTC) de uma **Vitrine** sobre as cores («a cor de Magic que você mais gosta diz muito sobre a sua personalidade; 1 vermelho explosivo, 2 azul controlador…», carta mais famosa de cada cor ou comandante, para partilhas e views). `memoria.py pauta` → BLOQUEADA: Swords to Plowshares (MB-EP16, MB-EP18, LL-R03), Counterspell (MB-EP38, LL-R03), Demonic Tutor (LL-R03), Lightning Bolt (LL-ECO01); tema no MB-EP37.
 - **Fundador (20/12/2026 20:39 UTC):** «ESSE EPISODIO QUE VOCE ME MANDOU O ROTEIRO FOI NEGADO QUERO QUE SEJA IGUAL AO QUE TE MANDEI COM SEUS REFINOS» (sobre o roteiro Sofá do MB-EP38 e a proposta Vitrine refinada).

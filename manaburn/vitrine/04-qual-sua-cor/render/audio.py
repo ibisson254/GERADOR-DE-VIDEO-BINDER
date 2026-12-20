@@ -15,8 +15,8 @@ def boom(t0, g=1.0):
     tt = np.arange(int(0.75 * SR)) / SR; poe((np.sin(2 * np.pi * 52 * tt * (1 - 0.35 * tt)) * np.exp(-tt * 6.5) + 0.25 * np.random.default_rng(1).normal(0, 1, len(tt)) * np.exp(-tt * 40)) * g, t0)
 def estalo(t0, f, g=0.5):
     tt = np.arange(int(0.12 * SR)) / SR; poe((np.sin(2 * np.pi * f * tt) * np.exp(-tt * 45) + 0.4 * np.random.default_rng(2).normal(0, 1, len(tt)) * np.exp(-tt * 160)) * g, t0)
-for t0 in [0.0] + [EV[k] for k in ("c_counter", "c_tutor", "c_swords", "c_elves", "c_fim")]: boom(t0)
-for k in ("pi_bolt", "pi_counter", "pi_tutor", "pi_swords", "pi_elves"): estalo(EV[k], 620, 0.5)
+for t0 in [0.0] + [EV[k] for k in ("c_counter", "c_ritual", "c_akroma", "c_birds", "c_fim")]: boom(t0)
+for k in ("pi_bolt", "pi_counter", "pi_ritual", "pi_akroma", "pi_birds"): estalo(EV[k], 620, 0.5)
 for k in ("ab_A", "ab_B", "logo"): estalo(EV[k], 780, 0.7)
 med = {}
 if P["com_voz"]:

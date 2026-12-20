@@ -1,4 +1,4 @@
-"""MB-VIT04 «A cor que você mais gosta» · render 1080×1920, 30 fps, formato Vitrine (padroes/vitrine/PADRAO.md). Base: render da MB-VIT02 (só planos normais, punch-in e fim A/B).
+"""MB-VIT04 v2 (cartas do fundador) «A cor que você mais gosta» · render 1080×1920, 30 fps, formato Vitrine (padroes/vitrine/PADRAO.md). Base: render da MB-VIT02 (só planos normais, punch-in e fim A/B).
 Uma carta por cor, na ordem da contagem (1 vermelho … 5 verde); o fim volta à carta do quadro 0 (loop).
 Uso: render.py <trabalho> quadros <ini> <fim> <saida.mp4>  |  render.py <trabalho> still <t> <saida.png>"""
 import json, math, os, subprocess, sys
@@ -15,10 +15,10 @@ def F(n, s):
 AM, BR, VM, VD = (255, 216, 74), (255, 255, 255), (255, 92, 70), (98, 216, 126)
 CARTAS = {
  "bolt":    dict(tipo="vermelho", flash=(0xFF, 0x6A, 0x3C), l="Lightning Bolt · Foundations Commander · Arte: Christopher Moeller", c="© Wizards of the Coast", seed=7),
- "counter": dict(tipo="azul", flash=(0x5C, 0xB4, 0xFF), l="Counterspell · Dominaria Remastered · Arte: Zack Stella", c="© Wizards of the Coast", seed=11),
- "tutor":   dict(tipo="preto", flash=(0x8E, 0x5C, 0xD0), l="Demonic Tutor · Ultimate Masters · Arte: Zack Stella", c="© Wizards of the Coast", seed=13),
- "swords":  dict(tipo="branco", flash=(0xFF, 0xF0, 0xC0), l="Swords to Plowshares · Foundations Commander · Arte: Jesper Ejsing", c="© Wizards of the Coast", seed=17),
- "elves":   dict(tipo="verde", flash=(0x62, 0xD8, 0x7E), l="Llanowar Elves · Core Set 2019 · Arte: Chris Rahn", c="© Wizards of the Coast", seed=19)}
+ "counter": dict(tipo="azul", flash=(0x5C, 0xB4, 0xFF), l="Counterspell · Limited Edition Alpha (1993) · Arte: Mark Poole", c="© Wizards of the Coast", seed=11),
+ "ritual":  dict(tipo="preto", flash=(0x8E, 0x5C, 0xD0), l="Dark Ritual · Masters 25 · Arte: Clint Langley", c="© Wizards of the Coast", seed=13),
+ "akroma":  dict(tipo="branco", flash=(0xFF, 0xF0, 0xC0), l="Akroma, Angel of Wrath · Duel Decks Anthology · Arte: Chippy", c="© Wizards of the Coast", seed=17),
+ "birds":   dict(tipo="verde", flash=(0x62, 0xD8, 0x7E), l="Birds of Paradise · Foundations Commander · Arte: Marcelo Vignali", c="© Wizards of the Coast", seed=19)}
 CW, TOPO = 920, 392
 _A = {}
 def aura(k):
@@ -27,13 +27,13 @@ def aura(k):
 def ease(u): u = min(max(u, 0), 1); return u * u * (3 - 2 * u)
 def ramp(t, t0, n): return ease((t - t0) * FPS / n)
 # planos: (início, carta, modo)
-PLANOS = [(0.0, "bolt", "n"), (EV["c_counter"], "counter", "n"), (EV["c_tutor"], "tutor", "n"), (EV["c_swords"], "swords", "n"),
-          (EV["c_elves"], "elves", "n"), (EV["c_fim"], "bolt", "fim")]
+PLANOS = [(0.0, "bolt", "n"), (EV["c_counter"], "counter", "n"), (EV["c_ritual"], "ritual", "n"), (EV["c_akroma"], "akroma", "n"),
+          (EV["c_birds"], "birds", "n"), (EV["c_fim"], "bolt", "fim")]
 def plano(t): return [p for p in PLANOS if t >= p[0]][-1]
 # punch-in a 1,28 no texto de regras, da palavra que a fala cita até ao corte seguinte
-PI = [(EV["pi_bolt"], EV["c_counter"] - 0.45, (0.5, 0.72), 1.28), (EV["pi_counter"], EV["c_tutor"] - 0.45, (0.5, 0.72), 1.28),
-      (EV["pi_tutor"], EV["c_swords"] - 0.45, (0.5, 0.72), 1.28), (EV["pi_swords"], EV["c_elves"] - 0.45, (0.5, 0.72), 1.28),
-      (EV["pi_elves"], EV["c_fim"] - 0.45, (0.5, 0.72), 1.28)]
+PI = [(EV["pi_bolt"], EV["c_counter"] - 0.45, (0.5, 0.72), 1.28), (EV["pi_counter"], EV["c_ritual"] - 0.45, (0.5, 0.71), 1.28),
+      (EV["pi_ritual"], EV["c_akroma"] - 0.45, (0.5, 0.72), 1.28), (EV["pi_akroma"], EV["c_birds"] - 0.45, (0.5, 0.75), 1.28),
+      (EV["pi_birds"], EV["c_fim"] - 0.45, (0.5, 0.70), 1.28)]
 def camera(t, ini):
     for a, b, f, z in PI:
         if a >= ini and a <= t < b + 0.4:
@@ -60,7 +60,7 @@ def gancho(img, t):
         x = (W - sum(d.textlength(p, font=f) for p, _ in ps)) / 2
         for p, c in ps: tc(d, (x, 104 + li * 92), p, f, c, 7); x += d.textlength(p, font=f)
     img.alpha_composite(alfa(lay, 1 - ramp(t, EV["gancho_fim"] - 0.2, 6)))
-NOMES = {"Lightning": 2, "Demonic": 2, "Swords": 3, "Llanowar": 2}
+NOMES = {"Lightning": 2, "Dark": 2, "Birds": 3}
 def paginas(pal):
     un, i = [], 0
     while i < len(pal): n = NOMES.get(pal[i][0], 1); un.append(list(range(i, min(i + n, len(pal))))); i += n

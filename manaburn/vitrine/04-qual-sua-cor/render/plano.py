@@ -1,4 +1,4 @@
-"""MB-VIT04 «A cor que você mais gosta» · plano: põe as falas na linha do tempo. Base: plano.py da MB-VIT02. Uso: python3 plano.py <trabalho>
+"""MB-VIT04 v2 (cartas do fundador) «A cor que você mais gosta» · plano: põe as falas na linha do tempo. Base: plano.py da MB-VIT02. Uso: python3 plano.py <trabalho>
 Com <trabalho>/words.json + audio/burn.mp3 e mana.mp3 (ElevenLabs) corta as falas pelas marcas de palavra e grava voz.wav.
 Sem words.json (prévia sem voz) estima o tempo de cada palavra (16 caracteres/s, medido no MB-VIT01) e não grava voz."""
 import json, os, re, subprocess, sys
@@ -8,13 +8,13 @@ WK = sys.argv[1]; SR = 48000; CPS = 16.0
 L = [("F1", "burn", "A cor de Magic que você mais gosta diz *muito* sobre você. *Um:* vermelho, o *explosivo.*", 0.0, 0),
      ("F2", "mana", "Lightning Bolt. *Uma* mana, *três* de dano, agora. Ele não espera nem o *combate.*", 0.28, 0),
      ("F3", "burn", "*Dois:* azul, o *controlador.*", 0.45, 0),
-     ("F4", "mana", "Counterspell. Anule a mágica alvo. A resposta dele pra tudo é *não.*", 0.28, 0),
+     ("F4", "mana", "Counterspell da *primeira* edição. Anula a mágica alvo. Desde 1993, a resposta dele é *não.*", 0.28, 0),
      ("F5", "burn", "*Três:* preto, o *ambicioso.*", 0.45, 0),
-     ("F6", "mana", "Demonic Tutor. Paga *duas,* pega *qualquer* carta do deck. Ele sempre tem um *plano.*", 0.28, 0),
-     ("F7", "burn", "*Quatro:* branco, o *certinho.*", 0.45, 0),
-     ("F8", "mana", "Swords to Plowshares. Exila a sua criatura… e te dá vida de *consolo.*", 0.28, 0),
+     ("F6", "mana", "Dark Ritual. Paga *uma,* ganha *três.* E quer gastar tudo *agora.*", 0.28, 0),
+     ("F7", "burn", "*Quatro:* branco, o *justiceiro.*", 0.45, 0),
+     ("F8", "mana", "Akroma. Proteção contra *preto* e *vermelho:* imune justamente a quem ele *julga.*", 0.28, 0),
      ("F9", "burn", "*Cinco:* verde, o *apressado.*", 0.45, 0),
-     ("F10", "mana", "Llanowar Elves. *Uma* mana no turno um, e ele joga um turno à *frente.*", 0.28, 0.1),
+     ("F10", "mana", "Birds of Paradise. Joga no turno *um,* e no dois já tem mana de *qualquer* cor.", 0.28, 0.1),
      ("F11", "burn", "*A:* me achei aqui. *B:* lembrei de um amigo e vou mandar pra ele.", 0.40, 0)]
 tem_voz = os.path.exists(f"{WK}/words.json")
 Wd = json.load(open(f"{WK}/words.json")) if tem_voz else None
@@ -35,7 +35,7 @@ for fid, voz, txt, antes, depois in L:
     ws = txt.split(); t += antes; pal = []
     if tem_voz:
         mk = Wd[voz][pos[voz]:pos[voz] + len(ws)]; pos[voz] += len(ws)
-        fon = {"láitinin": "lightning", "bôlt": "bolt", "cáunterspel": "counterspell", "demônic": "demonic", "tútor": "tutor", "suórds": "swords", "tchu": "to", "pláu-xérs": "plowshares", "lanôuar": "llanowar", "élvs": "elves", "mégic": "magic", "á": "a", "bê": "b"}
+        fon = {"láitinin": "lightning", "bôlt": "bolt", "cáunterspel": "counterspell", "dárk": "dark", "rítual": "ritual", "acrôma": "akroma", "bârds": "birds", "óv": "of", "páradais": "paradise", "mégic": "magic", "á": "a", "bê": "b"}
         norm = lambda s: (lambda x: fon.get(x, x))(re.sub(r"\W", "", s).lower())
         assert [norm(m[0]) for m in mk] == [norm(w) for w in ws], (fid, mk)
         ant = Wd[voz][pos[voz] - len(ws) - 1][2] + 0.12 if pos[voz] > len(ws) else 0.0
@@ -57,8 +57,8 @@ F = {f["id"]: f for f in falas}
 def pal(fid, w, n=0): return [p for p in F[fid]["palavras"] if p[0].startswith(w)][n][1]
 c = lambda fid: round(F[fid]["ini"] - 0.12, 3)
 ev = dict(gancho_fim=pal("F1", "Um:") - 0.05,
-          pi_bolt=pal("F2", "Uma") - 0.05, c_counter=c("F3"), pi_counter=pal("F4", "Anule") - 0.05, c_tutor=c("F5"), pi_tutor=pal("F6", "Paga") - 0.05,
-          c_swords=c("F7"), pi_swords=pal("F8", "Exila") - 0.05, c_elves=c("F9"), pi_elves=pal("F10", "Uma") - 0.05,
+          pi_bolt=pal("F2", "Uma") - 0.05, c_counter=c("F3"), pi_counter=pal("F4", "Anula") - 0.05, c_ritual=c("F5"), pi_ritual=pal("F6", "Paga") - 0.05,
+          c_akroma=c("F7"), pi_akroma=pal("F8", "Proteção") - 0.05, c_birds=c("F9"), pi_birds=pal("F10", "Joga") - 0.05,
           c_fim=c("F11"), ab_A=pal("F11", "A:"), ab_B=pal("F11", "B:"), logo=F["F11"]["fim"] + 0.1)
 json.dump({"total": TOT, "com_voz": tem_voz, "falas": falas, "eventos": ev}, open(f"{WK}/plano.json", "w"), ensure_ascii=False, indent=1)
 for f in falas: print(f["id"], f["voz"], f["ini"], f["fim"], " ".join(p[0] for p in f["palavras"]))
