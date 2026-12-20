@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 20/12/2026 (20:39 UTC) · MB-EP38 rejeitado; MB-VIT04 «A cor de Magic que você mais gosta» liberada no lugar dele
+- **Contexto:** pedido do fundador (20/12/2026 20:38 UTC) de uma **Vitrine** sobre as cores («a cor de Magic que você mais gosta diz muito sobre a sua personalidade; 1 vermelho explosivo, 2 azul controlador…», carta mais famosa de cada cor ou comandante, para partilhas e views). `memoria.py pauta` → BLOQUEADA: Swords to Plowshares (MB-EP16, MB-EP18, LL-R03), Counterspell (MB-EP38, LL-R03), Demonic Tutor (LL-R03), Lightning Bolt (LL-ECO01); tema no MB-EP37.
+- **Fundador (20/12/2026 20:39 UTC):** «ESSE EPISODIO QUE VOCE ME MANDOU O ROTEIRO FOI NEGADO QUERO QUE SEJA IGUAL AO QUE TE MANDEI COM SEUS REFINOS» (sobre o roteiro Sofá do MB-EP38 e a proposta Vitrine refinada).
+- **Decisão:** MB-EP38 → REJEITADO (o ID não se reutiliza). MB-VIT04 liberada com as cartas mais famosas de cada cor (Lightning Bolt, Counterspell, Demonic Tutor, Swords to Plowshares, Llanowar Elves), formato Vitrine sem exceções, fim A/B «me achei aqui / lembrei de um amigo».
+- **Impacto:** só o MB-VIT04. O MB-EP37 não muda; publicar o MB-VIT04 pelo menos 7 dias depois dele.
+
 ## 20/12/2026 (20:31 UTC) · MB-EP38: pauta «As cinco cores e o amigo que você conhece» liberada ao lado do MB-EP37
 - **Contexto:** prompt de execução do fundador (20/12/2026 20:17 UTC), com as cartas escolhidas por ele: Akroma, Angel of Wrath; Dark Ritual; Counterspell; Goblin Piledriver; Birds of Paradise. `memoria.py pauta` → BLOQUEADA: tema (MB-EP37, EM ANÁLISE), Akroma (LL-NP2), Dark Ritual e Counterspell (LL-R03).
 - **Fundador (20/12/2026 20:31 UTC, cartão de decisão):** «Liberar como MB-EP38».

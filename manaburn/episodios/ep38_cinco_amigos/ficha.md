@@ -3,7 +3,7 @@
 ## Identificação
 - ID editorial: MB-EP38 (último Sofá numerado: MB-EP37)
 - Formato: Mana & Burn · Sofá (pedido «Mana & Burn» sem «vitrine»; `padroes/sofa/`), molde MB-EP11 sem exceções: 14 falas, pergunta A/B, «Comenta aí».
-- Estado no registo: EM ANÁLISE (roteiro à espera de aprovação; nada produzido, 0 créditos)
+- Estado no registo: REJEITADO (fundador, 20/12/2026 20:39 UTC: roteiro negado; substituído pela Vitrine MB-VIT04). Nada produzido, 0 créditos.
 - Pedido: prompt de execução do fundador (20/12/2026 20:17 UTC, projeto claude.ai «Binder_original»), com as cinco cartas escolhidas por ele.
 - Pauta liberada pelo fundador a 20/12/2026 20:31 UTC (cartão «Liberar como MB-EP38»; `nucleo/DECISOES.md`).
 
