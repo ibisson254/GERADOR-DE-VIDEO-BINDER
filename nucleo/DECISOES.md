@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 20/12/2026 (20:31 UTC) · MB-EP38: pauta «As cinco cores e o amigo que você conhece» liberada ao lado do MB-EP37
+- **Contexto:** prompt de execução do fundador (20/12/2026 20:17 UTC), com as cartas escolhidas por ele: Akroma, Angel of Wrath; Dark Ritual; Counterspell; Goblin Piledriver; Birds of Paradise. `memoria.py pauta` → BLOQUEADA: tema (MB-EP37, EM ANÁLISE), Akroma (LL-NP2), Dark Ritual e Counterspell (LL-R03).
+- **Fundador (20/12/2026 20:31 UTC, cartão de decisão):** «Liberar como MB-EP38».
+- **Regra só deste episódio:** MB-EP38 é irmão do MB-EP37, com outro ângulo (o comportamento de mesa de cada cor, em cartas clássicas e baratas). O MB-EP37 não muda: cartas, formato e estado ficam iguais. Formato Sofá. Publicação pelo menos 7 dias depois do MB-EP37.
+- **Impacto:** só o MB-EP38.
+
 ## 20/12/2026 (19:17 UTC) · MB-EP37: pauta liberada (Griselbrand, Elesh Norn) e três exceções ao molde MB-EP11
 - **Contexto:** roteiro v1 do fundador «Qual é a sua cor? Isso explica muita coisa!» (20/12/2026 19:15 UTC): cinco cores, cinco cartas (Elesh Norn, Grand Cenobite; Jin-Gitaxias, Core Augur; Griselbrand; Ball Lightning; Ghalta, Primal Hunger). `memoria.py pauta` → **BLOQUEADA** por objeto: Griselbrand (MB-EP36, EM ANÁLISE, ângulo dos brackets) e Elesh Norn (LL-ART12, LL-ART04, LL-R02).
 - **Fundador (20/12/2026 19:17 UTC, cartão de decisão no projeto claude.ai «Binder_original»):** «Liberar como está».
