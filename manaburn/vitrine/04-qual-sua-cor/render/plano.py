@@ -1,4 +1,4 @@
-"""MB-VIT04 v2 (cartas do fundador) «A cor que você mais gosta» · plano: põe as falas na linha do tempo. Base: plano.py da MB-VIT02. Uso: python3 plano.py <trabalho>
+"""MB-VIT04 v3 (cartas do fundador, primeira impressão) «A cor que você mais gosta» · plano: põe as falas na linha do tempo. Base: plano.py da MB-VIT02. Uso: python3 plano.py <trabalho>
 Com <trabalho>/words.json + audio/burn.mp3 e mana.mp3 (ElevenLabs) corta as falas pelas marcas de palavra e grava voz.wav.
 Sem words.json (prévia sem voz) estima o tempo de cada palavra (16 caracteres/s, medido no MB-VIT01) e não grava voz."""
 import json, os, re, subprocess, sys
@@ -8,7 +8,7 @@ WK = sys.argv[1]; SR = 48000; CPS = 16.0
 L = [("F1", "burn", "A cor de Magic que você mais gosta diz *muito* sobre você. *Um:* vermelho, o *explosivo.*", 0.0, 0),
      ("F2", "mana", "Lightning Bolt. *Uma* mana, *três* de dano, agora. Ele não espera nem o *combate.*", 0.28, 0),
      ("F3", "burn", "*Dois:* azul, o *controlador.*", 0.45, 0),
-     ("F4", "mana", "Counterspell da *primeira* edição. Anula a mágica alvo. Desde 1993, a resposta dele é *não.*", 0.28, 0),
+     ("F4", "mana", "Counterspell. Anula a mágica alvo. Desde *1993,* a resposta dele é *não.*", 0.28, 0),
      ("F5", "burn", "*Três:* preto, o *ambicioso.*", 0.45, 0),
      ("F6", "mana", "Dark Ritual. Paga *uma,* ganha *três.* E quer gastar tudo *agora.*", 0.28, 0),
      ("F7", "burn", "*Quatro:* branco, o *justiceiro.*", 0.45, 0),

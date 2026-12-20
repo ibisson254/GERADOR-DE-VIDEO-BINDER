@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-VIT04 v3 (20/12/2026 21:13 UTC, fundador: «todas as cartas da primeira edição em que foram lançadas»)**: Bolt LEA 161, Counterspell LEA 54, Dark Ritual LEA 98, Birds LEA 186 (Alpha 1993), Akroma LGN 1 (Legions 2003). Prévia sem voz v3 50,30 s, QC sem problemas, maior intervalo visual 4,99 s; ficheiros `_v3` na pasta de entrega. Próximo: autorizar as vozes (~610 créditos).
+
 **MB-VIT04 v2 (cartas do fundador, 20/12/2026)**: Lightning Bolt FDC 163, Counterspell **Alpha** LEA 54 (1993), Dark Ritual A25 82, Akroma DVD 1, Birds of Paradise FDC 191; falas do Mana refeitas (F4 «desde 1993, a resposta dele é não», F6 «paga uma, ganha três», F8 «imune a quem ele julga», F10 «no dois já tem mana de qualquer cor»). Prévia sem voz v2 51,47 s, −14,1 LUFS, QC `--sem-fecho` sem problemas, maior intervalo visual 5,00 s. Pacote v2 em /mnt/project-files/manaburn/vitrine/04-qual-sua-cor/ (ficheiros `_v2`). Próximo passo: o fundador ver e autorizar as vozes (~650 créditos).
 
 **MB-VIT04 «A cor de Magic que você mais gosta» (Mana & Burn · Vitrine; pedido do fundador 20/12/2026 20:38 UTC)**: substitui o MB-EP38 (roteiro Sofá REJEITADO às 20:39). Cartas mais famosas de cada cor (Lightning Bolt, Counterspell, Demonic Tutor, Swords to Plowshares, Llanowar Elves), contagem 1–5, A/B «me achei aqui / lembrei de um amigo». Pauta liberada (DECISOES 20/12 20:39). Prévia sem voz 50,07 s, QC sem problemas, capa e pacote em `/mnt/project-files/manaburn/vitrine/04-qual-sua-cor/`. **Falta o fundador ver a prévia e autorizar as vozes (~650 créditos); publicar ≥ 7 dias depois do MB-EP37.** Ficha: `manaburn/vitrine/04-qual-sua-cor/ficha.md`.

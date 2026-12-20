@@ -2,7 +2,8 @@
 
 ## Identificação
 - ID: MB-VIT04 · formato Vitrine (`padroes/vitrine/`), sem exceções ao formato.
-- Estado no registo: EM ANÁLISE (prévia sem voz v2 pronta; vozes por autorizar).
+- Estado no registo: EM ANÁLISE (prévia sem voz v3 pronta; vozes por autorizar).
+- v3 (20/12/2026 21:13 UTC, fundador): «TODAS AS CARTAS DEVEM SER DA PRIMEIRA EDIÇÃO QUE ELAS FORAM LANÇADAS.» → Lightning Bolt LEA 161, Counterspell LEA 54, Dark Ritual LEA 98, Birds of Paradise LEA 186 (Alpha, 1993) e Akroma, Angel of Wrath LGN 1 (Legions, 2003). F4 perde «da primeira edição» (agora vale para todas).
 - v2 (20/12/2026, pedido do fundador): «COLOQUE AS CARTAS QUE EU TINHA RECOMENDADO: AKROMA BRANCA, RAIO VERMELHO, VERDE BIRD OF PARADISE, O CONTRAMÁGICA USE CARTA DA PRIMEIRA EDIÇÃO QUE FOI LANÇADA E O PRETO RITUAL SOMBRIO. REFAÇA O VÍDEO COM OS REFINOS NECESSÁRIOS.» → Lightning Bolt FDC 163 (mantida), Counterspell **Limited Edition Alpha 54 (1993)**, Dark Ritual A25 82, Akroma, Angel of Wrath DVD 1, Birds of Paradise FDC 191 (as impressões do MB-EP38). A v1 (Counterspell DMR, Demonic Tutor, Swords, Llanowar Elves) fica substituída.
 - Pedido do fundador (20/12/2026 20:38 UTC): «Quero um episódio vitrine… comece assim: as cores de Magic que você mais gosta diz muito sobre sua personalidade, 1 vermelho explosivo, 2 azul controlador… explique o porquê e um feedback visual com a carta mais famosa de cada cor ou comandante, o que for melhor para que o episódio gere compartilhamento e views. Refine essa ideia.» Às 20:39: o roteiro Sofá do MB-EP38 «foi negado; quero que seja igual ao que te mandei com seus refinos» → MB-EP38 REJEITADO, esta Vitrine fica no lugar dele.
 
@@ -28,13 +29,13 @@
 6. Promessa: cinco cores, cinco tipos de jogador, cada um com a carta que prova.
 7. Pagamento: cada carta com punch-in no texto que explica o «porquê»; o A/B no fim.
 
-## Roteiro v2 (11 falas; `render/plano.py`)
+## Roteiro v3 (11 falas; `render/plano.py`)
 | # | Voz | Fala | Carta |
 |---|---|---|---|
 | F1 | Burn | A cor de Magic que você mais gosta diz muito sobre você. Um: vermelho, o explosivo. | Lightning Bolt + gancho |
 | F2 | Mana | Lightning Bolt. Uma mana, três de dano, agora. Ele não espera nem o combate. | punch-in no texto |
 | F3 | Burn | Dois: azul, o controlador. | Counterspell (Alpha) |
-| F4 | Mana | Counterspell da primeira edição. Anula a mágica alvo. Desde 1993, a resposta dele é não. | punch-in |
+| F4 | Mana | Counterspell. Anula a mágica alvo. Desde 1993, a resposta dele é não. | punch-in |
 | F5 | Burn | Três: preto, o ambicioso. | Dark Ritual |
 | F6 | Mana | Dark Ritual. Paga uma, ganha três. E quer gastar tudo agora. | punch-in |
 | F7 | Burn | Quatro: branco, o justiceiro. | Akroma, Angel of Wrath |
@@ -46,11 +47,13 @@
 ## Produção
 - Pipeline: `render/plano.py` → `render/render.py` (4 processos; base MB-VIT02, só planos normais, punch-in e fim) → `render/audio.py` (trilha `manaburn/musica.mp3` a partir de 8 s) → `render/capa.py`. Kit: `manaburn/kit/vitrine/aura_carta.py` sem mudanças (os cinco tipos já existem).
 - Prévia sem voz v2 (tempos estimados a 16 caracteres/s): 51,47 s, −14,1 LUFS, −2,8 dBTP; `qc_video.py --frente manaburn --sem-fecho`: sem problemas (`qc_previa.json`). (v1: 50,07 s.)
-- Punch-in por carta no texto que prova (foco vertical: Bolt 0,72 · Alpha 0,71 · Ritual 0,72 · Akroma 0,75 · Birds 0,70; zoom 1,28).
+- Prévia sem voz v3: 50,30 s, −14,1 LUFS, −2,0 dBTP; QC `--sem-fecho` sem problemas. Trocas visuais v3: 0 · 3,88 · 7,50 · 12,19 · 15,80 · 20,08 · 23,57 · 27,35 · 30,78 · 35,77 · 39,70 · 43,89 · 44,06 · 45,58 · 48,80 s; maior intervalo 4,99 s.
+- Punch-in v3 no texto que prova (foco vertical: Bolt 0,73 · Counterspell 0,71 · Ritual 0,73 · Akroma 0,69 · Birds 0,74; zoom 1,28).
 - Trocas visuais v2: 0 · 3,88 · 7,50 · 12,19 · 16,99 · 21,27 · 24,76 · 28,54 · 31,96 · 36,96 · 40,88 · 45,08 · 45,25 · 46,77 · 49,98 s; maior intervalo 5,00 s (≤ 6 s).
 - Determinismo: blocos renderizados com `PYTHONHASHSEED` 0–3 e sementes fixas por carta.
-- Vozes: por autorizar, uma geração, ~650 créditos (Burn 251 + Mana 375 caracteres). Pronúncias a anotar quando houver voz: Lightning Bolt, Counterspell, Dark Ritual, Akroma, Birds of Paradise; «1993» por extenso no tts e acrescentar as palavras ao mapa `fon` do plano.py.
+- Vozes: por autorizar, uma geração, ~650 créditos (Burn 251 + Mana 356 caracteres). Pronúncias a anotar quando houver voz: Lightning Bolt, Counterspell, Dark Ritual, Akroma, Birds of Paradise; «1993» por extenso no tts e acrescentar as palavras ao mapa `fon` do plano.py.
 
 ## Histórico
 - 20/12/2026 20:55 UTC: pauta liberada, factos, prévia sem voz, capa e textos. Falta: o fundador ver a prévia e autorizar as vozes.
 - 20/12/2026 (v2): cartas trocadas pelas do fundador, falas F4–F10 refeitas, nova prévia sem voz, capa e textos. Falta: ver a prévia v2 e autorizar as vozes.
+- 20/12/2026 21:13 UTC (v3): todas as cartas na primeira impressão; nova prévia sem voz, capa e textos. Falta: ver a v3 e autorizar as vozes.

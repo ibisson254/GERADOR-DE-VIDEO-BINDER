@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 20/12/2026 (21:13 UTC) · MB-VIT04 v3: cartas na primeira impressão
+- **Fundador:** «TODAS AS CARTAS DEVEM SER DA PRIMEIRA EDIÇÃO QUE ELAS FORAM LANÇADAS.»
+- **Decisão:** cada carta do MB-VIT04 aparece na impressão mais antiga em papel (Scryfall): Lightning Bolt, Counterspell, Dark Ritual e Birds of Paradise da Limited Edition Alpha (1993); Akroma, Angel of Wrath de Legions (2003). As falas seguem o Oracle atual; diferenças do texto impresso ficam na ficha de factos e no comentário fixado.
+- **Impacto:** só o MB-VIT04 (prévia sem voz v3 50,30 s).
+
 ## 20/12/2026 · MB-VIT04 v2: cartas do fundador no lugar das cartas mais famosas
 - **Fundador (20/12/2026, depois da prévia v1):** «COLOQUE AS CARTAS QUE EU TINHA RECOMENDADO: AKROMA BRANCA, RAIO VERMELHO, VERDE BIRD OF PARADISE, O CONTRAMÁGICA USE CARTA DA PRIMEIRA EDIÇÃO QUE FOI LANÇADA E O PRETO RITUAL SOMBRIO. REFAÇA O VÍDEO COM OS REFINOS NECESSÁRIOS.»
 - **Decisão:** MB-VIT04 passa a v2 com Lightning Bolt (FDC 163), Counterspell da Limited Edition Alpha (LEA 54, 1993), Dark Ritual (A25 82), Akroma, Angel of Wrath (DVD 1) e Birds of Paradise (FDC 191). Mesmo ID (ainda EM ANÁLISE, nada publicado); branco «justiceiro» em vez de «certinho»; falas do Mana F4–F10 refeitas pelo Oracle.
