@@ -1,20 +1,20 @@
 {
-  "video": "MB_VIT04_v3_PREVIA_SEM_VOZ.mp4",
+  "video": "MB_VIT04_v4_PREVIA_SEM_VOZ.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 50.3,
+    "dur": 52.733333,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 50.3,
+    "vdur": 52.733333,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 50.3,
-    "mb": 94.8
+    "adur": 52.733,
+    "mb": 99.2
   },
-  "duracao_sem_fecho": 50.3,
+  "duracao_sem_fecho": 52.73,
   "lufs": -14.1,
   "pico_dbtp": -2.0,
   "alvo_audio": {
@@ -35,10 +35,9 @@
     20.1,
     27.37,
     27.4,
-    35.77,
-    43.9
+    35.77
   ],
-  "quadros_na_folha": 50,
+  "quadros_na_folha": 53,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,

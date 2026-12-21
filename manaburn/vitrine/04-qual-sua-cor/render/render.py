@@ -1,4 +1,4 @@
-"""MB-VIT04 v3 (cartas do fundador, todas na primeira impressão) «A cor que você mais gosta» · render 1080×1920, 30 fps, formato Vitrine (padroes/vitrine/PADRAO.md). Base: render da MB-VIT02 (só planos normais, punch-in e fim A/B).
+"""MB-VIT04 v4 (cartas do fundador, todas na primeira impressão) «A cor que você mais gosta» · render 1080×1920, 30 fps, formato Vitrine (padroes/vitrine/PADRAO.md). Base: render da MB-VIT02 (só planos normais, punch-in e fim A/B).
 Uma carta por cor, na ordem da contagem (1 vermelho … 5 verde); o fim volta à carta do quadro 0 (loop).
 Uso: render.py <trabalho> quadros <ini> <fim> <saida.mp4>  |  render.py <trabalho> still <t> <saida.png>"""
 import json, math, os, subprocess, sys
@@ -33,12 +33,12 @@ def plano(t): return [p for p in PLANOS if t >= p[0]][-1]
 # punch-in a 1,28 no texto de regras, da palavra que a fala cita até ao corte seguinte
 PI = [(EV["pi_bolt"], EV["c_counter"] - 0.45, (0.5, 0.73), 1.28), (EV["pi_counter"], EV["c_ritual"] - 0.45, (0.5, 0.71), 1.28),
       (EV["pi_ritual"], EV["c_akroma"] - 0.45, (0.5, 0.73), 1.28), (EV["pi_akroma"], EV["c_birds"] - 0.45, (0.5, 0.69), 1.28),
-      (EV["pi_birds"], EV["c_fim"] - 0.45, (0.5, 0.74), 1.28)]
+      (EV["pi_birds"], EV["pi_birds2"] - 0.30, (0.5, 0.35), 1.15, 640), (EV["pi_birds2"], EV["c_fim"] - 0.45, (0.5, 0.74), 1.28)]  # Birds: 1.º na arte (zoom menor e ponto alto, para o crédito ficar livre), 2.º no texto da Alpha (máx. 2 por carta)
 def camera(t, ini):
-    for a, b, f, z in PI:
+    for a, b, f, z, *ay in PI:
         if a >= ini and a <= t < b + 0.4:
-            u = ramp(t, a, 7) * (1 - ramp(t, b, 9)); return 1 + (z - 1) * u, f, u
-    return 1.0, (0.5, 0.5), 0.0
+            u = ramp(t, a, 7) * (1 - ramp(t, b, 9)); return 1 + (z - 1) * u, f, u, (ay or [None])[0]
+    return 1.0, (0.5, 0.5), 0.0, None
 def _fundos():
     r = np.random.default_rng(5); yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     vin = 1 - 0.55 * np.clip(((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2, 0, 1); out = []
@@ -99,12 +99,12 @@ def caixa(img, y, partes, borda, u, fs=54, h=96):
     for p, c in partes: d.text((x, yy + h / 2), p, font=f, fill=c, anchor="lm"); x += d.textlength(p, font=f)
     img.alpha_composite(alfa(lay, u))
 def quadro(i):
-    t = i / FPS; img = FUNDOS[(i // 2) % 4].copy(); t_in, k, modo = plano(t); A = aura(k); z, foco, u = camera(t, t_in)
+    t = i / FPS; img = FUNDOS[(i // 2) % 4].copy(); t_in, k, modo = plano(t); A = aura(k); z, foco, u, ay = camera(t, t_in)
     esc = 1 - 0.34 * ramp(t, EV["ab_A"] - 0.4, 10) if modo == "fim" else 1.0
     if t < 0.2: esc *= 1 + 0.06 * (1 - t / 0.2)
     flut = 6 * math.sin(2 * math.pi * (t - t_in) / 3.0); ch = A.ch * esc
     bx, by = (W - CW * esc) / 2, TOPO + flut
-    bp = (bx + foco[0] * CW * esc, by + foco[1] * ch); al = (W / 2, min(max(bp[1], 640), 1180))
+    bp = (bx + foco[0] * CW * esc, by + foco[1] * ch); al = (W / 2, ay if ay else min(max(bp[1], 640), 1180))
     sp = (bp[0] + (al[0] - bp[0]) * u, bp[1] + (al[1] - bp[1]) * u); zz = z * esc
     ay = math.radians(3 * math.sin(2 * math.pi * (t - t_in) / 4.2)); ax = math.radians(2 * math.sin(2 * math.pi * (t - t_in) / 5.3 + 1))
     def proj(px, py):

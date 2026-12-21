@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 21/12/2026 (00:11 UTC) · MB-VIT04 v4: F10 com a curiosidade da Alpha (opção A)
+- **Fundador:** ordem de revisão «MB-VIT04 v3 → v4» e escolha «A» (00:11 UTC).
+- **Decisão:** F10 acaba em «Na Alpha, o texto nem dizia isso» (a LEA 186 não imprime «of any color»); dois punch-ins nas Aves (arte e texto). Cartas, outras falas, trilha e fim inalterados.
+- **Impacto:** só o MB-VIT04 (prévia sem voz v4 52,73 s; Mana +34 caracteres).
+
 ## 20/12/2026 (21:13 UTC) · MB-VIT04 v3: cartas na primeira impressão
 - **Fundador:** «TODAS AS CARTAS DEVEM SER DA PRIMEIRA EDIÇÃO QUE ELAS FORAM LANÇADAS.»
 - **Decisão:** cada carta do MB-VIT04 aparece na impressão mais antiga em papel (Scryfall): Lightning Bolt, Counterspell, Dark Ritual e Birds of Paradise da Limited Edition Alpha (1993); Akroma, Angel of Wrath de Legions (2003). As falas seguem o Oracle atual; diferenças do texto impresso ficam na ficha de factos e no comentário fixado.

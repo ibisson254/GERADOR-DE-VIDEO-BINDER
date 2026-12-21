@@ -2,7 +2,8 @@
 
 ## Identificação
 - ID: MB-VIT04 · formato Vitrine (`padroes/vitrine/`), sem exceções ao formato.
-- Estado no registo: EM ANÁLISE (prévia sem voz v3 pronta; vozes por autorizar).
+- Estado no registo: EM ANÁLISE (prévia sem voz v4 pronta; vozes por autorizar).
+- v4 (21/12/2026 00:11 UTC): ordem de revisão do fundador «v3 → v4», **opção A** escolhida às 00:11 UTC: F10 ganha «Na Alpha, o texto nem dizia isso» (destaque em «dizia», não em «qualquer»); Birds com 2 punch-ins (arte, depois texto). Motivo: a carta Alpha não diz «of any color»; o que a voz afirma passa a bater com o texto visível.
 - v3 (20/12/2026 21:13 UTC, fundador): «TODAS AS CARTAS DEVEM SER DA PRIMEIRA EDIÇÃO QUE ELAS FORAM LANÇADAS.» → Lightning Bolt LEA 161, Counterspell LEA 54, Dark Ritual LEA 98, Birds of Paradise LEA 186 (Alpha, 1993) e Akroma, Angel of Wrath LGN 1 (Legions, 2003). F4 perde «da primeira edição» (agora vale para todas).
 - v2 (20/12/2026, pedido do fundador): «COLOQUE AS CARTAS QUE EU TINHA RECOMENDADO: AKROMA BRANCA, RAIO VERMELHO, VERDE BIRD OF PARADISE, O CONTRAMÁGICA USE CARTA DA PRIMEIRA EDIÇÃO QUE FOI LANÇADA E O PRETO RITUAL SOMBRIO. REFAÇA O VÍDEO COM OS REFINOS NECESSÁRIOS.» → Lightning Bolt FDC 163 (mantida), Counterspell **Limited Edition Alpha 54 (1993)**, Dark Ritual A25 82, Akroma, Angel of Wrath DVD 1, Birds of Paradise FDC 191 (as impressões do MB-EP38). A v1 (Counterspell DMR, Demonic Tutor, Swords, Llanowar Elves) fica substituída.
 - Pedido do fundador (20/12/2026 20:38 UTC): «Quero um episódio vitrine… comece assim: as cores de Magic que você mais gosta diz muito sobre sua personalidade, 1 vermelho explosivo, 2 azul controlador… explique o porquê e um feedback visual com a carta mais famosa de cada cor ou comandante, o que for melhor para que o episódio gere compartilhamento e views. Refine essa ideia.» Às 20:39: o roteiro Sofá do MB-EP38 «foi negado; quero que seja igual ao que te mandei com seus refinos» → MB-EP38 REJEITADO, esta Vitrine fica no lugar dele.
@@ -29,7 +30,7 @@
 6. Promessa: cinco cores, cinco tipos de jogador, cada um com a carta que prova.
 7. Pagamento: cada carta com punch-in no texto que explica o «porquê»; o A/B no fim.
 
-## Roteiro v3 (11 falas; `render/plano.py`)
+## Roteiro v4 (11 falas; `render/plano.py`)
 | # | Voz | Fala | Carta |
 |---|---|---|---|
 | F1 | Burn | A cor de Magic que você mais gosta diz muito sobre você. Um: vermelho, o explosivo. | Lightning Bolt + gancho |
@@ -41,7 +42,7 @@
 | F7 | Burn | Quatro: branco, o justiceiro. | Akroma, Angel of Wrath |
 | F8 | Mana | Akroma. Proteção contra preto e vermelho: imune justamente a quem ele julga. | punch-in |
 | F9 | Burn | Cinco: verde, o apressado. | Birds of Paradise |
-| F10 | Mana | Birds of Paradise. Joga no turno um, e no dois já tem mana de qualquer cor. | punch-in |
+| F10 | Mana | Birds of Paradise. Joga no turno um, e no dois já tem mana de qualquer cor. Na Alpha, o texto nem dizia isso. | punch-in na arte («Joga») e no texto («Na Alpha») |
 | F11 | Burn | A: me achei aqui. B: lembrei de um amigo e vou mandar pra ele. | Lightning Bolt a 0,66 + A/B + logo (loop para o quadro 0) |
 
 ## Produção
@@ -51,9 +52,16 @@
 - Punch-in v3 no texto que prova (foco vertical: Bolt 0,73 · Counterspell 0,71 · Ritual 0,73 · Akroma 0,69 · Birds 0,74; zoom 1,28).
 - Trocas visuais v2: 0 · 3,88 · 7,50 · 12,19 · 16,99 · 21,27 · 24,76 · 28,54 · 31,96 · 36,96 · 40,88 · 45,08 · 45,25 · 46,77 · 49,98 s; maior intervalo 5,00 s (≤ 6 s).
 - Determinismo: blocos renderizados com `PYTHONHASHSEED` 0–3 e sementes fixas por carta.
-- Vozes: por autorizar, uma geração, ~650 créditos (Burn 251 + Mana 356 caracteres). Pronúncias a anotar quando houver voz: Lightning Bolt, Counterspell, Dark Ritual, Akroma, Birds of Paradise; «1993» por extenso no tts e acrescentar as palavras ao mapa `fon` do plano.py.
+- Vozes: por autorizar, uma geração, ~650 créditos (v4: Burn 251 + Mana 390 caracteres = 641). Pronúncias a anotar quando houver voz: Lightning Bolt, Counterspell, Dark Ritual, Akroma, Birds of Paradise; «1993» por extenso no tts e acrescentar as palavras ao mapa `fon` do plano.py.
 
 ## Histórico
 - 20/12/2026 20:55 UTC: pauta liberada, factos, prévia sem voz, capa e textos. Falta: o fundador ver a prévia e autorizar as vozes.
 - 20/12/2026 (v2): cartas trocadas pelas do fundador, falas F4–F10 refeitas, nova prévia sem voz, capa e textos. Falta: ver a prévia v2 e autorizar as vozes.
 - 20/12/2026 21:13 UTC (v3): todas as cartas na primeira impressão; nova prévia sem voz, capa e textos. Falta: ver a v3 e autorizar as vozes.
+- 21/12/2026 00:15 UTC (v4, opção A): alterações por timecode (prévia sem voz, tempos estimados):
+  - 38,31–45,93 s: F10 mais longa (+34 caracteres; «dizia» em amarelo; «qualquer» sem destaque).
+  - 39,70 s: punch-in 1 das Aves na arte (foco 0,35, zoom 1,15, ponto alto a 640 px para não tapar o crédito; parâmetro opcional novo no PI do render.py deste episódio, o kit não muda).
+  - 43,26 s: sai o punch-in 1; 43,56 s: punch-in 2 no texto da Alpha (foco 0,74, zoom 1,28, igual ao da v3).
+  - 46,31 s em diante: tudo desloca +1,43 s (fim A/B 46,48 / 48,01 s, logo 51,22 s). Total 52,73 s (v3 50,30 s).
+  - QC `--sem-fecho`: sem problemas, −14,1 LUFS, −2,0 dBTP; maior intervalo visual 4,99 s; nenhum plano parado > 5 s; crédito visível nos dois punch-ins (stills 36/40/42/44/46,25 s).
+  - Regressões possíveis: com voz real, a F10 pode passar de 7,6 s e empurrar o fim; o mapa `fon` ganhou «álfa» para alinhar a palavra «Alpha».
