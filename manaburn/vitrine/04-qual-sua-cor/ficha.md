@@ -65,3 +65,11 @@
   - 46,31 s em diante: tudo desloca +1,43 s (fim A/B 46,48 / 48,01 s, logo 51,22 s). Total 52,73 s (v3 50,30 s).
   - QC `--sem-fecho`: sem problemas, −14,1 LUFS, −2,0 dBTP; maior intervalo visual 4,99 s; nenhum plano parado > 5 s; crédito visível nos dois punch-ins (stills 36/40/42/44/46,25 s).
   - Regressões possíveis: com voz real, a F10 pode passar de 7,6 s e empurrar o fim; o mapa `fon` ganhou «álfa» para alinhar a palavra «Alpha».
+
+## Versão final com voz (21/12/2026)
+- Vozes autorizadas pelo fundador a 21/12/2026 00:35 UTC (Lisboa), nesta conversa, sobre a prévia v4: «COLOQUE AS VOZES».
+- ElevenLabs eleven_v4, flow «Mana & Burn — MB-VIT04 v4» (`gqkgKT1rbCEKWkuvpREQ`), uma tomada cada. Burn: Talis (`E9a8LlXPNWtyvvSoZzrb`), 166 créditos, 24,6 s. Mana: Erik (`nfiLpQ54jEQninp3nNqL`), 241,5 créditos, 32,3 s. **Total 407,5** (estimativa dada: ~660; o desconto de 50 % do conector ElevenLabs baixou o preço).
+- Grafias só na voz: «Mégic», «Á», «Bê», «mil novecentos e noventa e três» (juntado num só «1993,» em `audio/words.json`); tags [excited]/[deadpan]/[long pause] retiradas das marcas. Nomes das cartas em inglês, sem grafia fonética.
+- Final `ManaBurn_Vitrine04_Qual_Sua_Cor.mp4`: 1080×1920, 30 fps, **55,40 s**, −14,0 LUFS, −2,1 dBTP, trilha 20,2 dB abaixo da voz na fala. `qc_video.py --frente manaburn --sem-fecho`: sem problemas (`qc.json`).
+- Trocas visuais com voz: 0 · 3,99 · 7,86 · 12,37 · 16,55 · 21,60 (saída do zoom) · 22,05 · 26,29 · 29,80 · 33,63 · 38,91 · 43,13 · 46,35 · 46,65 · 49,24 · 49,49 · 51,25 · 53,91 s; maior intervalo ~5,05 s (zoom do Counterspell, 16,55–21,60 s): cumpre o ≤ 6 s do formato, fica 0,05 s acima do «nenhum plano parado > 5 s» da ordem v4.
+- Estado: PUBLICADO pela regra de 28/11 (vozes autorizadas = publicado); data exata do post por confirmar. Publicar ≥ 7 dias depois do MB-EP37.

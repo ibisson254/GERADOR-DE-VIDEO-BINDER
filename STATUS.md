@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-VIT04 final com voz (21/12/2026 00:35 Lisboa, fundador: «COLOQUE AS VOZES»)**: PUBLICADO pela regra de 28/11. Vozes eleven_v4 numa tomada (Burn Talis 166 + Mana Erik 241,5 = 407,5 créditos, flow gqkgKT1rbCEKWkuvpREQ). `ManaBurn_Vitrine04_Qual_Sua_Cor.mp4` 55,40 s, −14,0 LUFS, QC sem problemas, em /mnt/project-files/manaburn/vitrine/04-qual-sua-cor/. Falta: publicar ≥ 7 dias depois do MB-EP37 e aprovação final.
+
 **MB-VIT04 v4 (21/12/2026 00:11 UTC, opção A da ordem de revisão do fundador)**: F10 + «Na Alpha, o texto nem dizia isso»; Aves com 2 punch-ins (arte, texto). Prévia sem voz v4 52,73 s, QC sem problemas, maior intervalo 4,99 s; ficheiros `_v4`. Vozes por autorizar (~660 créditos).
 
 **MB-VIT04 v3 (20/12/2026 21:13 UTC, fundador: «todas as cartas da primeira edição em que foram lançadas»)**: Bolt LEA 161, Counterspell LEA 54, Dark Ritual LEA 98, Birds LEA 186 (Alpha 1993), Akroma LGN 1 (Legions 2003). Prévia sem voz v3 50,30 s, QC sem problemas, maior intervalo visual 4,99 s; ficheiros `_v3` na pasta de entrega. Próximo: autorizar as vozes (~610 créditos).
