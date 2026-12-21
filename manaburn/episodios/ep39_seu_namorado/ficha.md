@@ -71,7 +71,7 @@
 ## Controlo de qualidade
 - `qc_video.py`: sem problemas (`qc.json`); `bordas.py` OK; `check_quadro.py` OK; folha de contacto conferida a olho (`folha_contacto.png`).
 
-## Localização do vídeo e da capa
+## Ficheiros finais
 - Vídeo final: entregue na conversa do projeto «Binder Marketing» a 21/12/2026 (`ManaBurn_Ep39_Seu_Namorado_916.mp4`, não se versiona). Capa: `manaburn/episodios/ep39_seu_namorado/MB_EP39_CAPA.png`.
 
 ## Vozes e final
