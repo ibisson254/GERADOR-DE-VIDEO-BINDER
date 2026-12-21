@@ -35,7 +35,7 @@ for fid, voz, txt, antes, depois in L:
     ws = txt.split(); t += antes; pal = []
     if tem_voz:
         mk = Wd[voz][pos[voz]:pos[voz] + len(ws)]; pos[voz] += len(ws)
-        fon = {"láitinin": "lightning", "bôlt": "bolt", "cáunterspel": "counterspell", "dárk": "dark", "rítual": "ritual", "acrôma": "akroma", "bârds": "birds", "óv": "of", "páradais": "paradise", "mégic": "magic", "álfa": "alpha", "á": "a", "bê": "b"}
+        fon = {"láitinin": "lightning", "bôlt": "bolt", "cáunterspel": "counterspell", "dárk": "dark", "rítual": "ritual", "acrôma": "akroma", "bârds": "birds", "óv": "of", "páradais": "paradise", "mégic": "magic", "médjic": "magic", "álfa": "alpha", "á": "a", "bê": "b"}
         norm = lambda s: (lambda x: fon.get(x, x))(re.sub(r"\W", "", s).lower())
         assert [norm(m[0]) for m in mk] == [norm(w) for w in ws], (fid, mk)
         ant = Wd[voz][pos[voz] - len(ws) - 1][2] + 0.12 if pos[voz] > len(ws) else 0.0

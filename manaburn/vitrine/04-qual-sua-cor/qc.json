@@ -1,20 +1,20 @@
 {
-  "video": "ManaBurn_Vitrine04_Qual_Sua_Cor.mp4",
+  "video": "ManaBurn_Vitrine04_Qual_Sua_Cor_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 55.4,
+    "dur": 56.233333,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 55.366667,
+    "vdur": 56.233333,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 55.4,
-    "mb": 104.0
+    "adur": 56.233,
+    "mb": 105.6
   },
-  "duracao_sem_fecho": 55.4,
+  "duracao_sem_fecho": 56.23,
   "lufs": -14.0,
   "pico_dbtp": -2.1,
   "alvo_audio": {
@@ -31,13 +31,12 @@
     "inicio_s": null
   },
   "cortes_s": [
-    12.37,
-    22.07,
-    29.8,
-    38.9,
-    49.23
+    12.6,
+    22.53,
+    30.5,
+    39.83
   ],
-  "quadros_na_folha": 55,
+  "quadros_na_folha": 56,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,

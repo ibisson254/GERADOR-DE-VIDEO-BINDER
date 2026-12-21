@@ -73,3 +73,22 @@
 - Final `ManaBurn_Vitrine04_Qual_Sua_Cor.mp4`: 1080×1920, 30 fps, **55,40 s**, −14,0 LUFS, −2,1 dBTP, trilha 20,2 dB abaixo da voz na fala. `qc_video.py --frente manaburn --sem-fecho`: sem problemas (`qc.json`).
 - Trocas visuais com voz: 0 · 3,99 · 7,86 · 12,37 · 16,55 · 21,60 (saída do zoom) · 22,05 · 26,29 · 29,80 · 33,63 · 38,91 · 43,13 · 46,35 · 46,65 · 49,24 · 49,49 · 51,25 · 53,91 s; maior intervalo ~5,05 s (zoom do Counterspell, 16,55–21,60 s): cumpre o ≤ 6 s do formato, fica 0,05 s acima do «nenhum plano parado > 5 s» da ordem v4.
 - Estado: PUBLICADO pela regra de 28/11 (vozes autorizadas = publicado); data exata do post por confirmar. Publicar ≥ 7 dias depois do MB-EP37.
+
+## Correção de pronúncia (21/12/2026 01:32, fundador: «MAGIC ESTÁ COM A PRONÚNCIA ERRADA NO INÍCIO DO VÍDEO, VERIFIQUE TODAS AS PRONÚNCIAS»)
+- Verificação: as duas faixas foram transcritas com o ElevenLabs Scribe (o Burn com 135 créditos, o Mana com 177; a estimativa da ferramenta dizia ~2 e não bateu). Resultado:
+
+| Palavra | Grafia na voz | Transcrição | Veredito |
+|---|---|---|---|
+| Magic (F1, Burn) | «Mégic» | «Magik» | **errada** → regravada com «Médjic» (grafia do estúdio, `manaburn/giro/`) → transcrição «Magic» (35 créditos) |
+| Lightning Bolt | inglês | «Lightning Bolt» | ok |
+| Counterspell | inglês | «Counterspell» | ok |
+| 1993 | «mil novecentos e noventa e três» | «1993» | ok |
+| Dark Ritual | inglês | «Dark Ritual» | ok |
+| Akroma | inglês | «Akroma» | ok |
+| Birds of Paradise | inglês | «Birds of Paradise» | ok |
+| Alpha | inglês | «Alpha» | ok |
+| A / B (F11) | «Á» / «Bê» | «A» / «B» | ok |
+
+- Só a F1 do Burn foi regravada (47 créditos, uma tomada) e colada na faixa original antes do «Dois» (6,9 s); o resto do Burn e o Mana não mudaram. A transcrição confirma a palavra, não o sotaque: o fundador ouve a versão final.
+- Final v2 `ManaBurn_Vitrine04_Qual_Sua_Cor_v2.mp4`: 56,23 s, −14,0 LUFS, −2,1 dBTP, trilha 20,3 dB abaixo da voz; QC `--sem-fecho` sem problemas; maior intervalo visual 5,05 s (zoom do Counterspell).
+- Créditos desta correção: 47 (voz) + 347 (três transcrições) = 394. Total do MB-VIT04: 801,5.
