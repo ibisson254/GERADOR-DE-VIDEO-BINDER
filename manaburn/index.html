@@ -553,7 +553,7 @@ INSERTS.forEach((c,i)=>{const im=new Image(); im.onload=()=>{INS_OK[i]=true;}; i
 {const g=new Image(); g.onload=()=>{document.getElementById('gplay').style.display='block';}; g.src='cards/google_play.png';}
 // pré-carrega as telas de EP.canais[].meio (MB-EP14) para a troca a meio da fala não sair em branco no primeiro quadro
 const MEIO_IMG=(CANAIS||[]).filter(c=>c.meio&&c.meio.img).map(c=>{const im=new Image(); im.src=c.meio.img; return im;});
-window.READY=()=>MEIO_IMG.every(im=>im.complete) && INSERTS.every((c,i)=>i in INS_OK) && (!(FX.scanner&&SCAN) || [...Array(SCAN_N).keys()].every(k=>k in SCAN_OK));
+window.READY=()=>(!(EP.prova&&EP.prova.aura)||Object.values(EP.prova.aura.im).flat().every(im=>im.complete&&im.naturalWidth)) && MEIO_IMG.every(im=>im.complete) && INSERTS.every((c,i)=>i in INS_OK) && (!(FX.scanner&&SCAN) || [...Array(SCAN_N).keys()].every(k=>k in SCAN_OK));
 const TVSHOTS=['tv','tvtext','tvtext2','tv2'];
 // enquadramento dos planos da TV: a tela da TV (x 79–783) nunca sai do vídeo nas laterais nem sobe por baixo dos créditos
 const SCR={x:79,y:682,w:704,h:562}, MARG=10, FIT=(1080-2*MARG)/SCR.w;   // FIT ≈ 1,506: tela inteira na largura, com margem
@@ -623,13 +623,18 @@ if(PV){ PV_EL=document.getElementById('prova'); const W=PV.w||644, H=W*1040/744,
   PV_EL.innerHTML=`<div id="pvBack" style="position:absolute;left:0;right:0;top:${PV.fundoTop??200}px;bottom:0;background:rgba(5,10,16,.82);backdrop-filter:blur(6px)"></div>
    <div style="position:absolute;left:0;top:${Y0-24}px;width:1080px;height:${H+48}px;overflow:hidden;perspective:1800px">
     <div id="pvCard" style="position:absolute;left:${X0}px;top:24px;width:${W}px;height:${H}px;transform-origin:50% 50%">
+     <canvas id="pvAura" style="display:none;position:absolute;pointer-events:none"></canvas>
      <img id="pvImg" style="position:absolute;inset:0;width:100%;height:100%;border-radius:${W*0.045}px;box-shadow:0 14px 0 rgba(0,0,0,.5)">
      <div id="pvHL" style="position:absolute;inset:0"></div></div></div>
    <div id="pvInfo" style="position:absolute;left:34px;right:34px;top:${PV.infoTop??336}px;display:none;background:rgba(58,58,62,.86);padding:16px 26px 18px;text-align:center;font:700 ${PV.infoSize??44}px/1.2 Geist,Inter,Arial,sans-serif;color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.55)"></div>
    <div id="pvFx" style="position:absolute;left:60px;right:60px;top:${Y0+H+34}px;text-align:center;font:400 60px/1 Bangers;letter-spacing:2px;color:#FFD84A;-webkit-text-stroke:10px #050A10;paint-order:stroke fill"></div>`;
   PV_CARD=document.getElementById('pvCard'); PV_IMG=document.getElementById('pvImg'); PV_HL=document.getElementById('pvHL');
   PV_FX=document.getElementById('pvFx'); PV_BACK=document.getElementById('pvBack'); PV_INFO=document.getElementById('pvInfo');
-  PV.segs.forEach(sg=>{ const im=new Image(); im.src=sg.img; sg._im=im; }); }
+  PV.segs.forEach(sg=>{ const im=new Image(); im.src=sg.img; sg._im=im; });
+  // aura e flutuação da Vitrine (MB-EP39 v2, opcional): PV.aura = {dir, n, fps}; segs[].aura = tipo. Quadros de kit/vitrine/aura_quadros.py.
+  if(PV.aura){ const A=PV.aura, k=PV_W/920; A.im={}; [...new Set(PV.segs.map(g=>g.aura).filter(Boolean))].forEach(c=>{ A.im[c]=[...Array(A.n).keys()].map(j=>{ const im=new Image(); im.src=`${A.dir}${c}_${String(j).padStart(3,'0')}.webp`; return im; }); });
+    const cv=document.getElementById('pvAura'); cv.width=670; cv.height=Math.round((920*1040/744+420)/2); cv.style.left=cv.style.top=(-210*k)+'px'; cv.style.width=(1340*k)+'px'; cv.style.height=((920*1040/744+420)*k)+'px';
+    cv.parentNode.parentNode.style.overflow='visible'; cv.parentNode.parentNode.style.perspective=(2600*k)+'px'; } }
 const pvTipo=sg=>sg.tipo||'carta';
 function pvIni(sg){ const L=LINES[sg.fala]; return L.start+L.dur*(sg.de||0); }
 function pvFim(k){ const sg=PV.segs[k], n=PV.segs[k+1], L=LINES[sg.fala];
@@ -652,7 +657,12 @@ function prova(t){ if(!PV) return; let k=-1; PV.segs.forEach((sg,j)=>{ if(t>=pvI
   const hk=k+'|'+(hlOn?1:0); if(PV_HL.dataset.k!==hk){ PV_HL.dataset.k=hk;
     PV_HL.innerHTML=hlOn&&carta?(sg.hl||[]).map(r=>`<div class="pvhl" style="position:absolute;left:${r[0]*100}%;top:${r[1]*100}%;width:${r[2]*100}%;height:${r[3]*100}%;border:4px solid #FFD84A;border-radius:6px;background:rgba(255,216,74,.20)"></div>`).join(''):''; }
   const g=0.55+0.45*Math.abs(Math.sin(t*5)); PV_HL.querySelectorAll('.pvhl').forEach(e=>e.style.boxShadow=`0 0 ${Math.round(16*g)}px rgba(255,216,74,${(0.7*g).toFixed(2)})`);
-  PV_CARD.style.transform=`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) scale(${(sc*Z).toFixed(4)}) rotateY(${rot.toFixed(2)}deg)`;
+  let flut='';
+  if(PV.aura){ const cv=document.getElementById('pvAura'), A=PV.aura, on=sg.aura&&A.im[sg.aura]; cv.style.display=on?'block':'none';
+    if(on){ const tf=t-tP, g=cv.getContext('2d'); g.clearRect(0,0,cv.width,cv.height); g.drawImage(A.im[sg.aura][Math.min(A.n-1,Math.floor(tf*A.fps))],0,0,cv.width,cv.height); if(sg.aura==='preto') g.drawImage(A.im[sg.aura][Math.min(A.n-1,Math.floor(tf*A.fps))],0,0,cv.width,cv.height);   // o fumo é escuro: dupla passagem
+      cv.style.opacity=(0.72+0.28*(sg.zoom?clamp((Z-1)/((sg.zoom.s||1.5)-1)):0)).toFixed(3); PV_IMG.style.boxShadow='none';
+      dy+=9*Math.sin(2*Math.PI*tf/3); flut=` rotateX(${(2*Math.sin(2*Math.PI*tf/5.3+1)).toFixed(3)}deg) rotateY(${(3.4*Math.sin(2*Math.PI*tf/4.2)).toFixed(3)}deg)`; } }
+  PV_CARD.style.transform=`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) scale(${(sc*Z).toFixed(4)}) rotateY(${rot.toFixed(2)}deg)${flut}`;
   PV_CARD.style.opacity=entra?Math.min(1,qin*1.6):1;
   const fx=sg.faixa||''; if(PV_FX.textContent!==fx) PV_FX.textContent=fx; PV_FX.style.opacity=hlOn?qin:0;
   // caixa de informação (formato de 05/12/2026, DECISOES): texto branco em caixa cinza acima da carta grande

@@ -1,18 +1,19 @@
 // MB-EP39 · Seu namorado pelo deck dele (21/12/2026). Roteiro do fundador (21/12/2026 17:06 Lisboa), refinado; SHOWRUNNER §4.3.
-// Pedido do fundador: a imagem oficial da cor sempre que ela é citada → terreno básico real (Foundations) e o símbolo de mana impresso nele.
+// Pedido do fundador: a imagem oficial da cor sempre que ela é citada → terreno básico real e símbolo de mana oficial.
+// v2 (fundador, 21/12/2026 17:36): terrenos de Unhinged (John Avon), com a aura na cor e a flutuação da Vitrine (MB-VIT04).
 // Índices de fala a partir de 0. O Mana abre ("comeca": "M") e a 15.ª fala cai sobre o fecho do scanner ("fala_fecho").
 // pose por fala: [Burn, Mana, olharB, olharM, sobrancelhaB, sobrancelhaM, plano]
 const CR = '© Wizards of the Coast. Conteúdo de fã não oficial.';
-const cr = (n, num) => 'Na TV: ' + n + ' (Foundations, 2024), nº ' + num + '. Arte: Rebecca Guay.<br>' + CR;
-const C_U = cr('Island', 275), C_R = cr('Mountain', 279), C_G = cr('Forest', 280), C_B = cr('Swamp', 277), C_W = cr('Plains', 272);
+const cr = (n, num) => 'Na TV: ' + n + ' (Unhinged, 2004), nº ' + num + '. Arte: John Avon. Símbolo: Foundations (2024).<br>' + CR;
+const C_U = cr('Island', 137), C_R = cr('Mountain', 139), C_G = cr('Forest', 140), C_B = cr('Swamp', 138), C_W = cr('Plains', 136);
 const C_T = 'Símbolos de mana: terrenos básicos de Foundations (2024), nº 272, 275, 277, 279 e 280. Arte: Rebecca Guay.<br>' + CR;
-const CX = [0.10, 0.63, 0.80, 0.30];   // caixa do símbolo no terreno
+const CX = [0.10, 0.35, 0.80, 0.30];   // aproximação ao centro da arte
 const S5 = ['azul', 'vermelho', 'verde', 'preto', 'branco'];
 const CAIXA = 'position:absolute;left:34px;right:34px;background:rgba(58,58,62,.88);text-align:center;color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.55);font-family:Geist,Arial,sans-serif;font-weight:700;';
 const tipo = (s, c, x) => `<img src="cards/simb_${s}.png" style="height:104px;vertical-align:middle;margin-right:22px"><span style="display:inline-block;vertical-align:middle;text-align:left;line-height:1.08"><span style="font-size:60px">${c}</span><br><span style="font-size:42px;font-weight:500">${x}</span></span>`;
-const seg = (f, s, c, x, cor, at) => [
-  { fala: f, de: 0, img: `cards/${s}.png`, info: tipo(s, c, x), cor },
-  { fala: f, de: at, img: `cards/${s}.png`, info: tipo(s, c, x), cor, zoom: { de: at, alvo: CX, s: 1.35 } }];
+const seg = (f, s, c, x, at) => [
+  { fala: f, de: 0, img: `cards/${s}.png`, info: tipo(s, c, x), aura: s },
+  { fala: f, de: at, img: `cards/${s}.png`, info: tipo(s, c, x), aura: s, zoom: { de: at, alvo: CX, s: 1.1 } }];
 const EP = {
   id: 'ep39_seu_namorado',
   bug: 'TV SAL',
@@ -28,12 +29,12 @@ const EP = {
       <div data-entra="0.36" style="${CAIXA}top:462px;right:553px;padding:20px 10px;font-size:52px">A · Acertei</div>
       <div data-entra="0.66" style="${CAIXA}top:462px;left:553px;padding:20px 10px;font-size:52px">B · Errei feio</div>` },
   ],
-  prova: { semFlip: true, w: 560, top: 540, infoTop: 350, infoSize: 44, segs: [
-    ...seg(2, 'azul', 'AZUL', 'o que nunca decide', 'rgba(14,104,171,.92)', 0.55),
-    ...seg(4, 'vermelho', 'VERMELHO', 'o apaixonado', 'rgba(211,32,42,.88)', 0.5),
-    ...seg(6, 'verde', 'VERDE', 'o paciente', 'rgba(0,115,62,.92)', 0.5),
-    ...seg(8, 'preto', 'PRETO', 'o negociador', 'rgba(107,63,160,.85)', 0.5),
-    ...seg(10, 'branco', 'BRANCO', 'o certinho', 'rgba(255,244,214,.78)', 0.5),
+  prova: { semFlip: true, aura: { dir: 'cards/aura/', n: 72, fps: 15 }, w: 540, top: 566, infoTop: 350, infoSize: 44, segs: [
+    ...seg(2, 'azul', 'AZUL', 'o que nunca decide', 0.55),
+    ...seg(4, 'vermelho', 'VERMELHO', 'o apaixonado', 0.5),
+    ...seg(6, 'verde', 'VERDE', 'o paciente', 0.5),
+    ...seg(8, 'preto', 'PRETO', 'o negociador', 0.5),
+    ...seg(10, 'branco', 'BRANCO', 'o certinho', 0.5),
   ] },
   cams: { calend: { s: 1.85, cx: 314, cy: 640, tx: 540, ty: 890 }, cartaz: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1090 } },
   pose: [

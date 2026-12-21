@@ -114,4 +114,5 @@ Corte das vozes quando a legenda mostra números em algarismos e a voz os diz po
 
 - `episode.json`: `"comeca": "M"` (o Mana abre; as falas continuam a alternar) e `"fala_fecho": true` (a última fala sai da sala e entra sobre o fecho do scanner; o `process.py` falha se não couber).
 - `episode.js`: `EP.cartazes = [{de, ate, html}]` (caixas por cima da sala; `data-pulsa="k,n"` e `data-entra="fração"` dão movimento); `EP.tv.lado` + `canais[].lado` (coluna de imagens no lugar do putômetro, com `tv.meter: null`); `EP.prova.semFlip` (corte direto, a carta anterior nunca aparece); `prova.segs[].cor` (halo atrás da carta).
+- `EP.prova.aura = {dir, n, fps}` + `segs[].aura` (tipo de cor): aura e flutuação da Vitrine no plano de prova; quadros feitos por `kit/vitrine/aura_quadros.py` (não se versionam).
 - Referência: `episodios/ep39_seu_namorado/`.

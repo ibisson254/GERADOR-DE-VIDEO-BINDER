@@ -30,15 +30,15 @@
 |---|---|---|---|
 | 1 | Mana | Seu namorado joga Magic? Então eu já sei como ele é. | título + cinco símbolos |
 | 2 | Burn | Lá vem o horóscopo. | rosto |
-| 3 | Mana | Azul: nunca decide. Espera você decidir e fala: «em resposta…» | Island → símbolo |
+| 3 | Mana | Azul: nunca decide. Espera você decidir e fala: «em resposta…» | Island com aura azul |
 | 4 | Burn | Ele anulou até o filme que você escolheu! | TV: símbolo azul |
-| 5 | Mana | Vermelho: apaixonado hoje. Amanhã, esqueceu o seu aniversário. | Mountain → símbolo |
+| 5 | Mana | Vermelho: apaixonado hoje. Amanhã, esqueceu o seu aniversário. | Mountain com aura vermelha |
 | 6 | Burn | Comprou carta antes de pagar a luz. Mas tava em promoção! | rosto + TV vermelha |
-| 7 | Mana | Verde: calmo, paciente. Planta hoje, colhe ano que vem. | Forest → símbolo |
+| 7 | Mana | Verde: calmo, paciente. Planta hoje, colhe ano que vem. | Forest com aura verde |
 | 8 | Burn | Tá com a mesma camiseta desde 2019! | calendário «2019» da parede |
-| 9 | Mana | Preto: quer tudo, agora, e negocia até o último centavo. | Swamp → símbolo |
+| 9 | Mana | Preto: quer tudo, agora, e negocia até o último centavo. | Swamp com aura violeta |
 | 10 | Burn | Vendeu a carta do amigo. Com lucro! | TV: símbolo preto |
-| 11 | Mana | Branco: certinho. Tem regra pra tudo e julga quem fura fila. | Plains → símbolo |
+| 11 | Mana | Branco: certinho. Tem regra pra tudo e julga quem fura fila. | Plains com aura branca |
 | 12 | Burn | Ele separa o lixo. E depois confere o seu! | aponta para a câmera + TV branca |
 | 13 | Mana | Acertei o seu? A, acertei. B, errei feio. | caixas A / B |
 | 14 | Burn | Marca ele. Quero ver a defesa! | TV: as cinco → TV desliga |
@@ -58,6 +58,8 @@
 - Easter egg: relógio «12:06» = 12/06, Dia dos Namorados no Brasil.
 
 ## Produção
+- **v2 (fundador, 21/12/2026 17:36 e resposta seguinte):** «cada terreno tem que ter uma aura respectiva à cor dela e a animação que usamos também na Vitrine, que parece que ela está flutuando; escolha terrenos mais bonitos, conhecidos na comunidade». Terrenos de Unhinged (John Avon) no lugar dos de Foundations; aura e flutuação da Vitrine no plano de prova; símbolos de Foundations na caixa e na TV (os de Unhinged não os têm impressos). Preteridos: Zendikar, Unstable, Unglued. Falas e tempos iguais à v1.
+- Refazer as auras: `python3 kit/vitrine/aura_quadros.py cards/aura 72 15 azul=cards/azul.png:11 vermelho=cards/vermelho.png:7 verde=cards/verde.png:19 preto=cards/preto.png:13 branco=cards/branco.png:17`. **72 quadros = 4,8 s: se uma fala do Mana com voz passar disso, aumentar o n.**
 - Motor (retrocompatível): `comeca: "M"`, `fala_fecho`, `EP.cartazes`, `EP.tv.lado`, `prova.semFlip`, `segs[].cor`. Regressão do MB-EP37: `data.js` e `trilha_final.wav` iguais byte a byte.
 - Prévia: 43,57 s (39,7 s + fecho), −16,0 LUFS sem voz. `bordas.py` e `check_quadro.py` OK. Avisos do QC (loudness e silêncio aos 37–39 s) vêm da falta de voz.
 - Capa: `MB_EP39_CAPA.png` (Island).

@@ -8,6 +8,7 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 - **Aplicação:** o pedido direto abre a pauta como MB-EP39, com ângulo próprio (o casal, fora da mesa). A imagem oficial da cor é o terreno básico real e o símbolo de mana impresso nele.
 - **Exceções só deste episódio, vindas do roteiro:** o Mana abre; sem abertura de carta no quadro 0 (título e símbolos no lugar); sem correções pelo Oracle; o Burn fecha a sala e a última fala do Mana cai sobre o fecho do scanner; sem «Comenta aí».
 - **Motor:** chaves opcionais novas no kit (ver `manaburn/LEIA-ME.md`); sem elas nada muda (regressão do MB-EP37 igual byte a byte).
+- **v2 (fundador, 21/12/2026 17:36):** cada terreno com a aura da sua cor e a flutuação da Vitrine, em versões mais bonitas e conhecidas → Unhinged (2004, John Avon).
 - **Impacto:** só o MB-EP39. Vozes por autorizar.
 
 ## 21/12/2026 (00:11 UTC) · MB-VIT04 v4: F10 com a curiosidade da Alpha (opção A)
