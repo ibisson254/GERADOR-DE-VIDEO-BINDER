@@ -109,3 +109,9 @@ Corte das vozes quando a legenda mostra números em algarismos e a voz os diz po
 - `EP.legenda_paginas = N`: fala com mais de N caracteres aparece em duas páginas (corte na pontuação mais perto do meio).
 - `episode.json` `"sfx_flip"` e `"sfx_destaque"` = `[[fala, fração]]`: som de carta e de destaque nos momentos do plano de prova.
 - O `bordas.py` só confere a TV; a carta do plano de prova fica centrada (x 230–850 com `w: 620`) e a aproximação é recortada pela janela do plano.
+
+## Chaves novas do MB-EP39 (21/12/2026, todas opcionais)
+
+- `episode.json`: `"comeca": "M"` (o Mana abre; as falas continuam a alternar) e `"fala_fecho": true` (a última fala sai da sala e entra sobre o fecho do scanner; o `process.py` falha se não couber).
+- `episode.js`: `EP.cartazes = [{de, ate, html}]` (caixas por cima da sala; `data-pulsa="k,n"` e `data-entra="fração"` dão movimento); `EP.tv.lado` + `canais[].lado` (coluna de imagens no lugar do putômetro, com `tv.meter: null`); `EP.prova.semFlip` (corte direto, a carta anterior nunca aparece); `prova.segs[].cor` (halo atrás da carta).
+- Referência: `episodios/ep39_seu_namorado/`.

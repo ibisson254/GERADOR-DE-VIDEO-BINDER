@@ -1,0 +1,102 @@
+{
+ "island_275.png": {
+  "name": "Island",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "275",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "ca2a0017-0bd1-44ba-893b-7c2c5780bfc1",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/275/island?utm_source=api",
+  "oracle": "({T}: Add {U}.)",
+  "cost": ""
+ },
+ "mountain_279.png": {
+  "name": "Mountain",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "279",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "ac4e86b1-b6b5-4047-b53c-27adaaad6566",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/279/mountain?utm_source=api",
+  "oracle": "({T}: Add {R}.)",
+  "cost": ""
+ },
+ "forest_280.png": {
+  "name": "Forest",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "280",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "9d8d1329-0e61-41a4-abc2-2d7e334e1188",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/280/forest?utm_source=api",
+  "oracle": "({T}: Add {G}.)",
+  "cost": ""
+ },
+ "swamp_277.png": {
+  "name": "Swamp",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "277",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "30d77aa8-3ab9-457e-9adf-102d8307091f",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/277/swamp?utm_source=api",
+  "oracle": "({T}: Add {B}.)",
+  "cost": ""
+ },
+ "plains_272.png": {
+  "name": "Plains",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "272",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "48dfe1ee-3559-41ca-bdad-629a7005199c",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/272/plains?utm_source=api",
+  "oracle": "({T}: Add {W}.)",
+  "cost": ""
+ }
+}

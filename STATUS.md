@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-EP39 «Seu namorado pelo deck dele» (Mana & Burn · Sofá com exceções; roteiro do fundador 21/12/2026 17:06 Lisboa)**: cinco cores com o terreno básico e o símbolo de mana oficiais. Prévia sem voz 43,57 s com fecho, bordas e check_quadro OK, capa e textos prontos. **Falta o fundador ver a prévia e autorizar as vozes (~670 a 1.050 créditos); espaçar ≥ 7 dias do MB-EP37 e do MB-VIT04.** Ficha: `manaburn/episodios/ep39_seu_namorado/ficha.md`.
+
 **MB-VIT04 correção de pronúncia (21/12/2026 01:32 Lisboa)**: «Magic» saiu «Magik» (grafia «Mégic»); F1 do Burn regravada com «Médjic» (47 créditos) e colada; todas as pronúncias conferidas por transcrição Scribe (347 créditos; a estimativa da ferramenta falhou). Final v2 `ManaBurn_Vitrine04_Qual_Sua_Cor_v2.mp4` 56,23 s, QC sem problemas.
 
 **MB-VIT04 final com voz (21/12/2026 00:35 Lisboa, fundador: «COLOQUE AS VOZES»)**: PUBLICADO pela regra de 28/11. Vozes eleven_v4 numa tomada (Burn Talis 166 + Mana Erik 241,5 = 407,5 créditos, flow gqkgKT1rbCEKWkuvpREQ). `ManaBurn_Vitrine04_Qual_Sua_Cor.mp4` 55,40 s, −14,0 LUFS, QC sem problemas, em /mnt/project-files/manaburn/vitrine/04-qual-sua-cor/. Falta: publicar ≥ 7 dias depois do MB-EP37 e aprovação final.

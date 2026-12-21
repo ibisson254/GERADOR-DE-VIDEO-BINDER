@@ -67,11 +67,11 @@ def level(seg, target=0.11):
     y = seg * np.clip(target / rms, 0.4, 8.0)
     return np.tanh(y * 1.6) / 1.6          # segura os picos sem achatar a voz
 burn = [level(x) for x in burn]; mana = [level(x) for x in mana]
-order = []
-for k in range(len(TEXT['B'])):
-    order.append(('B', burn[k], TEXT['B'][k]))
-    if k < len(TEXT['M']):   # MB-EP37: o Burn pode fechar (uma fala a mais)
-        order.append(('M', mana[k], TEXT['M'][k]))
+order = []; _it = {'B': iter(zip(burn, TEXT['B'])), 'M': iter(zip(mana, TEXT['M']))}
+for f in EPI['falas']:       # ordem do episode.json (MB-EP37: o Burn pode fechar; MB-EP39: o Mana pode abrir)
+    seg, txt = next(_it[f['quem']]); order.append((f['quem'], seg, txt))
+# MB-EP39 (opcional): "fala_fecho": true tira a última fala da sala e põe-na por cima do fecho do scanner (T_SLAM + 0,52 s)
+FALA_FECHO = order.pop() if EPI.get('fala_fecho') else None
 
 t = 0.35; lines = []
 for i, (who, seg, txt) in enumerate(order):
@@ -127,6 +127,10 @@ n = int(T_END * SR)
 voice = np.zeros(n, np.float32)
 for l, (_, seg, _) in zip(lines, order):
     a = int(l['start'] * SR); voice[a:a + len(seg)] += seg[:max(0, n - a)]
+if FALA_FECHO:
+    F0 = T_SLAM + 0.62; seg = FALA_FECHO[1]; a = int(F0 * SR); F1 = F0 + len(seg) / SR
+    voice[a:a + len(seg)] += seg[:max(0, n - a)]
+    print(f'   fala do fecho: {F0:.2f}–{F1:.2f}s  {FALA_FECHO[2]}'); assert F1 < T_SLAM + 0.52 + 3.60, 'a fala do fecho não cabe no scanner'
 voice /= np.max(np.abs(voice)) + 1e-9; voice *= 0.85
 m, mdesc = trilha.bed(MUSIC, last['start'], T_SLAM, T_END, SR)
 tt = np.arange(n) / SR
@@ -146,6 +150,8 @@ if MIX:
     for i in range(1, len(tc)):
         gdb[i] = gdb[i - 1] + (aa if tgt[i] < gdb[i - 1] else ar) * (tgt[i] - gdb[i - 1])
     gdb[tc >= T_SLAM] = MIX.get('fecho_db', 0)                                      # a pancada entra cheia
+    if FALA_FECHO:                                                                  # e baixa sob a fala do fecho
+        k = np.clip(np.minimum((tc - F0 + 0.15) / 0.12, (F1 + 0.20 - tc) / 0.20), 0, 1); gdb += (MIX.get('fala_db', -14) - MIX.get('fecho_db', 0)) * k
     g = REF * 10 ** (np.interp(tt, tc, gdb) / 20)
     mdesc += f" · ducking: intro {MIX.get('intro_db', 0)} dB, falas {MIX.get('fala_db', -14)} dB, pausas {MIX.get('pausa_db', -6)} dB, fecho {MIX.get('fecho_db', 0)} dB"
 else:

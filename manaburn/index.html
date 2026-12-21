@@ -38,6 +38,7 @@ svg{position:absolute;left:0;top:0}
   <svg id="fx" width="1080" height="1920"></svg>
   <div id="bug"><span class="a">MANA &amp; BURN</span><span class="b">PLANTÃO DO BANIMENTO</span></div>
   <div id="abertura" style="display:none;position:absolute;left:0;top:0;width:1080px;height:1920px"></div>
+  <div id="cartazes" style="display:none;position:absolute;left:0;top:0;width:1080px;height:1920px"></div>
   <div id="prova" style="display:none;position:absolute;left:0;top:0;width:1080px;height:1920px"></div>
   <div id="ins"></div>
   <div id="sub"></div>
@@ -463,7 +464,7 @@ const NEWS = (()=>{ if(!TVP) return []; const L=(typeof LOTE!=='undefined' && LO
 function wrapTxt(t, n){ const out=[]; let l=''; t.split(' ').forEach(w=>{ if((l+' '+w).trim().length>n){ if(l) out.push(l); l=w; } else l=(l+' '+w).trim(); }); if(l) out.push(l); return out; }
 const esc = x => x.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function tvFX(fx,uid){ if(!TVP||!fx) return '';
-  const C=(CANAIS&&fx.c>=0)?CANAIS[fx.c]:{}, m=C.meter||TVP.meter, tb=('table' in C)?C.table:TVP.table, H=330, top=770, bx=180, bw=34, lvl=H*m.fill*fx.m, news=wrapTxt(NEWS[fx.n%NEWS.length], 12);
+  const C=(CANAIS&&fx.c>=0)?CANAIS[fx.c]:{}, m=C.meter||TVP.meter||{fill:0,levels:[],calc:[],title:'',value:''}, semM=!(C.meter||TVP.meter), tb=('table' in C)?C.table:TVP.table, H=330, top=770, bx=180, bw=34, lvl=H*m.fill*fx.m, news=wrapTxt(NEWS[fx.n%NEWS.length], 12);
   // número grande: m.value ("76%", "+530%") contando até o valor enquanto a barra sobe; sem value, a porcentagem da barra
   const mv=m.value!=null?String(m.value):Math.round(100*m.fill)+'%', mnum=/^[+-]?[0-9.,]+%?$/.test(mv)?parseFloat(mv.replace(/[^0-9.,]/g,'').replace(',','.')):NaN;
   const pct=fx.m>=1||isNaN(mnum)?mv:mv.replace(/[0-9.,]+/,Math.round(mnum*fx.m));   // "1 EM 300" fica fixo
@@ -471,7 +472,8 @@ function tvFX(fx,uid){ if(!TVP||!fx) return '';
    <defs><linearGradient id="putoG${uid}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6FB487"/><stop offset=".5" stop-color="#F4B414"/><stop offset="1" stop-color="#E3361D"/></linearGradient>
     <clipPath id="putoC${uid}"><rect x="${bx}" y="${top+H-lvl}" width="${bw}" height="${lvl}"/></clipPath></defs>
    <text x="163" y="728" text-anchor="middle" font-family="Bangers" font-size="23" letter-spacing="1" fill="#FFD84A">${m.title}</text>
-   <g filter="url(#rough2)">
+   ${semM&&TVP.lado?TVP.lado.map((s,k)=>`<image href="${s}" x="${k===C.lado?98:120}" y="${(k===C.lado?708:724)+k*98}" width="${k===C.lado?112:72}" height="${k===C.lado?112:72}" opacity="${C.lado==null||k<=C.lado?1:.28}"/>`).join(''):''}
+   <g filter="url(#rough2)" ${semM?'display="none"':''}>
     <rect x="${bx}" y="${top}" width="${bw}" height="${H}" rx="8" fill="#16202E" ${S(3.5)}/>
     <rect x="${bx+3}" y="${top+3}" width="${bw-6}" height="${H-6}" rx="6" fill="url(#putoG${uid})" clip-path="url(#putoC${uid})"/>
     <circle cx="${bx+bw/2}" cy="${top+H+16}" r="22" fill="${fx.m>0?'#6FB487':'#16202E'}" ${S(3.5)}/>
@@ -638,8 +640,9 @@ function prova(t){ if(!PV) return; let k=-1; PV.segs.forEach((sg,j)=>{ if(t>=pvI
   let j=k; while(j>0 && Math.abs(pvFim(j-1)-pvIni(PV.segs[j]))<0.02) j--; const tP=pvIni(PV.segs[j]), entra=(j===k);
   let ant=null; for(let m=k-1;m>=0;m--) if(pvTipo(PV.segs[m])==='carta'){ ant=PV.segs[m].img; break; }
   const qin=ease(clamp((t-tP)/0.22)); PV_BACK.style.opacity=qin;
+  if(sg.cor){ const bg=`radial-gradient(circle at 50% 52%, ${sg.cor} 0%, rgba(5,10,16,.86) 64%)`; if(PV_BACK.dataset.c!==sg.cor){ PV_BACK.style.background=bg; PV_BACK.dataset.c=sg.cor; } }
   let img=sg.img, rot=0, sc=0.88+0.12*qin, hlOn=1;
-  const flip=carta && ant && ant!==sg.img, FD=0.32, f0=entra?0.14:0;      // ao entrar, a carta anterior aparece 0,14 s e vira
+  const flip=!PV.semFlip && carta && ant && ant!==sg.img, FD=0.32, f0=entra?0.14:0;      // ao entrar, a carta anterior aparece 0,14 s e vira
   if(flip){ const q=(dt-f0)/FD; if(q<1){ hlOn=0; if(q<0.5){ img=ant; rot=q<0?0:ease(q*2)*90; } else rot=-90+ease((q-0.5)*2)*90; } }
   if(!carta && !entra){ sc*=0.965+0.035*ease(clamp(dt/0.14)); }        // painel: corte seco com um pequeno «pop»
   let Z=1, dx=0, dy=0;
@@ -654,6 +657,15 @@ function prova(t){ if(!PV) return; let k=-1; PV.segs.forEach((sg,j)=>{ if(t>=pvI
   const fx=sg.faixa||''; if(PV_FX.textContent!==fx) PV_FX.textContent=fx; PV_FX.style.opacity=hlOn?qin:0;
   // caixa de informação (formato de 05/12/2026, DECISOES): texto branco em caixa cinza acima da carta grande
   const inf=sg.info||''; if(PV_INFO.dataset.t!==inf){ PV_INFO.dataset.t=inf; PV_INFO.innerHTML=inf; } PV_INFO.style.display=inf?'block':'none'; PV_INFO.style.opacity=qin; }
+// cartazes (MB-EP39, opcional): EP.cartazes = [{de: fala, ate: fala (inclusive), html}] por cima da sala; sem a chave, nada muda.
+// Elementos com data-pulsa="k,n" crescem por turnos ao longo do cartaz (k de n), para haver movimento sem trocar de plano.
+function cartazes(t){ const el=document.getElementById('cartazes'); if(!EP.cartazes) return;
+  const c=EP.cartazes.find(c=>t>=(c.de===0?-1:LINES[c.de].start) && t<Math.min(T_SLAM, LINES[c.ate+1]?LINES[c.ate+1].start:T_SLAM));
+  el.style.display=c?'block':'none'; if(!c) return; if(el.dataset.k!==String(c.de)){ el.innerHTML=c.html; el.dataset.k=String(c.de); }
+  const a=c.de===0?0:LINES[c.de].start, z=LINES[c.ate].start+LINES[c.ate].dur;
+  el.querySelectorAll('[data-pulsa]').forEach(e=>{ const [k,n]=e.dataset.pulsa.split(',').map(Number), q=clamp((t-a)/(z-a))*n-k;
+    e.style.transform=`scale(${(1+0.26*(q>0&&q<1?Math.sin(q*Math.PI):0)).toFixed(3)})`; });
+  el.querySelectorAll('[data-entra]').forEach(e=>{ const l=LINES[c.de], q=clamp((t-l.start-l.dur*Number(e.dataset.entra))/0.16); e.style.opacity=q; e.style.scale=(1.25-0.25*ease(q)).toFixed(3); }); }
 // legenda paginada (opcional): EP.legenda_paginas = N caracteres
 function paginaLegenda(txt,t){ const N=EP.legenda_paginas, j=LINES.findIndex(l=>l.text===txt); if(j<0) return txt;
   const pl=txt.replace(/\*/g,''); if(pl.length<=N) return txt;
@@ -666,7 +678,7 @@ function paginaLegenda(txt,t){ const N=EP.legenda_paginas, j=LINES.findIndex(l=>
   const L=LINES[j], fr=a.replace(/\*/g,'').length/pl.length; return t<L.start+L.dur*fr ? a : b; }
 function render(t){
   abertura(t);
-  prova(t);
+  prova(t); cartazes(t);
   const i=Math.max(0,lineAt(t)), P=POSE[i], tq=Math.floor(t*12)/12, shot=P[6];
   if(EP.quadro){ let r=i; while(r>0&&POSE[r-1][6]===shot) r--; const im=document.getElementById('condeimg'), u=EP.quadroDir+EP.quadro[r]+'.png'; if(im&&im.getAttribute('href')!==u) im.setAttribute('href',u); }
   if(EP.pilha){ const pe=world.querySelector('#pilha'), pk=(EP.pilha.mao!=null&&i>=EP.pilha.mao)?'m':'t'; if(pe.dataset.k!==pk){ pe.innerHTML=pilhaMarkup(i); pe.dataset.k=pk; } }

@@ -2,6 +2,14 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 21/12/2026 (17:06 Lisboa) · MB-EP39: «Seu namorado pelo deck dele», pauta aberta por pedido direto do fundador
+- **Contexto:** roteiro do fundador (21/12/2026 17:06 Lisboa). `memoria.py pauta` → BLOQUEADA por tema (MB-VIT04); o MB-EP37 tem o mesmo eixo.
+- **Fundador:** «Quero que tenha a imagem oficial da cor da carta toda vez que é citado no episódio, refine essa ideia e execute.»
+- **Aplicação:** o pedido direto abre a pauta como MB-EP39, com ângulo próprio (o casal, fora da mesa). A imagem oficial da cor é o terreno básico real e o símbolo de mana impresso nele.
+- **Exceções só deste episódio, vindas do roteiro:** o Mana abre; sem abertura de carta no quadro 0 (título e símbolos no lugar); sem correções pelo Oracle; o Burn fecha a sala e a última fala do Mana cai sobre o fecho do scanner; sem «Comenta aí».
+- **Motor:** chaves opcionais novas no kit (ver `manaburn/LEIA-ME.md`); sem elas nada muda (regressão do MB-EP37 igual byte a byte).
+- **Impacto:** só o MB-EP39. Vozes por autorizar.
+
 ## 21/12/2026 (00:11 UTC) · MB-VIT04 v4: F10 com a curiosidade da Alpha (opção A)
 - **Fundador:** ordem de revisão «MB-VIT04 v3 → v4» e escolha «A» (00:11 UTC).
 - **Decisão:** F10 acaba em «Na Alpha, o texto nem dizia isso» (a LEA 186 não imprime «of any color»); dois punch-ins nas Aves (arte e texto). Cartas, outras falas, trilha e fim inalterados.
