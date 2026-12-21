@@ -65,6 +65,15 @@
 - Capa: `MB_EP39_CAPA.png` (Island).
 - Vozes: por autorizar, uma geração por personagem, 1.053 caracteres (Burn 437, Mana 616): até ~1.050 créditos; pela taxa real do MB-VIT04, ~670.
 
+## Rubrica de seleção (SHOWRUNNER §4.2)
+- Pauta do fundador; ângulo B (terreno + símbolo) contra A (carta famosa por cor): gancho 5/4, originalidade 4/2, compreensão 5/4, visual 5/4, partilha 5/4, recompensa 4/4, adequação 4/3. B vence: entende-se sem jogar e não repete o MB-EP37 nem o MB-VIT04.
+
+## Controlo de qualidade
+- `qc_video.py`: sem problemas (`qc.json`); `bordas.py` OK; `check_quadro.py` OK; folha de contacto conferida a olho (`folha_contacto.png`).
+
+## Localização do vídeo e da capa
+- Vídeo final: entregue na conversa do projeto «Binder Marketing» a 21/12/2026 (`ManaBurn_Ep39_Seu_Namorado_916.mp4`, não se versiona). Capa: `manaburn/episodios/ep39_seu_namorado/MB_EP39_CAPA.png`.
+
 ## Vozes e final
 - Talis (Burn) e Erik (Mana), as vozes já reconhecidas da série; uma geração cada, 526 créditos (`faixas_elevenlabs.txt`). Transcrição do Mana igual ao texto pedido.
 - Final `ManaBurn_Ep39_Seu_Namorado_916.mp4`: 43,80 s (39,93 + fecho), 1080×1920, 30 fps, −14,6 LUFS, pico −2,7 dBTP; QC sem problemas (`qc.json`, `folha_contacto.png`). Última fala do Mana sobre o scanner, 40,03–42,44 s.
