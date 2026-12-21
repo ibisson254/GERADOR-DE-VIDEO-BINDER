@@ -553,7 +553,8 @@ INSERTS.forEach((c,i)=>{const im=new Image(); im.onload=()=>{INS_OK[i]=true;}; i
 {const g=new Image(); g.onload=()=>{document.getElementById('gplay').style.display='block';}; g.src='cards/google_play.png';}
 // pré-carrega as telas de EP.canais[].meio (MB-EP14) para a troca a meio da fala não sair em branco no primeiro quadro
 const MEIO_IMG=(CANAIS||[]).filter(c=>c.meio&&c.meio.img).map(c=>{const im=new Image(); im.src=c.meio.img; return im;});
-window.READY=()=>(!(EP.prova&&EP.prova.aura)||Object.values(EP.prova.aura.im).flat().every(im=>im.complete&&im.naturalWidth)) && MEIO_IMG.every(im=>im.complete) && INSERTS.every((c,i)=>i in INS_OK) && (!(FX.scanner&&SCAN) || [...Array(SCAN_N).keys()].every(k=>k in SCAN_OK));
+const CARTAZ_IMG=(EP.cartazes||[]).flatMap(c=>[...c.html.matchAll(/src="([^"]+)"/g)].map(m=>{ const im=new Image(); im.src=m[1]; return im; }));
+window.READY=()=>CARTAZ_IMG.every(im=>im.complete) && [...document.querySelectorAll('#cartazes img')].every(im=>im.complete&&im.naturalWidth) && (!(EP.prova&&EP.prova.aura)||Object.values(EP.prova.aura.im).flat().every(im=>im.complete&&im.naturalWidth)) && MEIO_IMG.every(im=>im.complete) && INSERTS.every((c,i)=>i in INS_OK) && (!(FX.scanner&&SCAN) || [...Array(SCAN_N).keys()].every(k=>k in SCAN_OK));
 const TVSHOTS=['tv','tvtext','tvtext2','tv2'];
 // enquadramento dos planos da TV: a tela da TV (x 79–783) nunca sai do vídeo nas laterais nem sobe por baixo dos créditos
 const SCR={x:79,y:682,w:704,h:562}, MARG=10, FIT=(1080-2*MARG)/SCR.w;   // FIT ≈ 1,506: tela inteira na largura, com margem
@@ -671,7 +672,7 @@ function prova(t){ if(!PV) return; let k=-1; PV.segs.forEach((sg,j)=>{ if(t>=pvI
 // Elementos com data-pulsa="k,n" crescem por turnos ao longo do cartaz (k de n), para haver movimento sem trocar de plano.
 function cartazes(t){ const el=document.getElementById('cartazes'); if(!EP.cartazes) return;
   const c=EP.cartazes.find(c=>t>=(c.de===0?-1:LINES[c.de].start) && t<Math.min(T_SLAM, LINES[c.ate+1]?LINES[c.ate+1].start:T_SLAM));
-  el.style.display=c?'block':'none'; if(!c) return; if(el.dataset.k!==String(c.de)){ el.innerHTML=c.html; el.dataset.k=String(c.de); }
+  el.style.display=c?'block':'none'; if(!c) return; if(el.dataset.k!==String(c.de)){ el.innerHTML=c.html.replace(/<img /g,'<img decoding="sync" '); el.dataset.k=String(c.de); }
   const a=c.de===0?0:LINES[c.de].start, z=LINES[c.ate].start+LINES[c.ate].dur;
   el.querySelectorAll('[data-pulsa]').forEach(e=>{ const [k,n]=e.dataset.pulsa.split(',').map(Number), q=clamp((t-a)/(z-a))*n-k;
     e.style.transform=`scale(${(1+0.26*(q>0&&q<1?Math.sin(q*Math.PI):0)).toFixed(3)})`; });

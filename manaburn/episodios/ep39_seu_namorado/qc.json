@@ -1,74 +1,60 @@
 {
-  "video": "ManaBurn_Ep39_Seu_Namorado_PREVIA_v2_SEM_VOZ.mp4",
+  "video": "ManaBurn_Ep39_Seu_Namorado_916.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 43.566667,
+    "dur": 43.8,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 43.566667,
+    "vdur": 43.8,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 43.556,
-    "mb": 17.6
+    "adur": 43.798,
+    "mb": 17.5
   },
-  "duracao_sem_fecho": 39.7,
-  "lufs": -16.0,
-  "pico_dbtp": -1.7,
+  "duracao_sem_fecho": 39.93,
+  "lufs": -14.6,
+  "pico_dbtp": -2.7,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
     "som_obrigatorio": true
   },
-  "silencios_s": [
-    [
-      37.0,
-      39.01
-    ]
-  ],
+  "silencios_s": [],
   "pretos_s": [
     [
-      39.4,
-      39.73
+      39.63,
+      39.97
     ],
     [
-      41.23,
-      41.7
+      41.47,
+      41.93
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
     "diferenca_media": 0.07,
-    "inicio_s": 39.7
+    "inicio_s": 39.93
   },
   "cortes_s": [
-    3.4,
-    4.97,
-    8.5,
-    14.43,
-    17.47,
-    20.7,
-    22.87,
-    26.1,
-    31.7,
-    34.17,
-    36.7,
-    39.2
+    3.13,
+    4.53,
+    8.2,
+    13.83,
+    16.8,
+    20.23,
+    22.9,
+    26.2,
+    31.53,
+    33.83,
+    36.97,
+    39.43
   ],
   "quadros_na_folha": 44,
-  "problemas": [
-    [
-      "P1",
-      "loudness -16.0 LUFS, alvo -14.0 ± 1.0"
-    ],
-    [
-      "P2",
-      "silêncio no corpo (≥ 1.5 s abaixo de -50 dB): 37.0–39.01 s; conferir se é intencional"
-    ]
-  ],
+  "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,
     "base": 380,

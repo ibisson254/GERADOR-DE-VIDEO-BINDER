@@ -3,7 +3,7 @@
 ## Identificação
 - ID editorial: MB-EP39
 - Formato: Mana & Burn · Sofá, com as exceções de `nucleo/DECISOES.md` 21/12/2026
-- Estado no registo: EM ANÁLISE (prévia sem voz pronta; vozes por autorizar)
+- Estado no registo: PUBLICADO (regra de 28/11: vozes autorizadas pelo fundador a 21/12/2026 20:03 Lisboa, «escolha a melhor opção para os objetivos das vozes e pode colocá-las»)
 - Pedido: roteiro do fundador (21/12/2026 17:06 Lisboa): «quero que tenha a imagem oficial da cor da carta toda vez que é citado no episódio, refine essa ideia e execute».
 
 ## Classificação
@@ -65,9 +65,14 @@
 - Capa: `MB_EP39_CAPA.png` (Island).
 - Vozes: por autorizar, uma geração por personagem, 1.053 caracteres (Burn 437, Mana 616): até ~1.050 créditos; pela taxa real do MB-VIT04, ~670.
 
-## Pendências
+## Vozes e final
+- Talis (Burn) e Erik (Mana), as vozes já reconhecidas da série; uma geração cada, 526 créditos (`faixas_elevenlabs.txt`). Transcrição do Mana igual ao texto pedido.
+- Final `ManaBurn_Ep39_Seu_Namorado_916.mp4`: 43,80 s (39,93 + fecho), 1080×1920, 30 fps, −14,6 LUFS, pico −2,7 dBTP; QC sem problemas (`qc.json`, `folha_contacto.png`). Última fala do Mana sobre o scanner, 40,03–42,44 s.
+- Correção do kit: as imagens dos cartazes passam a ser esperadas pelo `READY` (no quadro 0 os símbolos podiam sair vazios).
+
+## Pendências (antigas)
 - O fundador vê a prévia e autoriza as vozes. Pronúncias a conferir: Magic, BINDER Vision.
 - Ordem face ao MB-EP37 e ao MB-VIT04 (mesmo tema): espaçar ≥ 7 dias.
 
 ## Handoff
-- 21/12/2026 · Claude. Feito: pauta, roteiro, motor, prévia, capa, textos. Falta: vozes → `process.py` → `preview.py` → `render.py` → `juntar_fecho.py` → QC → `eventos.py vozes MB-EP39`.
+- 21/12/2026 · Claude. Feito: pauta, roteiro, motor, prévia v1 e v2, vozes, final, QC. Falta: o fundador publicar (≥ 7 dias de distância do MB-EP37 e do MB-VIT04) e as métricas.
