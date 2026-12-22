@@ -7,7 +7,7 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 - **Exceções só deste episódio, vindas do pacote:** as do MB-EP39 (o Mana abre; sem carta no quadro 0; sem correções pelo Oracle; última fala sobre o scanner; sem «Comenta aí»); nome do comandante grande na caixa cinza; nada de painéis amarelos, nem na TV SAL; TV e chassis inteiros; capa com Mana e Burn, selo «HORÓSCOPO DE MAGIC» e rodapé «BINDER ORIGINALS»; sete hashtags na legenda.
 - **Calendário:** o fundador marcou 22/12, 21:15 Lisboa, sem impulso nas primeiras 24 h; só publica depois de aprovar a versão exata e da leitura de 24 h do MB-EP39 (22/12, 20:45).
 - **Motor:** chaves opcionais novas (`manaburn/LEIA-ME.md`); sem elas nada muda.
-- **Impacto:** só o MB-EP40. Vozes por autorizar.
+- **Impacto:** só o MB-EP40. Vozes autorizadas a 22/12, 00:27 («Gerar vozes, ~37 s»: mantém as 13 falas em vez dos 28 s).
 
 ## 21/12/2026 (17:06 Lisboa) · MB-EP39: «Seu namorado pelo deck dele», pauta aberta por pedido direto do fundador
 - **Contexto:** roteiro do fundador (21/12/2026 17:06 Lisboa). `memoria.py pauta` → BLOQUEADA por tema (MB-VIT04); o MB-EP37 tem o mesmo eixo.

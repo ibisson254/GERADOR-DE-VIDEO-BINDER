@@ -11,7 +11,7 @@
   {"quem": "B", "tags": "[outraged]", "legenda": "Ele leu o *manual*. Dos outros também."},
   {"quem": "M", "tags": "[bored]", "legenda": "*Edgar:* chega na mesa e já traz a *família inteira*."},
   {"quem": "B", "tags": "[outraged]", "legenda": "Ele convida um amigo. Aparecem *doze*."},
-  {"quem": "M", "tags": "[tired]", "legenda": "*Ur-Dragon:* pra ele, tudo tem que ser o *maior* plano possível.", "tts": "Ur Drégon: pra ele, tudo tem que ser o maior plano possível."},
+  {"quem": "M", "tags": "[tired]", "legenda": "*Ur-Dragon:* pra ele, tudo tem que ser o *maior* plano possível.", "tts": "Ur-Dragon: pra ele, tudo tem que ser o maior plano possível."},
   {"quem": "B", "tags": "[shouting]", "legenda": "Era um churrasco. Virou um *evento*."},
   {"quem": "M", "tags": "[deadpan]", "legenda": "*Atraxa:* quer tudo, faz tudo, e ainda melhora o plano *dos outros*.", "tts": "Atráksa: quer tudo, faz tudo, e ainda melhora o plano dos outros."},
   {"quem": "B", "tags": "[sarcastic]", "legenda": "Ele tem três empregos. E dorme *quatro horas*."},

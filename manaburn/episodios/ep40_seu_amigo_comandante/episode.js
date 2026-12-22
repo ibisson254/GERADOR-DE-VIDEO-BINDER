@@ -73,6 +73,8 @@ const EP = {
       'Defesa dos amigos pede mais um turno',
       'Um convidado confirma; chegam doze',
       'Churrasco de sábado agora tem palco',
+      'Ele melhorou o seu plano sem pedir',
+      'Defesa dos amigos pede mais um turno',
     ],
   },
 };

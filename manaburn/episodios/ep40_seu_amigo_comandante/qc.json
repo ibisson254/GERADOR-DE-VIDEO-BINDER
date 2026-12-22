@@ -1,72 +1,58 @@
 {
-  "video": "MB_EP40_PREVIA_SEM_VOZ.mp4",
+  "video": "ManaBurn_Ep40_Seu_Amigo_916.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 37.5,
+    "dur": 35.2,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 37.5,
+    "vdur": 35.2,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 37.477,
-    "mb": 14.1
+    "adur": 35.197,
+    "mb": 13.4
   },
-  "duracao_sem_fecho": 33.63,
-  "lufs": -16.1,
-  "pico_dbtp": -1.9,
+  "duracao_sem_fecho": 31.33,
+  "lufs": -14.6,
+  "pico_dbtp": -2.2,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
     "som_obrigatorio": true
   },
-  "silencios_s": [
-    [
-      30.65,
-      32.93
-    ]
-  ],
+  "silencios_s": [],
   "pretos_s": [
     [
-      33.33,
-      33.67
+      31.03,
+      31.37
     ],
     [
-      35.17,
-      35.63
+      32.87,
+      33.33
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
     "diferenca_media": 0.07,
-    "inicio_s": 33.63
+    "inicio_s": 31.33
   },
   "cortes_s": [
-    3.73,
-    5.23,
-    8.5,
-    13.63,
-    15.83,
-    19.27,
-    25.03,
-    27.57,
-    30.4,
-    33.13
+    2.97,
+    4.27,
+    7.73,
+    12.43,
+    14.43,
+    17.47,
+    22.63,
+    25.0,
+    28.1,
+    30.83
   ],
-  "quadros_na_folha": 38,
-  "problemas": [
-    [
-      "P1",
-      "loudness -16.1 LUFS, alvo -14.0 ± 1.0"
-    ],
-    [
-      "P2",
-      "silêncio no corpo (≥ 1.5 s abaixo de -50 dB): 30.65–32.93 s; conferir se é intencional"
-    ]
-  ],
+  "quadros_na_folha": 35,
+  "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,
     "base": 380,

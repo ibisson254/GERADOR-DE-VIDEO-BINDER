@@ -3,7 +3,7 @@
 ## Identificação
 - ID editorial: MB-EP40
 - Formato: Mana & Burn · Sofá, com as exceções de `nucleo/DECISOES.md` 22/12/2026. Episódio 2 do horóscopo de Magic (o 1.º é o MB-EP39).
-- Estado no registo: EM ANÁLISE (prévia sem voz pronta; vozes por autorizar)
+- Estado no registo: PUBLICADO pela regra de 28/11 (vozes autorizadas a 22/12/2026 00:27); por publicar no Instagram, só depois da aprovação da versão exata
 - Pedido: pacote do fundador (22/12/2026 00:14 Lisboa), roteiro fechado, substitui a versão «pelo deck dele».
 - Publicação sugerida pelo fundador: terça 22/12/2026, 21:15 Lisboa, sem impulsionamento nas primeiras 24 h; só depois da aprovação da versão exata e da leitura de 24 h do MB-EP39 (22/12, 20:45 Lisboa).
 
@@ -30,7 +30,7 @@
 7. Pagamento: quatro comandantes, o primeiro aos ~5 s.
 
 ## Roteiro (13 falas; o Mana abre; `episode.json`)
-Falas iguais às do fundador, palavra por palavra. Só a grafia para a voz muda (`tts`: Yashtôla, Ur Drégon, Atráksa, Á/Bê, Báinder Víjon).
+Falas iguais às do fundador, palavra por palavra. Só a grafia para a voz muda (`tts`: Yashtôla, Ur-Dragon, Atráksa, Á/Bê, Báinder Víjon).
 
 | N.º | Quem | Fala | Ecrã |
 |---|---|---|---|
@@ -51,7 +51,7 @@ Falas iguais às do fundador, palavra por palavra. Só a grafia para a voz muda 
 ### Alterações ao roteiro de origem
 | Rascunho | Final | Porquê |
 |---|---|---|
-| 28 s | 37,5 s na prévia (33,6 + fecho de 3,9) | as 13 falas não cabem em 28 s ao ritmo da série; cortar falas é decisão do fundador |
+| 28 s | 35,20 s (31,33 + fecho de 3,87); 37,5 s na prévia | as 13 falas não cabem em 28 s ao ritmo da série; cortar falas é decisão do fundador |
 | — | linha de apoio na caixa cinza («o que some e volta», «o da família inteira», «o do maior plano», «o que faz tudo») | mesmo desenho do MB-EP39, tirada das próprias falas |
 
 ## TV SAL
@@ -63,19 +63,21 @@ Falas iguais às do fundador, palavra por palavra. Só a grafia para a voz muda 
 - Auras: `python3 kit/vitrine/aura_quadros.py cards/aura 90 15 yshtola@branco+azul+preto=cards/yshtola.png:11 edgar@vermelho+branco+preto=cards/edgar.png:7 urdragon@branco+azul+preto+vermelho+verde=cards/urdragon.png:19 atraxa@verde+branco+azul+preto=cards/atraxa.png:13` (90 quadros = 6 s por fala).
 - Motor (opcional, retrocompatível): aura multicolor, `tv.inteira` (chassis inteiro no quadro), `tv.plantaoCor`. Regressão: 10 quadros do MB-EP39 (sem aura) e as seis auras simples iguais byte a byte.
 - Capa: `capa_ep40.py` (pedido do fundador; exceção ao modelo fixo). Arte: Y'shtola, Magali Villeneuve.
-- Vozes: por autorizar, uma geração por personagem, ~455 créditos (909 caracteres com marcações: Burn 360, Mana 549; taxa real do MB-EP39).
+- Vozes: autorizadas pelo fundador a 22/12/2026 00:27 («Gerar vozes, ~37 s»); uma geração por personagem, 447 créditos (Burn 176, Mana 271). Textos em `faixas_elevenlabs.txt`.
 
 ## Rubrica de seleção (SHOWRUNNER §4.2)
 - Pauta e roteiro do fundador; não se refaz a ideação (§4.3).
 
-## Controlo de qualidade (prévia)
-- `bordas.py` OK (tela da TV entre 107 e 770 px, chassis inteiro); `check_quadro.py` OK; fecho presente. Avisos do QC (−16,1 LUFS e silêncio aos 30,7–32,9 s) vêm da falta de voz. Folha de contacto conferida a olho.
+## Controlo de qualidade
+- Final: 35,20 s, −14,6 LUFS, pico −2,2 dBTP, fecho presente, sem problemas mensuráveis; `bordas.py` e `check_quadro.py` OK com os tempos da voz; cortes iguais às marcas de tempo das palavras; quadros conferidos a olho. A voz não foi ouvida nem transcrita.
+- Prévia: `bordas.py` OK (tela da TV entre 107 e 770 px, chassis inteiro); `check_quadro.py` OK; fecho presente. Avisos do QC (−16,1 LUFS e silêncio aos 30,7–32,9 s) vêm da falta de voz. Folha de contacto conferida a olho.
 
 ## Ficheiros finais
+- Final: `/mnt/project-files/manaburn/ep40/ManaBurn_Ep40_Seu_Amigo_916.mp4` (não se versiona).
 - Prévia: `/mnt/project-files/manaburn/ep40/MB_EP40_PREVIA_SEM_VOZ.mp4` (não se versiona). Capa: `manaburn/episodios/ep40_seu_amigo_comandante/MB_EP40_CAPA.png`.
 
 ## Pendências
-- O fundador vê a prévia e autoriza as vozes. Pronúncias a conferir: Y'shtola, Ur-Dragon, Atraxa.
+- O fundador vê o final e aprova a versão exata. Pronúncias a ouvir: Y'shtola, Ur-Dragon, Atraxa.
 
 ## Handoff
-- 22/12/2026 · Claude. Feito: pauta, factos, motor, prévia, capa, textos. Falta: vozes (autorização), final, QC final, aprovação da versão exata, leitura de 24 h do MB-EP39, publicação pelo fundador.
+- 22/12/2026 · Claude. Feito: pauta, factos, motor, prévia, capa, textos, vozes, final e QC. Falta: aprovação da versão exata, leitura de 24 h do MB-EP39, publicação pelo fundador.
