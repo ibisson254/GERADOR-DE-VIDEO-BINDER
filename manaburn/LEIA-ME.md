@@ -116,3 +116,9 @@ Corte das vozes quando a legenda mostra números em algarismos e a voz os diz po
 - `episode.js`: `EP.cartazes = [{de, ate, html}]` (caixas por cima da sala; `data-pulsa="k,n"` e `data-entra="fração"` dão movimento); `EP.tv.lado` + `canais[].lado` (coluna de imagens no lugar do putômetro, com `tv.meter: null`); `EP.prova.semFlip` (corte direto, a carta anterior nunca aparece); `prova.segs[].cor` (halo atrás da carta).
 - `EP.prova.aura = {dir, n, fps}` + `segs[].aura` (tipo de cor): aura e flutuação da Vitrine no plano de prova; quadros feitos por `kit/vitrine/aura_quadros.py` (não se versionam).
 - Referência: `episodios/ep39_seu_namorado/`.
+
+## Chaves novas do MB-EP40 (22/12/2026, todas opcionais)
+
+- `kit/vitrine/aura_quadros.py`: aura multicolor com `nome@azul+preto+branco=carta.png:seed` (as cores repartem-se à volta da carta e rodam devagar); no `episode.js`, `segs[].aura: 'nome'`.
+- `EP.tv.inteira: true`: nos planos `tv`, o chassis da TV cabe inteiro no quadro. `EP.tv.plantaoCor`: cor do cabeçalho e do contorno do «Plantão» (por defeito, amarelo).
+- Referência: `episodios/ep40_seu_amigo_comandante/`.

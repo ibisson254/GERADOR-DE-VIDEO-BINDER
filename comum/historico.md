@@ -248,3 +248,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 21/12/2026, 17h30 · MB-EP39 «Seu namorado pelo deck dele» (roteiro do fundador 17:06): terreno básico e símbolo de mana oficiais em cada cor, prévia sem voz de 43,57 s, capa e textos; motor aceita o Mana a abrir e a última fala sobre o scanner. EM ANÁLISE, vozes por autorizar.
 - 21/12/2026, 18h00 · MB-EP39 v2 (fundador 17:36): terrenos de Unhinged (John Avon) com a aura e a flutuação da Vitrine; prévia sem voz 43,57 s, capa nova. EM ANÁLISE, vozes por autorizar.
 - 21/12/2026, 20h30 · MB-EP39 final com voz (Talis e Erik, 526 créditos), 43,80 s, QC sem problemas. PUBLICADO pela regra de 28/11.
+- 22/12/2026, 00h40 · MB-EP40 «Seu amigo pelo comandante dele» (pacote do fundador 00:14): quatro comandantes mais registados no EDHREC, cartas oficiais com aura multicolor, prévia sem voz de 37,48 s, capa e textos. EM ANÁLISE, vozes por autorizar.

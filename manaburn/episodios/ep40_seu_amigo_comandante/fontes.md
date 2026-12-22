@@ -1,0 +1,6 @@
+# Fontes · MB-EP40 (consultadas a 22/12/2026)
+- Ranking: EDHREC, «Top Commanders» (`json.edhrec.com/pages/commanders/year.json`, 22/12/2026): 1.º Y'shtola, Night's Blessed 63.639 decks; 2.º Edgar Markov 54.269; 3.º The Ur-Dragon 52.981; 4.º Atraxa, Praetors' Voice 47.638; 5.º Vivi Ornitier 46.882. Mesma ordem do t-deck.com/meta/edh citado pelo fundador (61.830 / 53.511 / 52.310 / 47.017, página de 21/12/2026). Contagem de decks registados, não prova de popularidade no Brasil. **No último mês a ordem é outra** (Y'shtola, Jace, Hearthhull, Giada…): dizer «os mais jogados», nunca «os mais jogados do momento». O número não aparece no vídeo.
+- Cartas: API do Scryfall, primeira impressão em papel: Y'shtola FIC 7 (Magali Villeneuve, 2025), Edgar Markov C17 36 (Volkan Baǵa, 2017), The Ur-Dragon C17 48 (Jaime Jones, 2017), Atraxa C16 28 (Victor Adame Minguez, 2016). Legais em Commander. Cores das auras = identidade de cor: WUB, RWB, WUBRG, GWUB. Detalhe em `creditos_cartas.json`.
+- Símbolos de mana: terrenos de Foundations (FDN 272, 275, 277, 279, 280), arte de Rebecca Guay.
+- As descrições dos amigos são humor (opinião das personagens), não factos nem regras de carta.
+- App: scanner ANUNCIÁVEL (`binder-vision/PRODUTO.md` §1); footage real de `comum/outro/outro_binder_916.mp4`.

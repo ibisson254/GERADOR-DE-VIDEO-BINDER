@@ -486,8 +486,8 @@ function tvFX(fx,uid){ if(!TVP||!fx) return '';
    <g filter="url(#rough2)"><rect x="634" y="700" width="132" height="38" rx="4" fill="#C8352B" ${S(3)}/></g>
    <text x="700" y="729" text-anchor="middle" font-family="Bangers" font-size="28" letter-spacing="2" fill="#FFD84A">${TVP.channel}</text>
    ${fx.live?'<circle cx="652" cy="757" r="6" fill="#FF3B30"/>':''}<text x="664" y="763" font-family="Geist" font-weight="700" font-size="15" fill="#F4F1E8">AO VIVO</text>
-   <g filter="url(#rough2)"><rect x="630" y="786" width="140" height="${42+news.length*21}" rx="4" fill="#0F172A" stroke="#FFD84A" stroke-width="2"/>
-    <rect x="630" y="786" width="140" height="28" rx="4" fill="#FFD84A"/></g>
+   <g filter="url(#rough2)"><rect x="630" y="786" width="140" height="${42+news.length*21}" rx="4" fill="#0F172A" stroke="${TVP.plantaoCor||'#FFD84A'}" stroke-width="2"/>
+    <rect x="630" y="786" width="140" height="28" rx="4" fill="${TVP.plantaoCor||'#FFD84A'}"/></g>
    <text x="700" y="808" text-anchor="middle" font-family="Bangers" font-size="22" letter-spacing="2" fill="#050A10">PLANTÃO</text>
    ${news.map((l,k)=>`<text x="640" y="${836+k*21}" font-family="Geist" font-weight="700" font-size="16" fill="#F4F1E8">${esc(l)}</text>`).join('')}
    ${tb?`<g filter="url(#rough2)"><rect x="630" y="1012" width="140" height="150" rx="4" fill="#2A0F12" stroke="#FF5A4E" stroke-width="2"/></g>
@@ -570,6 +570,7 @@ function s2Target(k,t){ const sh=POSE[k][6], l=LINES[k], p=clamp((t-l.start)/Mat
     // começa em z/1,07 e chega em z, com o topo da TV parado logo abaixo dos créditos. Nada sai pelas laterais.
     const q=clamp((t-l.start-0.45)/Math.max(1.2,l.dur-0.45)), f=1+0.07*(1-Math.pow(1-q,3));
     return {s:z/1.07*f, cx:c.cx, cy:c.cy, tx:c.tx, ty:c.ty}; }
+  if(EP.tv.inteira) return {s:0.93+0.012*p,cx:539,cy:963,tx:540,ty:963};   // MB-EP40 (opcional): chassis da TV inteiro no quadro
   if(sh==='tv2') return {s:1.12+0.04*p,cx:560,cy:963,tx:540,ty:960};
   return {s:1+0.06*p,cx:432,cy:963,tx:432,ty:963}; }
 function s2Cam(i,t){ let c=s2Target(i,t); const l=LINES[i];

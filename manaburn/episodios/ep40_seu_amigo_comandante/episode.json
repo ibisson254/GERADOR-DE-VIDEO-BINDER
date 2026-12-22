@@ -1,0 +1,32 @@
+{
+ "schema": 2,
+ "versao": "MB-EP40 · Seu amigo pelo comandante dele (22/12/2026): os quatro comandantes mais jogados, quatro amigos",
+ "chamada": "seu amigo pelo comandante dele",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Me diz o *comandante* do seu amigo que eu te digo quem ele é."},
+  {"quem": "B", "tags": "[sarcastic]", "legenda": "*Horóscopo* de novo."},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Y'shtola:* quieto, sabe tudo, some e volta com a *solução*.", "tts": "Yashtôla: quieto, sabe tudo, some e volta com a solução."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Ele leu o *manual*. Dos outros também."},
+  {"quem": "M", "tags": "[bored]", "legenda": "*Edgar:* chega na mesa e já traz a *família inteira*."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Ele convida um amigo. Aparecem *doze*."},
+  {"quem": "M", "tags": "[tired]", "legenda": "*Ur-Dragon:* pra ele, tudo tem que ser o *maior* plano possível.", "tts": "Ur Drégon: pra ele, tudo tem que ser o maior plano possível."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "Era um churrasco. Virou um *evento*."},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Atraxa:* quer tudo, faz tudo, e ainda melhora o plano *dos outros*.", "tts": "Atráksa: quer tudo, faz tudo, e ainda melhora o plano dos outros."},
+  {"quem": "B", "tags": "[sarcastic]", "legenda": "Ele tem três empregos. E dorme *quatro horas*."},
+  {"quem": "M", "tags": "[bored]", "legenda": "Acertou o seu amigo? *A*, acertou. *B*, errou feio.", "tts": "Acertou o seu amigo? Á, acertou. Bê, errou feio."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "*Marca ele* pelo comandante. Quero ver a defesa."},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Escaneia o comandante dele no BINDER Vision. Link na bio.", "tts": "Escaneia o comandante dele no Báinder Víjon. Link na bio."}
+ ],
+ "gap": [0, -0.04, 0.05, -0.06, 0.05, -0.06, 0.05, -0.06, 0.05, -0.06, 0.05, -0.04, 0],
+ "ins": [],
+ "respiro_max": 0.1,
+ "tempo": {"B": 1.15, "M": 1.2},
+ "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+ "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+ "outro": {"scanner": 0, "hold": 2.75},
+ "sfx_flip": [[2, 0.035], [4, 0.035], [6, 0.035], [8, 0.035]],
+ "sfx_destaque": [[2, 0.55], [4, 0.5], [6, 0.5], [8, 0.5], [10, 0.38], [10, 0.68]],
+ "music": {"file": "musica.mp3", "body_start": 77.2, "slam_src": 126.3, "stop_len": 2.7, "snap": false}
+}

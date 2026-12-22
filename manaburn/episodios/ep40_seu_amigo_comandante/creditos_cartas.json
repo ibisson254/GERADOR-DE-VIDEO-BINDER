@@ -1,0 +1,175 @@
+{
+ "y_shtola_night_s_blessed_7.png": {
+  "name": "Y'shtola, Night's Blessed",
+  "set": "FIC",
+  "setname": "Final Fantasy Commander",
+  "num": "7",
+  "ano": "2025",
+  "artist": "Magali Villeneuve",
+  "illustration_id": "83bcb7a9-911d-4002-85d9-02e8a692fa3f",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "ffxiv",
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/fic/7/yshtola-nights-blessed?utm_source=api",
+  "oracle": "Vigilance\nAt the beginning of each end step, if a player lost 4 or more life this turn, you draw a card.\nWhenever you cast a noncreature spell with mana value 3 or greater, Y'shtola deals 2 damage to each opponent and you gain 2 life.",
+  "cost": "{1}{W}{U}{B}"
+ },
+ "edgar_markov_36.png": {
+  "name": "Edgar Markov",
+  "set": "C17",
+  "setname": "Commander 2017",
+  "num": "36",
+  "ano": "2017",
+  "artist": "Volkan Baǵa",
+  "illustration_id": "a02c582b-eba0-4409-bf60-906bca2018df",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/c17/36/edgar-markov?utm_source=api",
+  "oracle": "Eminence — Whenever you cast another Vampire spell, if Edgar is in the command zone or on the battlefield, create a 1/1 black Vampire creature token.\nFirst strike, haste\nWhenever Edgar attacks, put a +1/+1 counter on each Vampire you control.",
+  "cost": "{3}{R}{W}{B}"
+ },
+ "the_ur_dragon_48.png": {
+  "name": "The Ur-Dragon",
+  "set": "C17",
+  "setname": "Commander 2017",
+  "num": "48",
+  "ano": "2017",
+  "artist": "Jaime Jones",
+  "illustration_id": "2140b832-65cd-4eb7-9502-c98be1b6349e",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/c17/48/the-ur-dragon?utm_source=api",
+  "oracle": "Eminence — As long as The Ur-Dragon is in the command zone or on the battlefield, other Dragon spells you cast cost {1} less to cast.\nFlying\nWhenever one or more Dragons you control attack, draw that many cards, then you may put a permanent card from your hand onto the battlefield.",
+  "cost": "{4}{W}{U}{B}{R}{G}"
+ },
+ "atraxa_praetors_voice_28.png": {
+  "name": "Atraxa, Praetors' Voice",
+  "set": "C16",
+  "setname": "Commander 2016",
+  "num": "28",
+  "ano": "2016",
+  "artist": "Victor Adame Minguez",
+  "illustration_id": "aa6efe75-3fa3-42cd-800e-23320b431646",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/c16/28/atraxa-praetors-voice?utm_source=api",
+  "oracle": "Flying, vigilance, deathtouch, lifelink\nAt the beginning of your end step, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "cost": "{G}{W}{U}{B}"
+ },
+ "island_275.png": {
+  "name": "Island",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "275",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "ca2a0017-0bd1-44ba-893b-7c2c5780bfc1",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/275/island?utm_source=api",
+  "oracle": "({T}: Add {U}.)",
+  "cost": ""
+ },
+ "mountain_279.png": {
+  "name": "Mountain",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "279",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "ac4e86b1-b6b5-4047-b53c-27adaaad6566",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/279/mountain?utm_source=api",
+  "oracle": "({T}: Add {R}.)",
+  "cost": ""
+ },
+ "forest_280.png": {
+  "name": "Forest",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "280",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "9d8d1329-0e61-41a4-abc2-2d7e334e1188",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/280/forest?utm_source=api",
+  "oracle": "({T}: Add {G}.)",
+  "cost": ""
+ },
+ "swamp_277.png": {
+  "name": "Swamp",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "277",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "30d77aa8-3ab9-457e-9adf-102d8307091f",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/277/swamp?utm_source=api",
+  "oracle": "({T}: Add {B}.)",
+  "cost": ""
+ },
+ "plains_272.png": {
+  "name": "Plains",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "272",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "48dfe1ee-3559-41ca-bdad-629a7005199c",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/272/plains?utm_source=api",
+  "oracle": "({T}: Add {W}.)",
+  "cost": ""
+ }
+}
