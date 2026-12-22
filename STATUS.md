@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MC-EP13 «Invicto em Guimarães» (TUBO, pedido do fundador 22/12/2026 16:06 UTC)**: RCQ Standard da ZukaCards (Guimarães, 19/12, Ricardo Baptista 5-0-2) e aposta PR-RCQ-01 (o RCQ de 10/01/2027 passa de 15 jogadores). Prévia sem voz 24,77 s, QC sem problemas, capa e textos em `/mnt/project-files/tubo/mc-ep13/`. **Falta o fundador autorizar a voz (~150 créditos) e enviar `mensagem_collab.txt` à @zukacards antes de publicar; publicar até 09/01, conferir a aposta a 11/01.** Ficha: `oraculo/episodios/ep13_zukacards_guimaraes/ficha.md`.
+
 **MB-EP40 «Seu amigo pelo comandante dele» (Mana & Burn · Sofá com exceções; pacote do fundador 22/12/2026 00:14 Lisboa)**: Y'shtola, Edgar Markov, The Ur-Dragon e Atraxa, carta oficial com brilho nas cores dela. Final v2 com voz 35,20 s (447 créditos; carta maior a pedido do fundador), QC sem problemas, capa e textos em `/mnt/project-files/manaburn/ep40/`. PUBLICADO pela regra de 28/11. **Falta o fundador aprovar a versão exata e publicar no Instagram;** publicação sugerida por ele: 22/12, 21:15 Lisboa, depois da leitura de 24 h do MB-EP39 (20:45). Ficha: `manaburn/episodios/ep40_seu_amigo_comandante/ficha.md`.
 
 **MB-EP39 «Seu namorado pelo deck dele» (Mana & Burn · Sofá com exceções; roteiro do fundador 21/12/2026 17:06 Lisboa)**: cinco cores com terrenos de Unhinged, aura e flutuação da Vitrine (v2, pedido do fundador). Final com voz 43,80 s (526 créditos), QC sem problemas; PUBLICADO pela regra de 28/11. **Falta o fundador publicar no Instagram, espaçando ≥ 7 dias do MB-EP37 e do MB-VIT04.** Ficha: `manaburn/episodios/ep39_seu_namorado/ficha.md`.

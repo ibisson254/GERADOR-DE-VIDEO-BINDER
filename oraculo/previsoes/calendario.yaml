@@ -37,3 +37,9 @@ eventos:
     fim: 2026-12-01
     formatos: [Sealed]
     fonte: "oraculo/previsoes/registo.yaml"
+  - id: RCQ-ZUKACARDS-2027-01-10
+    nome: "RCQ Standard da ZukaCards, Guimarães (conferência da PR-RCQ-01 a 11/01)"
+    inicio: 2027-01-10
+    fim: 2027-01-10
+    formatos: [Standard]
+    fonte: "https://unityleague.gg/events/55332/"

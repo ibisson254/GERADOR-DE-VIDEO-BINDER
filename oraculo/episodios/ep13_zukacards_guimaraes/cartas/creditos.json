@@ -1,0 +1,23 @@
+{
+ "archenemy_s_charm_57.png": {
+  "name": "Archenemy's Charm",
+  "set": "SLP",
+  "setname": "Secret Lair Promo",
+  "num": "57",
+  "ano": "2026",
+  "artist": "Bene Rohlmann",
+  "illustration_id": "e16098fa-3c2c-4161-9f18-3b3d0b886d93",
+  "fe": [
+   "inverted"
+  ],
+  "full_art": false,
+  "border": "borderless",
+  "textless": false,
+  "promo": [
+   "playpromo"
+  ],
+  "uri": "https://scryfall.com/card/slp/57/archenemys-charm?utm_source=api",
+  "oracle": "Choose one —\n• Exile target creature or planeswalker.\n• Return one or two target creature and/or planeswalker cards from your graveyard to your hand.\n• Put two +1/+1 counters on target creature you control. It gains lifelink until end of turn.",
+  "cost": "{B}{B}{B}"
+ }
+}

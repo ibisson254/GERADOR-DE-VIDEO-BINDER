@@ -1594,16 +1594,59 @@ def cena_placar(t, i):
     rodape(im); CLASSICO and topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA'))
     out = im.convert('RGB')
     return glitch(out, max(0, 1 - (t - tn) / .25) * .6, int(t * 30)) if 0 <= t - tn < .25 else out
+def cena_rota(t, i):
+    """Consequência em mapa (MC-EP13, 22/12/2026): de onde sai a vaga para onde ela leva. AP['rota'] = {'mapa', 'caixa': [lo0, lo1, la0, la1],
+    'de': [nome, lon, lat, país], 'para': [...], 'credito'}; p[2] = início do arco, p[3] = chegada; AP['rota_extra'] = selo que entra na chegada."""
+    p = SEQ[i]; R = AP['rota']; ta, tb = p[2], p[3]; im = fundo_aposta(t); km = eio((t - p[0]) / .4)
+    if 'rota' not in _MAPA: _MAPA['rota'] = json.load(open(HERE + R['mapa'], encoding='utf-8'))['paises']
+    lo0, lo1, la0, la1 = R['caixa']; cl = math.cos(math.radians((la0 + la1) / 2)); bx0, by0, bw, bh = 70, 440, 940, 800
+    sc = max(bw / ((lo1 - lo0) * cl), bh / (la1 - la0)) * (1 + .04 * ease((t - p[0]) / 4)); cx, cy = (lo0 + lo1) / 2, (la0 + la1) / 2
+    def P(lo, la): return (540 + (lo - cx) * cl * sc, by0 + bh / 2 - (la - cy) * sc)
+    lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay); dl.rectangle((bx0, by0, bx0 + bw, by0 + bh), fill=(5, 12, 16, 255))
+    for nome, rings in _MAPA['rota'].items():
+        foco = nome == R['de'][3] or (nome == R['para'][3] and t >= tb)
+        for r in rings: dl.polygon([P(lo, la) for lo, la in r], fill=(92, 104, 110, 255) if foco else (24, 36, 42, 255), outline=(150, 165, 172, 255) if foco else (62, 84, 92, 255))
+    (x0, y0), (x1, y1) = P(*R['de'][1:3]), P(*R['para'][1:3]); q = ease((t - ta) / max(.01, tb - ta)); mx, my = (x0 + x1) / 2, min(y0, y1) - 170
+    def B(u): return ((1 - u) ** 2 * x0 + 2 * u * (1 - u) * mx + u * u * x1, (1 - u) ** 2 * y0 + 2 * u * (1 - u) * my + u * u * y1)
+    if t >= ta:
+        pts = [B(q * j / 40) for j in range(41)]; dl.line(pts, fill=WHITE + (255,), width=9, joint='curve'); xx, yy = pts[-1]; dl.ellipse((xx - 15, yy - 15, xx + 15, yy + 15), fill=WHITE + (255,))
+    for (nome, *_), x, y, t0, anc in ((R['de'], x0, y0, p[0] + .1, 'lm'), (R['para'], x1, y1, tb - .05, 'mm')):
+        k = eio((t - t0) / .25)
+        if k <= 0: continue
+        rr = ((t - t0) * 1.1) % 1.0; dl.ellipse((x - 55 * rr, y - 55 * rr, x + 55 * rr, y + 55 * rr), outline=WHITE + (int(200 * (1 - rr)),), width=4)
+        dl.ellipse((x - 17, y - 17, x + 17, y + 17), fill=(230, 60, 60, 255), outline=WHITE + (255,), width=4)
+        f = F(INTB, 58); w = dl.textlength(nome, font=f); tx = x - 40 if anc == 'lm' else min(x - w / 2, bx0 + bw - w - 34); ty = y + 74
+        dl.rounded_rectangle((tx - 18, ty - 40, tx + w + 18, ty + 40), 14, fill=(5, 10, 16, 235)); dl.text((tx, ty), nome, font=f, fill=WHITE + (255,), anchor='lm')
+    dl.text((bx0 + bw - 18, by0 + bh - 14), R.get('credito', 'Mapa: Natural Earth'), font=F(COND, 24), fill=(150, 165, 172, 255), anchor='rs')
+    m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle((bx0, by0, bx0 + bw, by0 + bh), 26, fill=int(255 * km))
+    im.paste(lay.convert('RGB'), (0, 0), m); ImageDraw.Draw(im, 'RGBA').rounded_rectangle((bx0, by0, bx0 + bw, by0 + bh), 26, outline=(150, 165, 172, int(170 * km)), width=3)
+    if AP.get('rota_extra') and t >= tb: caixa_cinza(im, AP['rota_extra'], 1282, None, 62, eio((t - tb) / .25))
+    rodape(im); topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
+def _barras_ab(im, t, t0, t1=None):
+    """A aposta em duas barras (AP['ab_barras'] = [[data, número, valor, estado], [data, número, valor, estado]]): a segunda é a aposta, a tracejado e em âmbar."""
+    d = ImageDraw.Draw(im, 'RGBA'); base = 1010; mx = max(b[2] for b in AP['ab_barras'])
+    for j, (rot, num, val, est) in enumerate(AP['ab_barras']):
+        k = eio((t - (t1 if j and t1 is not None else t0 + .3 * j)) / .4)
+        if k <= 0: continue
+        col = _cor(est); x0 = 150 + 430 * j; h = 330 * val / mx * k; y0 = base - h
+        if est == 'pendente':
+            d.rectangle((x0, y0, x0 + 350, base), fill=(58, 43, 14, 255)); s = 26
+            for a in range(0, 350, s * 2): d.line((x0 + a, y0, min(x0 + a + s, x0 + 350), y0), fill=col, width=7)
+            for a in range(0, int(h), s * 2): [d.line((x, y0 + a, x, min(y0 + a + s, base)), fill=col, width=7) for x in (x0, x0 + 350)]
+        else: d.rectangle((x0, y0, x0 + 350, base), fill=(150, 162, 168, 255))
+        d.text((x0 + 175, y0 - 78), num, font=F(INTB, 140), fill=col, anchor='mm'); d.text((x0 + 175, base + 40), rot, font=fit(d, rot, INTB, 44, 380), fill=(200, 212, 218), anchor='mm')
+    d.line((110, base, 970, base), fill=(150, 162, 168, 255), width=4)
 def cena_ab(t, i):
     """Participação: TUBO + A/B do mesmo peso (AP['ab'] = [[letra, texto], [letra, texto]]) e, em p[2], «VOLTO DIA …» (AP['volto']).
     Últimos AP['loop'] s: volta ao quadro 0 com glitch (loop, sem fecho)."""
     p = SEQ[i]; tv = p[2] if len(p) > 2 else p[0] + 1.5; tl = AP.get('tela_ab', ['A OU B?'])      # tela_ab vazio: só as expressões do TUBO
-    if AP.get('ab_carta'):                                             # MC-PAU03 (10/12 01:38): nova aposta = a carta + data + A/B (sem o TUBO)
+    if AP.get('ab_barras'): im = fundo_aposta(t); _barras_ab(im, t, p[0], p[4] if len(p) > 4 else None)   # MC-EP13: a aposta é um número; p[3] = entrada do A/B, p[4] = 2.ª barra
+    elif AP.get('ab_carta'):                                           # MC-PAU03 (10/12 01:38): nova aposta = a carta + data + A/B (sem o TUBO)
         im = fundo_aposta(t); cw, cy = AP['ab_carta']; card_luz(im, cw, 540 - cw / 2, cy, t, p[0])
     else: im = tubo_falando(t, AP.get('ab_expr', 'confiante'), zoom=1.0 + 0.04 * ease((t - p[0]) / 3), tela=[(tl[0], 56, AMBER)] if tl else None)
     d = ImageDraw.Draw(im, 'RGBA')
     for j, (l, s) in enumerate(AP.get('ab', [])):
-        kk = eio((t - p[0] - .15 - .1 * j) / .25); x0 = 80 + 476 * j; y0 = AP.get('ab_y', 1000) + 20 * (1 - kk)
+        kk = eio((t - (p[3] if len(p) > 3 else p[0]) - .15 - .1 * j) / .25); x0 = 80 + 476 * j; y0 = AP.get('ab_y', 1000) + 20 * (1 - kk)
         d.rounded_rectangle((x0, y0, x0 + 444, y0 + 200), 22, fill=(8, 14, 18, int(245 * kk)), outline=WHITE + (int(255 * kk),), width=5)
         d.text((x0 + 60, y0 + 100), l, font=F(INTB, 110), fill=AMBER + (int(255 * kk),), anchor='mm')
         d.text((x0 + 270, y0 + 100), s, font=fit(d, s, INTB, 62, 300), fill=WHITE + (int(255 * kk),), anchor='mm')
@@ -1615,7 +1658,7 @@ def cena_ab(t, i):
     if D.get('sem_fecho') and t >= te - lp:                                                   # loop: funde com o quadro 0 e o glitch do veredito
         k = (t - (te - lp)) / lp; out = Image.blend(out, frame(0.0), eio(k)); out = glitch(out, math.sin(math.pi * k) * .8, int(t * 30))
     return out
-CENAS.update(heroi=cena_heroi, veredito=cena_veredito, confronto=cena_confronto, consequencia=cena_consequencia, placar=cena_placar, ab=cena_ab)
+CENAS.update(heroi=cena_heroi, veredito=cena_veredito, confronto=cena_confronto, consequencia=cena_consequencia, placar=cena_placar, ab=cena_ab, rota=cena_rota)
 
 # ---------- áudio da prévia: trilha do TUBO + SFX do ESP01 (sem voz) ----------
 OUTRO = None
@@ -1833,11 +1876,12 @@ def _capa_base():
     d = ImageDraw.Draw(im, 'RGBA')
     l1, l2 = D.get('capa_l1', '[FRASE]'), D.get('capa_l2', '')                      # frase: 2 linhas, 3 palavras
     f1 = fit(d, l1, INTB, 150, 900); f2 = fit(d, l2, INTB, 118, 900)
-    for txt, f, y, col in ((l1, f1, 330, WHITE), (l2, f2, 470, PH)):
+    cf = _cor(D['capa_estado']) if D.get('capa_estado') else PH                       # MC-EP13: cor = estado também na capa; sem a chave, verde como antes
+    for txt, f, y, col in ((l1, f1, 330, WHITE), (l2, f2, 470, cf)):
         d.text((W / 2 + 5, y + 6), txt, font=f, fill=(0, 0, 0, 200), anchor='mm'); d.text((W / 2, y), txt, font=f, fill=col, anchor='mm')
     foco = str(D.get('capa_foco') or v('iA'))
     g = Image.new('RGBA', (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(g); ff = fit(gd, foco, INTB, 330, 960)
-    gd.text((W / 2, 790), foco, font=ff, fill=PH + (255,), anchor='mm')
+    gd.text((W / 2, 790), foco, font=ff, fill=cf + (255,), anchor='mm')
     im.alpha_composite(g.filter(ImageFilter.GaussianBlur(34))); im.alpha_composite(g.filter(ImageFilter.GaussianBlur(10))); im.alpha_composite(g)
     d = ImageDraw.Draw(im, 'RGBA'); s = D.get('capa_unidade', '')
     d.text((W / 2, 975), s, font=F(MONOB, 46), fill=(220, 235, 230, 255), anchor='mm')
@@ -1913,8 +1957,10 @@ def capa_v3():
         p = P[0]; cor = p.get('cor', [214, 170, 60]); src = _img_parceiro(p)
         if src is not None: im.alpha_composite(_circulo_marca(src, 230, cor), (CX - 125, 1185))
         d = ImageDraw.Draw(im, 'RGBA')
-        d.text((CX, 1462), p.get('nome', ''), font=fit(d, p.get('nome', ''), INTB, 50, 390), fill=WHITE + (255,), anchor='mm')
-        if p.get('handle'): d.text((CX, 1518), p['handle'], font=fit(d, p['handle'], MONOB, 40, 390), fill=tuple(cor) + (255,), anchor='mm')
+        if src is None: CY = 1310                                                         # sem imagem autorizada: o nome sobe para o lugar do círculo
+        else: CY = 1462
+        d.text((CX, CY), p.get('nome', ''), font=fit(d, p.get('nome', ''), INTB, 50, 390), fill=WHITE + (255,), anchor='mm')
+        if p.get('handle'): d.text((CX, CY + 56), p['handle'], font=fit(d, p['handle'], MONOB, 40, 390), fill=tuple(cor) + (255,), anchor='mm')
     elif len(P) == 2:                                                                    # colaboração entre dois criadores
         for j, p in enumerate(P):
             x = CX - 100 + 200 * j; cor = p.get('cor', [214, 170, 60]); src = _img_parceiro(p)

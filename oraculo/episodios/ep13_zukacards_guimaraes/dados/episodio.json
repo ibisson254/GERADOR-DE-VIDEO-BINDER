@@ -1,0 +1,381 @@
+{
+ "_leia": "MC-EP13 · RCQ da ZukaCards (Guimarães, 19/12/2026) + aposta PR-RCQ-01 (mais de 15 jogadores no RCQ de 10/01/2027). Formato aposta; cenas novas rota e ab_barras.",
+ "confirmado": true,
+ "formato": "aposta",
+ "ducking_db": 20,
+ "previa": null,
+ "faixa": "META EM CURTO · EP. 13",
+ "carta_A": "cartas/archenemy_s_charm_57.png",
+ "carta_B": "cartas/archenemy_s_charm_57.png",
+ "aposta": {
+  "estado": "neutro",
+  "selo": "CARTA: PROMO DOS RCQ · CAMPANHA: 5-0-2",
+  "rodape": null,
+  "placar": {
+   "antes": [
+    3,
+    1,
+    5
+   ],
+   "meio": [
+    3,
+    1,
+    5
+   ],
+   "depois": [
+    3,
+    1,
+    6
+   ]
+  },
+  "nova": [
+   "NOVA APOSTA REGISTRADA",
+   "RCQ DE GUIMARÃES · 10/01/2027"
+  ],
+  "tela_ab": [],
+  "ab": [
+   [
+    "A",
+    "PASSA"
+   ],
+   [
+    "B",
+    "NÃO PASSA"
+   ]
+  ],
+  "volto": [
+   "VOLTO DIA 11/01/2027"
+  ],
+  "loop": 0.4,
+  "estilo": "classico",
+  "placar_titulo": "",
+  "heroi": [
+   150,
+   420,
+   780
+  ],
+  "carimbo": "INVICTO",
+  "carimbo_rot": 6,
+  "carimbo_y": 0.555,
+  "ab_expr": "confiante",
+  "carimbo_size": 140,
+  "luz": "auto",
+  "luz_int": 0.75,
+  "luz_estilo": "borda",
+  "chuva": 0.32,
+  "cores": "B",
+  "luz_pulso": 1.1,
+  "ab_y": 1130,
+  "volto_y": 1365,
+  "volto_size": 52,
+  "rota": {
+   "mapa": "dados/mapa/europa.json",
+   "caixa": [
+    -11,
+    18.5,
+    36,
+    54.5
+   ],
+   "de": [
+    "GUIMARÃES",
+    -8.292,
+    41.443,
+    "Portugal"
+   ],
+   "para": [
+    "PRAGA",
+    14.42,
+    50.08,
+    "Czechia"
+   ],
+   "credito": "Mapa: Natural Earth"
+  },
+  "rota_extra": [
+   "23 A 25 DE ABRIL DE 2027"
+  ],
+  "ab_barras": [
+   [
+    "19/12/2026",
+    "15",
+    15,
+    "neutro"
+   ],
+   [
+    "10/01/2027",
+    "16+",
+    16,
+    "pendente"
+   ]
+  ]
+ },
+ "frases": [
+  "7 PARTIDAS. NENHUMA DERROTA.",
+  "RICARDO BAPTISTA VENCEU O RCQ DE GUIMARÃES.",
+  "O PRÊMIO: VAGA NO REGIONAL DE PRAGA.",
+  "3 ACERTOS, 1 ERRO.",
+  "NOVA APOSTA: FORAM 15 JOGADORES.",
+  "DIA 10/01, PASSA DE 15.",
+  "PASSA OU NÃO PASSA? COMENTA A OU B."
+ ],
+ "lidas": [
+  "Sete partidas. Nenhuma derrota.",
+  "Ricardo Baptista venceu o classificatório da Zuka Cards, em Guimarães, Portugal.",
+  "O prêmio: vaga no Regional de Praga.",
+  "Placar: três acertos, um erro.",
+  "Nova aposta: foram quinze jogadores.",
+  "Dia dez de janeiro, passa de quinze.",
+  "Passa ou não passa? Comenta A ou B."
+ ],
+ "voz_cfg": {
+  "atempo": 1.1,
+  "alvo_s": 24.0,
+  "pausa": 0.26,
+  "pausa_min": 0.15
+ },
+ "voz": {
+  "arquivo": "por gerar (estimativa 152 créditos)",
+  "atempo": 1.1,
+  "lead": 0.1,
+  "pausas": []
+ },
+ "voz_tempos": [
+  [
+   0,
+   2.42,
+   "7 PARTIDAS. NENHUMA DERROTA."
+  ],
+  [
+   2.68,
+   8.93,
+   "RICARDO BAPTISTA VENCEU O RCQ DE GUIMARÃES."
+  ],
+  [
+   9.19,
+   12.0,
+   "O PRÊMIO: VAGA NO REGIONAL DE PRAGA."
+  ],
+  [
+   12.26,
+   14.61,
+   "3 ACERTOS, 1 ERRO."
+  ],
+  [
+   14.87,
+   17.68,
+   "NOVA APOSTA: FORAM 15 JOGADORES."
+  ],
+  [
+   17.94,
+   20.75,
+   "DIA 10/01, PASSA DE 15."
+  ],
+  [
+   21.01,
+   23.75,
+   "PASSA OU NÃO PASSA? COMENTA A OU B."
+  ]
+ ],
+ "beats": {
+  "END": 24.76,
+  "DIF": 99
+ },
+ "seq": [
+  [
+   0,
+   "heroi"
+  ],
+  [
+   "@0>-0.15",
+   "tubo_abertura",
+   "@0>+0.0",
+   "@0>+0.35"
+  ],
+  [
+   "@1+0.45",
+   "evento_v3",
+   "@1+0.5",
+   "@1+1.1",
+   "@1+1.6",
+   "@1+3.0",
+   "@1+4.5",
+   99
+  ],
+  [
+   "@2-0.1",
+   "rota",
+   "@2+0.4",
+   "@2+1.5"
+  ],
+  [
+   "@3-0.1",
+   "placar",
+   "@3>-0.7",
+   "@3>-0.7"
+  ],
+  [
+   "@4-0.1",
+   "ab",
+   "@6+1.1",
+   "@6-0.1",
+   "@5+0.1"
+  ]
+ ],
+ "abalos": [
+  [
+   "@2+1.5",
+   5
+  ]
+ ],
+ "sfx": [
+  [
+   0,
+   "carimbo",
+   0.9
+  ],
+  [
+   "@0>+0.0",
+   "woosh",
+   0.6
+  ],
+  [
+   "@0>+0.35",
+   "ui",
+   0.5
+  ],
+  [
+   "@1+0.5",
+   "pop",
+   0.5
+  ],
+  [
+   "@1+1.1",
+   "tique",
+   0.4
+  ],
+  [
+   "@1+1.6",
+   "alfinete",
+   0.6
+  ],
+  [
+   "@1+3.0",
+   "pop",
+   0.5
+  ],
+  [
+   "@1+4.5",
+   "pop",
+   0.45
+  ],
+  [
+   "@2-0.1",
+   "woosh",
+   0.5
+  ],
+  [
+   "@2+0.4",
+   "riser",
+   0.35,
+   1.1
+  ],
+  [
+   "@2+1.5",
+   "carimbo",
+   0.7
+  ],
+  [
+   "@3-0.1",
+   "woosh",
+   0.5
+  ],
+  [
+   "@3>-0.7",
+   "tique",
+   0.6
+  ],
+  [
+   "@4-0.1",
+   "pop",
+   0.5
+  ],
+  [
+   "@5+0.1",
+   "carimbo",
+   0.6
+  ],
+  [
+   "@6-0.1",
+   "ui",
+   0.5
+  ],
+  [
+   "@6+0.0",
+   "ui",
+   0.4
+  ],
+  [
+   "@6+1.1",
+   "tique",
+   0.5
+  ]
+ ],
+ "capa_sistema": 3,
+ "capa_magic": true,
+ "capa_parceiro": {
+  "img": "",
+  "nome": "ZUKACARDS",
+  "handle": "@zukacards",
+  "tipo": "loja",
+  "cor": [
+   236,
+   241,
+   245
+  ]
+ },
+ "capa_l1": "APOSTEI EM",
+ "capa_l2": "GUIMARÃES",
+ "capa_foco": "16+",
+ "capa_unidade": "JOGADORES NO DIA 10/01?",
+ "saida": "MC_EP13_FINAL.mp4",
+ "saida_previa": "MC_EP13_PREVIA_SEM_VOZ.mp4",
+ "capa_tubo_x": 40,
+ "tubo": "v2",
+ "led_previa": true,
+ "sem_fecho": true,
+ "evento": {
+  "mapa": "dados/mapa/iberia.json",
+  "caixa": [
+   -10.2,
+   -5.6,
+   36.6,
+   42.4
+  ],
+  "pais_mapa": "Portugal",
+  "alfinete": [
+   -8.292,
+   41.443
+  ],
+  "cidade": "GUIMARÃES",
+  "pais": "PORTUGAL",
+  "loja": "ZUKACARDS",
+  "loja_linhas": [
+   "ZUKACARDS"
+  ],
+  "evento_v3": "CLASSIFICATÓRIO (RCQ) · STANDARD",
+  "data_v3": "19.12.2026",
+  "numeros_v3": [
+   [
+    "15",
+    "JOGADORES"
+   ],
+   [
+    "1.º LUGAR",
+    "RICARDO BAPTISTA"
+   ]
+  ],
+  "credito_mapa": "Mapa: Natural Earth",
+  "selo": "FONTE: UNITY LEAGUE · RESULTADOS DE 19/12/2026"
+ },
+ "terceiros": {},
+ "capa_estado": "pendente"
+}

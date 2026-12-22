@@ -52,6 +52,12 @@ previsoes:
         evidencia_recebida: "nenhuma do tipo do critério"
         muda_estado: false
         estado: PENDENTE
+      - data: 2026-12-22
+        episodio: "sem episódio (arranque do MC-EP13)"
+        dado: "dados não acessíveis nesta sessão: a página do 17Lands só carrega com JavaScript e veio sem tabela; o espelho não abriu"
+        evidencia_recebida: "nenhuma do tipo do critério"
+        muda_estado: false
+        estado: PENDENTE
     estado: PENDENTE
     erro_de_sistema_se_refutada: true
 
@@ -79,6 +85,12 @@ previsoes:
       - data: 2026-11-23
         episodio: "sem episódio (continuação no arranque do MC-PAU02)"
         dado: "sem ranking público acessível do Sealed de TRK no 17Lands nesta conferência (pesquisa de 23/11: só Premier Draft citado por terceiros; 17Lands e MTGMeta fora do alcance da sessão)"
+        evidencia_recebida: "nenhuma do tipo do critério"
+        muda_estado: false
+        estado: PENDENTE
+      - data: 2026-12-22
+        episodio: "sem episódio (arranque do MC-EP13)"
+        dado: "dados não acessíveis nesta sessão: a página do 17Lands só carrega com JavaScript e veio sem tabela; o espelho não abriu"
         evidencia_recebida: "nenhuma do tipo do critério"
         muda_estado: false
         estado: PENDENTE
@@ -124,6 +136,12 @@ previsoes:
         evidencia_recebida: "nenhuma do tipo do critério"
         muda_estado: false
         estado: PENDENTE
+      - data: 2026-12-22
+        episodio: "sem episódio (arranque do MC-EP13)"
+        dado: "dados não acessíveis nesta sessão: a página do 17Lands só carrega com JavaScript e veio sem tabela; o espelho não abriu"
+        evidencia_recebida: "nenhuma do tipo do critério"
+        muda_estado: false
+        estado: PENDENTE
     estado: PENDENTE
 
   - id: PR-TRK-04
@@ -140,7 +158,13 @@ previsoes:
       inconclusiva: "um dos dois rankings indisponível em 01/12/2026"
     prazo: 2026-12-01
     conferencias_marcadas: [2026-11-30]
-    conferencias: []
+    conferencias:
+      - data: 2026-12-22
+        episodio: "sem episódio (arranque do MC-EP13)"
+        dado: "dados não acessíveis nesta sessão: a página do 17Lands só carrega com JavaScript e veio sem tabela; o espelho não abriu"
+        evidencia_recebida: "nenhuma do tipo do critério"
+        muda_estado: false
+        estado: PENDENTE
     estado: PENDENTE
 
   # --- MC-EP07 · Mundial 32 (WC32), registadas a 10/11/2026 antes de gravar a voz ---
@@ -264,6 +288,28 @@ previsoes:
       inconclusiva: "não se aplica (a legalidade a 31/03/2027 decide sempre)"
     prazo: 2027-03-31
     conferencias_marcadas: [2027-03-31]
+    conferencias: []
+    estado: PENDENTE
+    erro_de_sistema_se_refutada: true
+
+  # --- MC-EP13 · RCQ da ZukaCards (Guimarães), registada a 22/12/2026 antes de qualquer voz ---
+  - id: PR-RCQ-01
+    episodio: MC-EP13
+    data_registo: 2026-12-22
+    publicacao: publica
+    texto_original: "O RCQ Standard da ZukaCards (Guimarães) de 10/01/2027 terá mais de 15 jogadores"
+    fala_no_video: "Nova aposta: foram quinze jogadores. Dia dez de janeiro, passa de quinze."
+    grau_certeza: 3
+    evidencias: "RCQ Standard de 31/10/2026 na mesma loja: 19 jogadores; o de 19/12/2026 (15) foi no sábado antes do Natal; máximo de 32 lugares"
+    riscos: "tendência de descida nos dois últimos (19 para 15); só dois torneios de comparação; a descrição da página do evento ainda diz 19/12 (o cabeçalho diz 10/01)"
+    criterio:
+      fonte: "Unity League, classificação do evento https://unityleague.gg/events/55332/"
+      confirma: "16 ou mais jogadores na classificação"
+      parcial: "não se aplica"
+      refuta: "15 ou menos jogadores na classificação"
+      inconclusiva: "torneio adiado ou cancelado, ou resultados por publicar a 18/01/2027"
+    prazo: 2027-01-11
+    conferencias_marcadas: [2027-01-11]
     conferencias: []
     estado: PENDENTE
     erro_de_sistema_se_refutada: true
