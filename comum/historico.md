@@ -250,3 +250,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 21/12/2026, 20h30 · MB-EP39 final com voz (Talis e Erik, 526 créditos), 43,80 s, QC sem problemas. PUBLICADO pela regra de 28/11.
 - 22/12/2026, 00h40 · MB-EP40 «Seu amigo pelo comandante dele» (pacote do fundador 00:14): quatro comandantes mais registados no EDHREC, cartas oficiais com aura multicolor, prévia sem voz de 37,48 s, capa e textos. EM ANÁLISE, vozes por autorizar.
 - 22/12/2026, 00h33 · MB-EP40 final com voz (Talis e Erik, 447 créditos), 35,20 s, QC sem problemas. PUBLICADO pela regra de 28/11; aprovação da versão exata e publicação pelo fundador.
+- 22/12/2026, 00h45 · MB-EP40 v2 (fundador 00:35): carta flutuante de 540 para 680 px, só o nome na caixa, fundo escuro inteiro, legenda por baixo. Mesmas vozes, 0 créditos, QC sem problemas.

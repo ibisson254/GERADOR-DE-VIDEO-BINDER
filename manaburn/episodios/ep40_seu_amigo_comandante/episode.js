@@ -9,13 +9,13 @@ const C_E = cr('Edgar Markov', 'Commander 2017', 36, 'Volkan Baǵa'), C_D = cr('
 const C_A = cr("Atraxa, Praetors' Voice", 'Commander 2016', 28, 'Victor Adame Minguez');
 const C_S = 'Símbolos de mana: terrenos básicos de Foundations (2024). Arte: Rebecca Guay.<br>' + CR;
 const C_4 = 'Artes: M. Villeneuve, V. Baǵa, J. Jones, V. A. Minguez.<br>© Square Enix · ' + CR;
-const CX = [0.10, 0.12, 0.80, 0.42];   // aproximação à arte e ao nome
+const CX = [0, 0, 1, 1];   // respiração leve ao centro: a carta fica sempre inteira
 const S5 = ['branco', 'azul', 'preto', 'vermelho', 'verde'];
 const CAIXA = 'position:absolute;left:34px;right:34px;background:rgba(58,58,62,.88);text-align:center;color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.55);font-family:Geist,Arial,sans-serif;font-weight:700;';
-const tipo = (n, x) => `<span style="display:block;font-size:84px;line-height:1.02;letter-spacing:1px">${n}</span><span style="display:block;font-size:42px;font-weight:500;line-height:1.15;margin-top:4px">${x}</span>`;
-const seg = (f, s, n, x, at) => [
-  { fala: f, de: 0, img: `cards/${s}.png`, info: tipo(n, x), aura: s },
-  { fala: f, de: at, img: `cards/${s}.png`, info: tipo(n, x), aura: s, zoom: { de: at, alvo: CX, s: 1.08 } }];
+const tipo = n => `<span style="display:block;font-size:80px;line-height:1;letter-spacing:1px;margin:-8px 0 -10px">${n}</span>`;
+const seg = (f, s, n, at) => [
+  { fala: f, de: 0, img: `cards/${s}.png`, info: tipo(n), aura: s },
+  { fala: f, de: at, img: `cards/${s}.png`, info: tipo(n), aura: s, zoom: { de: at, alvo: CX, s: 1.02 } }];
 const EP = {
   id: 'ep40_seu_amigo_comandante',
   bug: 'TV SAL',
@@ -31,11 +31,11 @@ const EP = {
       <div data-entra="0.36" style="${CAIXA}top:462px;right:553px;padding:20px 10px;font-size:52px">A · Acertou</div>
       <div data-entra="0.66" style="${CAIXA}top:462px;left:553px;padding:20px 10px;font-size:52px">B · Errou feio</div>` },
   ],
-  prova: { semFlip: true, aura: { dir: 'cards/aura/', n: 90, fps: 15 }, w: 540, top: 554, infoTop: 336, infoSize: 44, segs: [
-    ...seg(2, 'yshtola', "Y'SHTOLA", 'o que some e volta', 0.55),
-    ...seg(4, 'edgar', 'EDGAR MARKOV', 'o da família inteira', 0.5),
-    ...seg(6, 'urdragon', 'THE UR-DRAGON', 'o do maior plano', 0.5),
-    ...seg(8, 'atraxa', 'ATRAXA', 'o que faz tudo', 0.5),
+  prova: { semFlip: true, aura: { dir: 'cards/aura/', n: 90, fps: 15 }, w: 680, top: 444, infoTop: 306, infoSize: 44, legendaTop: 1430, fundoTop: 0, fundoOp: 0.92, segs: [
+    ...seg(2, 'yshtola', "Y'SHTOLA", 0.55),
+    ...seg(4, 'edgar', 'EDGAR MARKOV', 0.5),
+    ...seg(6, 'urdragon', 'THE UR-DRAGON', 0.5),
+    ...seg(8, 'atraxa', 'ATRAXA', 0.5),
   ] },
   cams: { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 }, cartaz: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1090 } },
   // pose por fala: [Burn, Mana, olharB, olharM, sobrancelhaB, sobrancelhaM, plano]

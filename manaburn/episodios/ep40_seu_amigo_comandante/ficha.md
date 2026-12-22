@@ -52,7 +52,7 @@ Falas iguais às do fundador, palavra por palavra. Só a grafia para a voz muda 
 | Rascunho | Final | Porquê |
 |---|---|---|
 | 28 s | 35,20 s (31,33 + fecho de 3,87); 37,5 s na prévia | as 13 falas não cabem em 28 s ao ritmo da série; cortar falas é decisão do fundador |
-| — | linha de apoio na caixa cinza («o que some e volta», «o da família inteira», «o do maior plano», «o que faz tudo») | mesmo desenho do MB-EP39, tirada das próprias falas |
+| v1: carta de 540 px, linha de apoio na caixa cinza | v2: carta de 680 px, só o nome do comandante, fundo escuro inteiro, legenda por baixo e centrada | fundador, 22/12 00:35: «AUMENTE O TAMANHO DA CARTA QUE APARECE FLUTUANDO MELHORE A HIERAQUIA VISUAL» |
 
 ## TV SAL
 - Sem putômetro; coluna com os quatro rostos que acendem por turno. Cabeçalho do «Plantão» em cinza-claro (pedido: sem painéis amarelos).
@@ -69,11 +69,12 @@ Falas iguais às do fundador, palavra por palavra. Só a grafia para a voz muda 
 - Pauta e roteiro do fundador; não se refaz a ideação (§4.3).
 
 ## Controlo de qualidade
+- v2 (a publicar): só mudaram os quadros das quatro cartas (e 2 quadros aos 26,8 s); mesma voz, 0 créditos.
 - Final: 35,20 s, −14,6 LUFS, pico −2,2 dBTP, fecho presente, sem problemas mensuráveis; `bordas.py` e `check_quadro.py` OK com os tempos da voz; cortes iguais às marcas de tempo das palavras; quadros conferidos a olho. A voz não foi ouvida nem transcrita.
 - Prévia: `bordas.py` OK (tela da TV entre 107 e 770 px, chassis inteiro); `check_quadro.py` OK; fecho presente. Avisos do QC (−16,1 LUFS e silêncio aos 30,7–32,9 s) vêm da falta de voz. Folha de contacto conferida a olho.
 
 ## Ficheiros finais
-- Final: `/mnt/project-files/manaburn/ep40/ManaBurn_Ep40_Seu_Amigo_916.mp4` (não se versiona).
+- Final: `/mnt/project-files/manaburn/ep40/ManaBurn_Ep40_Seu_Amigo_916_v2.mp4` (não se versiona; a v1, sem sufixo, não se publica).
 - Prévia: `/mnt/project-files/manaburn/ep40/MB_EP40_PREVIA_SEM_VOZ.mp4` (não se versiona). Capa: `manaburn/episodios/ep40_seu_amigo_comandante/MB_EP40_CAPA.png`.
 
 ## Pendências

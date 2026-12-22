@@ -122,3 +122,4 @@ Corte das vozes quando a legenda mostra números em algarismos e a voz os diz po
 - `kit/vitrine/aura_quadros.py`: aura multicolor com `nome@azul+preto+branco=carta.png:seed` (as cores repartem-se à volta da carta e rodam devagar); no `episode.js`, `segs[].aura: 'nome'`.
 - `EP.tv.inteira: true`: nos planos `tv`, o chassis da TV cabe inteiro no quadro. `EP.tv.plantaoCor`: cor do cabeçalho e do contorno do «Plantão» (por defeito, amarelo).
 - Referência: `episodios/ep40_seu_amigo_comandante/`.
+- v2, hierarquia da carta grande: `prova.legendaTop` (px; só durante a carta, a legenda desce, fica centrada e a marca passa por cima do fundo) e `prova.fundoOp` (opacidade do fundo, por defeito .82). Medidas usadas: `w: 680, top: 444, infoTop: 306, legendaTop: 1430, fundoTop: 0, fundoOp: 0.92`.

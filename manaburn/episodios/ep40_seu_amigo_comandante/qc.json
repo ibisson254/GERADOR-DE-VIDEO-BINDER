@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep40_Seu_Amigo_916.mp4",
+  "video": "ManaBurn_Ep40_Seu_Amigo_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 35.197,
-    "mb": 13.4
+    "mb": 13.6
   },
   "duracao_sem_fecho": 31.33,
   "lufs": -14.6,

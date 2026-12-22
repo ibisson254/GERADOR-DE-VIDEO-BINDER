@@ -622,7 +622,7 @@ function abertura(t){ if(!AB) return; const T1=aberturaT1(), E=AB.saida||0.32;
 // ---------- plano de prova (MB-EP16 v2, 22/11/2026, opcional; kit/prova/patch_prova.py) ----------
 const PV = EP.prova || null; let PV_INFO=null, PV_EL=null, PV_CARD=null, PV_IMG=null, PV_HL=null, PV_FX=null, PV_BACK=null, PV_W=0, PV_H=0;
 if(PV){ PV_EL=document.getElementById('prova'); const W=PV.w||644, H=W*1040/744, X0=(1080-W)/2, Y0=PV.top||330; PV_W=W; PV_H=H;
-  PV_EL.innerHTML=`<div id="pvBack" style="position:absolute;left:0;right:0;top:${PV.fundoTop??200}px;bottom:0;background:rgba(5,10,16,.82);backdrop-filter:blur(6px)"></div>
+  PV_EL.innerHTML=`<div id="pvBack" style="position:absolute;left:0;right:0;top:${PV.fundoTop??200}px;bottom:0;background:rgba(5,10,16,${PV.fundoOp??.82});backdrop-filter:blur(6px)"></div>
    <div style="position:absolute;left:0;top:${Y0-24}px;width:1080px;height:${H+48}px;overflow:hidden;perspective:1800px">
     <div id="pvCard" style="position:absolute;left:${X0}px;top:24px;width:${W}px;height:${H}px;transform-origin:50% 50%">
      <canvas id="pvAura" style="display:none;position:absolute;pointer-events:none"></canvas>
@@ -641,7 +641,9 @@ const pvTipo=sg=>sg.tipo||'carta';
 function pvIni(sg){ const L=LINES[sg.fala]; return L.start+L.dur*(sg.de||0); }
 function pvFim(k){ const sg=PV.segs[k], n=PV.segs[k+1], L=LINES[sg.fala];
   const fim=LINES[sg.fala+1]?LINES[sg.fala+1].start:L.start+L.dur+0.2; return (n&&n.fala===sg.fala)?Math.min(pvIni(n),fim):fim; }
-function prova(t){ if(!PV) return; let k=-1; PV.segs.forEach((sg,j)=>{ if(t>=pvIni(sg)-0.001 && t<pvFim(j)) k=j; });
+function pvFoco(on){ const s=document.getElementById('sub').style; s.top=on?PV.legendaTop+'px':''; s.left=s.right=on?'140px':''; document.getElementById('bug').style.zIndex=on?5:''; }
+function prova(t){ if(!PV) return; if(PV.legendaTop) pvFoco(false); let k=-1;   // legendaTop (MB-EP40 v2, opcional): só durante a carta grande, legenda mais abaixo e centrada, marca por cima do fundo escuro
+  PV.segs.forEach((sg,j)=>{ if(t>=pvIni(sg)-0.001 && t<pvFim(j)) k=j; });
   if(k<0 || t>=T_SLAM){ PV_EL.style.display='none'; return; } PV_EL.style.display='block';
   const sg=PV.segs[k], t0=pvIni(sg), dt=t-t0, carta=pvTipo(sg)==='carta';
   let j=k; while(j>0 && Math.abs(pvFim(j-1)-pvIni(PV.segs[j]))<0.02) j--; const tP=pvIni(PV.segs[j]), entra=(j===k);
@@ -666,6 +668,7 @@ function prova(t){ if(!PV) return; let k=-1; PV.segs.forEach((sg,j)=>{ if(t>=pvI
       dy+=9*Math.sin(2*Math.PI*tf/3); flut=` rotateX(${(2*Math.sin(2*Math.PI*tf/5.3+1)).toFixed(3)}deg) rotateY(${(3.4*Math.sin(2*Math.PI*tf/4.2)).toFixed(3)}deg)`; } }
   PV_CARD.style.transform=`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) scale(${(sc*Z).toFixed(4)}) rotateY(${rot.toFixed(2)}deg)${flut}`;
   PV_CARD.style.opacity=entra?Math.min(1,qin*1.6):1;
+  if(PV.legendaTop) pvFoco(true);
   const fx=sg.faixa||''; if(PV_FX.textContent!==fx) PV_FX.textContent=fx; PV_FX.style.opacity=hlOn?qin:0;
   // caixa de informação (formato de 05/12/2026, DECISOES): texto branco em caixa cinza acima da carta grande
   const inf=sg.info||''; if(PV_INFO.dataset.t!==inf){ PV_INFO.dataset.t=inf; PV_INFO.innerHTML=inf; } PV_INFO.style.display=inf?'block':'none'; PV_INFO.style.opacity=qin; }
