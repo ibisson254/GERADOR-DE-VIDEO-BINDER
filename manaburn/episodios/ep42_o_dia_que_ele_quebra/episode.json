@@ -1,0 +1,173 @@
+{
+  "schema": 2,
+  "versao": "MB-EP42 · O dia que ele quebra (23/12/2026): quatro promessas de Ano-Novo e a data em que a última cai",
+  "chamada": "o dia que ele quebra",
+  "comeca": "M",
+  "falas": [
+    {
+      "quem": "M",
+      "tags": "[deadpan]",
+      "legenda": "Seu namorado prometeu não comprar carta em 2027? Eu já sei *o dia* que ele quebra.",
+      "tts": "Seu namorado prometeu não comprar carta em dois mil e vinte e sete? Eu já sei o dia que ele quebra."
+    },
+    {
+      "quem": "B",
+      "tags": "[defensive]",
+      "legenda": "Ele *mudou*! Fez até lista!"
+    },
+    {
+      "quem": "M",
+      "tags": "[deadpan]",
+      "legenda": "«Só uma partida e volto pra casa.» *Um turno extra.*",
+      "tts": "Só uma partida e volto pra casa. Um turno extra."
+    },
+    {
+      "quem": "B",
+      "tags": "[outraged]",
+      "legenda": "Ele falou isso às *dez*. São *duas da manhã*!"
+    },
+    {
+      "quem": "M",
+      "tags": "[bored]",
+      "legenda": "«Esse ano, um deck só.» Essa dobra as *fichas*. Ele dobra os *decks*.",
+      "tts": "Esse ano, um deck só. Essa dobra as fichas. Ele dobra os decks."
+    },
+    {
+      "quem": "B",
+      "tags": "[defensive]",
+      "legenda": "O segundo é *reserva*! O terceiro é reserva do *segundo*!"
+    },
+    {
+      "quem": "M",
+      "tags": "[tired]",
+      "legenda": "«Vou vender o que não uso.» Essa traz *de volta pra mão*.",
+      "tts": "Vou vender o que não uso. Essa traz de volta pra mão."
+    },
+    {
+      "quem": "B",
+      "tags": "[outraged]",
+      "legenda": "Vendeu. Deu *saudade*. Comprou de volta!"
+    },
+    {
+      "quem": "M",
+      "tags": "[deadpan]",
+      "legenda": "E não comprar carta? *Lê a carta.* «Compre dois cards.»",
+      "tts": "E não comprar carta? Lê a carta. Compre dois cards."
+    },
+    {
+      "quem": "B",
+      "tags": "[shouting]",
+      "legenda": "Tá vendo? É a *regra* que manda!"
+    },
+    {
+      "quem": "M",
+      "tags": "[deadpan]",
+      "legenda": "*Vinte e nove de janeiro.* Pré-⁠lançamento de Nauctis. Ele aguenta *vinte e oito dias*.",
+      "tts": "Vinte e nove de janeiro. Pré-lançamento de Náuctis. Ele aguenta vinte e oito dias."
+    },
+    {
+      "quem": "B",
+      "tags": "[shouting]",
+      "legenda": "*Marca ele!* Quero ver jurar aqui!"
+    },
+    {
+      "quem": "M",
+      "tags": "[deadpan]",
+      "legenda": "E você, *jurou*?"
+    },
+    {
+      "quem": "B",
+      "tags": "[whispers]",
+      "legenda": "Jurei. E já *reservei* o meu."
+    }
+  ],
+  "gap": [
+    0,
+    -0.02,
+    0.03,
+    -0.04,
+    0.03,
+    -0.04,
+    0.03,
+    -0.04,
+    0.03,
+    -0.02,
+    0.12,
+    -0.02,
+    0.05,
+    0.42
+  ],
+  "ins": [],
+  "respiro_max": 0.12,
+  "tempo": {
+    "B": 1.12,
+    "M": 1.15
+  },
+  "mix": {
+    "intro_db": 0,
+    "fala_db": -14,
+    "pausa_db": -6,
+    "fecho_db": 0
+  },
+  "sfx": {
+    "tv": true,
+    "destaque": true,
+    "carta": "flick",
+    "raiva": true
+  },
+  "outro": {
+    "scanner": 0,
+    "hold": 2.75
+  },
+  "music": {
+    "file": "musica.mp3",
+    "body_start": 77.2,
+    "slam_src": 126.3,
+    "stop_len": 2.25,
+    "snap": false
+  },
+  "sfx_flip": [
+    [
+      2,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      8,
+      0
+    ]
+  ],
+  "sfx_destaque": [],
+  "riscos": [
+    [
+      3,
+      0.52
+    ],
+    [
+      5,
+      0.24
+    ],
+    [
+      7,
+      0.56
+    ],
+    [
+      10,
+      0.0
+    ]
+  ],
+  "calendario": {
+    "fala": 10,
+    "de": 0.05,
+    "ate": 0.17,
+    "circulo": 0.185
+  },
+  "musica_sai_na_fala": 12
+}

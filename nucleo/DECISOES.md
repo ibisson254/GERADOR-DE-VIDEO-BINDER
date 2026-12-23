@@ -2,6 +2,13 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 23/12/2026 · MB-EP42: «O dia que ele quebra», o Mana abre, fim em loop, sem A/B nem «Comenta aí»
+- **Fundador:** pacote fechado (roteiro, direção, vozes até 600 créditos, entrega em duas versões); o envio aprova a pauta, o roteiro e as exceções. `memoria.py pauta` → LIVRE para o tema e as quatro cartas; com «Nauctis» como objeto acusa o EX-01, mas aqui Nauctis é só a data.
+- **Exceções só deste episódio:** o Mana abre; sem carta grande no quadro 0; sem pergunta A/B; sem «Comenta aí» no ecrã nem na voz; a versão A, a publicar, acaba em «Já reservei o meu» e volta ao início (loop), sem o fecho do scanner, com a marca na TV. A versão B, de reserva, leva o fecho `comum/outro/outro_binder_916.mp4`.
+- **A ou B:** publica-se a A, salvo se a leitura do MB-EP41 mostrar nos últimos 3 s uma queda igual ou maior do que a do MB-EP13 (~23 pontos).
+- **Motor:** chaves opcionais novas nos cartazes, `data-risca` e `data-some` (`manaburn/LEIA-ME.md`); sem elas nada muda.
+- **Impacto:** só o MB-EP42. A regra da série não muda. Leitura a 48 h e a 7 dias, orgânico separado do pago.
+
 ## 23/12/2026 · MB-EP41: «Nove coelhos matam a mesa inteira», 12 falas, sem «Comenta aí» e sem fecho na versão A
 - **Fundador:** pacote fechado (roteiro, direção, vozes até 700 créditos, entrega em duas versões). `memoria.py pauta` → LIVRE.
 - **Exceções só deste episódio:** 12 falas em vez de 14; sem «Comenta aí» no ecrã nem na voz; a versão A, a publicar, acaba em «Faltou um coelho» e volta ao início (loop), sem o fecho do scanner. A versão B, de reserva, leva o fecho `comum/outro/outro_binder_916.mp4`.

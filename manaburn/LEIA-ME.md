@@ -117,6 +117,13 @@ Corte das vozes quando a legenda mostra números em algarismos e a voz os diz po
 - `EP.prova.aura = {dir, n, fps}` + `segs[].aura` (tipo de cor): aura e flutuação da Vitrine no plano de prova; quadros feitos por `kit/vitrine/aura_quadros.py` (não se versionam).
 - Referência: `episodios/ep39_seu_namorado/`.
 
+## Chaves novas do MB-EP42 (23/12/2026, todas opcionais)
+
+- Dentro do `html` de um `EP.cartazes[]`: `data-risca="fração[,segundos]"` faz crescer o elemento da esquerda para a direita (um risco sobre a frase; por defeito 0,18 s); `data-some="fração"` esconde-o. A fração é da duração da fala `de`, como no `data-entra`.
+- `"de"` entre aspas num cartaz evita que o `process.py` lhe ponha som de troca de canal.
+- Riscos de caneta, calendário e pancada: `montar_ab.py sons` do episódio (`riscos` e `calendario` no `episode.json`).
+- Referência: `episodios/ep42_o_dia_que_ele_quebra/`.
+
 ## Chaves novas do MB-EP40 (22/12/2026, todas opcionais)
 
 - `kit/vitrine/aura_quadros.py`: aura multicolor com `nome@azul+preto+branco=carta.png:seed` (as cores repartem-se à volta da carta e rodam devagar); no `episode.js`, `segs[].aura: 'nome'`.

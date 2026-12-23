@@ -680,7 +680,10 @@ function cartazes(t){ const el=document.getElementById('cartazes'); if(!EP.carta
   const a=c.de===0?0:LINES[c.de].start, z=LINES[c.ate].start+LINES[c.ate].dur;
   el.querySelectorAll('[data-pulsa]').forEach(e=>{ const [k,n]=e.dataset.pulsa.split(',').map(Number), q=clamp((t-a)/(z-a))*n-k;
     e.style.transform=`scale(${(1+0.26*(q>0&&q<1?Math.sin(q*Math.PI):0)).toFixed(3)})`; });
-  el.querySelectorAll('[data-entra]').forEach(e=>{ const l=LINES[c.de], q=clamp((t-l.start-l.dur*Number(e.dataset.entra))/0.16); e.style.opacity=q; e.style.scale=(1.25-0.25*ease(q)).toFixed(3); }); }
+  el.querySelectorAll('[data-entra]').forEach(e=>{ const l=LINES[c.de], q=clamp((t-l.start-l.dur*Number(e.dataset.entra))/0.16); e.style.opacity=q; e.style.scale=(1.25-0.25*ease(q)).toFixed(3); });
+  // MB-EP42 (opcional): data-risca="fração[,segundos]" risca da esquerda para a direita; data-some="fração" apaga o elemento. Fração da duração da fala `de`.
+  el.querySelectorAll('[data-risca]').forEach(e=>{ const [f,s]=e.dataset.risca.split(',').map(Number), l=LINES[c.de]; e.style.transformOrigin='0 50%'; e.style.scale=ease(clamp((t-l.start-l.dur*f)/(s||0.18))).toFixed(3)+' 1'; });
+  el.querySelectorAll('[data-some]').forEach(e=>{ const l=LINES[c.de]; e.style.visibility=t>=l.start+l.dur*Number(e.dataset.some)?'hidden':''; }); }
 // legenda paginada (opcional): EP.legenda_paginas = N caracteres
 function paginaLegenda(txt,t){ const N=EP.legenda_paginas, j=LINES.findIndex(l=>l.text===txt); if(j<0) return txt;
   const pl=txt.replace(/\*/g,''); if(pl.length<=N) return txt;

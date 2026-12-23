@@ -1,0 +1,10 @@
+MB-EP42 · ElevenLabs eleven_v4 · flow 6WisqwQyZ02eiKhWQdps · uma geração por personagem (23/12/2026)
+BURN (Talis, E9a8LlXPNWtyvvSoZzrb) · 204,5 créditos · 20,85 s · geração 1efgbkcA9uu5UT4KWYwU
+[defensive] Ele mudou! Fez até lista! [long pause] [outraged] Ele falou isso às dez. São duas da manhã! [long pause] [defensive] O segundo é reserva! O terceiro é reserva do segundo! [long pause] [outraged] Vendeu. Deu saudade. Comprou de volta! [long pause] [shouting] Tá vendo? É a regra que manda! [long pause] [shouting] Marca ele! Quero ver jurar aqui! [long pause] [whispers] Jurei. E já reservei o meu.
+
+MANA (Erik, nfiLpQ54jEQninp3nNqL) · 280 créditos · 32,60 s · geração oVerzgwQxZYHS5V3PtMP
+[deadpan] Seu namorado prometeu não comprar carta em dois mil e vinte e sete? Eu já sei o dia que ele quebra. [long pause] [deadpan] Só uma partida e volto pra casa. Um turno extra. [long pause] [bored] Esse ano, um deck só. Essa dobra as fichas. Ele dobra os decks. [long pause] [tired] Vou vender o que não uso. Essa traz de volta pra mão. [long pause] [deadpan] E não comprar carta? Lê a carta. Compre dois cards. [long pause] [deadpan] Vinte e nove de janeiro. Pré-lançamento de Náuctis. Ele aguenta vinte e oito dias. [long pause] [deadpan] E você, jurou?
+
+Total: 484,5 créditos (limite autorizado: 600).
+Conferência independente: Whisper small local (sherpa-onnx, grátis), fala a fala. Tudo certo menos uma palavra a ouvir: «jurou», na fala 13 (leu «Juro»). «Náuctis», «29 de janeiro», «28 dias», «2027» e «Compre dois cards» saíram certos. O tom (seco, sussurro) não se confere por transcrição.
+No som final, com música e efeitos: «jurou» saiu certo; «Jurei» leu «Furei» e «Nauctis» leu «Naukes». São as três palavras a ouvir.

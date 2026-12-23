@@ -1,0 +1,46 @@
+{
+ "distorcao_temporal": {
+  "name": "Distorção Temporal",
+  "oracle": "Time Warp",
+  "set": "M10",
+  "setname": "Magic 2010",
+  "num": "75",
+  "ano": "2009",
+  "lang": "pt",
+  "artist": "Jon Foster",
+  "uri": "https://scryfall.com/card/m10/75/pt"
+ },
+ "temporada_da_multiplicacao": {
+  "name": "Temporada da Multiplicação",
+  "oracle": "Doubling Season",
+  "set": "RAV",
+  "setname": "Ravnica: City of Guilds",
+  "num": "158",
+  "ano": "2005",
+  "lang": "pt",
+  "artist": "Wayne Reynolds",
+  "uri": "https://scryfall.com/card/rav/158/pt"
+ },
+ "testemunha_eterna": {
+  "name": "Testemunha Eterna",
+  "oracle": "Eternal Witness",
+  "set": "MIC",
+  "setname": "Midnight Hunt Commander",
+  "num": "138",
+  "ano": "2021",
+  "lang": "pt",
+  "artist": "Chris Rahn",
+  "uri": "https://scryfall.com/card/mic/138/pt"
+ },
+ "divinacao": {
+  "name": "Divinação",
+  "oracle": "Divination",
+  "set": "M12",
+  "setname": "Magic 2012",
+  "num": "50",
+  "ano": "2011",
+  "lang": "pt",
+  "artist": "Howard Lyon",
+  "uri": "https://scryfall.com/card/m12/50/pt"
+ }
+}
