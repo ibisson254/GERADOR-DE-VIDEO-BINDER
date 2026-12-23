@@ -259,3 +259,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 23/12/2026 · MB-EP42 v2 «Não compro carta. Até quando?» (fundador, 09:58: uma pauta só por vídeo): 9 falas, três promessas, 21,97 s em loop e 26,67 s com fecho, 0 créditos novos. Substitui a v1.
 - 23/12/2026, 10h30 · MC-EP13 v2 (fundador 10:12: sem aposta; deck, lista e adversários): o caminho de Ricardo Baptista, prévia sem voz 37,93 s. A v1 com aposta não se publica. Regra nova: TUBO só aposta a pedido.
 - 23/12/2026 · MB-EP43 v2 «Quatro regras morreram» (pedido do fundador, 09:53 UTC): entra o dano na pilha, saem partes a mais, cartas grandes com aura como no MB-EP40, que passam a padrão do Sofá. +98,5 créditos (total 591,5), A 42,07 s e B 46,83 s, QC conferido.
+- 23/12/2026, 10h35 · MC-EP13 v2 final com voz (182,5 créditos + 2 frases da v1), 32,37 s, com a última lista pública do campeão. À espera da mensagem à loja e da publicação pelo fundador.

@@ -98,55 +98,55 @@
   }
  },
  "voz": {
-  "arquivo": "v2 por gerar; reaproveita as frases 2 e 7 da geração 9lBkbeRwG0TlTiq782p5",
+  "arquivo": "v2: geração 0RpYNYmZbCRU8kud6bx8 (182,5 créditos, 23/12/2026) + frases 2 e 7 da geração 9lBkbeRwG0TlTiq782p5 (v1)",
   "atempo": 1.1,
   "lead": 0.1,
   "pausas": []
  },
  "voz_tempos": [
   [
-   0,
-   4.78,
+   0.0,
+   4.07,
    "6 RCQ DE STANDARD SEM A VAGA. NO 7.º, INVICTO."
   ],
   [
-   5.04,
-   9.11,
+   4.33,
+   8.41,
    "RICARDO BAPTISTA VENCEU O RCQ DE GUIMARÃES."
   ],
   [
-   9.37,
-   13.12,
+   8.67,
+   12.09,
    "5 VITÓRIAS, 2 EMPATES. NA FINAL, JOSÉ TULHA."
   ],
   [
-   13.38,
-   15.95,
+   12.35,
+   14.23,
    "O DECK DESSE DIA NÃO FOI PUBLICADO."
   ],
   [
-   16.21,
-   20.85,
+   14.49,
+   17.96,
    "A ÚLTIMA LISTA PÚBLICA DELE: IZZET SPELLEMENTALS."
   ],
   [
-   23.31,
-   30.44,
+   20.36,
+   25.41,
    "26 MÁGICAS BARATEIAM O EDDYMURK CRAB."
   ],
   [
-   30.7,
-   32.95,
+   25.67,
+   27.92,
    "O PRÊMIO: VAGA NO REGIONAL DE PRAGA."
   ],
   [
-   33.21,
-   36.81,
+   28.18,
+   31.18,
    "VOCÊ LEVARIA ESSE DECK PRA PRAGA? COMENTA A OU B."
   ]
  ],
  "beats": {
-  "END": 37.92,
+  "END": 32.38,
   "DIF": 99
  },
  "seq": [
@@ -155,13 +155,13 @@
    "heroi"
   ],
   [
-   "@0+1.9",
+   "@0+1.35",
    "tubo_abertura",
-   "@0+2.0",
-   "@0+2.35"
+   "@0+1.45",
+   "@0+1.8"
   ],
   [
-   "@0+2.6",
+   "@0+2.05",
    "lista",
    "caminho"
   ],
@@ -219,22 +219,22 @@
    0.9
   ],
   [
-   "@0+1.9",
+   "@0+1.35",
    "woosh",
    0.6
   ],
   [
-   "@0+2.35",
+   "@0+1.8",
    "ui",
    0.5
   ],
   [
-   "@0+2.6",
+   "@0+2.05",
    "tique",
    0.4
   ],
   [
-   "@0+4.3",
+   "@0+3.4",
    "carimbo",
    0.6
   ],
@@ -432,7 +432,7 @@
   ],
   "destaque": "19/12",
   "x_nome": 270,
-  "janela": 1.9,
+  "janela": 1.5,
   "corpo_sub": 40,
   "passo": 112,
   "selo": "FONTE: PERFIL DE RICARDO BAPTISTA · UNITY LEAGUE"
