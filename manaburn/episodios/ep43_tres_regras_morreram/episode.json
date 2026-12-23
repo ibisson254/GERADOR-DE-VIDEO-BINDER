@@ -1,0 +1,41 @@
+{
+  "schema": 2,
+  "versao": "MB-EP43 · Três regras morreram (23/12/2026): lendas (2013), ordem de dano (2009-2024) e mana burn (2009)",
+  "chamada": "três regras morreram",
+  "falas": [
+    {"quem": "B", "tags": "[excited]", "legenda": "Meu primo largou o Magic em *2008*. Vai voltar só por *Star Wars*!", "tts": "Meu primo largou o Médjic em dois mil e oito. Vai voltar só por Star Uórs!"},
+    {"quem": "M", "tags": "[deadpan]", "legenda": "Avisa ele: *três regras* morreram enquanto ele tava fora."},
+    {"quem": "B", "tags": "[outraged]", "legenda": "Quem *morreu*?!"},
+    {"quem": "M", "tags": "[deadpan]", "legenda": "A das lendas. Um Isamaru de cada lado? Os dois iam pro *cemitério*.", "tts": "A das lendas. Um Isamáru de cada lado? Os dois iam pro cemitério."},
+    {"quem": "B", "tags": "[outraged]", "legenda": "Os dois *cachorros*?!"},
+    {"quem": "M", "tags": "[bored]", "legenda": "Até *2013*. Hoje, cada um fica com o *seu*.", "tts": "Até dois mil e treze. Hoje, cada um fica com o seu."},
+    {"quem": "B", "tags": "[excited]", "legenda": "Então dá pra ter um *Vader* de cada lado?!", "tts": "Então dá pra ter um Vêider de cada lado?!"},
+    {"quem": "M", "tags": "[deadpan]", "legenda": "Se vier, e vier *lendário*, dá. Segunda: bloquearam com dois? Tinha que garantir o *primeiro* antes de bater no outro."},
+    {"quem": "B", "tags": "[defensive]", "legenda": "Meu primo *nunca* jogou assim!"},
+    {"quem": "M", "tags": "[deadpan]", "legenda": "Nasceu em *2009*. Morreu em *2024*. Ele *nem viu*.", "tts": "Nasceu em dois mil e nove. Morreu em dois mil e vinte e quatro. Ele nem viu."},
+    {"quem": "B", "tags": "[curious]", "legenda": "E a *terceira*?"},
+    {"quem": "M", "tags": "[tired]", "legenda": "Sobrou mana? Você perdia *vida*. Acabou em 2009. Chamava *mana burn*.", "tts": "Sobrou mana? Você perdia vida. Acabou em dois mil e nove. Chamava mana bârn."},
+    {"quem": "B", "tags": "[whispers]", "legenda": "Peraí. Mana... *Burn*?!", "tts": "Peraí. Mana... Bârn?!"},
+    {"quem": "M", "tags": "[deadpan]", "legenda": "O Mana continua. O Burn *morreu*.", "tts": "O Mana continua. O Bârn morreu."}
+  ],
+  "gap": [0, 0.0, -0.02, 0.06, 0.0, 0.05, -0.02, 0.04, -0.02, 0.08, 0.0, 0.08, 0.04, 0.42],
+  "ins": [],
+  "respiro_max": 0.2,
+  "tempo": {"B": 1.06, "M": 1.09},
+  "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+  "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+  "outro": {"scanner": 0, "hold": 2.75},
+  "music": {"file": "musica.mp3", "body_start": 77.2, "slam_src": 126.3, "stop_len": 2.75, "snap": false},
+  "sfx_flip": [],
+  "sfx_destaque": [],
+  "musica_cai_na_fala": 12,
+  "marcas": {
+    "star": [0, "Star"],
+    "tres": [1, "três"], "um": [3, "Um"], "os": [3, "Os"], "iam": [3, "iam"], "cemiterio": [3, "cemitério."],
+    "treze": [5, "treze."], "hoje": [5, "Hoje,"],
+    "segunda": [7, "Segunda:"], "bloq": [7, "bloquearam"], "tinha": [7, "Tinha"], "garantir": [7, "garantir"], "antes": [7, "antes"], "bater": [7, "bater"],
+    "assim": [8, "nunca"], "nasceu": [9, "nove."], "morreu24": [9, "vinte"], "quatro": [9, "quatro."], "ele": [9, "Ele"],
+    "voce": [11, "Você"], "perdia": [11, "perdia"], "vida": [11, "vida."], "nove": [11, "nove."], "chamava": [11, "Chamava"], "burn": [11, "mana", 2],
+    "fim": [13, "morreu."]
+  }
+}

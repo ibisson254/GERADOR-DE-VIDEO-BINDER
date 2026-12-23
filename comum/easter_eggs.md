@@ -33,3 +33,4 @@
 | 22/12/2026 | Mana & Burn · Ep. 40 (Seu amigo pelo comandante dele) | relógio da TV SAL em "20:07" = 20/07, Dia do Amigo no Brasil | canto inferior direito da TV, em todos os planos da TV |
 | 23/12/2026 | Mana & Burn · Ep. 41 (Nove coelhos matam a mesa inteira) | relógio da TV SAL em "09:45" = nove coelhos, 45 de dano | canto inferior direito da TV, em todos os planos da TV |
 | 23/12/2026 | Mana & Burn · Ep. 42 (O dia que ele quebra) | relógio da TV SAL em "00:28" = os 28 dias que ele aguenta sem comprar carta | canto inferior direito da TV, em todos os planos da TV |
+| 23/12/2026 | Mana & Burn · Ep. 43 (Três regras morreram) | relógio da TV SAL em "20:09" = 2009, o ano em que morreu o mana burn | canto inferior direito da TV, em todos os planos da TV |

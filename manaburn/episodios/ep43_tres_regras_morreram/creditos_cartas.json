@@ -1,0 +1,5 @@
+{
+ "isamaru": {"name": "Isamaru, Hound of Konda", "oracle": "Isamaru, Hound of Konda", "set": "CHK", "setname": "Champions of Kamigawa", "num": "19", "ano": "2004", "lang": "en", "artist": "Christopher Moeller", "uri": "https://scryfall.com/card/chk/19/isamaru-hound-of-konda"},
+ "craw": {"name": "Serpente Terrestre de Craw", "oracle": "Craw Wurm", "set": "M10", "setname": "Magic 2010", "num": "173", "ano": "2009", "lang": "pt", "artist": "Richard Sardinha", "uri": "https://scryfall.com/card/m10/173/pt"},
+ "manaflare": {"name": "Fulgor de Mana", "oracle": "Mana Flare", "set": "WOT", "setname": "Wilds of Eldraine: Enchanting Tales", "num": "46", "ano": "2023", "lang": "pt", "artist": "Olena Richards", "uri": "https://scryfall.com/card/wot/46/pt"}
+}

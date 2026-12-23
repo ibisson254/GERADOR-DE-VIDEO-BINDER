@@ -1,0 +1,70 @@
+{
+  "video": "ManaBurn_Ep43_Tres_Regras_Morreram_916.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 41.166667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 41.166667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 41.152,
+    "mb": 13.3
+  },
+  "duracao_sem_fecho": 41.17,
+  "lufs": -14.2,
+  "pico_dbtp": -2.5,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": true,
+    "presente": false,
+    "diferenca_media": 90.11,
+    "inicio_s": 37.3
+  },
+  "cortes_s": [
+    4.33,
+    5.43,
+    7.67,
+    8.73,
+    12.47,
+    13.93,
+    17.23,
+    19.37,
+    21.57,
+    22.13,
+    25.37,
+    27.03,
+    30.7,
+    31.63,
+    36.43,
+    38.57
+  ],
+  "quadros_na_folha": 41,
+  "problemas": [
+    [
+      "P0",
+      "fecho do scanner não encontrado no fim (diferença média 90.11)"
+    ]
+  ],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}
