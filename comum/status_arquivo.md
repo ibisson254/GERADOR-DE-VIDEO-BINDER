@@ -5,6 +5,15 @@ Histórico do `STATUS.md` até 26/11/2026 (14h30), copiado sem alterações quan
 ---
 
 
+## Arquivado a 23/12/2026 (prévias do MB-VIT04 substituídas pela final)
+
+**MB-VIT04 v4 (21/12/2026 00:11 UTC, opção A da ordem de revisão do fundador)**: F10 + «Na Alpha, o texto nem dizia isso»; Aves com 2 punch-ins (arte, texto). Prévia sem voz v4 52,73 s, QC sem problemas, maior intervalo 4,99 s; ficheiros `_v4`. Vozes por autorizar (~660 créditos).
+
+**MB-VIT04 v3 (20/12/2026 21:13 UTC, fundador: «todas as cartas da primeira edição em que foram lançadas»)**: Bolt LEA 161, Counterspell LEA 54, Dark Ritual LEA 98, Birds LEA 186 (Alpha 1993), Akroma LGN 1 (Legions 2003). Prévia sem voz v3 50,30 s, QC sem problemas, maior intervalo visual 4,99 s; ficheiros `_v3` na pasta de entrega. Próximo: autorizar as vozes (~610 créditos).
+
+**MB-VIT04 v2 (cartas do fundador, 20/12/2026)**: Lightning Bolt FDC 163, Counterspell **Alpha** LEA 54 (1993), Dark Ritual A25 82, Akroma DVD 1, Birds of Paradise FDC 191; falas do Mana refeitas (F4 «desde 1993, a resposta dele é não», F6 «paga uma, ganha três», F8 «imune a quem ele julga», F10 «no dois já tem mana de qualquer cor»). Prévia sem voz v2 51,47 s, −14,1 LUFS, QC `--sem-fecho` sem problemas, maior intervalo visual 5,00 s. Pacote v2 em /mnt/project-files/manaburn/vitrine/04-qual-sua-cor/ (ficheiros `_v2`). Próximo passo: o fundador ver e autorizar as vozes (~650 créditos).
+
+
 ## Arquivado a 05/12/2026
 
 **LL-MOOD01 «O peso do domingo» (29/11/2026, 18h35–19h)**: Reel experimental Lambe-lambe de 15 s, mudo, sem texto (missão do fundador; exceção registada em DECISOES 29/11 18:34). Render final validado em /mnt/project-files/lambe-lambe/ll-mood01/; falta a aprovação final na ficha e a publicação com *Everything In Its Right Place*. Ficha: `lambe-lambe/episodios/ll-mood01_o_peso_do_domingo/ficha.md`.

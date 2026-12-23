@@ -1,0 +1,10 @@
+MB-EP41 · ElevenLabs eleven_v4 · flow XxOJpNULboVCLGkLK03e · uma geração por personagem (23/12/2026)
+BURN (Talis, E9a8LlXPNWtyvvSoZzrb) · 182,5 créditos · 20,08 s · geração HpPFwAht37QhNSrH41d2
+[shouting] Nove coelhos matam a mesa inteira! [long pause] [outraged] Nove iguais? Comânder é uma de cada! [long pause] [sarcastic] Grande coisa. Um monte de um barra um. [long pause] [sarcastic] Nove coelhos, nove de dano. Acabou? [long pause] [outraged] Mentira! De onde sai mana pra isso? [long pause] [shouting] Isso devia ser banido! Eu varro a mesa no oitavo!
+
+MANA (Erik, nfiLpQ54jEQninp3nNqL) · 244,5 créditos · 29,28 s · geração K7OpY2QduMCOtc4Sg9iO
+[bored] Cada um custa duas manas. [long pause] [deadpan] Lê a carta. Quantos quiser. E cada coelho traz uma ficha por coelho igual que já tá na mesa. [long pause] [deadpan] Ímpact Trémors. Cada criatura que entra, um de dano. Em cada oponente. [long pause] [tired] O nono chega com oito fichas. Soma tudo: quarenta e cinco. [long pause] [deadpan] Bêilen. Vira duas fichas, uma mana. Do quinto em diante, um paga o próximo. [long pause] [deadpan] Aí sobram quatro de vida. Faltou um coelho.
+
+Total: 427 créditos (limite autorizado: 700).
+Conferência: o Scribe ligado à geração devolve o texto do pedido, com as marcas de emoção, por isso não prova a pronúncia (geração PeGOsURhoGyKqrX7HTuT; a ferramenta mostrou 0 créditos, saldo não confirmado).
+Conferência independente: Whisper small local (sherpa-onnx, grátis), fala a fala. Tudo certo menos três palavras a ouvir: «banido» (leu «bonito»), «Impact Tremors» (leu «Impact Remore») e «Faltou» (leu «Falta»). «Commander» e «um barra um» saíram certos; «Baylen» leu «Beilém».

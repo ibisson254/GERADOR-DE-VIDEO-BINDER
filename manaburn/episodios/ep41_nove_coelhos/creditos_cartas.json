@@ -1,0 +1,38 @@
+{
+ "hare_apparent": {
+  "name": "Hare Apparent",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "15",
+  "ano": "2024",
+  "artist": "Milivoj Ćeran",
+  "uri": "https://scryfall.com/card/fdn/15"
+ },
+ "impact_tremors": {
+  "name": "Impact Tremors",
+  "set": "MOC",
+  "setname": "March of the Machine Commander",
+  "num": "285",
+  "ano": "2023",
+  "artist": "Lake Hurwitz",
+  "uri": "https://scryfall.com/card/moc/285"
+ },
+ "baylen": {
+  "name": "Baylen, the Haymaker",
+  "set": "BLB",
+  "setname": "Bloomburrow",
+  "num": "205",
+  "ano": "2024",
+  "artist": "Ryan Pancoast",
+  "uri": "https://scryfall.com/card/blb/205"
+ },
+ "ficha_rabbit": {
+  "name": "Rabbit (ficha)",
+  "set": "TFDN",
+  "setname": "Foundations Tokens",
+  "num": "5",
+  "ano": "2024",
+  "artist": "Gina Matarazzo",
+  "uri": "https://scryfall.com/card/tfdn/5"
+ }
+}

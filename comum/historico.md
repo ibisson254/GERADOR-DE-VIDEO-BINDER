@@ -252,3 +252,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 22/12/2026, 00h33 · MB-EP40 final com voz (Talis e Erik, 447 créditos), 35,20 s, QC sem problemas. PUBLICADO pela regra de 28/11; aprovação da versão exata e publicação pelo fundador.
 - 22/12/2026, 00h45 · MB-EP40 v2 (fundador 00:35): carta flutuante de 540 para 680 px, só o nome na caixa, fundo escuro inteiro, legenda por baixo. Mesmas vozes, 0 créditos, QC sem problemas.
 - 22/12/2026, 16h20 · MC-EP13 «Invicto em Guimarães» (TUBO, pedido do fundador 16:06 UTC): RCQ da ZukaCards, aposta PR-RCQ-01 registada, prévia sem voz 24,77 s, capa, textos e mensagem de collab por enviar. EM ANÁLISE, voz por autorizar.
+- 23/12/2026 · MB-EP41 «Nove coelhos matam a mesa inteira» (pacote do fundador): vozes Talis e Erik (427 créditos), versão A em loop 34,50 s e versão B com fecho 39,43 s, QC conferido, capa e textos. PUBLICADO pela regra de 28/11; aprovação da versão exata e publicação pelo fundador.

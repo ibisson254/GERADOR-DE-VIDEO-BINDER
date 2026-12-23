@@ -1,0 +1,31 @@
+{
+ "schema": 2,
+ "versao": "MB-EP41 · Nove coelhos matam a mesa inteira (23/12/2026): Hare Apparent + Impact Tremors + Baylen",
+ "chamada": "nove coelhos matam a mesa inteira",
+ "falas": [
+  {"quem": "B", "tags": "[shouting]", "legenda": "*Nove coelhos* matam a mesa inteira!"},
+  {"quem": "M", "tags": "[bored]", "legenda": "Cada um custa *duas manas*."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Nove iguais? Commander é *uma de cada*!", "tts": "Nove iguais? Comânder é uma de cada!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Lê a carta.* Quantos quiser. E cada coelho traz uma ficha *por coelho igual* que já tá na mesa."},
+  {"quem": "B", "tags": "[sarcastic]", "legenda": "Grande coisa. Um monte de *1/1*.", "tts": "Grande coisa. Um monte de um barra um."},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Impact Tremors.* Cada criatura que entra, um de dano. Em *cada oponente*.", "tts": "Ímpact Trémors. Cada criatura que entra, um de dano. Em cada oponente."},
+  {"quem": "B", "tags": "[sarcastic]", "legenda": "Nove coelhos, nove de dano. *Acabou?*"},
+  {"quem": "M", "tags": "[tired]", "legenda": "O nono chega com *oito fichas*. Soma tudo: *quarenta e cinco*."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Mentira! De onde sai *mana* pra isso?"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Baylen.* Vira duas fichas, uma mana. Do quinto em diante, *um paga o próximo*.", "tts": "Bêilen. Vira duas fichas, uma mana. Do quinto em diante, um paga o próximo."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "*Isso devia ser banido!* Eu varro a mesa no *oitavo*!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Aí sobram quatro de vida. *Faltou um coelho.*"}
+ ],
+ "gap": [0, -0.02, -0.04, 0.02, -0.04, 0.02, -0.04, 0.04, 0.35, 0.02, -0.04, 0.04],
+ "ins": [],
+ "respiro_max": 0.1,
+ "tempo": {"B": 1.15, "M": 1.2},
+ "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+ "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+ "outro": {"scanner": 0, "hold": 2.75},
+ "abertura": {"ate": 1.0},
+ "sfx_flip": [[3, 0.035], [5, 0.035], [9, 0.035]],
+ "sfx_destaque": [[1, 0.42], [3, 0.14], [3, 0.27], [5, 0.28], [9, 0.2], [9, 0.52]],
+ "music": {"file": "musica.mp3", "body_start": 77.2, "slam_src": 126.3, "stop_len": 3.4, "snap": false},
+ "conta": {"fala": 7, "degraus": [0.03, 0.07, 0.11, 0.15, 0.19, 0.23, 0.27, 0.31], "nono": 0.38, "total": 0.77}
+}

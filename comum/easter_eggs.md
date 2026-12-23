@@ -31,3 +31,4 @@
 | 20/12/2026 | Mana & Burn · Ep. 37 (Qual é a sua cor?) | relógio da TV SAL em "07:10" = o Jin-Gitaxias, Core Augur compra 7 cartas e custa 10 | canto inferior direito da TV, em todos os planos da TV |
 | 21/12/2026 | Mana & Burn · Ep. 39 (Seu namorado pelo deck dele) | relógio da TV SAL em "12:06" = 12/06, Dia dos Namorados no Brasil | canto inferior direito da TV, em todos os planos da TV |
 | 22/12/2026 | Mana & Burn · Ep. 40 (Seu amigo pelo comandante dele) | relógio da TV SAL em "20:07" = 20/07, Dia do Amigo no Brasil | canto inferior direito da TV, em todos os planos da TV |
+| 23/12/2026 | Mana & Burn · Ep. 41 (Nove coelhos matam a mesa inteira) | relógio da TV SAL em "09:45" = nove coelhos, 45 de dano | canto inferior direito da TV, em todos os planos da TV |

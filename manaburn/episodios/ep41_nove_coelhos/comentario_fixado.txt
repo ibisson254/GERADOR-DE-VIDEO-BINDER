@@ -1,0 +1,20 @@
+A, varre a mesa no oitavo. B, espera o nono.
+
+A conta, com o Impact Tremors na mesa (cada criatura sua que entra = 1 de dano em cada oponente):
+1º coelho: 0 fichas, total 1
+2º coelho: 1 ficha, total 3
+3º coelho: 2 fichas, total 6
+4º coelho: 3 fichas, total 10
+5º coelho: 4 fichas, total 15
+6º coelho: 5 fichas, total 21
+7º coelho: 6 fichas, total 28
+8º coelho: 7 fichas, total 36
+9º coelho: 8 fichas, total 45
+
+Vale quando: o Impact Tremors entrou antes do primeiro coelho, os coelhos continuam na mesa, ninguém ganhou vida e o Baylen já estava na mesa antes do Impact Tremors. Se ele entrar depois, soma 1, e oito coelhos dão 37: ainda não chega.
+
+A mana: o Baylen vira duas fichas por uma mana, e as fichas que acabaram de entrar já servem. O 5º coelho traz quatro fichas = duas manas = o próximo coelho, se você tiver outro na mão. Não precisa ser tudo no mesmo turno.
+
+Como parar: Torpor Orb. Criatura que entra não dispara nada, nem o coelho nem o Impact Tremors.
+
+Fontes: textos e decisões oficiais das cartas no Scryfall e regra de Commander (40 de vida), consultados em 23/12/2026.

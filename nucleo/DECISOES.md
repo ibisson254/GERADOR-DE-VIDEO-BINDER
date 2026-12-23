@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 23/12/2026 · MB-EP41: «Nove coelhos matam a mesa inteira», 12 falas, sem «Comenta aí» e sem fecho na versão A
+- **Fundador:** pacote fechado (roteiro, direção, vozes até 700 créditos, entrega em duas versões). `memoria.py pauta` → LIVRE.
+- **Exceções só deste episódio:** 12 falas em vez de 14; sem «Comenta aí» no ecrã nem na voz; a versão A, a publicar, acaba em «Faltou um coelho» e volta ao início (loop), sem o fecho do scanner. A versão B, de reserva, leva o fecho `comum/outro/outro_binder_916.mp4`.
+- **Porquê:** o MB-EP13 (melhor resultado da série, dados do fundador) perdeu cerca de 23 pontos de retenção nos últimos 3 s. Testa-se se o fim em loop segura mais gente. É uma hipótese, não uma fórmula provada.
+- **Impacto:** só o MB-EP41. A regra da série não muda. Leitura a 48 h e a 7 dias, orgânico separado do pago.
+
 ## 22/12/2026 (00:14 Lisboa) · MB-EP40: «Seu amigo pelo comandante dele», episódio 2 do horóscopo
 - **Fundador:** pacote fechado (roteiro, prompt de montagem, capa, legenda e comentário), no lugar da versão «pelo deck dele». `memoria.py pauta` → LIVRE.
 - **Exceções só deste episódio, vindas do pacote:** as do MB-EP39 (o Mana abre; sem carta no quadro 0; sem correções pelo Oracle; última fala sobre o scanner; sem «Comenta aí»); nome do comandante grande na caixa cinza; nada de painéis amarelos, nem na TV SAL; TV e chassis inteiros; capa com Mana e Burn, selo «HORÓSCOPO DE MAGIC» e rodapé «BINDER ORIGINALS»; sete hashtags na legenda.
