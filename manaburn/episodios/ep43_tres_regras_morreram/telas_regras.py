@@ -36,7 +36,8 @@ LOGO = 'cards/starwars_logo.png'
 if not os.path.exists(LOGO):   # moldura só para prévia; o montar_ab.py recusa montar sem o ficheiro
     LOGO = 'cards/logo_em_falta.png'; m = Image.new('RGBA', (892, 134), (0, 0, 0, 0)); d = ImageDraw.Draw(m)
     d.rectangle((3, 3, 888, 130), outline=(255, 90, 78, 255), width=6); d.text((446, 67), 'LOGO EM FALTA', font=F(76), fill=(255, 90, 78, 255), anchor='mm'); m.save(LOGO)
-im, d = fundo(); im = im.convert('RGBA'); lg = Image.open(LOGO).convert('RGBA'); k = min(640 / lg.width, 800 / lg.height)
+# ecrã preto, igual ao fundo do ficheiro enviado
+im = Image.new('RGBA', (W, H), (0, 0, 0, 255)); lg = Image.open(LOGO).convert('RGBA'); k = min(700 / lg.width, 800 / lg.height)
 lg = lg.resize((round(lg.width * k), round(lg.height * k)), Image.LANCZOS); im.alpha_composite(lg, ((W - lg.width) // 2, (H - lg.height) // 2)); im.convert('RGB').save('cards/tv_starwars.png')
 for nome, burn in (('tv_titulo', 1), ('tv_mana', 0)):
     im, d = fundo(); d.text((W / 2, 250), 'MANA', font=F(300, 'Bangers'), fill=(242, 235, 218), anchor='mm')
