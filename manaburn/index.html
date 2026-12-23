@@ -686,6 +686,7 @@ function cartazes(t){ const el=document.getElementById('cartazes'); if(!EP.carta
   el.querySelectorAll('[data-some]').forEach(e=>{ const l=LINES[c.de]; e.style.visibility=t>=l.start+l.dur*Number(e.dataset.some)?'hidden':''; }); }
 // legenda paginada (opcional): EP.legenda_paginas = N caracteres
 function paginaLegenda(txt,t){ const N=EP.legenda_paginas, j=LINES.findIndex(l=>l.text===txt); if(j<0) return txt;
+  const em=EP.legenda_em&&EP.legenda_em[j]; if(em){ let q=em[0][1]; for(const [u,x] of em) if(t>=u) q=x; return q; }   // páginas com instante próprio (MB-EP43)
   const pl=txt.replace(/\*/g,''); if(pl.length<=N) return txt;
   const meio=txt.length/2; let cut=-1, best=1e9, cut2=-1, best2=1e9;
   for(let i=1;i<txt.length-1;i++){ if(txt[i]!==' ') continue; const c=txt.slice(0,i).replace(/\*+$/,'').slice(-1);

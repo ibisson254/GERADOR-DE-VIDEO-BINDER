@@ -1,6 +1,6 @@
-"""MB-EP43: sons das três mortes e montagem da versão A, sem alterar o kit. Copiado do MB-EP42; muda só a lista de sons.
-1) `sons`: soma à mistura do process.py (_mix.wav) a mesma pancada curta e grave em cada carimbo (2013, 2024, 2009), um toque leve em cada
-   linha do obituário e um estalo em cada ponto de dano, e regrava trilha_final.wav. Os instantes vêm de DATA.m (processar_vozes_cortes.py)
+"""MB-EP43 v2: sons das quatro mortes e montagem da versão A, sem alterar o kit. Copiado do MB-EP42; muda só a lista de sons.
+1) `sons`: soma à mistura do process.py (_mix.wav) a mesma pancada curta e grave em cada carimbo (2013, 2024, 2009, 2009), um toque leve em cada
+   linha do obituário, ponto de dano e perda de vida, e regrava trilha_final.wav. Os instantes vêm de DATA.m (processar_vozes_cortes.py)
    e são os mesmos do episode.js.
 2) `montar`: versão A (loop: corta depois da última fala + silêncio seco, sem fecho) a partir dos quadros do render.
    A versão B sai do juntar_fecho.py da série.
@@ -51,11 +51,12 @@ if sys.argv[1] == 'sons':
     x = ler('_mix.wav').copy()
     def poe(t, s):
         a = int(t * SR); x[a:a + len(s)] += s[:, None]
-    morte = pancada()                                                       # o mesmo som, amostra a amostra, nas três mortes
-    for k in ('treze', 'quatro', 'nove'): poe(M[k], morte)
-    for j in range(3): poe(M['tres'] + .12 + j * .34, toque(.20))
-    for j in range(4): poe(M['garantir'] + .12 + j * .13, toque(.16, 260))
+    morte = pancada()                                                       # o mesmo som, amostra a amostra, nas quatro mortes
+    for k in ('treze', 'quatro24', 'nove2', 'nove3'): poe(M[k], morte)
+    for j in range(4): poe(M['quatro'] + .10 + j * .17, toque(.20))
+    for j in range(4): poe(M['garantir'] + .10 + j * .12, toque(.16, 260))
     for j in range(2): poe(M['bater'] + .02 + j * .14, toque(.16, 260))
+    poe(M['sac'], toque(.20, 260)); poe(M['batia'], toque(.24, 260))
     poe(M['vida'], toque(.22, 150))
     gravar('_mix_mortes.wav', x / max(1, np.abs(x).max() * 1.02)); normalizar('_mix_mortes.wav', 'trilha_final.wav')
 else:

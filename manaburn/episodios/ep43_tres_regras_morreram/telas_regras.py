@@ -1,4 +1,4 @@
-"""MB-EP43: telas da TV SAL (744x1040): obituário, cartas por revelar, dano no segundo bloqueador e o título da série. Desenho simples, sem geração de imagem.
+"""MB-EP43: telas da TV SAL (744x1040): obituário, cartas por revelar, dano na pilha hoje e o título da série. Desenho simples, sem geração de imagem.
 Uso, na pasta do kit:  python3 telas_regras.py"""
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from fontTools.ttLib import TTFont
@@ -20,20 +20,17 @@ def caixa(d, y0, y1, t, s, cor='white'):
 
 
 im, d = fundo(); caixa(d, 90, 250, 'OBITUÁRIO', 112)
-for y in (340, 560, 780):
+for y in (290, 475, 660, 845):
     d.rectangle((40, y, W - 40, y + 160), fill=(34, 48, 66)); d.text((95, y + 80), '†', font=F(110), fill='white', anchor='mm')
     d.rectangle((160, y + 42, 460, y + 118), fill=(10, 14, 20)); d.rectangle((490, y + 42, 680, y + 118), fill=(10, 14, 20))
 im.save('cards/tv_obito.png')
-im, d = fundo(); caixa(d, 90, 230, 'UM DE CADA LADO?', 76)
+im, d = fundo(); caixa(d, 90, 230, 'UM DE CADA LADO?', 66)
 for x in (34, 386):
     d.rounded_rectangle((x, 330, x + 324, 782), 20, fill=(22, 27, 36), outline=(141, 151, 166), width=10); d.text((x + 162, 556), '?', font=F(290), fill=CLARO, anchor='mm')
 im.save('cards/tv_vazias.png')
-for nome, a, b in (('tv_dano_a', '4', '2'), ('tv_dano_b', '0', '6')):
-    im, d = fundo(); caixa(d, 60, 200, 'ANTES' if a == '4' else 'HOJE', 104)
-    for y, r, n in ((260, '1º BLOQUEADOR', a), (640, '2º BLOQUEADOR', b)):
-        d.rectangle((24, y, W - 24, y + 340), fill=(34, 48, 66)); d.text((W / 2, y + 56), r, font=F(66), fill=CLARO, anchor='mm')
-        d.text((W / 2, y + 212), n, font=F(250), fill=VERM if n != '0' else (125, 135, 150), anchor='mm')
-    im.save(f'cards/{nome}.png')
+im, d = fundo(); caixa(d, 30, 210, '', 60)
+d.text((W / 2, 74), 'HOJE', font=F(62), fill=(98, 216, 126), anchor='mm'); d.text((W / 2, 152), 'SAIU, NÃO BATE', font=F(82), fill='white', anchor='mm')
+c = Image.open('cards/mogg.png').convert('RGBA'); c = c.resize((560, int(560 * c.height / c.width)), Image.LANCZOS); im.paste(c, ((W - 560) // 2, 234), c); im.save('cards/tv_pilha.png')
 for nome, burn in (('tv_titulo', 1), ('tv_mana', 0)):
     im, d = fundo(); d.text((W / 2, 250), 'MANA', font=F(300, 'Bangers'), fill=(242, 235, 218), anchor='mm')
     if burn: d.text((W / 2, 470), '&', font=F(180, 'Bangers'), fill=(242, 235, 218), anchor='mm'); d.text((W / 2, 690), 'BURN', font=F(300, 'Bangers'), fill=(242, 235, 218), anchor='mm')

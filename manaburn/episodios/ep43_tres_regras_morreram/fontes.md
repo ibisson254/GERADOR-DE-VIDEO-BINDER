@@ -11,7 +11,9 @@
 | «Nasceu em 2009. Morreu em 2024» | confirmada | 2009: página acima. 2024: magic.wizards.com/en/news/announcements/foundations-update-bulletin (14/11/2024) e …/feature/foundations-release-notes. Regra atual: CR 510.1c |
 | 6 de dano contra dois bloqueadores de resistência 4: 4 no primeiro, 2 no segundo; hoje até 6 no segundo | confirmada (conta) | CR 510.1c e notas de Foundations. Não vale para passar dano ao jogador: atropelar pede dano letal a todos os bloqueadores |
 | Mana que sobrava custava vida; acabou em 2009 | confirmada | rules-changes-2009-06-10: mana burn eliminado. Era perda de vida, 1 por mana, no fim da fase. CR 106.4 e glossário «Mana Burn (Obsolete)» |
-| Fulgor de Mana: um terreno, duas manas | confirmada | Texto impresso, WOT 46 pt |
+| Dano de combate na pilha: o Mogg Fanático se sacrificava e batia mesmo assim, até 2009 | confirmada | rules-changes-2009-06-10 (em vigor a 11/07/2009): o dano de combate deixa de usar a pilha e acontece logo que é atribuído; a página dá o Mogg Fanatic como exemplo de carta que piorou. Era preciso sacrificá-lo com o dano já na pilha |
+| «Se sacrificou: 1», «E bateu: 1» | confirmada (conta) | Texto e força impressos, 10E 219: 1 de dano da habilidade e 1 de combate |
+| «Hoje: saiu, não bate» | confirmada | Mesma página; criatura que sai antes do dano não o causa (CR 510) |
 | «O Mana continua. O Burn morreu» | piada | O nome da série e o nome da regra |
 | Manchetes do «Plantão» | piada | TV SAL |
 
@@ -19,11 +21,10 @@ Só em `respostas_por_ano.txt`:
 
 | Afirmação | Fonte |
 |---|---|
-| Dano de combate fora da pilha (11/07/2009) | magic.wizards.com/en/news/feature/rules-changes-2009-06-10 |
 | Planeswalkers lendários desde Ixalan (setembro de 2017) | magic.wizards.com/en/news/feature/ixalan-mechanics |
 | Mulligan de Londres (julho de 2019) | magic.wizards.com/en/news/announcements/london-mulligan-2019-06-03 |
 
 Limitação: as regras atuais (Comprehensive Rules em vigor desde 06/11/2026) foram lidas em parte no espelho api.academyruins.com, porque o ficheiro da Wizards abriu cortado.
 Reler o anúncio de Star Wars no dia da publicação: se já houver data ou cartas, mudar o comentário e o crédito.
 
-Imagens: PNG oficiais do Scryfall. Isamaru em inglês (o Scryfall não tem digitalização da CHK 19 em português); Serpente Terrestre de Craw e Fulgor de Mana em português, com digitalização de resolução menor, legível. A capa usa a mesma Craw Wurm em inglês, porque a portuguesa fica desfocada nesse tamanho. © Wizards of the Coast.
+Imagens: PNG oficiais do Scryfall, todas em inglês na v2, porque a 680 px as digitalizações portuguesas ficam desfocadas; o nome em português vai na caixa (Serpente Terrestre de Craw, Mogg Fanático, Fulgor de Mana). © Wizards of the Coast.

@@ -1,22 +1,22 @@
 {
-  "video": "ManaBurn_Ep43_Tres_Regras_Morreram_916.mp4",
+  "video": "ManaBurn_Ep43_Quatro_Regras_Morreram_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 41.166667,
+    "dur": 42.066667,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 41.166667,
+    "vdur": 42.066667,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 41.152,
-    "mb": 13.3
+    "adur": 42.048,
+    "mb": 24.9
   },
-  "duracao_sem_fecho": 41.17,
+  "duracao_sem_fecho": 42.07,
   "lufs": -14.2,
-  "pico_dbtp": -2.5,
+  "pico_dbtp": -1.6,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -27,32 +27,28 @@
   "fecho": {
     "exigido": true,
     "presente": false,
-    "diferenca_media": 90.11,
-    "inicio_s": 37.3
+    "diferenca_media": 90.81,
+    "inicio_s": 38.2
   },
   "cortes_s": [
-    4.33,
-    5.43,
-    7.67,
-    8.73,
-    12.47,
-    13.93,
-    17.23,
-    19.37,
-    21.57,
-    22.13,
-    25.37,
-    27.03,
-    30.7,
-    31.63,
-    36.43,
-    38.57
+    4.13,
+    5.1,
+    6.3,
+    7.27,
+    14.0,
+    15.93,
+    18.03,
+    25.13,
+    25.9,
+    31.07,
+    37.67,
+    39.7
   ],
-  "quadros_na_folha": 41,
+  "quadros_na_folha": 42,
   "problemas": [
     [
       "P0",
-      "fecho do scanner não encontrado no fim (diferença média 90.11)"
+      "fecho do scanner não encontrado no fim (diferença média 90.81)"
     ]
   ],
   "zona_segura_aprox_px": {

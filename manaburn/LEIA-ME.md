@@ -131,3 +131,9 @@ Corte das vozes quando a legenda mostra números em algarismos e a voz os diz po
 - `EP.tv.inteira: true`: nos planos `tv`, o chassis da TV cabe inteiro no quadro. `EP.tv.plantaoCor`: cor do cabeçalho e do contorno do «Plantão» (por defeito, amarelo).
 - Referência: `episodios/ep40_seu_amigo_comandante/`.
 - v2, hierarquia da carta grande: `prova.legendaTop` (px; só durante a carta, a legenda desce, fica centrada e a marca passa por cima do fundo) e `prova.fundoOp` (opacidade do fundo, por defeito .82). Medidas usadas: `w: 680, top: 444, infoTop: 306, legendaTop: 1430, fundoTop: 0, fundoOp: 0.92`.
+
+## Chave nova do MB-EP43 (23/12/2026, opcional)
+
+- `EP.legenda_em = {índice da fala: [[instante, 'texto'], …]}`: páginas da legenda com instante próprio, para falas longas de várias frases (`legenda_paginas` só divide em duas). `*palavra*` continua a amarelo.
+- As medidas da v2 do MB-EP40 são o padrão do Sofá (`PERFIL.md`, «Carta grande com aura»).
+- Títulos e contas por cima da carta grande: `episodios/ep43_tres_regras_morreram/episode.js` (`cartazes` com `zIndex` acima da prova).

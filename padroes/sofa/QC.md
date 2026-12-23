@@ -16,6 +16,7 @@ Soma-se a `nucleo/CHECKLIST_QUALIDADE.md` e aos «Critérios de aceitação pró
 ## Leitura e ritmo (P1)
 - [ ] Quadro 0: abertura de carta (carta inteira, linha do gancho destacada, selo com o número fora do texto e da criatura); saída quando o Burn diz o número (1–2,5 s).
 - [ ] ≥ 3 correções do Mana, cada uma com a carta e a linha destacada no ecrã.
+- [ ] Carta de que se fala a 680 px, nítida, a flutuar, com aura nas cores dela e fundo quase preto; nada por cima da carta (duas cartas, só em comparação, a 500 px).
 - [ ] Informação escrita só em caixa cinza sobre a carta grande; nada sobre rostos.
 - [ ] Nenhum intervalo > 3 s sem mudança visual (medir o maior).
 - [ ] Legenda paginada (≤ 2 linhas) na zona segura, sem tapar carta nem rosto.

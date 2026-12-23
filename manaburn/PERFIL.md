@@ -96,6 +96,16 @@ Decisão do fundador de 21/11/2026, 02:51 (`nucleo/DECISOES.md`); é a versão d
 - **Saída:** 0,32 s a voar para dentro da TV SAL (som de troca de canal); a tela da TV continua o assunto. A troca a meio da 1.ª tela (`meio.at`) fica depois da aterragem.
 - Não conta como easter egg nem substitui a carta na TV: a TV SAL continua a mostrar a prova de cada fala.
 
+## Carta grande com aura (padrão do Sofá desde 23/12/2026)
+
+Decisão do fundador de 23/12/2026, 09:53 UTC (`nucleo/DECISOES.md`), a partir do MB-EP40. Prevalece sobre as medidas das duas secções seguintes; as outras regras delas mantêm-se.
+- **Uma carta por assunto:** `EP.prova` com `semFlip: true, w: 680, top: 444, infoTop: 306, legendaTop: 1430, fundoTop: 0, fundoOp: 0.92` e `aura: {dir: 'cards/aura/', n: 90, fps: 15}`; em cada segmento, `aura: 'nome'` nas cores da carta (`kit/vitrine/aura_quadros.py`). A carta flutua sempre.
+- **Texto:** caixa cinza acima da carta. Nome ou frase grande; quando faz falta, uma etiqueta pequena por cima («2ª REGRA», «ANTES», «HOJE»). Contas e carimbos ficam nessa faixa. Nada por cima da carta.
+- **Duas cartas ao mesmo tempo** só quando a comparação é o assunto: 500 px cada, com a mesma aura e a mesma flutuação.
+- **Digitalização:** a de maior resolução do Scryfall. Se a portuguesa ficar desfocada a 680 px, a inglesa, com o nome em português na caixa.
+- **Fica igual:** abertura e reações na sala, TV SAL com a carta real, quadro do Conde.
+- **Referências:** `episodios/ep40_seu_amigo_comandante/episode.js` (uma carta por fala, só o nome) e `episodios/ep43_tres_regras_morreram/episode.js` (títulos, contas, carimbos e duas cartas).
+
 ## Informação escrita (padrão desde 05/12/2026)
 
 Decisão do fundador de 05/12/2026 (`nucleo/DECISOES.md`), referência: Reel do @gavinverhey. Toda informação escrita vai numa **caixa cinza translúcida, texto branco em negrito, centrado**, acima da **carta real grande** (`EP.prova`: `w: 580, top: 548, infoTop: 336, infoSize: 44`; texto no campo `info` de cada segmento, até 3 linhas). Proibido: painéis com borda amarela, títulos em Bangers sobre fundo azul, retângulos amarelos de destaque, faixas amarelas e selos sobre a carta. Na TV SAL, só a carta real (a meio de falas longas, a arte da mesma carta). Referência: `episodios/ep26_um_vira_cinco/episode.js`.

@@ -4,7 +4,9 @@ Em que ano você parou? Responde com o ano que a gente diz o que mudou.
 
 2. Ordem de dano (11/07/2009 a 14/11/2024). Antes: com dois bloqueadores, você tinha que dar dano letal ao primeiro da ordem antes de passar pro segundo. Hoje: divide como quiser. Atropelar ainda pede dano letal a todos os bloqueadores antes de passar pro jogador. Parou antes de 2009? Você já dividia como hoje.
 
-3. Mana burn (acabou em 11/07/2009). Antes: cada mana que sobrava no fim da fase custava 1 de vida. Hoje: a mana some e a vida fica. No mesmo dia, o dano de combate deixou de ir pra pilha.
+3. Dano na pilha (acabou em 11/07/2009). Antes: o dano de combate ia pra pilha, e dava pra sacrificar o Mogg Fanático com o dano já lá: 1 do sacrifício e 1 do combate. Hoje: o dano acontece na hora, sem ninguém responder. Se ele sair antes, não bate.
+
+4. Mana burn (acabou em 11/07/2009). Antes: cada mana que sobrava no fim da fase custava 1 de vida. Hoje: a mana some e a vida fica.
 
 Star Wars: anunciado pra 2027, sem dia nem cartas reveladas até 23/12/2026. O Vader é só palpite do Burn.
 

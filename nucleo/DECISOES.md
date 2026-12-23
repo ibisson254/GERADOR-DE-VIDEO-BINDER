@@ -9,6 +9,14 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 - **Impacto:** `PROMPT_MESTRE_MONTAGEM.md` (nota no topo), `CONTEXTO.md` §0 e `PERFIL.md`. A lista no Reel volta a valer (como a 29/11) e a duração sobe até 45 s nesses casos. As previsões antigas continuam abertas e conferem-se na data.
 - **PR-RCQ-01** (MC-EP13 v1, registada a 22/12) retirada do registo e do calendário: nunca foi publicada. Fica no histórico do Git (commits bc1f072 e c562398).
 
+## 23/12/2026 (09:53 UTC) · Mana & Burn · Sofá: carta grande com aura do MB-EP40 é o padrão
+- **Fundador:** «Coloca a mesma designer das cartas usada no episódio do comandante e seu amigo corte partes desnecessárias e coloque também dano em stack como regra que não tem.mais . Refine essa ideia as cartas com aura e grande como a do episódio que falei tem que ser o padrão».
+- **Regra:** nos episódios novos do Sofá, a carta de que se fala aparece grande (680 px), a flutuar, com aura nas cores dela, sobre fundo quase preto, com o texto na caixa cinza por cima e a legenda por baixo. Medidas e exceções em `manaburn/PERFIL.md`, «Carta grande com aura». Substitui a carta a 580–620 px e as cartas pequenas dentro de painéis.
+- **Digitalização:** a de maior resolução; se a portuguesa ficar desfocada a 680 px, usa-se a inglesa com o nome em português na caixa.
+- **MB-EP43 v2:** passa a «Quatro regras morreram» (entra o dano na pilha, 2009); saem duas falas do Burn e a linha do tempo em ecrã à parte. `memoria.py pauta` para o Mogg Fanatic só acusa o próprio MB-EP43. Vozes: +98,5 créditos, total 591,5 dos 600 autorizados.
+- **Motor:** chave opcional nova `EP.legenda_em` (`manaburn/LEIA-ME.md`); sem ela nada muda.
+- **Impacto:** Sofá, daqui para a frente. Episódios já entregues ficam como estão.
+
 ## 23/12/2026 · MB-EP43: «Três regras morreram», fim em loop, sem A/B nem «Comenta aí»
 - **Fundador:** pacote fechado (roteiro, direção, vozes até 600 créditos, entrega em duas versões); o envio aprova a pauta, o roteiro e as exceções. `memoria.py pauta` → LIVRE.
 - **Exceções só deste episódio:** sem carta grande no quadro 0; sem pergunta A/B; sem «Comenta aí» no ecrã nem na voz; a versão A, a publicar, acaba em «O Burn morreu» e volta ao início (loop), sem o fecho do scanner, com a marca na TV. A versão B, de reserva, leva o fecho `comum/outro/outro_binder_916.mp4`.

@@ -5,5 +5,12 @@ BURN (Talis, E9a8LlXPNWtyvvSoZzrb) · 184 créditos · 16,88 s · geração yVk0
 MANA (Erik, nfiLpQ54jEQninp3nNqL) · 309 créditos · 35,44 s · geração 0NgyR9LC7JVNM9jYSIid
 [deadpan] Avisa ele: três regras morreram enquanto ele tava fora. [long pause] [deadpan] A das lendas. Um Isamáru de cada lado? Os dois iam pro cemitério. [long pause] [bored] Até dois mil e treze. Hoje, cada um fica com o seu. [long pause] [deadpan] Se vier, e vier lendário, dá. Segunda: bloquearam com dois? Tinha que garantir o primeiro antes de bater no outro. [long pause] [deadpan] Nasceu em dois mil e nove. Morreu em dois mil e vinte e quatro. Ele nem viu. [long pause] [tired] Sobrou mana? Você perdia vida. Acabou em dois mil e nove. Chamava mana bârn. [long pause] [deadpan] O Mana continua. O Bârn morreu.
 
-Total: 493 créditos (limite autorizado: 600).
-Conferência independente das faixas: Whisper small local (sherpa-onnx, grátis), fala a fala. As 14 falas percebem-se. Duas palavras a ouvir: «Magic» (leu «Medic»; é a grafia aprovada «Médjic») e «Isamaru» (leu «ensamado»). No som final, com música e efeitos, a fala 13 («Peraí. Mana... Burn?!», em sussurro) só saiu como «Manapern»: é a terceira a ouvir. O tom não se confere por transcrição.
+== v2 (23/12/2026, pedido do fundador de 09:53 UTC), uma geração por personagem, mesmo flow ==
+MANA (Erik) · 78 créditos · 10,8 s · geração HMOXna0wYZkwsnEGhSMh
+[deadpan] Avisa ele: quatro regras morreram. [long pause] [deadpan] Dano na pilha. O Mógui Fanático se sacrificava e batia mesmo assim. Até dois mil e nove.
+
+BURN (Talis) · 20,5 créditos · 2,64 s · geração ALuybZuLen4O5NRFNDXY
+[outraged] Era a jogada dele! E a quarta?
+
+Total: 493 + 98,5 = 591,5 créditos (limite autorizado: 600). O compor_vozes.py junta as falas da v1 que ficaram com as novas.
+Conferência independente: Whisper small local (sherpa-onnx, grátis). A ouvir pelo fundador: «Magic» (leu «Medic»; é a grafia aprovada «Médjic»), «Isamaru», «Peraí. Mana... Burn?!» (sussurro) e «E a quarta?». O tom não se confere por transcrição.

@@ -1,22 +1,22 @@
 {
-  "video": "ManaBurn_Ep43_Tres_Regras_Morreram_fecho_916.mp4",
+  "video": "ManaBurn_Ep43_Quatro_Regras_Morreram_fecho_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 45.733333,
+    "dur": 46.833333,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 45.733333,
+    "vdur": 46.833333,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 45.719,
-    "mb": 11.3
+    "adur": 46.832,
+    "mb": 16.6
   },
-  "duracao_sem_fecho": 41.87,
+  "duracao_sem_fecho": 42.97,
   "lufs": -14.1,
-  "pico_dbtp": -2.1,
+  "pico_dbtp": -1.4,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -25,40 +25,36 @@
   "silencios_s": [],
   "pretos_s": [
     [
-      41.57,
-      41.9
+      42.67,
+      43.0
     ],
     [
-      43.4,
-      43.87
+      44.5,
+      44.97
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
     "diferenca_media": 0.07,
-    "inicio_s": 41.87
+    "inicio_s": 42.97
   },
   "cortes_s": [
-    4.33,
-    5.43,
-    7.67,
-    8.73,
-    12.47,
-    13.93,
-    17.23,
-    19.37,
-    21.57,
-    22.13,
-    25.37,
-    27.03,
-    30.7,
-    31.63,
-    36.43,
-    38.57,
-    41.37
+    4.13,
+    5.1,
+    6.3,
+    7.27,
+    14.0,
+    15.93,
+    18.03,
+    25.13,
+    25.9,
+    31.07,
+    37.67,
+    39.7,
+    42.47
   ],
-  "quadros_na_folha": 46,
+  "quadros_na_folha": 47,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,
