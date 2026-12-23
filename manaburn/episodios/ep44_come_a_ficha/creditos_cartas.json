@@ -1,0 +1,6 @@
+{
+ "cane": {"name": "Feldon's Candy Cane", "set": "HHO (Scryfall); impresso H26 P 0001", "setname": "Holiday 2026", "num": "26 (Scryfall) / 1 (impresso)", "ano": "2026", "lang": "en", "artist": "Chuck Lukacs", "uri": "https://scryfall.com/card/hho/26/feldons-candy-cane"},
+ "food": {"name": "Food", "set": "TWOE", "setname": "Wilds of Eldraine", "num": "11", "ano": "2023", "lang": "en", "artist": "Gaboleps", "uri": "https://scryfall.com/card/twoe/11"},
+ "feldon": {"name": "Feldon of the Third Path", "set": "C14", "setname": "Commander 2014", "num": "35", "ano": "2014", "lang": "en", "artist": "Chase Stone", "uri": "https://scryfall.com/card/c14/35"},
+ "doce": {"name": "Candy (fotografia)", "autor": "Michael Pedersen", "licenca": "CC BY 2.0", "uri": "https://www.flickr.com/photos/46289172@N04/4390169708/", "origem": "Open Images, conjunto de teste, 222082d58076856a", "alteracoes": "recorte e dentadas"}
+}

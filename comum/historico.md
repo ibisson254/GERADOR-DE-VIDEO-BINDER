@@ -260,3 +260,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 23/12/2026, 10h30 · MC-EP13 v2 (fundador 10:12: sem aposta; deck, lista e adversários): o caminho de Ricardo Baptista, prévia sem voz 37,93 s. A v1 com aposta não se publica. Regra nova: TUBO só aposta a pedido.
 - 23/12/2026 · MB-EP43 v2 «Quatro regras morreram» (pedido do fundador, 09:53 UTC): entra o dano na pilha, saem partes a mais, cartas grandes com aura como no MB-EP40, que passam a padrão do Sofá. +98,5 créditos (total 591,5), A 42,07 s e B 46,83 s, QC conferido.
 - 23/12/2026, 10h35 · MC-EP13 v2 final com voz (182,5 créditos + 2 frases da v1), 32,37 s, com a última lista pública do campeão. À espera da mensagem à loja e da publicação pelo fundador.
+- 23/12/2026 · MB-EP44 «A carta que manda comer a ficha» (pacote do fundador 16:08 UTC): Feldon's Candy Cane, factos confirmados, prévia sem voz 55,37 s, capa e textos. EM ANÁLISE, vozes por autorizar.
