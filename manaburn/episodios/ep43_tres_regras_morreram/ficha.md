@@ -92,6 +92,22 @@ Medido nos ficheiros finais (`qc.json` = versão A, `qc_fecho.json` = versão B)
 - Voz: transcrição independente do som final (Whisper local). Datas, «Star Wars», «Vader», «Mogg Fanático» e «mana burn» certos. Por ouvir: «Magic» (leu «Medic»), «Isamaru» (leu «ensamado»), «Dano na pilha» (leu «Piano», só na mistura), «E a quarta?» (leu «a corta»), «Sobrou mana?» e «Peraí. Mana... Burn?!».
 - Correções depois da prévia: aura das duas cartas sem costura; letreiro «STAR WARS» acende em corte seco; legenda uma frase de cada vez.
 
+## Revisão de direção (R3, 23/12/2026, ordem 3.1 do fundador): v2 → v3
+
+| # | Pedido | Prioridade | Estado |
+|---|---|---|---|
+| 1 | Fala 12: «O Burn morreu» só quando é dito | P1 | feito (`burn11`, 40,85 s; o letreiro apaga aos 41,31 s) |
+| 2 | Fala 4: «1ª REGRA · LENDAS / SÓ UM NA MESA» | P1 | feito |
+| 3 | Créditos a 24 px, numa linha, também sobre os dois Isamaru | P1 | feito |
+| 4 | Obituário: «4» gigante e quatro lápides, a 4.ª com «?» | fundador | feito pela descrição da ordem; o `obituario_v3.js` e o protótipo não chegaram |
+| 5 | Logótipo oficial de Star Wars na fala 1, na placa e na TV | fundador | montado; **à espera do ficheiro** (prévia com «LOGO EM FALTA») |
+| 7 | Fala 1: legenda fora das caixas BOOSTER | P2 | feito |
+| 8 | «E SE FOR LENDÁRIO»: a 2.ª carta entra 0,5 s depois e as duas flutuam | P2 | feito |
+
+- Ficheiro do logótipo: por receber. Origem a registar aqui.
+- Som: igual à v2 (`som_v2/` na pasta do projeto). A mistura da v2 foi feita com os sons de troca de canal de uma versão anterior do `episode.js`; correr de novo o `process.py` muda-os. Como a ordem manda não mexer na trilha, a v3 usa o som da v2 tal como está e o `data.js` guarda os eventos dele.
+- Render final, medições e comparação com a v2: depois de chegar o logótipo.
+
 ## Ficheiros finais (não se versionam; pasta `/mnt/project-files/manaburn/ep43/`)
 - A, a publicar: `ManaBurn_Ep43_Quatro_Regras_Morreram_916_v2.mp4`
 - B, reserva: `ManaBurn_Ep43_Quatro_Regras_Morreram_fecho_916_v2.mp4`

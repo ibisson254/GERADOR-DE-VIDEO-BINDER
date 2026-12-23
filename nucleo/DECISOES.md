@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 23/12/2026 (17:08 Lisboa) · MB-EP43 v3: logótipo oficial de Star Wars na fala 1 e obituário novo
+- **Fundador:** ordem de revisão 3.1 (v2 → v3). «vou enviei logo oficial da star wars para que ele falar tenha o feedback visual». Sobre o obituário: «tem que ter um designer melhor do que só essas cruzes pretas».
+- **Exceção só do MB-EP43:** o logótipo oficial, no ficheiro enviado pelo fundador e sem alterações, aparece na fala 1, na placa e na TV SAL, com «STAR WARS © & ™ Lucasfilm Ltd.». Revoga, só neste episódio, a parte «nada de logótipo» da entrada de 23/12 abaixo.
+- **Continua proibido:** teaser, personagens, silhuetas, letra imitada e som de Star Wars. Na fala do Vader ficam as cartas lisas com «?», para o logótipo não sugerir carta revelada.
+- **Impacto:** só o MB-EP43. Sem o ficheiro do logótipo não há render final.
+
 ## 23/12/2026 (10:12 Lisboa) · TUBO: aposta só quando o fundador pede; torneio mostra deck, lista e adversários
 - **Fundador:** «Tire a aposta episódio de tubo só faz aposta se eu pedir e fique registrado e coloque o deck que ele jogou e a decisão list e quem ele enfrentou . Refine essa ideia» (projeto claude.ai «Binder_original»).
 - **Regra 1, aposta:** um episódio do TUBO só leva aposta, placar e «VOLTO DIA…» quando o fundador pede. Sem pedido, não se regista previsão nova. O bloqueio «episódio sem aposta verificável» do prompt mestre (08/12) deixa de valer. Quando ele pede, vale tudo como antes: registo em `oraculo/previsoes/registo.yaml` antes da voz e placar de `ciclo.py placar`.
