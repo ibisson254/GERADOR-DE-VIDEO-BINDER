@@ -1281,7 +1281,7 @@ def cena_evento_v3(t, i):
     dl.rounded_rectangle((60, 440, 1020, 1440), 28, fill=(5, 12, 14, int(238 * kp)), outline=(16, 185, 129, int(140 * kp)), width=3)
     dl.line((100, 790, 980, 790), fill=(16, 185, 129, int(70 * kp)), width=2); im.alpha_composite(lay)
     # 1 · loja: logótipo (máscara circular) + nome
-    lg = _logo_circ(lk, 270, (t - tl) / .45) if t >= tl else None
+    lg = _logo_circ(lk, 270, (t - tl) / .45, tuple(E.get('anel', (176, 138, 58)))) if t >= tl else None
     if lg is not None:
         im.alpha_composite(lg, (92, 472))
         if tr <= t < tr + .6:                                             # realce quando a voz diz o nome da loja
