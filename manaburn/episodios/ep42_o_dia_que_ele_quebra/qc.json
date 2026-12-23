@@ -1,22 +1,22 @@
 {
-  "video": "ManaBurn_Ep42_O_Dia_Que_Ele_Quebra_916.mp4",
+  "video": "ManaBurn_Ep42_Ate_Quando_v2_916.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 37.5,
+    "dur": 21.966667,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 37.5,
+    "vdur": 21.966667,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 37.5,
-    "mb": 16.7
+    "adur": 21.952,
+    "mb": 9.2
   },
-  "duracao_sem_fecho": 37.5,
+  "duracao_sem_fecho": 21.97,
   "lufs": -14.0,
-  "pico_dbtp": -1.7,
+  "pico_dbtp": -1.8,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -27,28 +27,24 @@
   "fecho": {
     "exigido": true,
     "presente": false,
-    "diferenca_media": 98.51,
-    "inicio_s": 33.63
+    "diferenca_media": 93.6,
+    "inicio_s": 17.6
   },
   "cortes_s": [
-    4.83,
-    6.57,
-    9.33,
-    11.67,
-    15.6,
-    21.33,
-    23.43,
-    26.37,
-    28.17,
-    32.2,
-    33.97,
-    35.47
+    3.43,
+    5.17,
+    7.97,
+    10.27,
+    13.07,
+    15.17,
+    18.1,
+    19.8
   ],
-  "quadros_na_folha": 38,
+  "quadros_na_folha": 22,
   "problemas": [
     [
       "P0",
-      "fecho do scanner não encontrado no fim (diferença média 98.51)"
+      "fecho do scanner não encontrado no fim (diferença média 93.6)"
     ]
   ],
   "zona_segura_aprox_px": {

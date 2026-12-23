@@ -9,6 +9,12 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 - **Star Wars:** só o nome, em texto. Nada de logótipo, teaser, personagens, silhuetas, letra imitada ou som.
 - **Impacto:** só o MB-EP43. A regra da série não muda. Leitura a 48 h e a 7 dias, orgânico separado do pago.
 
+## 23/12/2026 (09:58 Lisboa) · MB-EP42 v2 e regra: uma pauta só por vídeo
+- **Fundador:** «Corre a parte do náutics e jurei e já reservei o meu e uma pauta só por vídeo corte as partes que não são realmente importantes».
+- **Regra:** cada vídeo leva uma só pauta. O que não serve essa pauta sai, mesmo que já esteja gravado.
+- **MB-EP42 v2:** fica só a pauta das promessas (três, com três cartas). Saem Nauctis, «Jurei» e a promessa do deck. Mesmas vozes, 0 créditos. A v1 está substituída.
+- **Motor:** chave opcional `"ordem_livre"` no `episode.json`; sem ela nada muda.
+
 ## 23/12/2026 · MB-EP42: «O dia que ele quebra», o Mana abre, fim em loop, sem A/B nem «Comenta aí»
 - **Fundador:** pacote fechado (roteiro, direção, vozes até 600 créditos, entrega em duas versões); o envio aprova a pauta, o roteiro e as exceções. `memoria.py pauta` → LIVRE para o tema e as quatro cartas; com «Nauctis» como objeto acusa o EX-01, mas aqui Nauctis é só a data.
 - **Exceções só deste episódio:** o Mana abre; sem carta grande no quadro 0; sem pergunta A/B; sem «Comenta aí» no ecrã nem na voz; a versão A, a publicar, acaba em «Já reservei o meu» e volta ao início (loop), sem o fecho do scanner, com a marca na TV. A versão B, de reserva, leva o fecho `comum/outro/outro_binder_916.mp4`.

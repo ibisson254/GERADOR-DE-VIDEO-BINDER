@@ -122,6 +122,7 @@ Corte das vozes quando a legenda mostra números em algarismos e a voz os diz po
 - Dentro do `html` de um `EP.cartazes[]`: `data-risca="fração[,segundos]"` faz crescer o elemento da esquerda para a direita (um risco sobre a frase; por defeito 0,18 s); `data-some="fração"` esconde-o. A fração é da duração da fala `de`, como no `data-entra`.
 - `"de"` entre aspas num cartaz evita que o `process.py` lhe ponha som de troca de canal.
 - Riscos de caneta, calendário e pancada: `montar_ab.py sons` do episódio (`riscos` e `calendario` no `episode.json`).
+- `"ordem_livre": true` no `episode.json`: aceita duas falas seguidas da mesma personagem e um número diferente de falas de cada uma (`roteiro.py`).
 - Referência: `episodios/ep42_o_dia_que_ele_quebra/`.
 
 ## Chaves novas do MB-EP40 (22/12/2026, todas opcionais)

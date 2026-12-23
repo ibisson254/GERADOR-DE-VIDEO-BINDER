@@ -62,7 +62,7 @@ def carrega(path='episode.json'):
         um = e.get('comeca', 'B'); dois = 'M' if um == 'B' else 'B'   # MB-EP39: "comeca": "M" deixa o Mana abrir
         for k, f in enumerate(falas):
             esperado = um if k % 2 == 0 else dois
-            if f['quem'] != esperado:
+            if f['quem'] != esperado and not e.get('ordem_livre'):   # MB-EP42 v2 (opcional): "ordem_livre": true aceita duas falas seguidas do mesmo
                 raise SystemExit(f'fala {k + 1}: era a vez do {esperado} (as falas alternam Burn e Mana)')
         e['B'] = [marca(f['legenda']) for f in falas if f['quem'] == 'B']
         e['M'] = [marca(f['legenda']) for f in falas if f['quem'] == 'M']
@@ -75,7 +75,7 @@ def carrega(path='episode.json'):
     for f in e['falas']:
         f['tts_final'] = ((f.get('tags') or '') + ' ' + fonetico(f.get('tts') or f['legenda'])).strip()
     # MB-EP37 (20/12/2026, DECISOES): o Burn pode fechar o episódio (uma fala a mais que o Mana)
-    if (len(e['B']) - len(e['M'])) * (-1 if e.get('comeca') == 'M' else 1) not in (0, 1):
+    if not e.get('ordem_livre') and (len(e['B']) - len(e['M'])) * (-1 if e.get('comeca') == 'M' else 1) not in (0, 1):
         raise SystemExit('o Burn e o Mana precisam do mesmo número de falas (ou o Burn com uma a mais, a fechar)')
     if len(e.get('gap', [])) not in (0, len(e['falas'])):
         raise SystemExit(f'gap tem {len(e["gap"])} valores para {len(e["falas"])} falas')

@@ -1,22 +1,22 @@
 {
-  "video": "ManaBurn_Ep42_O_Dia_Que_Ele_Quebra_fecho_916.mp4",
+  "video": "ManaBurn_Ep42_Ate_Quando_v2_fecho_916.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 42.133333,
+    "dur": 26.666667,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 42.133333,
+    "vdur": 26.666667,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 42.112,
-    "mb": 12.9
+    "adur": 26.647,
+    "mb": 8.0
   },
-  "duracao_sem_fecho": 38.27,
-  "lufs": -14.3,
-  "pico_dbtp": -2.2,
+  "duracao_sem_fecho": 22.8,
+  "lufs": -14.2,
+  "pico_dbtp": -2.6,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -25,36 +25,32 @@
   "silencios_s": [],
   "pretos_s": [
     [
-      37.97,
-      38.3
+      22.5,
+      22.83
     ],
     [
-      39.8,
-      40.27
+      24.33,
+      24.8
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
     "diferenca_media": 0.07,
-    "inicio_s": 38.27
+    "inicio_s": 22.8
   },
   "cortes_s": [
-    4.83,
-    6.57,
-    9.33,
-    11.67,
-    15.6,
-    21.33,
-    23.43,
-    26.37,
-    28.17,
-    32.2,
-    33.97,
-    35.47,
-    37.77
+    3.43,
+    5.17,
+    7.97,
+    10.27,
+    13.07,
+    15.17,
+    18.1,
+    19.8,
+    22.3
   ],
-  "quadros_na_folha": 42,
+  "quadros_na_folha": 27,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,

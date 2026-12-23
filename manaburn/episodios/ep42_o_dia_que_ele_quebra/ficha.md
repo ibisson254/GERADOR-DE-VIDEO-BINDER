@@ -1,4 +1,4 @@
-# Ficha · Mana & Burn · EP42 · «O dia que ele quebra» (MB-EP42 · Sofá)
+# Ficha · Mana & Burn · EP42 · «Não compro carta. Até quando?» (MB-EP42 · Sofá; v1: «O dia que ele quebra»)
 
 ## Identificação
 - ID editorial: MB-EP42
@@ -7,6 +7,27 @@
 - Pedido: pacote fechado do fundador (23/12/2026 01:20 UTC), com roteiro, direção, critérios e hipóteses.
 - Publicação sugerida no pedido: segunda, 28/12/2026, 21:15 Lisboa (18:15 Brasília). Limite útil: 31/12.
 - Aprovação final: pendente.
+
+## v2 · uma só pauta (fundador, 23/12/2026 09:58, Lisboa) · é esta a versão a publicar
+- Pedido: «Corre a parte do náutics e jurei e já reservei o meu e uma pauta só por vídeo corte as partes que não são realmente importantes». Leitura feita: «Corte a parte do Nauctis […]».
+- Saíram: a data e o calendário de Nauctis (fala 11), «E você, jurou? / Jurei. E já reservei o meu.» (13 e 14), «Eu já sei o dia que ele quebra» (sem a data, ficava uma promessa por cumprir) e a promessa do deck (5 e 6, as que o pacote dava como dispensáveis).
+- Ficaram 9 falas com as mesmas vozes, 0 créditos novos: pergunta, três promessas com três cartas, «É a regra que manda!» e «Marca ele! Quero ver jurar aqui!».
+- A última promessa é riscada em «É a regra que manda». A marca fica na TV na última fala.
+- Easter egg: relógio da TV «02:00» = as duas da manhã da fala 4 (na v1 era «00:28»).
+- As duas falas finais são do Burn: chave opcional `"ordem_livre": true` no `episode.json` (`manaburn/LEIA-ME.md`).
+- Tudo o que está abaixo sobre a data, os 28 dias, o calendário e as 14 falas descreve a v1, guardada em `v1_com_data/`.
+
+| Critério | Alvo | v2 A (publicar) | v2 B (reserva) |
+|---|---|---|---|
+| Duração | curta, só o essencial (pedido) | 21,97 s | 26,67 s |
+| Resolução / fps | 1080×1920, 30 | sim | sim |
+| Loudness / pico | −14 ± 0,5 LUFS / < −1 dBTP | −14,0 / −1,8 | −14,2 / −2,6 |
+| Fecho do scanner | A sem, B com | ausente (P0 esperado: exceção registada) | presente aos 22,80 s |
+| `bordas.py` / `check_quadro.py` | OK | OK / trocas do Conde só em cortes | igual |
+
+- Voz no som final (Whisper local, fala a fala): 8 das 9 falas certas. Por ouvir: «Lê a carta» (leu «Plie a carta»; na v1 a mesma gravação saiu certa).
+- Loop: três voltas montadas; acaba em silêncio nos últimos ~0,3 s. Conferido por medição, não por escuta.
+- `qc.json`, `qc_fecho.json` e a folha de contacto desta pasta são da v2.
 
 ## Classificação
 - Classe: cultura do jogador. Complexidade: baixa. Estratégia: marcar alguém nos comentários.
@@ -93,14 +114,15 @@ Medido nos ficheiros finais (`qc.json` = versão A, `qc_fecho.json` = versão B)
 - Dois ciclos de render. O segundo aproximou o plano final do Burn, encurtou o silêncio antes do fecho da versão B e corrigiu a quebra de «Pré-lançamento» na legenda.
 
 ## Ficheiros finais (não se versionam; pasta `/mnt/project-files/manaburn/ep42/`)
-- A, a publicar: `ManaBurn_Ep42_O_Dia_Que_Ele_Quebra_916.mp4`
-- B, reserva: `ManaBurn_Ep42_O_Dia_Que_Ele_Quebra_fecho_916.mp4`
+- v2 A, a publicar: `v2/ManaBurn_Ep42_Ate_Quando_v2_916.mp4`; v2 B, reserva: `v2/ManaBurn_Ep42_Ate_Quando_v2_fecho_916.mp4`
+- v1 A (substituída): `ManaBurn_Ep42_O_Dia_Que_Ele_Quebra_916.mp4`
+- v1 B (substituída): `ManaBurn_Ep42_O_Dia_Que_Ele_Quebra_fecho_916.mp4`
 - Capa: `MB_EP42_CAPA.png` (também nesta pasta, com o recorte 3:4)
 
 Recomendação A ou B: sem leitura do MB-EP41 (ainda não publicado), fica a A. Se essa leitura mostrar uma queda nos últimos 3 s igual ou maior do que a do MB-EP13 (~23 pontos), publicar a B.
 
 ## Pendências
-- O fundador ouve «Nauctis» (fala 11), «jurou» (fala 13) e o sussurro da fala 14 («Jurei») no telemóvel, aprova a versão exata e publica.
+- O fundador aprova a v2 exata e publica. As palavras por ouvir da v1 saíram todas.
 
 ## Handoff
 - 23/12/2026 · Claude. Feito: factos, vozes, montagem, duas versões, QC, capa e textos. Falta: aprovação e publicação pelo fundador; leitura a 48 h e 7 dias.

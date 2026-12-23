@@ -1,5 +1,7 @@
 # Fontes · MB-EP42 (consultadas a 23/12/2026)
 
+**v2:** contam as linhas do turno extra, da Testemunha Eterna, do «Compre dois cards», da regra 504.1 e das promessas. A data de Nauctis, a reserva e a Temporada da Multiplicação são só da v1.
+
 | Afirmação | Estado | Fonte |
 |---|---|---|
 | Pré-lançamento de Nauctis a 29 de janeiro de 2027 | confirmada | wpn.wizards.com/pt-BR/news/nauctis-the-sunken-realm-dates-and-details: pré-lançamento de 29/01 a 04/02/2027, lançamento a 05/02/2027 |

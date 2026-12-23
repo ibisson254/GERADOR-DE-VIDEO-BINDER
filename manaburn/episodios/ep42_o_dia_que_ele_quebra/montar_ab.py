@@ -1,6 +1,5 @@
-"""MB-EP42: sons dos riscos e montagem das duas versões, sem alterar o kit.
-1) `sons`: soma à mistura do process.py (_mix.wav) o risco de caneta em cada promessa ("riscos" no episode.json), os 28 riscos rápidos do
-   calendário e a pancada no 29 ("calendario"), e regrava trilha_final.wav.
+"""MB-EP42 v2: sons dos riscos e montagem das duas versões, sem alterar o kit.
+1) `sons`: soma à mistura do process.py (_mix.wav) o risco de caneta em cada promessa ("riscos" no episode.json) e regrava trilha_final.wav.
 2) `montar`: versão A (loop: corta depois da última fala + silêncio seco, sem fecho) a partir dos quadros do render.
    A versão B sai do juntar_fecho.py da série.
 Uso, na pasta do kit, depois do process.py:  python3 montar_ab.py sons ; (render.py) ; python3 montar_ab.py montar SAIDA_A.mp4"""
@@ -8,7 +7,7 @@ import sys, json, re, subprocess, wave
 import numpy as np
 from scipy.signal import butter, sosfilt
 SR = 44100; SILENCIO = 0.40
-D = json.loads(open('data.js').read()[11:-1]); L = D['lines']; EP = json.load(open('episode.json')); C = EP['calendario']
+D = json.loads(open('data.js').read()[11:-1]); L = D['lines']; EP = json.load(open('episode.json'))
 rng = np.random.default_rng(29)
 
 
@@ -27,12 +26,6 @@ def risco(dur, vol):
     x = rng.standard_normal(n) * (.75 + .25 * np.sin(2 * np.pi * 61 * t))
     y = sosfilt(butter(2, [1500, 5200], 'band', fs=SR, output='sos'), x) * np.minimum(1, t / .006) * np.minimum(1, (dur - t) / (dur * .35))
     return (y + sosfilt(butter(2, [250, 1100], 'band', fs=SR, output='sos'), x) * np.exp(-t / .012) * .8) * vol
-
-
-def pancada():
-    t = np.arange(int(.55 * SR)) / SR; f = 48 + 70 * np.exp(-t / .035)
-    r = rng.standard_normal(len(t)) * np.exp(-t / .02) * .35
-    return np.tanh((np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / .16) + r) * 1.5) * .42
 
 
 def normalizar(ent, sai, dur=None):
@@ -54,8 +47,6 @@ if sys.argv[1] == 'sons':
     def poe(fala, frac, s):
         a = int((L[fala]['start'] + L[fala]['dur'] * frac) * SR); x[a:a + len(s)] += s[:, None]
     for f, d in EP['riscos']: poe(f, d, risco(.24, .55))
-    for k in range(28): poe(C['fala'], C['de'] + (C['ate'] - C['de']) * k / 27, risco(.05, .28))
-    poe(C['fala'], C['circulo'], pancada())
     gravar('_mix_riscos.wav', x / max(1, np.abs(x).max() * 1.02)); normalizar('_mix_riscos.wav', 'trilha_final.wav')
 else:
     n = int(np.ceil((L[-1]['start'] + L[-1]['dur'] + SILENCIO) * 30)); assert n / 30 < D['T_SLAM'] - 0.16, 'o clique da pancada entrava na versão A'
