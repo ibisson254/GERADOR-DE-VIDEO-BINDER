@@ -1,50 +1,26 @@
 {
- "_leia": "MC-EP13 · RCQ da ZukaCards (Guimarães, 19/12/2026) + aposta PR-RCQ-01 (mais de 15 jogadores no RCQ de 10/01/2027). Formato aposta; cenas novas rota e ab_barras.",
+ "_leia": "MC-EP13 v2 (fundador 23/12/2026 10:12): sem aposta. O caminho de Ricardo Baptista até à vaga: seis RCQ de Standard sem ganhar, o sétimo invicto; adversários e última lista pública.",
  "confirmado": true,
  "formato": "aposta",
  "ducking_db": 20,
  "previa": null,
  "faixa": "META EM CURTO · EP. 13",
  "carta_A": "cartas/archenemy_s_charm_57.png",
- "carta_B": "cartas/archenemy_s_charm_57.png",
+ "carta_B": "cartas/eddymurk_crab_48.png",
  "aposta": {
   "estado": "neutro",
   "selo": "CARTA: PROMO DOS RCQ · CAMPANHA: 5-0-2",
   "rodape": null,
-  "placar": {
-   "antes": [
-    3,
-    1,
-    5
-   ],
-   "meio": [
-    3,
-    1,
-    5
-   ],
-   "depois": [
-    3,
-    1,
-    6
-   ]
-  },
-  "nova": [
-   "NOVA APOSTA REGISTRADA",
-   "RCQ DE GUIMARÃES · 10/01/2027"
-  ],
   "tela_ab": [],
   "ab": [
    [
     "A",
-    "PASSA"
+    "LEVARIA"
    ],
    [
     "B",
-    "NÃO PASSA"
+    "TROCARIA"
    ]
-  ],
-  "volto": [
-   "VOLTO DIA 11/01/2027"
   ],
   "loop": 0.4,
   "estilo": "classico",
@@ -66,8 +42,6 @@
   "cores": "B",
   "luz_pulso": 1.1,
   "ab_y": 1130,
-  "volto_y": 1365,
-  "volto_size": 52,
   "rota": {
    "mapa": "dados/mapa/europa.json",
    "caixa": [
@@ -92,91 +66,87 @@
   },
   "rota_extra": [
    "23 A 25 DE ABRIL DE 2027"
-  ],
-  "ab_barras": [
-   [
-    "19/12/2026",
-    "15",
-    15,
-    "neutro"
-   ],
-   [
-    "10/01/2027",
-    "16+",
-    16,
-    "pendente"
-   ]
   ]
  },
  "frases": [
-  "7 PARTIDAS. NENHUMA DERROTA.",
+  "6 RCQ DE STANDARD SEM A VAGA. NO 7.º, INVICTO.",
   "RICARDO BAPTISTA VENCEU O RCQ DE GUIMARÃES.",
+  "5 VITÓRIAS, 2 EMPATES. NA FINAL, JOSÉ TULHA.",
+  "O DECK DESSE DIA NÃO FOI PUBLICADO.",
+  "A ÚLTIMA LISTA PÚBLICA DELE: IZZET SPELLEMENTALS.",
+  "26 MÁGICAS BARATEIAM O EDDYMURK CRAB.",
   "O PRÊMIO: VAGA NO REGIONAL DE PRAGA.",
-  "3 ACERTOS, 1 ERRO.",
-  "NOVA APOSTA: FORAM 15 JOGADORES.",
-  "DIA 10/01, PASSA DE 15.",
-  "PASSA OU NÃO PASSA? COMENTA A OU B."
+  "VOCÊ LEVARIA ESSE DECK PRA PRAGA? COMENTA A OU B."
  ],
  "lidas": [
-  "Sete partidas. Nenhuma derrota.",
+  "Seis classificatórios de Standard sem a vaga. No sétimo, invicto.",
   "Ricardo Baptista venceu o classificatório da Zuka Cards, em Guimarães, Portugal.",
+  "Cinco vitórias, dois empates. Na final, José Tulha.",
+  "O deck desse dia não foi publicado.",
+  "A última lista pública dele, de outubro, é Izzet Spellementals.",
+  "São vinte e seis instantâneas e feitiços. Cada um no cemitério deixa o Eddymurk Crab mais barato.",
   "O prêmio: vaga no Regional de Praga.",
-  "Placar: três acertos, um erro.",
-  "Nova aposta: foram quinze jogadores.",
-  "Dia dez de janeiro, passa de quinze.",
-  "Passa ou não passa? Comenta A ou B."
+  "Você levaria esse deck pra Praga? Comenta A ou B."
  ],
  "voz_cfg": {
   "atempo": 1.1,
-  "alvo_s": 24.0,
+  "alvo_s": 40.0,
   "pausa": 0.26,
-  "pausa_min": 0.15
+  "pausa_min": 0.15,
+  "pausas_longas": {
+   "5": 2.4
+  }
  },
  "voz": {
-  "arquivo": "ElevenLabs eleven_v4, 1 geração, 145 créditos, 23/12/2026 (flow 9aCR5FcsL1J9bGue9Gys, geração 9lBkbeRwG0TlTiq782p5)",
+  "arquivo": "v2 por gerar; reaproveita as frases 2 e 7 da geração 9lBkbeRwG0TlTiq782p5",
   "atempo": 1.1,
   "lead": 0.1,
   "pausas": []
  },
  "voz_tempos": [
   [
-   0.0,
-   2.19,
-   "7 PARTIDAS. NENHUMA DERROTA."
+   0,
+   4.78,
+   "6 RCQ DE STANDARD SEM A VAGA. NO 7.º, INVICTO."
   ],
   [
-   2.45,
-   6.52,
+   5.04,
+   9.11,
    "RICARDO BAPTISTA VENCEU O RCQ DE GUIMARÃES."
   ],
   [
-   6.78,
-   9.03,
+   9.37,
+   13.12,
+   "5 VITÓRIAS, 2 EMPATES. NA FINAL, JOSÉ TULHA."
+  ],
+  [
+   13.38,
+   15.95,
+   "O DECK DESSE DIA NÃO FOI PUBLICADO."
+  ],
+  [
+   16.21,
+   20.85,
+   "A ÚLTIMA LISTA PÚBLICA DELE: IZZET SPELLEMENTALS."
+  ],
+  [
+   23.31,
+   30.44,
+   "26 MÁGICAS BARATEIAM O EDDYMURK CRAB."
+  ],
+  [
+   30.7,
+   32.95,
    "O PRÊMIO: VAGA NO REGIONAL DE PRAGA."
   ],
   [
-   9.29,
-   10.78,
-   "3 ACERTOS, 1 ERRO."
-  ],
-  [
-   11.04,
-   13.89,
-   "NOVA APOSTA: FORAM 15 JOGADORES."
-  ],
-  [
-   14.15,
-   16.09,
-   "DIA 10/01, PASSA DE 15."
-  ],
-  [
-   16.35,
-   18.86,
-   "PASSA OU NÃO PASSA? COMENTA A OU B."
+   33.21,
+   36.81,
+   "VOCÊ LEVARIA ESSE DECK PRA PRAGA? COMENTA A OU B."
   ]
  ],
  "beats": {
-  "END": 20.06,
+  "END": 37.92,
   "DIF": 99
  },
  "seq": [
@@ -185,44 +155,60 @@
    "heroi"
   ],
   [
-   "@0>-0.15",
+   "@0+1.9",
    "tubo_abertura",
-   "@0>+0.0",
-   "@0>+0.35"
+   "@0+2.0",
+   "@0+2.35"
   ],
   [
-   "@1+0.45",
+   "@0+2.6",
+   "lista",
+   "caminho"
+  ],
+  [
+   "@1-0.1",
    "evento_v3",
-   "@1+0.5",
-   "@1+0.9",
-   "@1+1.3",
-   "@1+2.2",
-   "@1+3.0",
+   "@1-0.05",
+   "@1+0.4",
+   "@1+0.8",
+   "@1+1.7",
+   "@1+2.6",
    99
   ],
   [
    "@2-0.1",
-   "rota",
-   "@2+0.3",
-   "@2+1.2"
+   "lista",
+   "top4"
   ],
   [
    "@3-0.1",
-   "placar",
-   "@3+0.6",
-   "@3+0.6"
+   "decklist",
+   999,
+   "lista_outubro"
   ],
   [
-   "@4-0.1",
-   "ab",
-   "@6+1.1",
+   "@5-0.1",
+   "carta",
+   "B",
+   "26",
+   "INSTANTÂNEAS E FEITIÇOS NO DECK"
+  ],
+  [
    "@6-0.1",
-   "@5+0.1"
+   "rota",
+   "@6+0.3",
+   "@6+1.2"
+  ],
+  [
+   "@7-0.1",
+   "ab",
+   99,
+   "@7+0.6"
   ]
  ],
  "abalos": [
   [
-   "@2+1.2",
+   "@6+1.2",
    5
   ]
  ],
@@ -233,37 +219,42 @@
    0.9
   ],
   [
-   "@0>+0.0",
+   "@0+1.9",
    "woosh",
    0.6
   ],
   [
-   "@0>+0.35",
+   "@0+2.35",
    "ui",
    0.5
   ],
   [
-   "@1+0.5",
-   "pop",
-   0.5
-  ],
-  [
-   "@1+0.9",
+   "@0+2.6",
    "tique",
    0.4
   ],
   [
-   "@1+1.3",
+   "@0+4.3",
+   "carimbo",
+   0.6
+  ],
+  [
+   "@1-0.1",
+   "woosh",
+   0.5
+  ],
+  [
+   "@1+0.8",
    "alfinete",
    0.6
   ],
   [
-   "@1+2.2",
+   "@1+1.7",
    "pop",
    0.5
   ],
   [
-   "@1+3.0",
+   "@1+2.6",
    "pop",
    0.45
   ],
@@ -273,50 +264,66 @@
    0.5
   ],
   [
-   "@2+0.3",
+   "@2+0.15",
+   "pop",
+   0.5
+  ],
+  [
+   "@2+0.4",
+   "tique",
+   0.4
+  ],
+  [
+   "@3-0.1",
+   "papel",
+   0.4,
+   1.0
+  ],
+  [
+   "@4+0.0",
+   "ui",
+   0.4
+  ],
+  [
+   "@5-0.1",
+   "carta",
+   0.6
+  ],
+  [
+   "@5+0.4",
+   "pop",
+   0.4
+  ],
+  [
+   "@6-0.1",
+   "woosh",
+   0.5
+  ],
+  [
+   "@6+0.3",
    "riser",
    0.35,
    0.9
   ],
   [
-   "@2+1.2",
+   "@6+1.2",
    "carimbo",
    0.7
   ],
   [
-   "@3-0.1",
+   "@7-0.1",
    "woosh",
    0.5
   ],
   [
-   "@3+0.6",
-   "tique",
-   0.6
-  ],
-  [
-   "@4-0.1",
-   "pop",
-   0.5
-  ],
-  [
-   "@5+0.1",
-   "carimbo",
-   0.6
-  ],
-  [
-   "@6-0.1",
+   "@7+0.6",
    "ui",
    0.5
   ],
   [
-   "@6+0.0",
+   "@7+0.7",
    "ui",
    0.4
-  ],
-  [
-   "@6+1.1",
-   "tique",
-   0.5
   ]
  ],
  "capa_sistema": 3,
@@ -332,12 +339,12 @@
    196
   ]
  },
- "capa_l1": "APOSTEI EM",
- "capa_l2": "GUIMARÃES",
- "capa_foco": "16+",
- "capa_unidade": "JOGADORES NO DIA 10/01?",
- "saida": "MC_EP13_FINAL.mp4",
- "saida_previa": "MC_EP13_PREVIA_SEM_VOZ.mp4",
+ "capa_l1": "6 VEZES SEM A VAGA",
+ "capa_l2": "NA 7.ª, INVICTO",
+ "capa_foco": "5-0-2",
+ "capa_unidade": "RCQ DE GUIMARÃES · 19/12/2026",
+ "saida": "MC_EP13_v2_FINAL.mp4",
+ "saida_previa": "MC_EP13_v2_PREVIA_SEM_VOZ.mp4",
  "capa_tubo_x": 40,
  "tubo": "v2",
  "led_previa": true,
@@ -384,5 +391,165 @@
  "terceiros": {
   "loja": "terceiros/zukacards_logo.png"
  },
- "capa_estado": "pendente"
+ "caminho": {
+  "titulo": "RCQ DE STANDARD · TEMPORADA 2027",
+  "linhas": [
+   [
+    "17/10",
+    "MAGUS",
+    "14.º de 28"
+   ],
+   [
+    "22/11",
+    "FriendZone Lounge",
+    "20.º de 22"
+   ],
+   [
+    "28/11",
+    "End Turn",
+    "7.º de 15"
+   ],
+   [
+    "29/11",
+    "Arena Porto",
+    "3.º-4.º de 15"
+   ],
+   [
+    "12/12",
+    "MAGUS",
+    "14.º de 23"
+   ],
+   [
+    "13/12",
+    "Arena Porto",
+    "5.º-8.º de 17"
+   ],
+   [
+    "19/12",
+    "ZUKACARDS",
+    "1.º de 15"
+   ]
+  ],
+  "destaque": "19/12",
+  "x_nome": 270,
+  "janela": 1.9,
+  "corpo_sub": 40,
+  "passo": 112,
+  "selo": "FONTE: PERFIL DE RICARDO BAPTISTA · UNITY LEAGUE"
+ },
+ "top4": {
+  "titulo": "QUEM CHEGOU AO CORTE · 19/12/2026",
+  "linhas": [
+   [
+    "1.º",
+    "Ricardo Baptista",
+    "5-0-2"
+   ],
+   [
+    "2.º",
+    "José Tulha",
+    "final · 5-2-0"
+   ],
+   [
+    "3-4",
+    "Fábio Gonçalves",
+    "semifinal · 3-2-1"
+   ],
+   [
+    "3-4",
+    "Pedro Monteiro",
+    "semifinal · 3-2-1"
+   ]
+  ],
+  "destaque": "1.º",
+  "x_nome": 215,
+  "janela": 1.0,
+  "corpo_sub": 40,
+  "passo": 170,
+  "selo": "FONTE: CLASSIFICAÇÃO DA UNITY LEAGUE · FASES DEDUZIDAS DELA"
+ },
+ "lista_outubro": {
+  "titulo": "ÚLTIMA LISTA PÚBLICA · 24/10/2026",
+  "nome": "IZZET SPELLEMENTALS",
+  "sub": "NACIONAL DE PORTUGAL · NÃO É A DO RCQ",
+  "colunas": [
+   [
+    [
+     "CRIATURAS (14)",
+     [
+      "4  Eddymurk Crab",
+      "4  Hearth Elemental",
+      "4  Sunderflock",
+      "2  Seasoned Cryomancer"
+     ]
+    ],
+    [
+     "INSTANTÂNEAS (22)",
+     [
+      "4  Burst Lightning",
+      "4  Opt",
+      "4  Prismari Charm",
+      "3  Get Out",
+      "3  Spell Snare",
+      "3  Traumatic Critique",
+      "1  Broadside Barrage"
+     ]
+    ],
+    [
+     "FEITIÇOS (4)",
+     [
+      "4  Sleight of Hand"
+     ]
+    ]
+   ],
+   [
+    [
+     "TERRENOS (20)",
+     [
+      "6  Island",
+      "4  Riverpyre Verge",
+      "4  Spirebluff Canal",
+      "4  Steam Vents",
+      "2  Stormcarved Coast"
+     ]
+    ],
+    [
+     "RESERVA (15)",
+     [
+      "3  Colorstorm Stallion",
+      "2  Chandra, Torch of Defiance",
+      "2  Sunspine Lynx",
+      "1  Avengers Disassembled",
+      "1  Broadside Barrage",
+      "1  Disdainful Stroke",
+      "1  Fire Magic",
+      "1  Flashfreeze",
+      "1  Spell Snare",
+      "1  Stock Up",
+      "1  Wan Shi Tong, Librarian"
+     ]
+    ]
+   ]
+  ],
+  "paginas": [
+   [
+    "CRIATURAS (14)",
+    "INSTANTÂNEAS (22)",
+    "FEITIÇOS (4)",
+    "TERRENOS (20)",
+    "RESERVA (15)"
+   ]
+  ],
+  "corpo": 36,
+  "entrelinha": 42,
+  "metade": 15,
+  "ajusta": true,
+  "qtd": false,
+  "contagem_grupo": false,
+  "chave": [
+   "4  Eddymurk Crab"
+  ],
+  "selo": "FONTE: UNITY LEAGUE · LISTA ENVIADA POR ELE PARA O NACIONAL"
+ },
+ "selo_fonte": "CARTA: SCRYFALL · LISTA: UNITY LEAGUE, 24/10/2026"
 }

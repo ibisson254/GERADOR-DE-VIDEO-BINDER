@@ -837,7 +837,7 @@ def _gal(f, w):
 
 def cena_lista(t, i):
     """Lista numerada que entra linha a linha (D['lista'] = {'titulo','linhas':[[n, texto, sub]], 'destaque': n, 'selo'})."""
-    p = SEQ[i]; im = fundo(t); L = D.get('lista', {}); d = ImageDraw.Draw(im, 'RGBA')
+    p = SEQ[i]; im = fundo(t); L = D.get(p[2] if len(p) > 2 else 'lista', {}); d = ImageDraw.Draw(im, 'RGBA')   # MC-EP13 v2: p[2] = chave de outra lista
     d.rounded_rectangle((60, 440, 1020, 1430), 26, fill=(5, 10, 16, 228))
     d.text((90, 490), L.get('titulo', ''), font=fit(d, L.get('titulo', ''), MONOB, 40, 860), fill=EM, anchor='lm')
     rows = L.get('linhas', []); y = 560; dur = max(.12, (L.get('janela', 2.4)) / max(1, len(rows)))
@@ -848,7 +848,7 @@ def cena_lista(t, i):
         if 'destaque_idx' in L: hl = j in L['destaque_idx']; col = PH if hl else WHITE   # MC-EP12: destaque por linha (posições repetidas, «3-4»)
         d.text((90 + 30 * (1 - k), y), str(n), font=F(MONOB, 46), fill=(PH if hl else GREY) + (int(255 * k),))
         xn = L.get('x_nome', 170); d.text((xn + 30 * (1 - k), y - 2), txt, font=fit(d, txt, INTB, 44, 690 - xn), fill=col + (int(255 * k),))   # MC-EP12: x_nome para posições «3-4»
-        d.text((990, y + 26), sub, font=fit(d, sub, MONO, 30, 300), fill=(170, 190, 195, int(255 * k)), anchor='rm'); y += 104
+        d.text((990, y + 26), sub, font=fit(d, sub, MONO, L.get('corpo_sub', 30), 300), fill=(170, 190, 195, int(255 * k)), anchor='rm'); y += L.get('passo', 104)   # MC-EP13 v2: corpo_sub, passo
     topo_fala(im, t); selo_txt(im, L.get('selo', D.get('selo_fonte', ''))); return im.convert('RGB')
 
 def cena_galeria(t, i):
@@ -995,14 +995,14 @@ def _decklist_paginas(t, i, p, L):
     for g in pags[n]:
         cs = grupos.get(g, []); linhas.append(('g', f'{g} ({len(cs)})' if L.get('contagem_grupo', True) else g))   # MC-EP12: grupos com a contagem de cartas no nome (decks de 60)
         linhas += [('c', c) for c in cs]
-    metade = (len(linhas) + 1) // 2; chave = set(L.get('chave', []))
+    metade = L.get('metade', (len(linhas) + 1) // 2); chave = set(L.get('chave', []))
     k = eio((t - tp) / .22); lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
     for j, (tipo, s) in enumerate(linhas):
         ci, r = (0, j) if j < metade else (1, j - metade)
         x = 100 if ci == 0 else 562; y = 626 + r * ls
         if tipo == 'g': dl.text((x - 6, y + 2), s, font=F(MONOB, 26), fill=GREY + (255,)); continue
         nome = s.split(' // ')[0] if L.get('so_face', True) else s; on = s in chave
-        pre = '1  ' if L.get('qtd', True) else ''; fo = F(CONDB, corpo); txt = pre + nome
+        pre = '1  ' if L.get('qtd', True) else ''; txt = pre + nome; fo = fit(dl, txt, CONDB, corpo, 430) if L.get('ajusta') else F(CONDB, corpo)   # MC-EP13 v2: ajusta = nome inteiro em corpo menor, sem reticências
         while dl.textlength(txt, font=fo) > 440 and len(nome) > 4: nome = nome[:-1]; txt = pre + nome.rstrip(' ,') + '…'
         dl.text((x, y), txt, font=fo, fill=(PH if on else (196, 224, 210)) + (255,))
     lay.putalpha(lay.getchannel('A').point(lambda v: int(v * k))); im.alpha_composite(lay, (int(30 * (1 - k)), 0))

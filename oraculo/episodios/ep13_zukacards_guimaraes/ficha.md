@@ -1,5 +1,25 @@
 # MC-EP13 «Invicto em Guimarães» · Meta em Curto (TUBO)
 
+> **v2, 23/12/2026 (fundador, 10:12): sem aposta.** Vale a secção «v2» abaixo; o resto descreve a v1, que não se publica.
+
+## v2 · o caminho do campeão
+- **Tese:** seis RCQs de Standard sem a vaga; no sétimo, invicto.
+- **Pagamento do gancho:** a linha verde «ZUKACARDS · 1.º de 15», aos 4,3 s.
+
+| Tempo (estimado) | Cena | Fala |
+|---|---|---|
+| 0–4,8 | `heroi` → `tubo_abertura` → `lista` (7 torneios) | Seis classificatórios de Standard sem a vaga. No sétimo, invicto. |
+| 5,0–9,1 | `evento_v3` com o logótipo | Ricardo Baptista venceu o classificatório da Zuka Cards, em Guimarães, Portugal. (voz v1) |
+| 9,4–13,1 | `lista` com o corte | Cinco vitórias, dois empates. Na final, José Tulha. |
+| 13,4–23,2 | `decklist` completa (60 + 15), parada | O deck desse dia não foi publicado. A última lista pública dele, de outubro, é Izzet Spellementals. |
+| 23,3–30,4 | `carta` Eddymurk Crab | São vinte e seis instantâneas e feitiços. Cada um no cemitério deixa o Eddymurk Crab mais barato. |
+| 30,7–33,0 | `rota` | O prêmio: vaga no Regional de Praga. (voz v1) |
+| 33,2–37,9 | `ab` com o TUBO: LEVARIA / TROCARIA, loop | Você levaria esse deck pra Praga? Comenta A ou B. |
+
+- **QC da prévia sem voz:** 37,93 s, −14,3 LUFS, pico −4,4 dBTP. Só o P2 da duração (o perfil pede 18–25 s; com lista vale até 45 s, DECISOES 23/12).
+- **Ficheiros:** `MC_EP13_v2_PREVIA_SEM_VOZ.mp4` e `MC_EP13_v2_CAPA.png` em `/mnt/project-files/tubo/mc-ep13/`.
+- **Falta:** o deck e a lista de 19/12 (perguntar à loja, `mensagem_collab.txt`) e a autorização da voz (183 créditos). Se a lista chegar, troca-se `lista_outubro`, a carta e as falas 3 a 5 antes de gerar.
+
 - **ID:** MC-EP13 · **Estado:** PUBLICADO pela regra de 28/11 (vozes autorizadas pelo fundador a 23/12/2026 10:00 Lisboa: «Pode colocar a voz»). Falta publicar no Instagram.
 - **Pedido:** fundador, 22/12/2026 16:06 UTC: «faça um episodio do tubo e so pare quando terminar escolha um campeonato ou loja de portugal para tentarmos uma colab».
 - **Frente / classe:** Meta em Curto · meta (resultado de torneio + previsão). Complexidade média.
@@ -36,7 +56,7 @@
 | Pagamento | 4 | 4 |
 | Identidade | 5 | 5 |
 
-## Aposta
+## Aposta (v1, retirada)
 - **PR-RCQ-01**, registada a 22/12/2026 antes de qualquer voz: o RCQ de 10/01/2027 terá mais de 15 jogadores. Grau 3 de 5. Conferência a 11/01/2027.
 - Placar: 3 acertos · 1 erro · 5 pendentes → 3 · 1 · 6.
 
@@ -76,7 +96,7 @@ Antonio de Jesus, eleven_v4, uma geração, 145 créditos (`faixa_elevenlabs.txt
 - Capa: `MC_EP13_CAPA.png` e `MC_EP13_CAPA_grelha.png` · mesma pasta
 - Voz original: `voz_original.mp3` · mesma pasta
 
-## Handoff
-1. O fundador ouve o vídeo e envia `mensagem_collab.txt` à ZukaCards antes de publicar.
-2. Publicar antes de 10/01/2027 e escrever a aprovação final nesta ficha.
-3. Conferir a PR-RCQ-01 a 11/01/2027.
+## Handoff (v2)
+1. O fundador envia `mensagem_collab.txt` à ZukaCards (deck, lista e adversários de 19/12, collab, logótipo).
+2. Com a resposta, trocar a lista e as falas 3 a 5; sem resposta, vale a prévia v2 como está.
+3. Voz só com autorização (183 créditos) → juntar as duas frases da v1 → render final → QC → aprovação final.

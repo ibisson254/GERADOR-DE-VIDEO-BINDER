@@ -19,5 +19,22 @@
   "uri": "https://scryfall.com/card/slp/57/archenemys-charm?utm_source=api",
   "oracle": "Choose one —\n• Exile target creature or planeswalker.\n• Return one or two target creature and/or planeswalker cards from your graveyard to your hand.\n• Put two +1/+1 counters on target creature you control. It gains lifelink until end of turn.",
   "cost": "{B}{B}{B}"
+ },
+ "eddymurk_crab_48.png": {
+  "name": "Eddymurk Crab",
+  "set": "BLB",
+  "setname": "Bloomburrow",
+  "num": "48",
+  "ano": "2024",
+  "artist": "PINDURSKI",
+  "illustration_id": "badef1c5-abcd-4dc8-85d6-318ec4ba5659",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/blb/48/eddymurk-crab?utm_source=api",
+  "oracle": "Flash\nThis spell costs {1} less to cast for each instant and sorcery card in your graveyard.\nThis creature enters tapped if it's not your turn.\nWhen this creature enters, tap up to two target creatures.",
+  "cost": "{5}{U}{U}"
  }
 }

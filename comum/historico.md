@@ -257,3 +257,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 23/12/2026 · MB-EP43 «Três regras morreram» (pacote do fundador): vozes Talis e Erik (493 créditos), versão A em loop 41,17 s e versão B com fecho 45,73 s, QC conferido, capa e textos. PUBLICADO pela regra de 28/11; aprovação da versão exata e publicação pelo fundador.
 - 23/12/2026, 10h05 · MC-EP13 final com voz (Antonio de Jesus, 145 créditos) e logótipo da ZukaCards, 20,07 s, QC sem problemas. PUBLICADO pela regra de 28/11; falta a mensagem à loja e a publicação pelo fundador.
 - 23/12/2026 · MB-EP42 v2 «Não compro carta. Até quando?» (fundador, 09:58: uma pauta só por vídeo): 9 falas, três promessas, 21,97 s em loop e 26,67 s com fecho, 0 créditos novos. Substitui a v1.
+- 23/12/2026, 10h30 · MC-EP13 v2 (fundador 10:12: sem aposta; deck, lista e adversários): o caminho de Ricardo Baptista, prévia sem voz 37,93 s. A v1 com aposta não se publica. Regra nova: TUBO só aposta a pedido.

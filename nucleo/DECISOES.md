@@ -2,6 +2,13 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 23/12/2026 (10:12 Lisboa) · TUBO: aposta só quando o fundador pede; torneio mostra deck, lista e adversários
+- **Fundador:** «Tire a aposta episódio de tubo só faz aposta se eu pedir e fique registrado e coloque o deck que ele jogou e a decisão list e quem ele enfrentou . Refine essa ideia» (projeto claude.ai «Binder_original»).
+- **Regra 1, aposta:** um episódio do TUBO só leva aposta, placar e «VOLTO DIA…» quando o fundador pede. Sem pedido, não se regista previsão nova. O bloqueio «episódio sem aposta verificável» do prompt mestre (08/12) deixa de valer. Quando ele pede, vale tudo como antes: registo em `oraculo/previsoes/registo.yaml` antes da voz e placar de `ciclo.py placar`.
+- **Regra 2, torneio:** um episódio sobre quem venceu um torneio mostra o deck, a lista e quem essa pessoa enfrentou. Se a lista desse dia não estiver publicada, diz-se isso e mostra-se no máximo uma lista anterior, com a data e o evento no ecrã; nunca se apresenta como a do torneio.
+- **Impacto:** `PROMPT_MESTRE_MONTAGEM.md` (nota no topo), `CONTEXTO.md` §0 e `PERFIL.md`. A lista no Reel volta a valer (como a 29/11) e a duração sobe até 45 s nesses casos. As previsões antigas continuam abertas e conferem-se na data.
+- **PR-RCQ-01** (MC-EP13 v1, registada a 22/12) retirada do registo e do calendário: nunca foi publicada. Fica no histórico do Git (commits bc1f072 e c562398).
+
 ## 23/12/2026 · MB-EP43: «Três regras morreram», fim em loop, sem A/B nem «Comenta aí»
 - **Fundador:** pacote fechado (roteiro, direção, vozes até 600 créditos, entrega em duas versões); o envio aprova a pauta, o roteiro e as exceções. `memoria.py pauta` → LIVRE.
 - **Exceções só deste episódio:** sem carta grande no quadro 0; sem pergunta A/B; sem «Comenta aí» no ecrã nem na voz; a versão A, a publicar, acaba em «O Burn morreu» e volta ao início (loop), sem o fecho do scanner, com a marca na TV. A versão B, de reserva, leva o fecho `comum/outro/outro_binder_916.mp4`.

@@ -2,6 +2,8 @@
 
 Herda `nucleo/CONSTITUICAO_EDITORIAL_BINDER_ORIGINALS.md`. Identidade, visual, trilha, estrutura do Reel e tipos de episódio: `oraculo/CONTEXTO.md` (autoridade). **Montagem desde 08/12/2026: `oraculo/PROMPT_MESTRE_MONTAGEM.md` (regra do fundador; prevalece; encaixe em `CONTEXTO.md` §0).**
 
+**Aposta só a pedido do fundador (23/12/2026, `nucleo/DECISOES.md`).** O parágrafo abaixo vale para os episódios em que ele a pede.
+
 **Ideia central (08/12/2026):** o TUBO não é jornal de Magic. É um oráculo arrogante que regista uma previsão pública, marca data para conferir, volta para prestar contas e paga quando erra. Cada episódio responde «o TUBO acertou, errou ou ainda vai pagar essa aposta?». Notícia sem aposta verificável não vira Reel principal (`BLOQUEIO: episódio sem aposta verificável do TUBO`). Pasta e scripts mantêm o nome antigo `oraculo/`; o nome público da série é **Meta em Curto**.
 
 - **Território:** competição. Torneios mais recentes e mais falados da comunidade mundial; decks, metagame, matchups, mulligan, sideboard, sequenciamento, decisões de jogo.
@@ -68,7 +70,7 @@ Desde 08/12/2026, antes destes: o QC de 15 pontos e o pacote de entrega de `PROM
 - [ ] Representação, desempenho e confronto não estão misturados.
 - [ ] Previsão marcada e registada em `previsoes/registo.yaml` (se houver).
 - [ ] Pré-release: ficha `pre-release/<CÓDIGO>_previsoes.md` com critério de avaliação em cada ID; linhas no histórico; nenhuma percentagem sem fonte, amostra, formato e período; grau de certeza sem %.
-- [ ] Aposta verificável do TUBO identificada (ID em `previsoes/registo.yaml`) e placar tirado de `ciclo.py placar`.
+- [ ] Só se o fundador pediu aposta (regra de 23/12/2026): aposta verificável do TUBO identificada (ID em `previsoes/registo.yaml`) e placar tirado de `ciclo.py placar`.
 - [ ] Nenhuma imagem de transmissão.
 - [ ] Ficha e `*_fontes.txt` em `oraculo/episodios/`.
 

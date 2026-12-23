@@ -1,5 +1,7 @@
 # Prompt mestre de montagem · TUBO / Meta em Curto (desde 08/12/2026)
 
+> **23/12/2026 (fundador, `nucleo/DECISOES.md`):** aposta, placar e «VOLTO DIA…» só entram quando o fundador pede. Sem pedido, o bloqueio «sem aposta verificável» não vale. Episódio de torneio mostra deck, lista e adversários (até 45 s).
+
 Texto do fundador, enviado a 08/12/2026 (00:28 UTC), copiado **sem edição**. É regra da série para todos os episódios novos do TUBO e prevalece sobre `oraculo/CONTEXTO.md` e `oraculo/PERFIL.md` onde os contradiz. O que ele substitui e como encaixa no motor e no ciclo de previsões está em `nucleo/DECISOES.md` (08/12/2026) e em `oraculo/CONTEXTO.md` §0. Episódios publicados ou aprovados não se reabrem.
 
 Placar acumulado: `python3 -I oraculo/previsoes/ciclo.py placar` (contado de `oraculo/previsoes/registo.yaml`, nunca escrito à mão).
