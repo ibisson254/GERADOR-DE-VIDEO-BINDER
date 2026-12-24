@@ -1,0 +1,1 @@
+Qual dos três você cometeu na última mesa? 1, 2 ou 3. (Quatro não vale, o Burn já sabe.)

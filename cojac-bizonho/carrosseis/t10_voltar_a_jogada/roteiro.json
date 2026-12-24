@@ -1,0 +1,97 @@
+{
+ "id": "T10",
+ "titulo": "Posso voltar a jogada?",
+ "estado": "EM ANÁLISE (24/12/2026)",
+ "quadros": [
+  {
+   "fundo": "azul",
+   "descricao": "Mesa vista do lugar do Cojac; Bizonho em plano próximo com cartas",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Posso voltar a jogada?",
+     "x": 0.5,
+     "alvo": [
+      0.487,
+      0.711
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "amarelo",
+   "descricao": "Cojac na mesa; Bizonho do outro lado",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Qual delas?",
+     "x": 0.36,
+     "alvo": [
+      0.25,
+      0.696
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "A de três turnos atrás.",
+     "x": 0.64,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "laranja",
+   "descricao": "Cojac de lado; Bizonho",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Já aconteceu tanta coisa.",
+     "x": 0.36,
+     "alvo": [
+      0.346,
+      0.696
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Por isso mesmo.",
+     "x": 0.64,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "verde",
+   "descricao": "Cojac de costas, a ir embora; Bizonho",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Eu também quero voltar uma.",
+     "x": 0.36,
+     "alvo": [
+      0.22,
+      0.86
+     ]
+    },
+    {
+     "quem": "C",
+     "texto": "A de sentar aqui.",
+     "x": 0.36,
+     "alvo": [
+      0.22,
+      0.86
+     ]
+    }
+   ],
+   "corpo": 64
+  }
+ ]
+}

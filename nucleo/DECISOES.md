@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 24/12/2026 (14:04 Lisboa) · Prompt mestre do montador: lote de 24/12 e corrida diária às 16:00
+- **Fundador:** mandou o «PROMPT MESTRE — CLAUDE MONTADOR BINDER ORIGINALS · EXECUÇÃO TOTAL» («Análise e se precisar de refine e depois execute») e, às 14:09, «Está liberado» para os pontos que esperavam por ele, entre eles o «Paga 1?», parecido com o MB-EP25.
+- **O quê:** nesta automação, as vozes fixas geram-se sem aprovação por episódio; o CTA do app vai na voz da personagem; a gravação real do scanner já existente serve quando não há uma da carta, declarada no registo. O Muse escreve o briefing às 15:00 e revê às 19:30; o Claude monta às 16:00 o episódio do dia seguinte e entrega só em `02_prontos-revisao/`.
+- **Estado no registo (leitura do Claude):** estes episódios ficam EM PRODUÇÃO até o post sair, apesar da regra de 28/11 («vozes autorizadas = publicado»), porque o prompt proíbe simular entrega.
+- **Impacto:** só a automação e o lote. Fora dela, as regras de vozes e de CTA não mudam. O Claude nunca publica, agenda, apaga ou edita o manifesto.
+
 ## 24/12/2026 (09:23 Lisboa) · MB-ESP08 v2 e v3: booster real e o Burn a pedir para seguir, salvar, compartilhar e baixar
 - **Fundador:** «Coloque imagem real de booster» (quatro imagens enviadas) e «quero que você coloque uma chamada no final do vídeo para baixar o Binder. Seguir também. Seguir, compartilhar e baixar o Binder.»
 - **O quê:** a imagem oficial do Play Booster de Reality Fracture substitui o desenho no vídeo e na capa. A v2 tinha três botões depois do fecho; ficou substituída.

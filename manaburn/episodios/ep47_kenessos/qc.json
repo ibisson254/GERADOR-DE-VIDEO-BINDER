@@ -1,0 +1,63 @@
+{
+  "video": "ManaBurn_Ep47_Kenessos_916.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 29.0,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 29.0,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 29.0,
+    "mb": 8.8
+  },
+  "duracao_sem_fecho": 25.13,
+  "lufs": -14.1,
+  "pico_dbtp": -2.9,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      24.83,
+      25.17
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 2.96,
+    "inicio_s": 25.13
+  },
+  "cortes_s": [
+    6.8,
+    8.47,
+    12.23,
+    14.8,
+    18.57,
+    19.93,
+    19.97,
+    22.37,
+    24.63
+  ],
+  "quadros_na_folha": 29,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

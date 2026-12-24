@@ -1,0 +1,100 @@
+{
+ "schema": 2,
+ "versao": "MB-EP47 · Kenessos (24/12/2026): de US$ 8 a US$ 37,94",
+ "chamada": "por um tritão?!",
+ "comeca": "B",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "US$ 37,94. Por um *tritão*?!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Kenessos. No fim de outubro, custava *oito*."
+  },
+  {
+   "quem": "B",
+   "tags": "[sarcastic]",
+   "legenda": "E o que ele faz, *imprime dinheiro*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Olha o topo do deck. Se for *monstro do mar*, entra direto em jogo."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Esse aqui custa *oito*! Entrou por *quatro*?!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "E ele só saiu numa coleção. *Jumpstart 2022*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Então vem no *precon novo*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Na lista que vazou, *não*. É rumor."
+  },
+  {
+   "quem": "B",
+   "tags": "[defeated]",
+   "legenda": "Eu troquei o meu por um *refrigerante*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia as suas no BINDER *antes de trocar*."
+  }
+ ],
+ "gap": [
+  0,
+  0.05,
+  0.02,
+  0.02,
+  0.05,
+  0.05,
+  0.02,
+  0.02,
+  0.1,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.2,
+ "tempo": {
+  "B": 1.08,
+  "M": 1.08
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

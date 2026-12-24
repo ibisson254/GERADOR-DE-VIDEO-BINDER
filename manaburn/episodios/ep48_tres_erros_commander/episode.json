@@ -1,0 +1,94 @@
+{
+ "schema": 2,
+ "versao": "MB-EP48 · 3 erros que você comete em todo Commander (24/12/2026)",
+ "chamada": "3 erros",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Três erros* que você comete em todo Commander."
+  },
+  {
+   "quem": "B",
+   "tags": "[confident]",
+   "legenda": "Eu não erro."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Um. *Sol Ring, um terreno*, e você ficou com a mão."
+  },
+  {
+   "quem": "B",
+   "tags": "[hopeful]",
+   "legenda": "O segundo terreno *vem*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Dois. Baixou a mão inteira. *Wrath of God*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "Eram *doze* bichos!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Três. *Phyrexian Arena*. Você só lembrou de comprar no combate."
+  },
+  {
+   "quem": "B",
+   "tags": "[sarcastic]",
+   "legenda": "Quatro. *Jogar comigo*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia no BINDER. A coleção, pelo menos, *fica certa*."
+  }
+ ],
+ "gap": [
+  0,
+  0.02,
+  0.05,
+  0.02,
+  0.15,
+  0.02,
+  0.1,
+  0.05,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.2,
+ "tempo": {
+  "B": 1.08,
+  "M": 1.08
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

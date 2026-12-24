@@ -1,0 +1,23 @@
+{
+ "schema": 2,
+ "versao": "MB-EP45 · 7 elfos. 64 de dano a mais. (24/12/2026): Craterhoof Behemoth",
+ "chamada": "sete elfos e 64 de dano a mais",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Sete elfos.* Sessenta e quatro de dano *a mais*."},
+  {"quem": "B", "tags": "[sarcastic]", "legenda": "Isso aí é um exército de *palito*."},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Até entrar o *Craterhoof*. Oito criaturas, todo mundo ganha *mais oito, mais oito*.", "tts": "Até entrar o Crêiter-húf. Oito criaturas, todo mundo ganha mais oito, mais oito."},
+  {"quem": "B", "tags": "[excited]", "legenda": "Sete vezes oito… *cinquenta e seis*. Mais oito dele…"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Setenta e seis* de poder com atropelar. A mesa *acabou*."},
+  {"quem": "B", "tags": "[excited]", "legenda": "Escaneia a sua e vê quanto ela vale *na coleção*."}
+ ],
+ "gap": [0, -0.02, 0, 0, 0, 0],
+ "ins": [],
+ "respiro_max": 0.12,
+ "tempo": {"B": 1.12, "M": 1.15},
+ "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+ "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+ "outro": {"scanner": 0, "hold": 2.75},
+ "music": {"file": "musica.mp3", "body_start": 77.2, "slam_src": 126.3, "stop_len": 0.9, "snap": false}
+}
