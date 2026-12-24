@@ -20,6 +20,8 @@ poe(em(9, 'desembrulha') + .08, sfx.shuffle(SR, .45), 1.1); poe(em(9, 'desembrul
 for k, v in (('Beto', .8), ('Lu,', .8)): poe(em(10, k), sfx.click(SR), v)
 poe(em(10, 'A minha'), sfx.pop(SR), 1.4); poe(em(10, 'A minha') + .02, sfx.thump(SR), .9)
 poe(em(12, 'A:'), sfx.pop(SR), .8); poe(em(12, 'B:'), sfx.pop(SR), .8)
+import cta_final as cta                                               # chamada final: um som por botão
+for k, t in enumerate(cta.ENTRA): poe(D['T_SLAM'] + .52 + cta.CORTE + t, sfx.pop(SR), .55 + .15 * k)
 x /= max(1, np.abs(x).max() * 1.02)
 with wave.open('_mix_sons.wav', 'wb') as o: o.setnchannels(2); o.setsampwidth(2); o.setframerate(SR); o.writeframes((x * 32767).astype('<i2').tobytes())
 g = 0.0

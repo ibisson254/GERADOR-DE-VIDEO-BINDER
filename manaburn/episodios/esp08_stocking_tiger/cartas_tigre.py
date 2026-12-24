@@ -1,8 +1,8 @@
 """MB-ESP08 · imagens do episódio. Cartas: PNG oficiais do Scryfall, sem alterar arte nem texto; o destaque é só o resto da caixa de texto escurecido.
-O booster e a meia são desenho próprio, genérico, no traço da sala (não imitam embalagem oficial).
-Uso, na pasta do kit:  python3 -I cartas_tigre.py   (lê cards/src/{tiger,golem}.png, escreve cards/)"""
+O booster é a imagem oficial do Play Booster de Reality Fracture enviada pelo fundador (24/12/2026), só recortada; a meia é desenho próprio.
+Uso, na pasta do kit:  python3 -I cartas_tigre.py   (lê cards/src/{tiger,golem,booster}.png, escreve cards/)"""
 import pathlib
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
 SRC, OUT = pathlib.Path('cards/src'), pathlib.Path('cards'); W, H = 744, 1040
 f = TTFont('node_modules/geist/dist/fonts/geist-sans/Geist-Bold.woff2'); f.flavor = None; f.save('/tmp/Geist.ttf')
@@ -25,3 +25,9 @@ def tv(nome, forte):                                                  # pergunta
         d.text((x + 176, 150), l, font=F(190), fill='white', anchor='mm'); d.text((x + 176, 850), s, font=F(72), fill='white', anchor='mm')
     t.save(OUT / f'{nome}.png')
 tv('tv_a', 0); tv('tv_b', 1)
+# booster: inteiro, e partido por um rasgão em ziguezague logo abaixo da solda de cima (mesma tela nas três imagens)
+b = Image.open(SRC / 'booster.png').convert('RGBA'); b = b.convert('RGBa').resize((700, 1282), Image.LANCZOS).convert('RGBA'); b.save(OUT / 'booster.png')
+zig = [(i * 25, 128 + (-13 if i % 2 else 13)) for i in range(29)]
+m = Image.new('L', b.size, 0); ImageDraw.Draw(m).polygon([(0, 0)] + zig + [(700, 0)], fill=255)
+for nome, masc in (('booster_topo', m), ('booster_corpo', m.point(lambda v: 255 - v))):
+    o = b.copy(); o.putalpha(ImageChops.multiply(b.getchannel('A'), masc)); o.save(OUT / f'{nome}.png')

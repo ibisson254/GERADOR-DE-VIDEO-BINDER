@@ -21,11 +21,11 @@
 - Proposta de valor: rir de um jogador capaz de atacar a própria avó por um booster, e lembrar-se de um amigo assim.
 - Objetivo: partilhas e respostas à pergunta A/B.
 - Ângulos comparados: (a) «a carta que dá booster» (curiosidade; fraca em história); (b) **escolhido**: Burn ganhou meia, e o tigre do booster também é uma meia. Supera o outro porque liga a frustração, a carta e a piada final numa só história, com a prova na própria arte.
-- Duração: 38,38 s + fecho de 3,87 s = 42,24 s (prévia: 41,93 s); a história não precisa de mais.
+- Duração (v2): 38,38 s + fecho e chamada final de 6,40 s = 44,78 s; a história não precisa de mais.
 
 ## Gancho visual (7 campos, definido antes do roteiro)
 1. Quadro 0: a carta inteira em cima de um booster lacrado, «UM TIGRE COM UM BOOSTER!».
-2. Objeto: Stocking Tiger (PNG oficial); booster em desenho próprio, porque a arte da carta não mostra um.
+2. Objeto: Stocking Tiger (PNG oficial); booster real (Play Booster de Reality Fracture, imagem do fundador), porque a arte da carta não mostra um.
 3. Ação: a carta cai com tremor; aos ~1 s o booster sai mais de baixo dela.
 4. Som: pancada e pop da biblioteca (`sfx.py`).
 5. Até 3 s: há um booster debaixo do tigre e o Burn ganhou meia.
@@ -77,18 +77,20 @@ Escalada: desejo (1–4) → descoberta da condição (5–10) → consequência
 ## Produção
 - `cartas_tigre.py` → `aura_quadros.py cards/aura 90 15 incolor=cards/tiger.png:13` → `previa_sem_voz.py` → `sons_tigre.py` → `render.py` → `juntar_fecho.py`. Fontes em `cards/src/`: `tiger` (HHO 13), `golem` (DRK 99), PNG do Scryfall.
 - Final: `processar_vozes.py` → `sons_tigre.py` → `render.py` → `juntar_fecho.py`. Cortes em `cortes_falas.json`, tempos por palavra em `palavras.json` → `DATA.m`.
+- v2 (pedidos do fundador, 24/12/2026 09:23 Lisboa): «Coloque imagem real de booster» e «Seguir, compartilhar e baixar o Binder» no fim. Das quatro imagens enviadas usou-se a de Reality Fracture (a mais nítida, com fundo transparente e do universo de Magic); Star Trek (duas) e Sexta Edição ficam de reserva. Chamada final em `cta_final.py`: fecho oficial até 3,5 s e três botões, 2,9 s, sem voz. Mesmas vozes, 0 créditos.
 - Vozes: 469 créditos (Burn 272, Mana 197), uma geração por personagem, eleven_v4. `faixas_elevenlabs.txt`.
 - Conferência da voz: Whisper small local (grátis), 14 falas com o texto certo. Três palavras lidas de outra forma, a ouvir: «Lê a carta» (leu «Leia a carta»), «Lu» (leu «Lou») e «vó» (leu «avó», falas 11 e 12). O tom não se confere por transcrição.
 
-## Controlo de qualidade (versão final; `qc.json`)
-- `qc_video.py --frente manaburn`: sem problemas mensuráveis. 1080×1920, 30 fps, 42,24 s, −14,0 LUFS, pico −2,5 dBTP, fecho presente a partir de 38,4 s.
-- `bordas.py`: OK (542 quadros de TV). `check_quadro.py`: todas as trocas do Conde caem num corte.
+## Controlo de qualidade (v2; `qc.json`)
+- `qc_video.py`: 1080×1920, 30 fps, 44,78 s, −14,1 LUFS, pico −2,5 dBTP.
+- O `qc_video.py` dá P0 «fecho ausente» e P1 «quadros pretos»: só procura o fecho nos últimos 3,87 s, e aqui a chamada final vem depois dele. Medido à parte: os 105 primeiros quadros do fecho oficial estão intactos a partir de 38,4 s (diferença média 0,08). Os quadros quase pretos são do próprio fecho.
+- `bordas.py`: OK. `check_quadro.py`: todas as trocas do Conde caem num corte.
 - Maiores intervalos entre cortes: falas 11 (4,5 s) e 13 (4,6 s). Dentro deles os cartazes trocam aos 26,8, 28,1 e 29,1 s e aos 33,0 e 35,0 s; nenhum trecho passa de 3 s sem mudança.
 - A olho (folha de contacto e 15 quadros): cartazes, legendas e destaques no instante da palavra, carta sem nada por cima do texto.
 - Avisos de ficheiro em falta no preview: `lote.js` (opcional) e `cards/google_play.png` (fecho antigo do kit). Sem efeito no vídeo.
 
 ## Ficheiros (não se versionam; pasta `/mnt/project-files/manaburn/esp08/`)
-- Vídeo final: `MB_ESP08_FINAL.mp4` (a prévia `MB_ESP08_PREVIA_SEM_VOZ.mp4` fica como histórico)
+- Vídeo final: `MB_ESP08_FINAL_v2.mp4` (a v1 `MB_ESP08_FINAL.mp4`, com booster desenhado e sem chamada, e a prévia `MB_ESP08_PREVIA_SEM_VOZ.mp4` ficam como histórico)
 - Capa: `MB_ESP08_CAPA.png` (também nesta pasta, com o recorte 3:4)
 
 ## Pendências
@@ -109,7 +111,7 @@ Encerramento: ainda não (falta a aprovação da versão exata e o post).
 - Vídeo final e capa: /mnt/project-files/manaburn/esp08/ (vídeo não versionado)
 
 Decisões tomadas nesta sessão:
-- Nenhuma regra nova (nucleo/DECISOES.md sem alterações)
+- Chamada final depois do fecho, exceção só deste episódio (registada em nucleo/DECISOES.md: sim)
 
 Documentos consultados:
 - AGENTS.md, STATUS.md, nucleo/SHOWRUNNER.md, nucleo/DECISOES.md, manaburn/PERFIL.md, manaburn/LEIA-ME.md, padroes/sofa/, comum/REGISTRO_EDITORIAL.md, comum/easter_eggs.md, fichas MB-EP43 e MB-EP44
@@ -124,5 +126,5 @@ Tarefas pendentes:
 - ouvir, aprovar a versão exata e publicar até 25/12 · depende do fundador
 - registo → PUBLICADO e métricas · depende do agente, depois do post
 
-Próximo passo concreto: o fundador ouve «Lê a carta», «Lu» e «vó» em `MB_ESP08_FINAL.mp4` e aprova.
+Próximo passo concreto: o fundador ouve «Lê a carta», «Lu» e «vó» em `MB_ESP08_FINAL_v2.mp4` e aprova.
 ```

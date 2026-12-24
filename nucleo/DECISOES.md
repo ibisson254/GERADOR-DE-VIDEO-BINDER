@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 24/12/2026 (09:23 Lisboa) · MB-ESP08 v2: booster real e chamada final para seguir, compartilhar e baixar
+- **Fundador:** «Coloque imagem real de booster» (quatro imagens enviadas) e «quero que você coloque uma chamada no final do vídeo para baixar o Binder. Seguir também. Seguir, compartilhar e baixar o Binder.»
+- **O quê:** a imagem oficial do Play Booster de Reality Fracture substitui o desenho no vídeo e na capa. Depois do fecho oficial do scanner (intacto até 3,5 s), 2,9 s com três botões: «Siga @binder_vision», «Compartilhe com um amigo», «Baixe o BINDER Vision». Só texto no ecrã.
+- **QC:** o `qc_video.py` procura o fecho nos últimos 3,87 s e por isso acusa «ausente»; a presença foi medida à parte (ficha).
+- **Impacto:** só o MB-ESP08. Para passar a regra da série, o fundador tem de o dizer.
+
 ## 23/12/2026 (17:08 Lisboa) · MB-EP43 v3: logótipo oficial de Star Wars na fala 1 e obituário novo
 - **Fundador:** ordem de revisão 3.1 (v2 → v3). «vou enviei logo oficial da star wars para que ele falar tenha o feedback visual». Sobre o obituário: «tem que ter um designer melhor do que só essas cruzes pretas».
 - **Exceção só do MB-EP43:** o logótipo oficial, no ficheiro enviado pelo fundador e sem alterações, aparece na fala 1, na placa e na TV SAL (as duas a preto, porque o ficheiro veio com fundo preto; escolha do fundador, 17:25), com «STAR WARS © & ™ Lucasfilm Ltd.». Revoga, só neste episódio, a parte «nada de logótipo» da entrada de 23/12 abaixo.

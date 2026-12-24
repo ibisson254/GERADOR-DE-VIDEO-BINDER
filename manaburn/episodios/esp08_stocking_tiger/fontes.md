@@ -15,4 +15,4 @@
 
 Rulings: nenhuma no Scryfall nem no mtg.wtf a 24/12/2026. O vídeo não afirma nada além do texto (quem paga o booster, o que acontece se o tigre sair de jogo e afins ficam de fora).
 
-Imagens: PNG oficiais do Scryfall, © Wizards of the Coast, sem alterar arte nem texto (o destaque escurece o resto da caixa). O booster, a meia e os versos das cartas são desenho próprio e genérico: a arte da carta **não** mostra um booster.
+Imagens: PNG oficiais do Scryfall, © Wizards of the Coast, sem alterar arte nem texto (o destaque escurece o resto da caixa). O booster é a imagem oficial do Play Booster de Reality Fracture, enviada pelo fundador a 24/12/2026 (`booster_reality_fracture.png`), só recortada e «rasgada»; é um exemplo, porque a carta não diz qual booster e a arte dela **não** mostra um. A meia e os versos das cartas são desenho próprio.

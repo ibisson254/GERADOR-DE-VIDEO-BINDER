@@ -1,21 +1,21 @@
 {
-  "video": "MB_ESP08_FINAL.mp4",
+  "video": "MB_ESP08_FINAL_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 42.266667,
+    "dur": 44.8,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 42.266667,
+    "vdur": 44.8,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 42.243,
-    "mb": 15.6
+    "adur": 44.776,
+    "mb": 16.0
   },
-  "duracao_sem_fecho": 38.4,
-  "lufs": -14.0,
+  "duracao_sem_fecho": 44.8,
+  "lufs": -14.1,
   "pico_dbtp": -2.5,
   "alvo_audio": {
     "lufs": -14.0,
@@ -35,9 +35,9 @@
   ],
   "fecho": {
     "exigido": true,
-    "presente": true,
-    "diferenca_media": 0.07,
-    "inicio_s": 38.4
+    "presente": false,
+    "diferenca_media": 21.49,
+    "inicio_s": 40.43
   },
   "cortes_s": [
     2.5,
@@ -61,8 +61,17 @@
     36.6,
     37.9
   ],
-  "quadros_na_folha": 42,
-  "problemas": [],
+  "quadros_na_folha": 45,
+  "problemas": [
+    [
+      "P0",
+      "fecho do scanner não encontrado no fim (diferença média 21.49)"
+    ],
+    [
+      "P1",
+      "quadros pretos no corpo: 38.1–38.43 s, 39.93–40.4 s"
+    ]
+  ],
   "zona_segura_aprox_px": {
     "topo": 220,
     "base": 380,

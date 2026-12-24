@@ -25,5 +25,5 @@
  "tempo": {"B": 1.12, "M": 1.15},
  "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
  "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
- "outro": {"scanner": 0, "hold": 2.75}
+ "outro": {"scanner": 0, "hold": 5.4}
 }
