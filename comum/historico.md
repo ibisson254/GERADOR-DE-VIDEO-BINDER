@@ -264,3 +264,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 23/12/2026 · MB-EP44 «A carta que manda comer a ficha» (pacote do fundador 16:08 UTC): Feldon's Candy Cane, factos confirmados, prévia sem voz 55,37 s, capa e textos. EM ANÁLISE, vozes por autorizar.
 - 24/12/2026 · MB-EP44 com vozes (autorizadas pelo fundador às 00:10, 616 créditos): vídeo final 56,00 s com fecho, QC sem problemas. PUBLICADO pela regra de 28/11; falta a aprovação da versão exata e o post.
 - 24/12/2026 · MB-ESP08 «O melhor presente de Natal de Magic» (pedido do fundador 00:10 UTC): Stocking Tiger, factos confirmados, roteiro de 14 falas, prévia sem voz, capa e textos. EM ANÁLISE, roteiro e vozes por autorizar.
+- 24/12/2026 · MB-ESP08 com vozes (autorizadas pelo fundador às 01:00, 469 créditos): vídeo final 42,24 s com fecho, QC sem problemas. EM PRODUÇÃO; falta a aprovação da versão exata e o post.

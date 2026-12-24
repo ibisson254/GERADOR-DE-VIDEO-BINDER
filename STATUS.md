@@ -6,7 +6,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**MB-ESP08 «O melhor presente de Natal de Magic» (especial de Natal, Mana & Burn · Sofá; pedido do fundador 24/12/2026 00:10 UTC)**: Stocking Tiger, promo Happy Holidays 2013; o booster só abre com dano de combate a um jogador e o Burn escolhe a avó. Prévia sem voz com fecho, capa e textos em `/mnt/project-files/manaburn/esp08/`. **Falta o fundador aprovar o roteiro e autorizar as vozes (~470 créditos); publicar até 25/12.** Ficha: `manaburn/episodios/esp08_stocking_tiger/ficha.md`.
+**MB-ESP08 «O melhor presente de Natal de Magic» (especial de Natal, Mana & Burn · Sofá; pedido do fundador 24/12/2026 00:10 UTC)**: Stocking Tiger, promo Happy Holidays 2013; o booster só abre com dano de combate a um jogador e o Burn escolhe a avó. Vídeo final com voz 42,24 s com fecho (469 créditos), QC sem problemas, capa e textos em `/mnt/project-files/manaburn/esp08/`. **Falta o fundador ouvir «Lê a carta», «Lu» e «vó», aprovar a versão exata e publicar até 25/12.** Ficha: `manaburn/episodios/esp08_stocking_tiger/ficha.md`.
 
 **MB-EP44 «A carta que manda comer a ficha» (Mana & Burn · Sofá; pacote do fundador 23/12/2026 16:08 UTC)**: Feldon's Candy Cane, promo Holiday 2026; 14 falas sem alterações, factos confirmados. Vídeo final com voz 56,00 s com fecho (616 créditos → PUBLICADO pela regra de 28/11), QC sem problemas, capa e textos em `/mnt/project-files/manaburn/ep44/`. **Falta o fundador ouvir «e só um docinho», «comi a ficha», «comendo-a» e «Commander», aprovar a versão exata e publicar.** Leitura a 48 h e 7 dias. Ficha: `manaburn/episodios/ep44_come_a_ficha/ficha.md`.
 

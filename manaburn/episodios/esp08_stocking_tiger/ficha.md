@@ -3,9 +3,10 @@
 ## Identificação
 - ID editorial: MB-ESP08
 - Formato: especial de Natal associado a Mana & Burn · Sofá (14 falas, Burn abre, A/B, «Comenta aí.», fecho do scanner).
-- Estado no registo: EM ANÁLISE. Prévia sem voz pronta; roteiro e vozes por aprovar.
+- Estado no registo: EM PRODUÇÃO. Vídeo final com voz pronto; ainda não foi publicado.
 - Pedido: prompt de produção do fundador (24/12/2026 00:10 UTC).
-- Aprovação final: pendente.
+- Aprovação do roteiro e das vozes: fundador, 24/12/2026 01:00 (Lisboa), cartão «Aprovar e gerar as vozes».
+- Aprovação da versão exata: pendente.
 
 ## Classificação
 - Frente: Mana & Burn. Classe: carta curiosa / sazonal. Complexidade: média. Estratégia: verificação rápida.
@@ -20,7 +21,7 @@
 - Proposta de valor: rir de um jogador capaz de atacar a própria avó por um booster, e lembrar-se de um amigo assim.
 - Objetivo: partilhas e respostas à pergunta A/B.
 - Ângulos comparados: (a) «a carta que dá booster» (curiosidade; fraca em história); (b) **escolhido**: Burn ganhou meia, e o tigre do booster também é uma meia. Supera o outro porque liga a frustração, a carta e a piada final numa só história, com a prova na própria arte.
-- Duração (prévia): 38,06 s + fecho de 3,87 s = 41,93 s; com vozes muda um pouco; a história não precisa de mais.
+- Duração: 38,38 s + fecho de 3,87 s = 42,24 s (prévia: 41,93 s); a história não precisa de mais.
 
 ## Gancho visual (7 campos, definido antes do roteiro)
 1. Quadro 0: a carta inteira em cima de um booster lacrado, «UM TIGRE COM UM BOOSTER!».
@@ -75,37 +76,37 @@ Escalada: desejo (1–4) → descoberta da condição (5–10) → consequência
 
 ## Produção
 - `cartas_tigre.py` → `aura_quadros.py cards/aura 90 15 incolor=cards/tiger.png:13` → `previa_sem_voz.py` → `sons_tigre.py` → `render.py` → `juntar_fecho.py`. Fontes em `cards/src/`: `tiger` (HHO 13), `golem` (DRK 99), PNG do Scryfall.
-- Com vozes: gravar os tempos reais em `DATA.m['fala:palavra']`; `episode.js` e `sons_tigre.py` já os leem.
-- Vozes: por autorizar, ~470 créditos (938 caracteres; Burn 544, Mana 394), uma geração por personagem. `faixas_elevenlabs.txt`.
+- Final: `processar_vozes.py` → `sons_tigre.py` → `render.py` → `juntar_fecho.py`. Cortes em `cortes_falas.json`, tempos por palavra em `palavras.json` → `DATA.m`.
+- Vozes: 469 créditos (Burn 272, Mana 197), uma geração por personagem, eleven_v4. `faixas_elevenlabs.txt`.
+- Conferência da voz: Whisper small local (grátis), 14 falas com o texto certo. Três palavras lidas de outra forma, a ouvir: «Lê a carta» (leu «Leia a carta»), «Lu» (leu «Lou») e «vó» (leu «avó», falas 11 e 12). O tom não se confere por transcrição.
 
-## Controlo de qualidade (prévia; `qc.json`)
-- `qc_video.py --frente manaburn`: sem problemas mensuráveis. 1080×1920, 30 fps, 41,93 s, −14,5 LUFS, pico −2,2 dBTP, fecho presente a partir de 38,07 s. Loudness a 0,5 do alvo, dentro da tolerância; medir de novo com vozes.
-- `bordas.py`: OK (571 quadros de TV). `check_quadro.py`: todas as trocas do Conde caem num corte.
-- Maior intervalo entre cortes detetados: 3,1 s (33,2–36,3 s, fala 13). Conferido a olho: dentro dele entram o cartaz B, o destaque do Coal Golem e a legenda nova, por isso nenhum trecho fica mais de 3 s sem mudança.
-- A olho (folha de contacto e quadros ampliados): destaques «combat damage» e «to a player» alinhados; carta sem nada por cima do texto; cartazes dentro da caixa.
-- Por conferir só com vozes: pronúncia, sincronia por palavra, mistura.
-- Avisos de ficheiro em falta no preview: `lote.js` (opcional) e `cards/google_play.png` (só do fecho antigo do kit, cortado pelo fecho do scanner). Sem efeito no vídeo.
+## Controlo de qualidade (versão final; `qc.json`)
+- `qc_video.py --frente manaburn`: sem problemas mensuráveis. 1080×1920, 30 fps, 42,24 s, −14,0 LUFS, pico −2,5 dBTP, fecho presente a partir de 38,4 s.
+- `bordas.py`: OK (542 quadros de TV). `check_quadro.py`: todas as trocas do Conde caem num corte.
+- Maiores intervalos entre cortes: falas 11 (4,5 s) e 13 (4,6 s). Dentro deles os cartazes trocam aos 26,8, 28,1 e 29,1 s e aos 33,0 e 35,0 s; nenhum trecho passa de 3 s sem mudança.
+- A olho (folha de contacto e 15 quadros): cartazes, legendas e destaques no instante da palavra, carta sem nada por cima do texto.
+- Avisos de ficheiro em falta no preview: `lote.js` (opcional) e `cards/google_play.png` (fecho antigo do kit). Sem efeito no vídeo.
 
 ## Ficheiros (não se versionam; pasta `/mnt/project-files/manaburn/esp08/`)
-- Vídeo (prévia sem voz): `MB_ESP08_PREVIA_SEM_VOZ.mp4`
+- Vídeo final: `MB_ESP08_FINAL.mp4` (a prévia `MB_ESP08_PREVIA_SEM_VOZ.mp4` fica como histórico)
 - Capa: `MB_ESP08_CAPA.png` (também nesta pasta, com o recorte 3:4)
 
 ## Pendências
-- Fundador: aprovar o roteiro e autorizar as vozes (~470 créditos).
-- Depois: vozes, tempos por palavra, render final, QC, aprovação da versão exata e publicação até 25/12.
+- Fundador: ouvir e aprovar a versão exata; publicar até 25/12.
+- Depois do post: passar o registo a PUBLICADO (`eventos.py vozes`) e ler métricas a 48 h e 7 dias.
 
 ## Handoff
 ```
 HANDOFF · 24/12/2026 · Claude
-Repositório: ibisson254/GERADOR-DE-VIDEO-BINDER · branch manaburn/esp08-stocking-tiger (com a main d159041 já junta) · último commit: ver `git log` da branch
+Repositório: ibisson254/GERADOR-DE-VIDEO-BINDER · branch main · último commit: ver `git log`
 
-Objetivo atual: publicar o MB-ESP08 até 25/12, depois de roteiro e vozes aprovados.
+Objetivo atual: publicar o MB-ESP08 até 25/12, depois de aprovada a versão exata.
 
 Conteúdos tocados (comum/REGISTRO_EDITORIAL.md):
-- MB-ESP08 · (novo) → EM ANÁLISE
+- MB-ESP08 · (novo) → EM ANÁLISE → EM PRODUÇÃO
 
-Encerramento: não se aplica (sem vozes, sem versão final).
-- Prévia e capa: /mnt/project-files/manaburn/esp08/ (vídeo não versionado)
+Encerramento: ainda não (falta a aprovação da versão exata e o post).
+- Vídeo final e capa: /mnt/project-files/manaburn/esp08/ (vídeo não versionado)
 
 Decisões tomadas nesta sessão:
 - Nenhuma regra nova (nucleo/DECISOES.md sem alterações)
@@ -120,9 +121,8 @@ Alterações realizadas:
 Insights (domingo): não se aplica
 
 Tarefas pendentes:
-- aprovar roteiro e autorizar vozes (~470 créditos) · depende do fundador
-- vozes, tempos por palavra, render final, QC, junção à main · depende do agente
-- aprovar a versão exata e publicar até 25/12 · depende do fundador
+- ouvir, aprovar a versão exata e publicar até 25/12 · depende do fundador
+- registo → PUBLICADO e métricas · depende do agente, depois do post
 
-Próximo passo concreto: com a autorização, gerar as duas faixas de `faixas_elevenlabs.txt` (uma geração por personagem) e gravar os tempos em `DATA.m`.
+Próximo passo concreto: o fundador ouve «Lê a carta», «Lu» e «vó» em `MB_ESP08_FINAL.mp4` e aprova.
 ```
