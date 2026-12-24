@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP70 · Ele leiloou a mesa inteira (lote de janeiro, 24/12/2026)",
+ "chamada": "Ele leiloou a mesa inteira",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Sete de mana. E a mesa virou *leilão*."
+  },
+  {
+   "quem": "B",
+   "tags": "[auctioneer]",
+   "legenda": "Quem dá *mais*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Thieves' Auction*. Tudo que está na mesa *vai pro meio*."
+  },
+  {
+   "quem": "B",
+   "tags": "[worried]",
+   "legenda": "O meu comandante *também*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele escolheu primeiro. Pegou *o seu comandante*."
+  },
+  {
+   "quem": "B",
+   "tags": "[defeated]",
+   "legenda": "E eu peguei *uma floresta*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Virada*."
+  },
+  {
+   "quem": "B",
+   "tags": "[angry]",
+   "legenda": "Eu quero *a minha mesa* de volta!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *eu saio da mesa*. B, *eu jogo essa carta*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Eu jogo. *E escolho rindo*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Sabe o que é seu? Escaneia *no BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

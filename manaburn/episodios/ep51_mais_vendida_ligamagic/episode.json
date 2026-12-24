@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "versao": "MB-EP51 · A carta mais vendida de 2026 na LigaMagic (26/12/2026) · v2, design publicado",
- "chamada": "A carta mais vendida",
+ "versao": "MB-EP51 · A comum mais vendida de 2026 na LigaMagic (26/12/2026) · v3, gancho por raridade e Moonshadow em grande",
+ "chamada": "A comum mais vendida",
  "comeca": "M",
  "ordem_livre": true,
  "fala_fecho": true,
@@ -9,22 +9,7 @@
   {
    "quem": "M",
    "tags": "[deadpan]",
-   "legenda": "A carta mais vendida de 2026 na LigaMagic não é *mítica*."
-  },
-  {
-   "quem": "B",
-   "tags": "[confident]",
-   "legenda": "Então é *rara cara*."
-  },
-  {
-   "quem": "M",
-   "tags": "[deadpan]",
-   "legenda": "É *comum*."
-  },
-  {
-   "quem": "M",
-   "tags": "[deadpan]",
-   "legenda": "Comum número um: *Sneaky Snacker*."
+   "legenda": "A comum mais vendida de 2026 na LigaMagic: *Sneaky Snacker*."
   },
   {
    "quem": "B",
@@ -84,9 +69,6 @@
  ],
  "gap": [
   0,
-  0.0,
-  0.03,
-  0.03,
   0,
   0.03,
   0,

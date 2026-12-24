@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP62 · A loja está dando um Sol Ring (lote de janeiro, 24/12/2026)",
+ "chamada": "A loja está dando um Sol Ring",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A loja está dando *um Sol Ring*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "De graça? *Fui*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "De graça. Se você gastar *cinquenta dólares* em produto selado."
+  },
+  {
+   "quem": "B",
+   "tags": "[proud]",
+   "legenda": "Olha quanto eu *economizei*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Um por pessoa*. Enquanto durar o estoque."
+  },
+  {
+   "quem": "B",
+   "tags": "[sneaky]",
+   "legenda": "E se eu voltar *de bigode*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O vendedor *conhece você*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Então eu levo *você*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *compro e pego*. B, *levo um amigo*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Dois amigos. *Dois anéis*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Abriu os boosters? Escaneia tudo *no BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

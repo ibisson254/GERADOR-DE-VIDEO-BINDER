@@ -6,3 +6,10 @@ Montaram os MB-EP52 a EP61, as capas, as caixas de perguntas e os registos, a 24
 - `prompts.py`: textos para as vozes. `vozes.py`: põe os takes escolhidos nos kits. `fila.py`: render, QC, fecho e versão do Drive.
 - `capas.py`, `caixas.py`: capa e Story da caixa de perguntas do Mana & Burn. `caixa_tira.py`: a mesma caixa para o Cojac & Bizonho. `compor_jan.py`, com `lib.py` e `pecas.py`: quadros das tirinhas T11 e T12.
 - `dados.py`, `regs.py`: dados e texto dos registos.
+
+## Terceiro lote (24/12/2026 22:44)
+
+MB-EP62 a EP70, com os mesmos `J.py`, `vozes.py`, `fila.py`, `capas.py` e `caixas.py`.
+
+- `e3.py`: roteiro, cenas e sons. `pega.py`: descarrega as vozes do ElevenLabs. `dados3.py`, `regs3.py`: dados e texto dos registos, já com evidência, hipótese e métrica.
+- `compor_l3.py`: quadros das tirinhas T13 a T16. Os Stories estão em `conde/` e `oraculo/episodios/stories_2027-01/` (`conde_l3.py`, `tubo_l3.py`).

@@ -1,0 +1,87 @@
+{
+ "id": "T13",
+ "titulo": "Sleeves novos",
+ "estado": "EM ANÁLISE (24/12/2026)",
+ "quadros": [
+  {
+   "fundo": "amarelo",
+   "descricao": "Bizonho de perto, com cartas na mão",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Comprei sleeves novos pro deck.",
+     "x": 0.5,
+     "alvo": [
+      0.487,
+      0.711
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "verde",
+   "descricao": "Os dois frente a frente, Bizonho com cartas",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "E o deck, melhorou?",
+     "x": 0.36,
+     "alvo": [
+      0.28,
+      0.871
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Escorrega melhor.",
+     "x": 0.64,
+     "alvo": [
+      0.708,
+      0.627
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "azul",
+   "descricao": "Os dois na mesa, com cartas",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Você perdeu as três.",
+     "x": 0.36,
+     "alvo": [
+      0.25,
+      0.696
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Mas sem arranhar nada.",
+     "x": 0.64,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "rosa",
+   "descricao": "Cojac em plano próximo",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Derrota em perfeito estado.",
+     "x": 0.5,
+     "alvo": [
+      0.5,
+      0.817
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-// MB-EP51 v2 · A carta mais vendida de 2026 na LigaMagic, no design publicado da série: sala, sofá, TV Telefunken, carta grande com brilho.
+// MB-EP51 v3 · A comum mais vendida de 2026 na LigaMagic, no design publicado da série: sala, sofá, TV Telefunken, carta grande com brilho.
 const EP = (() => {
 const COR = 'incolor', CR = 'Ranking por raridade: LigaMagic, 23/12/2026.<br>© Wizards of the Coast. Conteúdo de fã não oficial.';
 const c_ = (c, a) => c + '. Arte: ' + a + '. ' + CR;
@@ -60,34 +60,32 @@ const bat = (t, j) => ({ s: 1 + .2 * Math.exp(-9 * t), r: t < .3 ? (j % 2 ? 1.6 
 const naTela = (k, a, img, cor, rar) => naTV(k, a, Z(k), (t, j) => FTV + grandeC(img, cor, t, j, { x: 60, y: 410, w: 610, ...bat(t, j) }) + `<div style="position:absolute;left:690px;top:560px;width:360px;text-align:center;color:#fff;${FT}"><div style="font-size:${rar.length > 6 ? 66 : 92}px;line-height:110px">${rar}</div><div style="font-size:176px;line-height:190px;transform:scale(${(1 + .05 * w_(t, .9)).toFixed(3)})">Nº 1</div></div>`);
 const emGrande = (k, a, b, img, cor) => vis(k, a, b, VEU(.62)) + quadros(k, a, b == null ? Z(k) : b, (t, j) => grandeC(img, cor, t, j, bat(t, j)));
 const dois = (k, t, a, b, sb = 88) => vis(k, null, t, TT(a, 92)) + vis(k, t, null, TT(b, sb)) + anim(k, t, .25, q => `<div style="${D}transform-origin:540px 368px;transform:scale(${(1 + .07 * Math.sin(Math.PI * q)).toFixed(3)})">${TT(b, sb)}</div>`);
-// 0 · a n.º 1 domina o ecrã; em «não» entra na TV
-const t0 = em(0, 'não'), f0 = (t, j) => grandeC('snack', 'dimir', t + .3, j, { x: 235, y: 548, w: 610, s: 1 + .12 * Math.exp(-8 * t) });
-const F0 = vis(0, null, t0, VEU(.62)) + vis(0, null, .02, f0(0, 0)) + quadros(0, 0, t0, f0) + vis(0, null, t0, TT2('A CARTA MAIS', 'VENDIDA DE 2026', 100, 96)) + naTV(0, t0, Z(0), (t, j) => FTV + grandeC('snack', 'dimir', t + 1, j, { x: 225, y: 400, w: 630 })) + vis(0, t0, null, TT('A MAIS VENDIDA DE 2026', 76)), F1 = '';
-const F2 = emGrande(2, L_[2].start, null, 'snack', 'dimir') + TT('É COMUM', 104);
-const F3 = naTela(3, L_[3].start + .2, 'snack', 'dimir', 'COMUM') + dois(3, em(3, 'Sneaky'), 'COMUM Nº 1', 'SNEAKY SNACKER'), F4 = '';
-const t5 = em(5, 'Requiting'), F5 = naTela(5, L_[5].start + .2, 'hex', 'preto', 'INCOMUM') + emGrande(5, t5, null, 'hex', 'preto') + dois(5, t5, 'INCOMUM Nº 1', 'REQUITING HEX', 96), F6 = '';
-const t7 = em(7, 'Practiced'), F7 = naTela(7, L_[7].start + .2, 'off', 'branco', 'RARA') + emGrande(7, t7, null, 'off', 'branco') + dois(7, t7, 'RARA Nº 1', 'PRACTICED OFFENSE', 80), F8 = '';
-const t9 = em(9, 'Moonshadow'), F9 = naTela(9, L_[9].start + .2, 'moon', 'preto', 'MÍTICA') + emGrande(9, t9, null, 'moon', 'preto') + dois(9, t9, 'MÍTICA Nº 1', 'MOONSHADOW', 104), F10 = '';
-// 11 · as quatro, grandes, sobre a sala
-const t11v = em(11, 'Você'), t11 = em(11, 'qual'), Q4 = [['snack', 'dimir'], ['hex', 'preto'], ['off', 'branco'], ['moon', 'preto']];
+// 0 · v3: a comum n.º 1 domina o ecrã do primeiro quadro ao fim da fala; o nome entra com batida
+const tS = em(0, 'Sneaky'), f0 = (t, j) => grandeC('snack', 'dimir', t + .3, j, { x: 240, y: 588, w: 600, s: 1 + .12 * Math.exp(-8 * t) + (t > tS ? .1 * Math.exp(-7 * (t - tS)) : 0), r: t > tS && t < tS + .3 ? (j % 2 ? 1.6 : -1.6) : 0 });
+const F0 = VEU(.62) + vis(0, null, .02, f0(0, 0)) + quadros(0, 0, Z(0), f0) + vis(0, null, tS, TT2('A COMUM MAIS', 'VENDIDA DE 2026', 104, 96)) + vis(0, tS, null, TT2('COMUM Nº 1', 'SNEAKY SNACKER', 84, 100)), F1 = '';
+const t2 = em(2, 'Requiting'), F2 = naTela(2, L_[2].start + .2, 'hex', 'preto', 'INCOMUM') + emGrande(2, t2, null, 'hex', 'preto') + dois(2, t2, 'INCOMUM Nº 1', 'REQUITING HEX', 96), F3 = '';
+const t4 = em(4, 'Practiced'), F4 = naTela(4, L_[4].start + .2, 'off', 'branco', 'RARA') + emGrande(4, t4, null, 'off', 'branco') + dois(4, t4, 'RARA Nº 1', 'PRACTICED OFFENSE', 80), F5 = '';
+// 6 e 7 · Moonshadow grande durante toda a fala dela e na resposta do Burn
+const t6 = em(6, 'Moonshadow'), moon = (t, j) => { const u = t + L_[6].start - t6; return grandeC('moon', 'preto', t, j, { s: 1 + .2 * Math.exp(-9 * t) + (u > 0 ? .12 * Math.exp(-7 * u) : 0), r: (t < .3 || (u > 0 && u < .3)) ? (j % 2 ? 1.6 : -1.6) : 0 }); };
+const F6 = VEU(.62) + quadros(6, L_[6].start, Z(6), moon) + dois(6, t6, 'MÍTICA Nº 1', 'MOONSHADOW', 104);
+const F7 = VEU(.45) + quadros(7, L_[7].start, Z(7), (t, j) => grandeC('moon', 'preto', t + 1, j, {})) + TT('MOONSHADOW', 104);
+// 8 · as quatro, grandes, sobre a sala
+const t11v = em(8, 'Você'), t11 = em(8, 'qual'), Q4 = [['snack', 'dimir'], ['hex', 'preto'], ['off', 'branco'], ['moon', 'preto']];
 const quatro = (t, j, u, x0, y0, w, dx, dy) => Q4.map(([im, c], i) => { const v = u - i * .1; if (v < 0) return ''; const on = t > 0 && Math.floor(t / .22) % 4 === i; return grandeC(im, c, v, j, { x: x0 + (i % 2) * dx, y: y0 + Math.floor(i / 2) * dy, w, s: on ? 1.07 : 1 }); }).join('');
-const F11 = vis(11, null, t11v, TT('RETROSPECTIVA 2026', 84)) + vis(11, t11v, null, VEU(.62)) + quadros(11, t11v, Z(11), (t, j) => quatro(t + t11v - t11, j, t + .2, 172, 450, 340, 396, 494)) + vis(11, t11v, null, TT('VOCÊ COMPROU QUAL?', 84));
-const F12 = AB(12, 'A<br>EU COMPREI', 'B<br>NUNCA VI', 66);
-const F13 = naTV(13, L_[13].start + .2, Z(13) + .6, (t, j) => FTV + quatro(t, j, t + .5, 190, 350, 330, 370, 490)) + TT('COMENTA A SUA', 98);
+const F8 = vis(8, null, t11v, TT('RETROSPECTIVA 2026', 84)) + vis(8, t11v, null, VEU(.62)) + quadros(8, t11v, Z(8), (t, j) => quatro(t + t11v - t11, j, t + .2, 172, 450, 340, 396, 494)) + vis(8, t11v, null, TT('VOCÊ COMPROU QUAL?', 84));
+const F9 = AB(9, 'A<br>EU COMPREI', 'B<br>NUNCA VI', 66);
+const F10 = naTV(10, L_[10].start + .2, Z(10) + .6, (t, j) => FTV + quatro(t, j, t + .5, 190, 350, 330, 370, 490)) + TT('COMENTA A SUA', 98);
 return {
   id: 'ep51_mais_vendida', bug: 'TV SAL', poster: 'comandante',
   fx: { foco: true, tremor: true, poster: true, celular: true, scanner: false, tv_ligada: true },
   outro: { assinatura: 'Escaneie suas cartas e organize sua coleção.' },
   card: { img: 'cards/snack.png', cred: C1 },
   legenda_paginas: 58,
-  legenda_em: { 11: [[0, 'Retrospectiva da LigaMagic.'], [t11v, 'Você comprou *qual dessas*?']], 12: [[0, 'A, *eu comprei*.'], [em(12, 'B,'), 'B, *nunca vi* na vida.']] },
-  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, F13].map((h, k) => ({ "de": k, ate: k, html: ([0, 2, 5, 7, 9, 11].includes(k) ? BAIXA : '') + h })),
+  legenda_em: { 8: [[0, 'Retrospectiva da LigaMagic.'], [t11v, 'Você comprou *qual dessas*?']], 9: [[0, 'A, *eu comprei*.'], [em(9, 'B,'), 'B, *nunca vi* na vida.']] },
+  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10].map((h, k) => ({ "de": k, ate: k, html: ([0, 2, 4, 6, 7, 8].includes(k) ? BAIXA : '') + h })),
   cams: CAMS,
   pose: [
     ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
-    ['shrug', 'finger', 'cam', 'other', 'up', 'flat', 'cartaz'],
-    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
-    ['point_tv', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
     ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
     ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
     ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
@@ -100,9 +98,9 @@ return {
     ['point_tv', 'rest', 'cam', 'cam', 'up', 'up', 'tv'],
   ],
   quadroDir: 'kit/v3/conde/',
-  quadro: ['desconfiado', 'desconfiado', 'admirado', 'admirado', 'admirado', 'neutro', 'admirado', 'neutro', 'desconfiado', 'neutro', 'admirado', 'neutro', 'neutro', 'admirado'],
+  quadro: ['admirado', 'admirado', 'neutro', 'admirado', 'neutro', 'desconfiado', 'neutro', 'admirado', 'neutro', 'neutro', 'admirado'],
   inserts: [],
-  canais: [{ de: 0, ch: 26, canal: 'RETROSPECTIVA', img: '', cred: C1, table: null }, { "de": 3, ch: 1, canal: 'RETROSPECTIVA', img: '', cred: C1, table: null }, { "de": 5, ch: 2, canal: 'RETROSPECTIVA', img: '', cred: C2, table: null }, { "de": 7, ch: 3, canal: 'RETROSPECTIVA', img: '', cred: C3, table: null }, { "de": 9, ch: 4, canal: 'RETROSPECTIVA', img: '', cred: C4, table: null }, { "de": 11, ch: 26, canal: 'RETROSPECTIVA', img: '', cred: C5, table: null }],
+  canais: [{ de: 0, ch: 26, canal: 'RETROSPECTIVA', img: '', cred: C1, table: null }, { "de": 2, ch: 2, canal: 'RETROSPECTIVA', img: '', cred: C2, table: null }, { "de": 4, ch: 3, canal: 'RETROSPECTIVA', img: '', cred: C3, table: null }, { "de": 6, ch: 4, canal: 'RETROSPECTIVA', img: '', cred: C4, table: null }, { "de": 8, ch: 26, canal: 'RETROSPECTIVA', img: '', cred: C5, table: null }],
   tv: { channel: 'TV SAL', clock: '21:15', meter: null, table: null, plantaoCor: '#D8D2C0', inteira: true,
     news: ['Lanchinho lidera entre as comuns', 'Jogador garante que previu a lista', 'Mítica do ano sai na sombra', 'Coleção do Burn segue sem organização'] },
 };

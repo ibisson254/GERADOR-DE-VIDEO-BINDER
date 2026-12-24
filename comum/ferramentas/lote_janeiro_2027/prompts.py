@@ -1,5 +1,5 @@
-import e1,e2,re
-A={**e1.E,**e2.E}
+import e1,e2,e3,re
+A={**e1.E,**e2.E,**e3.E}
 if __name__=='__main__':
   for n,E in A.items():
     for w in 'BM':

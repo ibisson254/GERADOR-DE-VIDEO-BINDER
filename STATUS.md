@@ -6,13 +6,15 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**Terceiro lote (fundador, 24/12/2026 22:44)**: 18 peças novas e uma correção prontas em `/mnt/project-files/automacao-diaria/lote-janeiro-2027-parte-2/entrega/`. **O Drive encheu às 23:25**: subiram o MB-EP51 v3, as tirinhas e o CM-ST07; o resto sobe quando o fundador liberar espaço. Reels às 21:15: MB-EP62 a EP68, de 08 a 14/01; banco sem data: MB-EP69 e EP70. Stories às 19:00: CM-ST07 11/01, CM-ST08 13/01, CM-ST09 15/01, MC-ST06 14/01, MC-ST07 19/01. Tirinhas às 13:00: CB-T13 a T16, em 10, 17, 24 e 31/01 (**10 e 17/01 chocam com a CB-T11 e a CB-T12**). O MB-EP62 (promo do Sol Ring) não pode sair antes de 08/01. **MB-EP51: vale a v3**, com o gancho corrigido para «a comum mais vendida». **Falta** ouvir, rever e publicar.
+
 **MB-ST01 «Feliz Natal, seu animal imundo» (fundador, 24/12/2026 23:21)**: Story mudo de 8,1 s, sincronizado com o áudio do Reel indicado, em `/mnt/project-files/manaburn/st01/`. **Falta** o fundador pôr o áudio no Instagram, conferir a sincronia e publicar. Ficha: `manaburn/episodios/st01_animal_imundo/ficha.md`.
 
 **Lote de janeiro (fundador, 24/12/2026 19:24)**: 17 peças novas no Drive (`02_prontos-revisao/`), com originais em `/mnt/project-files/`. Reels às 21:15: MB-EP52 a EP59, de 31/12 a 07/01 (**05/01 choca com o MB-EP43 v3**); banco sem data: MB-EP60 e EP61. Stories às 19:00: CM-ST04 04/01, CM-ST05 06/01, CM-ST06 08/01, MC-ST04 07/01, MC-ST05 12/01. Tirinhas às 13:00: CB-T11 10/01, CB-T12 17/01. Cada Reel e tirinha traz o Story da caixa de perguntas. **Falta** ouvir, rever e publicar.
 
 **Lote v2 no design publicado (fundador, 24/12/2026 16:25)**: 7 Reels (MB-EP45 a EP51) e 6 Stories refeitos com os mesmos áudios, no Drive com sufixo `_v2`. As v2 são as versões a rever, menos MB-EP46, EP48, EP49 e EP50: nesses vale a `_v3`, com o verso oficial da carta (fundador, 24/12 18:25 e 18:29); tirinhas ficam na v1. Hoje às 21:15 sai a v3 do MB-EP49 (verso oficial da carta, pedido do fundador às 18:25), depois da revisão.
 
-**MB-EP50 (25/12) e MB-EP51 (26/12), 24/12/2026**: entregues no Drive para revisão; a fila do lote acabou. Antes de publicar o MB-EP51, confirmar no carrossel da LigaMagic se a mais vendida no geral é mesmo a Sneaky Snacker: o ranking transcrito é por raridade.
+**MB-EP50 (25/12) e MB-EP51 (26/12), 24/12/2026**: entregues no Drive para revisão; a fila do lote acabou. A dúvida do MB-EP51 ficou resolvida na v3 (24/12 22:44).
 
 **MB-EP49 «Seu tio pegou sua carta na ceia» (24/12/2026)**: entregue no Drive, para publicar hoje às 21:15 (Lisboa), aprovado pelo fundador. Falta a revisão das 19:30 e o post.
 

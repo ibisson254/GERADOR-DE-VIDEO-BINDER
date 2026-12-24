@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP69 · Ele conjurou o comandante. E perdeu o jogo. (lote de janeiro, 24/12/2026)",
+ "chamada": "Ele conjurou o comandante. E perdeu o jogo.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele conjurou o comandante. E *perdeu o jogo*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Quem *matou* ele?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O comandante. *Phage the Untouchable*."
+  },
+  {
+   "quem": "B",
+   "tags": "[confused]",
+   "legenda": "Mas ela é *dele*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Se ela não vier *da mão*, o dono perde. E comandante sai *da zona de comando*."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "Ninguém *leu a carta*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Sete de mana. Zero ataques. *Uma derrota*."
+  },
+  {
+   "quem": "B",
+   "tags": "[impressed]",
+   "legenda": "Turno *eficiente*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *eu avisava*. B, *eu deixava*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Eu deixava. *E filmava*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Lê antes. Escaneia *no BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

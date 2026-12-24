@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP68 · Uma carta na vitrine. Dois clientes. (lote de janeiro, 24/12/2026)",
+ "chamada": "Uma carta na vitrine. Dois clientes.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Uma *Doubling Season* na vitrine. *Dois clientes*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "Eu vi *primeiro*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Cara ou coroa. Ele puxou um *Krark's Thumb*."
+  },
+  {
+   "quem": "B",
+   "tags": "[sneaky]",
+   "legenda": "Com ele eu jogo *duas moedas*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Vinte minutos de *discussão de regra*."
+  },
+  {
+   "quem": "B",
+   "tags": "[insistent]",
+   "legenda": "Vale na mesa, vale *na loja*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Entrou outro cliente. *Pagou*. E foi embora."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Ele nem *discutiu*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *cedo pro amigo*. B, *eu vi primeiro*."
+  },
+  {
+   "quem": "B",
+   "tags": "[stubborn]",
+   "legenda": "Eu vi. *De longe*, mas vi."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia no BINDER. Vê *o que falta*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

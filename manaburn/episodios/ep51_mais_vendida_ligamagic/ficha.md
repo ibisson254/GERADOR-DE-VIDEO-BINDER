@@ -5,7 +5,16 @@
 - Origem: briefing do Muse e prompt do lote do fundador (24/12/2026 15:40).
 - Estado: EM PRODUÇÃO, vídeo final à espera da revisão das 19:30. O post não saiu.
 
-## Confirmar antes de publicar
+## v3 (24/12/2026 22:44, pedido do fundador): é a versão a publicar
+- **Gancho, capa e legenda:** agora dizem «A **comum** mais vendida de 2026 na LigaMagic», que é o que o ranking por raridade prova. Saiu «não é mítica» e a troca de falas que a preparava.
+- **Moonshadow:** entra em grande, com brilho, na fala dela.
+- Fala nova do Mana no gancho: «A comum mais vendida de 2026 na LigaMagic: Sneaky Snacker.» As outras são as da v2, à letra.
+- Duração de 27,9 s para 24,8 s.
+- Voz nova: só o gancho do Mana, dois takes, 68 créditos.
+- Medidas: 1080×1920, 30 fps, 24,8 s, −14,0 LUFS, pico −2,1 dBTP, 6,20 MB. QC automático sem problemas; o ficheiro descodifica inteiro; folha de contacto conferida.
+- As secções abaixo descrevem a v1 e a v2. Os ficheiros desta pasta (`episode.js`, `data.js`, legenda) são os da v3.
+
+## Confirmar antes de publicar (resolvido na v3)
 O vídeo, a capa e a legenda dizem que **a carta mais vendida de 2026 na LigaMagic é comum**. O ranking transcrito no briefing é **por raridade**: prova que Sneaky Snacker é a nº 1 **entre as comuns**, não que vendeu mais do que as nº 1 das outras raridades. Conferir no carrossel da @ligamagic (23/12/2026) se há um nº 1 geral.
 - Se houver e for Sneaky Snacker, o vídeo está certo.
 - Se não houver, a abertura precisa de outra redação e de uma v2.

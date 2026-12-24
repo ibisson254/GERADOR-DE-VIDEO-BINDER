@@ -2,7 +2,7 @@
 import pathlib
 from PIL import Image, ImageDraw
 S, O = pathlib.Path('cards/src'), pathlib.Path('cards'); W, H = 744, 1040
-for k in ('snack','hex','off','moon','cam','charm','snare','flock','speaker','wist','bloom'):
+for k in ('snack','hex','off','moon'):
     im = Image.open(S / f'{k}.png').convert('RGBA').resize((W, H), Image.LANCZOS)
     m = Image.new('L', (W * 2, H * 2), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, W * 2 - 1, H * 2 - 1), 68, fill=255)
     im.putalpha(m.resize((W, H), Image.LANCZOS)); im.save(O / f'{k}.png')

@@ -22,5 +22,8 @@ def faz(tira,rad,fundo,q,arte):
     c=P(arte[0],300); b=P('BS',500); pg.paste(c,(130,1562-300),c); pg.paste(b,(745,1562-500),b)
     cx(d,1650,'@binder_vision · conteúdo de fã não oficial',F(30),s=0); cx(d,1690,'Magic: The Gathering é marca da Wizards of the Coast',F(30),s=0)
     pg.save(f'/home/user/entrega/{rad}_v1_caixa-perguntas.png')
-faz('t11_carta_emprestada','2027-01-10_1300_tirinha_carta-emprestada',(197,204,134),'Que carta você\nemprestou e nunca\nmais viu?',['CM'])
-faz('t12_o_plano_do_deck','2027-01-17_1300_tirinha_o-plano-do-deck',(240,170,75),'Qual é o plano\ndo seu deck em\ntrês palavras?',['CW1'])
+if __name__=='__main__':
+    faz('t13_sleeves_novas','2027-01-10_1300_tirinha_sleeves-novos',(242,212,121),'O que você\ncomprou pro deck\ne não ajudou?',['CM'])
+    faz('t14_acordo_de_paz','2027-01-17_1300_tirinha_acordo-de-paz',(197,204,134),'Qual foi o pior\nacordo que você\nfez na mesa?',['CW1'])
+    faz('t15_quem_esta_anotando','2027-01-24_1300_tirinha_quem-esta-anotando',(168,198,214),'Quem anota\na vida na\nsua mesa?',['CM'])
+    faz('t16_pode_cortar','2027-01-31_1300_tirinha_pode-cortar',(239,169,74),'Qual foi a sua\npior mão inicial?',['CW1'])

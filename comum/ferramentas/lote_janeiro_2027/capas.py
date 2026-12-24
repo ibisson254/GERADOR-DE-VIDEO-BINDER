@@ -1,7 +1,7 @@
-import subprocess
+import subprocess,sys
 from prompts import A; from fila import rad
 from PIL import Image
-for n in range(52,62):
+for n in map(int,sys.argv[1:] or range(62,71)):
     k,a,b,t=A[n]['capa']; K=f'/home/user/x{n}/kit/'
     r=subprocess.run(['python3','capas/capa_mb.py','--carta',f'/home/user/cartas_jan/src/{k}.png','--frase',a,'--foco',b,'--ep',str(n),'--tag',t,'--saida',f'MB_EP{n}_CAPA.png'],cwd=K,capture_output=True,text=True)
     if r.returncode: print(n,r.stderr[-300:]); continue

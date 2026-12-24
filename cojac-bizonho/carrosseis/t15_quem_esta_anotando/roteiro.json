@@ -1,0 +1,87 @@
+{
+ "id": "T15",
+ "titulo": "Quem está anotando?",
+ "estado": "EM ANÁLISE (24/12/2026)",
+ "quadros": [
+  {
+   "fundo": "azul",
+   "descricao": "Os dois na mesa, cartas espalhadas",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Quanto de vida você tem?",
+     "x": 0.5,
+     "alvo": [
+      0.25,
+      0.696
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "amarelo",
+   "descricao": "Bizonho à esquerda, Cojac à direita",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Acho que doze.",
+     "x": 0.36,
+     "alvo": [
+      0.287,
+      0.627
+     ]
+    },
+    {
+     "quem": "C",
+     "texto": "Acha?",
+     "x": 0.64,
+     "alvo": [
+      0.715,
+      0.871
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "verde",
+   "descricao": "Os dois na mesa",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Quem está anotando?",
+     "x": 0.36,
+     "alvo": [
+      0.346,
+      0.696
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Achei que era você.",
+     "x": 0.64,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "laranja",
+   "descricao": "Cojac em plano próximo",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Somos imortais por falta de caneta.",
+     "x": 0.5,
+     "alvo": [
+      0.5,
+      0.817
+     ]
+    }
+   ]
+  }
+ ]
+}

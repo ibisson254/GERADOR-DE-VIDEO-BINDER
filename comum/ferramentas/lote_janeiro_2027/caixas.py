@@ -4,7 +4,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from playwright.sync_api import sync_playwright
 from fontTools.ttLib import TTFont
 f=TTFont('/home/user/x54/kit/node_modules/geist/dist/fonts/geist-sans/Geist-Bold.woff2'); f.flavor=None; f.save('/tmp/GeistB.ttf'); F=lambda s: ImageFont.truetype('/tmp/GeistB.ttf',s)
-COR=dict(cradle=(60,190,110),scute=(60,190,110),gish=(230,120,60),fare=(240,232,205),reani=(140,90,200),bolt=(235,80,60),aeth=(170,200,215),greav=(180,200,215),sol=(200,205,212),tree=(140,90,200),chains=(140,90,200))
+COR=dict(cradle=(60,190,110),scute=(60,190,110),gish=(230,120,60),fare=(240,232,205),reani=(140,90,200),bolt=(235,80,60),aeth=(170,200,215),greav=(180,200,215),sol=(200,205,212),tree=(140,90,200),chains=(140,90,200),solp=(200,205,212),herd=(240,232,205),tithe=(240,225,180),kaalia=(235,80,60),slaver=(180,195,210),trisk=(70,150,240),dseason=(60,190,110),phage=(140,90,200),auction=(235,80,60))
 # n: (carta, pergunta, pose mana, pose burn, zona)
 C={52:('cradle','Qual foi o *“deckzinho”* mais mentiroso da sua mesa?',('burn','v','closed','arms'),('cam','up','open','shrug'),'CAIXA'),
 53:('scute','10 terrenos com Scute Swarm. *Quantos insetos?*',('cam','flat','smirk','finger'),('other','up','open','arms_up'),'CAIXA'),
@@ -15,7 +15,16 @@ C={52:('cradle','Qual foi o *“deckzinho”* mais mentiroso da sua mesa?',('bur
 58:('greav','Qual regra você descobriu *tarde demais?*',('burn','flat','closed','arms'),('cam','sad','open','shrug'),'CAIXA'),
 59:('sol','Qual carta você já comprou *repetida?*',('burn','v','closed','arms'),('cam','up','open','shrug'),'CAIXA'),
 60:('tree','A árvore entrou na mesa. *Corta ou joga com ela?*',('cam','flat','smirk','finger'),('cam','up','open','arms_up'),'ENQUETE'),
-61:('chains','Qual carta você lê três vezes e *ainda não entende?*',('burn','flat','closed','arms'),('cam','up','open','shrug'),'CAIXA')}
+61:('chains','Qual carta você lê três vezes e *ainda não entende?*',('burn','flat','closed','arms'),('cam','up','open','shrug'),'CAIXA'),
+62:('solp','Qual é a sua *desculpa* pra passar na loja hoje?',('burn','flat','closed','arms'),('cam','up','open','arms_up'),'CAIXA'),
+63:('herd','40 cavalos com Coat of Arms. *Quanto de dano?*',('cam','flat','smirk','finger'),('other','up','open','arms_up'),'CAIXA'),
+64:('tithe','Qual frase *a ameaça da mesa* sempre diz?',('burn','v','closed','arms'),('cam','up','open','shrug'),'CAIXA'),
+65:('kaalia','Quanto você já pagou *a mais* no seu comandante?',('cam','flat','smirk','finger'),('cam','sad','open','shrug'),'CAIXA'),
+66:('slaver','Qual carta de Magic é *a cara do seu chefe?*',('cam','flat','smirk','finger'),('other','up','open','shrug'),'CAIXA'),
+67:('trisk','Qual foi a vitória *mais estranha* que você já viu?',('burn','flat','closed','arms'),('cam','up','open','arms_up'),'CAIXA'),
+68:('dseason','Qual carta você *perdeu por um minuto* na loja?',('burn','v','closed','arms'),('cam','sad','open','shrug'),'CAIXA'),
+69:('phage','Qual carta já *matou o próprio dono* na sua mesa?',('cam','flat','smirk','finger'),('cam','up','open','arms_up'),'CAIXA'),
+70:('auction','Qual carta faria você *levantar da mesa?*',('burn','flat','closed','arms'),('cam','up','open','shrug'),'CAIXA')}
 def linhas(d,txt,fo,mw):
     W=[]; on=False
     for p in re.split(r'(\*)',txt):

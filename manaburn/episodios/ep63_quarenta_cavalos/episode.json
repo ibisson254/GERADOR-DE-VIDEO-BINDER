@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP63 · 40 cavalos. 1.600 de dano. (lote de janeiro, 24/12/2026)",
+ "chamada": "40 cavalos. 1.600 de dano.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Quarenta cavalos. *Mil e seiscentos* de dano."
+  },
+  {
+   "quem": "B",
+   "tags": "[alarmed]",
+   "legenda": "Que *fazenda* é essa?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Storm Herd*. Um cavalo voador para cada ponto *de vida*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Eu tenho *quarenta*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Aí entra *Coat of Arms*. Cada cavalo cresce *por cada irmão*."
+  },
+  {
+   "quem": "B",
+   "tags": "[confused]",
+   "legenda": "Trinta e nove *irmãos*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Quarenta de força. *Quarenta vezes*."
+  },
+  {
+   "quem": "B",
+   "tags": "[worried]",
+   "legenda": "E quem *limpa* isso?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *eu fujo*. B, *eu monto*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Eu monto. *Sem sela*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Tem um desses parado? Escaneia *no BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

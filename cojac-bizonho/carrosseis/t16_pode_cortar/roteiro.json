@@ -1,0 +1,87 @@
+{
+ "id": "T16",
+ "titulo": "Pode cortar",
+ "estado": "EM ANÁLISE (24/12/2026)",
+ "quadros": [
+  {
+   "fundo": "laranja",
+   "descricao": "Bizonho na mesa com o deck empilhado",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Embaralhei bem. Pode cortar.",
+     "x": 0.5,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "azul",
+   "descricao": "Cojac de lado, com sete cartas na mesa",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Sete terrenos na mão?",
+     "x": 0.36,
+     "alvo": [
+      0.346,
+      0.696
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Sete.",
+     "x": 0.64,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "amarelo",
+   "descricao": "Os dois frente a frente",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "E de quem é a culpa?",
+     "x": 0.36,
+     "alvo": [
+      0.28,
+      0.871
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "De quem cortou.",
+     "x": 0.64,
+     "alvo": [
+      0.708,
+      0.627
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "rosa",
+   "descricao": "Cojac em plano próximo",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Vinte anos de amizade e eu cortei.",
+     "x": 0.5,
+     "alvo": [
+      0.5,
+      0.817
+     ]
+    }
+   ]
+  }
+ ]
+}

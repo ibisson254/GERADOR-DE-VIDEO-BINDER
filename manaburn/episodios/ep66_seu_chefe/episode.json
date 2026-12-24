@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP66 · Seu chefe pela carta favorita dele (lote de janeiro, 24/12/2026)",
+ "chamada": "Seu chefe pela carta favorita dele",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Seu chefe pela *carta favorita* dele."
+  },
+  {
+   "quem": "B",
+   "tags": "[whispering]",
+   "legenda": "Fala baixo. *Ele segue a gente*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Time Warp*. Pede um turno extra. *Não paga*."
+  },
+  {
+   "quem": "B",
+   "tags": "[tired]",
+   "legenda": "Esse mês foram *quatro*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Mindslaver*. Controla o seu *próximo turno*."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "E o meu *sábado*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Teferi's Protection*. Deu problema, *ele some*."
+  },
+  {
+   "quem": "B",
+   "tags": "[sarcastic]",
+   "legenda": "E volta *no elogio*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *é o meu chefe*. B, *eu sou o chefe*."
+  },
+  {
+   "quem": "B",
+   "tags": "[nervous]",
+   "legenda": "Chefe, isso é *pesquisa*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia a sua no BINDER. *No intervalo*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

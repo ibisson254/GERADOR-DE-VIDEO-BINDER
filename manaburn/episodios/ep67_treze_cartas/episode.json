@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP67 · 13 cartas na mão. Ele ganhou. (lote de janeiro, 24/12/2026)",
+ "chamada": "13 cartas na mão. Ele ganhou.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Treze cartas na mão. *Ele ganhou o jogo*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Sem *atacar*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Triskaidekaphile*. Começou o turno com *treze exatas*, ganhou."
+  },
+  {
+   "quem": "B",
+   "tags": "[proud]",
+   "legenda": "Até treze eu *sei contar*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Doze, não. *Treze*, sim. Catorze, *não*."
+  },
+  {
+   "quem": "B",
+   "tags": "[sneaky]",
+   "legenda": "Então eu te dou *uma carta*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele deu a décima quarta. E *salvou a mesa*."
+  },
+  {
+   "quem": "B",
+   "tags": "[proud]",
+   "legenda": "Presente *de inimigo*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *eu conto a mão dele*. B, *eu nem olhei*."
+  },
+  {
+   "quem": "B",
+   "tags": "[confused]",
+   "legenda": "Eu tenho sete. *Eu acho*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Perdeu a conta das suas? Escaneia *no BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

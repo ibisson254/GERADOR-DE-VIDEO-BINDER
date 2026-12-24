@@ -1,0 +1,87 @@
+{
+ "id": "T14",
+ "titulo": "Acordo de paz",
+ "estado": "EM ANÁLISE (24/12/2026)",
+ "quadros": [
+  {
+   "fundo": "verde",
+   "descricao": "Os dois na mesa, cartas espalhadas",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Não me ataca e eu não te ataco.",
+     "x": 0.5,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "laranja",
+   "descricao": "Cojac de lado olha para o Bizonho na mesa",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Você não tem criatura.",
+     "x": 0.36,
+     "alvo": [
+      0.346,
+      0.696
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Viu? Já cumpri.",
+     "x": 0.64,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "azul",
+   "descricao": "Os dois frente a frente",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Por quantos turnos?",
+     "x": 0.36,
+     "alvo": [
+      0.28,
+      0.871
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Até eu comprar uma.",
+     "x": 0.64,
+     "alvo": [
+      0.708,
+      0.627
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "amarelo",
+   "descricao": "Cojac em plano próximo",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Assinei paz com um deck vazio.",
+     "x": 0.5,
+     "alvo": [
+      0.5,
+      0.817
+     ]
+    }
+   ]
+  }
+ ]
+}
