@@ -60,3 +60,7 @@ Falas, textos na tela, legenda, comentário fixado e texto alternativo: do brief
 - História dentro da TV Telefunken, carta grande com brilho sobre a sala escurecida, dupla no sofá, caixas cinza com texto branco, chiado na troca de canal. `episode.js`, dados e `qc.json` desta pasta são os da v2; os da v1 estão no histórico do git.
 - 26,47 s com fecho, −14,1 LUFS, −1,2 dBTP. Vozes reaproveitadas, 0 créditos. Saíram os pares «jogo pra me divertir» / «Diversão com placar» e «pode atacar, tô fraco» / «Fraco com sete cartas».
 - Ficheiro: `/mnt/project-files/manaburn/ep50/ManaBurn_Ep50_Antes_da_Partida_916_v2.mp4`; capa `MB_EP50_CAPA_v2.png`. Registo da entrega: Drive, `02_prontos-revisao/`.
+
+## v3 · verso oficial (24/12/2026, 18:29)
+- **Fundador:** «De todos os episódios que tiverem fundo da carta que foi no lote». Verso oficial, `https://cards.scryfall.io/back.png` (`cards/verso_oficial.png` no kit), no lugar do desenhado: cartas na mão do amigo (0 s a 2,9 s), cartas a girar no «não tem combo» (11,2 s a 12,7 s) e cartas na mesa às três da manhã (14,4 s a 17,6 s). O crédito na tela passou a dizer «Verso da carta: © Wizards of the Coast». Som, falas, tempos e capa iguais. A v3 é a versão a rever.
+- −14,1 LUFS, pico −1,2 dBTP. Ficheiro: `/mnt/project-files/manaburn/ep50/ManaBurn_Ep50_Antes_da_Partida_916_v3.mp4`.

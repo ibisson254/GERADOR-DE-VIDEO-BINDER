@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep46_Paga_1_916_v2.mp4",
+  "video": "ManaBurn_Ep46_Paga_1_916_v3.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 23.432,
-    "mb": 9.1
+    "mb": 9.3
   },
   "duracao_sem_fecho": 19.57,
   "lufs": -14.1,

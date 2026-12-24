@@ -50,3 +50,7 @@ Legenda e comentário fixado: do pacote, à letra.
 - História dentro da TV Telefunken, carta grande com brilho sobre a sala escurecida, dupla no sofá, caixas cinza com texto branco, chiado na troca de canal. `episode.js`, dados e `qc.json` desta pasta são os da v2; os da v1 estão no histórico do git.
 - 23,43 s com fecho, −14,1 LUFS, −1,6 dBTP. Vozes reaproveitadas, 0 créditos. Falas iguais às da v1.
 - Ficheiro: `/mnt/project-files/manaburn/ep46/ManaBurn_Ep46_Paga_1_916_v2.mp4`; capa igual à da v1. Registo da entrega: Drive, `02_prontos-revisao/`.
+
+## v3 · verso oficial (24/12/2026, 18:29)
+- **Fundador:** «De todos os episódios que tiverem fundo da carta que foi no lote». Verso oficial, `https://cards.scryfall.io/back.png` (`cards/verso_oficial.png` no kit), no lugar do desenhado: a mão do dono da Rhystic, na TV e em grande (3,2 s a 11,4 s), e o leque que enche até 15 cartas (12,3 s a 14,8 s). Som, falas, tempos e capa iguais. A v3 é a versão a rever.
+- −14,1 LUFS, pico −1,6 dBTP. Ficheiro: `/mnt/project-files/manaburn/ep46/ManaBurn_Ep46_Paga_1_916_v3.mp4`.

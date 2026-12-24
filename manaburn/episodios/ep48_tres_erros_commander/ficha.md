@@ -50,3 +50,7 @@ Legenda, comentário fixado e texto alternativo: rascunho do Claude, por rever.
 - História dentro da TV Telefunken, carta grande com brilho sobre a sala escurecida, dupla no sofá, caixas cinza com texto branco, chiado na troca de canal. `episode.js`, dados e `qc.json` desta pasta são os da v2; os da v1 estão no histórico do git.
 - 22,63 s com fecho, −14,1 LUFS, −2,5 dBTP. Vozes reaproveitadas, 0 créditos. Falas iguais às da v1.
 - Ficheiro: `/mnt/project-files/manaburn/ep48/ManaBurn_Ep48_3_Erros_916_v2.mp4`; capa igual à da v1. Registo da entrega: Drive, `02_prontos-revisao/`.
+
+## v3 · verso oficial (24/12/2026, 18:29)
+- **Fundador:** «De todos os episódios que tiverem fundo da carta que foi no lote». Verso oficial, `https://cards.scryfall.io/back.png` (`cards/verso_oficial.png` no kit), no lugar do desenhado: a mão de cinco cartas (5,9 s a 8,2 s) e os doze bichos na mesa (9,0 s a 12,0 s). Som, falas, tempos e capa iguais. A v3 é a versão a rever.
+- −14,1 LUFS, pico −2,5 dBTP. Ficheiro: `/mnt/project-files/manaburn/ep48/ManaBurn_Ep48_3_Erros_916_v3.mp4`.

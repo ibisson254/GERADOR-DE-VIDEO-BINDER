@@ -6,7 +6,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**Lote v2 no design publicado (fundador, 24/12/2026 16:25)**: 7 Reels (MB-EP45 a EP51) e 6 Stories refeitos com os mesmos áudios, no Drive com sufixo `_v2`. As v2 são as versões a rever; tirinhas ficam na v1. Hoje às 21:15 sai a v3 do MB-EP49 (verso oficial da carta, pedido do fundador às 18:25), depois da revisão.
+**Lote v2 no design publicado (fundador, 24/12/2026 16:25)**: 7 Reels (MB-EP45 a EP51) e 6 Stories refeitos com os mesmos áudios, no Drive com sufixo `_v2`. As v2 são as versões a rever, menos MB-EP46, EP48, EP49 e EP50: nesses vale a `_v3`, com o verso oficial da carta (fundador, 24/12 18:25 e 18:29); tirinhas ficam na v1. Hoje às 21:15 sai a v3 do MB-EP49 (verso oficial da carta, pedido do fundador às 18:25), depois da revisão.
 
 **MB-EP50 (25/12) e MB-EP51 (26/12), 24/12/2026**: entregues no Drive para revisão; a fila do lote acabou. Antes de publicar o MB-EP51, confirmar no carrossel da LigaMagic se a mais vendida no geral é mesmo a Sneaky Snacker: o ranking transcrito é por raridade.
 

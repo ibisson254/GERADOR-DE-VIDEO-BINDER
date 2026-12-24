@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep50_Antes_da_Partida_916_v2.mp4",
+  "video": "ManaBurn_Ep50_Antes_da_Partida_916_v3.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 26.465,
-    "mb": 10.4
+    "mb": 10.9
   },
   "duracao_sem_fecho": 22.6,
   "lufs": -14.1,

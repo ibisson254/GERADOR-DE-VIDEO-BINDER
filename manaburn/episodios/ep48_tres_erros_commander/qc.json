@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep48_3_Erros_916_v2.mp4",
+  "video": "ManaBurn_Ep48_3_Erros_916_v3.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 22.623,
-    "mb": 8.4
+    "mb": 8.5
   },
   "duracao_sem_fecho": 18.77,
   "lufs": -14.1,
