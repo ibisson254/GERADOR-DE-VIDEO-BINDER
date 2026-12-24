@@ -58,3 +58,7 @@ Falas, textos na tela, legenda e comentário fixado: do pacote, à letra. Texto 
 - História dentro da TV Telefunken, carta grande com brilho sobre a sala escurecida, dupla no sofá, caixas cinza com texto branco, chiado na troca de canal. `episode.js`, dados e `qc.json` desta pasta são os da v2; os da v1 estão no histórico do git.
 - 28,13 s com fecho, −14,1 LUFS, −2,4 dBTP. Vozes reaproveitadas, 0 créditos. Saíram as falas 6, 7 e 8 da tabela (na faixa de 20 a 29 s não cabiam).
 - Ficheiro: `/mnt/project-files/manaburn/ep49/ManaBurn_Ep49_Tio_na_Ceia_916_v2.mp4`; capa `MB_EP49_CAPA_v2.png`. Registo da entrega: Drive, `02_prontos-revisao/`.
+
+## v3 · verso oficial (24/12/2026, 18:25)
+- **Fundador:** «coloque o fundo da carta oficial do magic baixe no scryfall». O verso desenhado deu lugar ao oficial, `https://cards.scryfall.io/back.png` (`cards/verso_oficial.png` no kit), na carta grande e na TV. Som, falas e capa iguais. A v3 é a versão a publicar.
+- 28,13 s com fecho, −14,1 LUFS, −2,4 dBTP. Ficheiro: `/mnt/project-files/manaburn/ep49/ManaBurn_Ep49_Tio_na_Ceia_916_v3.mp4`.

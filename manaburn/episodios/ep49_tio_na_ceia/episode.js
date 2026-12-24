@@ -1,4 +1,4 @@
-// MB-EP49 v2 · Seu tio pegou sua carta na ceia, no design publicado da série: sala, sofá, TV Telefunken, carta grande com brilho.
+// MB-EP49 v3 · verso oficial da carta (Scryfall) · Seu tio pegou sua carta na ceia, no design publicado da série: sala, sofá, TV Telefunken, carta grande com brilho.
 const EP = (() => {
 const COR = 'incolor', CR = '© Wizards of the Coast. © MARVEL. Conteúdo de fã não oficial.';
 const C_1 = 'Iron Man Armor (Marvel Super Heroes), nº 248. Arte: Javier Charro.<br>' + CR;
@@ -53,7 +53,7 @@ const TT2 = (a, b, s1 = 78, s2 = s1, cor = '#fff') => `<div style="position:abso
 const AB = (k, a, b, s = 50, top = 330) => { const tb = em(k, 'B,'), cx1 = (l, r, h, on) => `<div style="position:absolute;left:${l}px;right:${r}px;top:${top}px;padding:20px 8px 24px;font-size:${s}px;line-height:1.12;${cx}${on ? 'box-shadow:inset 0 0 0 7px #fff;' : ''}">${h}</div>`; return vis(k, null, tb, cx1(34, 553, a, true)) + vis(k, tb, null, cx1(34, 553, a, false) + cx1(553, 34, b, true)) + anim(k, tb, .2, q => `<div style="${D}transform-origin:800px ${top + 70}px;transform:scale(${(1 + .14 * Math.sin(Math.PI * q)).toFixed(3)})">${cx1(553, 34, b, true)}</div>`); };
 const CAMS = { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 }, cartaz: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1090 }, cuM: { s: 2.05, cx: 165, cy: 590, tx: 540, ty: 930 } };
 
-const CW = 540, X0 = 262, Y0 = 566, AMB = '#FFD84A', verso_ = (x, y, w) => verso(x, y, w, false);
+const CW = 540, X0 = 262, Y0 = 566, AMB = '#FFD84A', verso_ = (x, y, w) => `<img src="cards/verso_oficial.png" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${w * 1.4}px">`;
 const im = (n, x, y, w, extra = '') => `<img src="cards/ceia/${n}.png" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;${extra}">`;
 const TELA = im('ceia', 0, 0, 1080);
 // o que o tio segura: a carta oficial ou o verso desenhado do estúdio. gx, gy = ponta do polegar na carta; a = ângulo do braço
