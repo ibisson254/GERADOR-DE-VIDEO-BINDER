@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-EP50 (25/12) e MB-EP51 (26/12), 24/12/2026**: entregues no Drive para revisão; a fila do lote acabou. Antes de publicar o MB-EP51, confirmar no carrossel da LigaMagic se a mais vendida no geral é mesmo a Sneaky Snacker: o ranking transcrito é por raridade.
+
 **MB-EP49 «Seu tio pegou sua carta na ceia» (24/12/2026)**: entregue no Drive, para publicar hoje às 21:15 (Lisboa), aprovado pelo fundador. Falta a revisão das 19:30 e o post.
 
 **Lote do prompt mestre (fundador, 24/12/2026 14:04)**: 12 peças prontas para revisão no Drive (`02_prontos-revisao/`), com originais em `/mnt/project-files/`. Horários sugeridos (Lisboa): MB-EP45 27/12 21:15 · MB-EP46 28/12 21:15 (**choca com o MB-EP42 v2**) · MB-EP47 29/12 21:15 (**reconferir o preço**) · MB-EP48 30/12 21:15 · Stories às 19:00: CM-ST01 25/12, MC-ST01 29/12, CM-ST02 30/12, MC-ST02 31/12, CM-ST03 01/01, MC-ST03 05/01 · tirinhas às 13:00: CB-T09 27/12, CB-T10 03/01. **Itens 1 a 3**: o tio na ceia é o MB-EP49; os briefings do amigo (25/12) e dos mais vendidos (26/12) já chegaram à pasta 00. Corrida diária às 16:00 ligada desde 24/12. **Falta** ouvir, aprovar as versões exatas e publicar.

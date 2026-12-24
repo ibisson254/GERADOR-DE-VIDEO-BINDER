@@ -1,0 +1,130 @@
+{
+ "schema": 2,
+ "versao": "MB-EP50 · Seu amigo pelo que ele fala antes da partida (25/12/2026)",
+ "chamada": "Seu amigo",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Seu amigo antes da partida já entregou *quem ele é*."
+  },
+  {
+   "quem": "B",
+   "tags": "[amused]",
+   "legenda": "*Lá vem*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O que fala “é só um deckzinho” montou *o deck mais forte da mesa*."
+  },
+  {
+   "quem": "B",
+   "tags": "[sarcastic]",
+   "legenda": "Deckzinho de *oitocentos reais*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O que fala “não tem combo” ganha no turno cinco. *Com combo*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mocking]",
+   "legenda": "Era só *uma cartinha*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O que fala “jogo pra me divertir” fica bravo se perder *a primeira*."
+  },
+  {
+   "quem": "B",
+   "tags": "[sarcastic]",
+   "legenda": "Diversão *com placar*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O que fala “pode atacar, tô fraco” está com a mão *cheia de resposta*."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "Fraco com *sete cartas* na mão."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "E o que fala “só mais uma partida” ainda está jogando *às três da manhã*."
+  },
+  {
+   "quem": "B",
+   "tags": "[embarrassed]",
+   "legenda": "Esse *sou eu*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *sou eu*. B, é *meu amigo*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Marca ele. Quero ver *a defesa*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Organiza sua coleção no BINDER Vision. *Link na bio*."
+  }
+ ],
+ "gap": [
+  0,
+  0.02,
+  0.06,
+  0.02,
+  0.08,
+  0.02,
+  0.08,
+  0.02,
+  0.08,
+  0.02,
+  0.08,
+  0.02,
+  0.08,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.12,
+ "tempo": {
+  "B": 1.18,
+  "M": 1.25
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}
