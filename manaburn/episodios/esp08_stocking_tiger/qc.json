@@ -1,0 +1,77 @@
+{
+  "video": "MB_ESP08_PREVIA_SEM_VOZ.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 41.933333,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 41.933333,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 41.929,
+    "mb": 15.5
+  },
+  "duracao_sem_fecho": 38.07,
+  "lufs": -14.5,
+  "pico_dbtp": -2.2,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      37.77,
+      38.1
+    ],
+    [
+      39.6,
+      40.07
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.07,
+    "inicio_s": 38.07
+  },
+  "cortes_s": [
+    2.63,
+    3.5,
+    4.27,
+    6.07,
+    8.57,
+    10.57,
+    13.73,
+    15.53,
+    17.23,
+    18.23,
+    19.27,
+    20.9,
+    24.03,
+    25.13,
+    26.8,
+    30.03,
+    32.17,
+    36.3,
+    37.57
+  ],
+  "quadros_na_folha": 42,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

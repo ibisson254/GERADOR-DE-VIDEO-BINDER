@@ -34,3 +34,4 @@
 | 23/12/2026 | Mana & Burn · Ep. 41 (Nove coelhos matam a mesa inteira) | relógio da TV SAL em "09:45" = nove coelhos, 45 de dano | canto inferior direito da TV, em todos os planos da TV |
 | 23/12/2026 | Mana & Burn · Ep. 42 v2 (Não compro carta. Até quando?) | relógio da TV SAL em "02:00" = as duas da manhã a que ele volta da «só uma partida» (na v1, não publicada, "00:28") | canto inferior direito da TV, nos planos em que a TV aparece |
 | 23/12/2026 | Mana & Burn · Ep. 43 (Quatro regras morreram) | relógio da TV SAL em "20:09" = 2009, o ano em que morreram o dano na pilha e o mana burn | canto inferior direito da TV, em todos os planos da TV |
+| 24/12/2026 | Mana & Burn · Especial de Natal MB-ESP08 (Stocking Tiger) | relógio da TV SAL em "20:13" = 2013, ano da promo Happy Holidays | canto inferior direito da TV, em todos os planos da TV |

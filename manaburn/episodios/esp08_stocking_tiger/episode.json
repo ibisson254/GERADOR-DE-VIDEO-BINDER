@@ -1,0 +1,29 @@
+{
+ "schema": 2,
+ "versao": "MB-ESP08 · O melhor presente de Natal de Magic (24/12/2026): Stocking Tiger, promo Happy Holidays 2013",
+ "chamada": "o presente que bate de volta",
+ "falas": [
+  {"quem": "B", "tags": "[excited]", "legenda": "Um tigre com um *booster* de Natal embaixo?! E eu ganhei *meia*!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Lê a carta. Esse tigre também é *uma meia*."},
+  {"quem": "B", "tags": "[shouting]", "legenda": "Meia com *booster dentro*?! Baixa logo e *abre*!"},
+  {"quem": "M", "tags": "[bored]", "legenda": "Embaixo. E ele entra *lacrado*."},
+  {"quem": "B", "tags": "[excited]", "legenda": "Tá bom! Então eu *ataco* e abro!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Só atacar não abre. Tem que causar *dano de combate*."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Causei! No golem que *bloqueou*! Cadê meu booster?!"},
+  {"quem": "M", "tags": "[bored]", "legenda": "Golem não vale. Tem que ser num *jogador*."},
+  {"quem": "B", "tags": "[curious]", "legenda": "Peraí. Pra abrir o *meu* presente… eu preciso *bater num amigo*?"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Acertou o amigo, *desembrulha* e põe na mão."},
+  {"quem": "B", "tags": "[mischievously]", "legenda": "Quem tá *sem bloqueador*? Beto, não… Lu, não… A minha *VÓ*!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Burn. A sua vó nem tá *jogando*."},
+  {"quem": "B", "tags": "[excited]", "legenda": "Seu amigo faz o quê? *A*: ataca todo mundo por um booster. *B*: bloqueia só de *maldade*.", "tts": "Seu amigo faz o quê? Á: ataca todo mundo por um booster. Bê: bloqueia só de maldade."},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Comenta aí.*"}
+ ],
+ "gap": [0, 0, -0.04, 0.02, -0.04, 0, -0.04, 0, 0.12, 0, 0.12, 0.3, 0.05, 0.05],
+ "ins": [],
+ "respiro_max": 0.14,
+ "abertura": {"ate": 0.5},
+ "tempo": {"B": 1.12, "M": 1.15},
+ "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+ "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+ "outro": {"scanner": 0, "hold": 2.75}
+}
