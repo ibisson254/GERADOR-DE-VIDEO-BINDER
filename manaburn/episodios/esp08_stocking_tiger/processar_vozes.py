@@ -26,8 +26,9 @@ P = json.load(open('palavras.json')); INI = dict(B=CORTES_B, M=CORTES_M); CUT = 
 D = json.loads(pathlib.Path('data.js').read_text()[11:-1]); D['m'] = {}
 fontes = pathlib.Path('episode.js').read_text(encoding='utf-8') + pathlib.Path('sons_tigre.py').read_text(encoding='utf-8')
 pares = set(re.findall(r"em\((\d+), '([^']+)'\)", fontes))
+pares |= {('12', w) for w in ('Segue', 'salva', 'compartilha', 'baixa')}     # lidas em ciclo no episode.js e no sons_tigre.py
 for f, exp in sorted(pares, key=lambda x: (int(x[0]), x[1])):
-    f = int(f); q = D['lines'][f]['who']; k = f // 2; txt = D['lines'][f]['text'].replace('*', '')
+    f = int(f); q = D['lines'][f]['who']; k = sum(l['who'] == q for l in D['lines'][:f]); txt = D['lines'][f]['text'].replace('*', '')
     assert len(txt.split()) == len(P[q][k]), f'fala {f}: a legenda e a voz não têm as mesmas palavras'
     s = P[q][k][len(txt[:txt.index(exp)].split())][1] - INI[q][k][0]
     s -= sum(max(0, min(s, b) - a) for a, b in CUT[q][k])

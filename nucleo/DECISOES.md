@@ -2,10 +2,10 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
-## 24/12/2026 (09:23 Lisboa) · MB-ESP08 v2: booster real e chamada final para seguir, compartilhar e baixar
+## 24/12/2026 (09:23 Lisboa) · MB-ESP08 v2 e v3: booster real e o Burn a pedir para seguir, salvar, compartilhar e baixar
 - **Fundador:** «Coloque imagem real de booster» (quatro imagens enviadas) e «quero que você coloque uma chamada no final do vídeo para baixar o Binder. Seguir também. Seguir, compartilhar e baixar o Binder.»
-- **O quê:** a imagem oficial do Play Booster de Reality Fracture substitui o desenho no vídeo e na capa. Depois do fecho oficial do scanner (intacto até 3,5 s), 2,9 s com três botões: «Siga @binder_vision», «Compartilhe com um amigo», «Baixe o BINDER Vision». Só texto no ecrã.
-- **QC:** o `qc_video.py` procura o fecho nos últimos 3,87 s e por isso acusa «ausente»; a presença foi medida à parte (ficha).
+- **O quê:** a imagem oficial do Play Booster de Reality Fracture substitui o desenho no vídeo e na capa. A v2 tinha três botões depois do fecho; ficou substituída.
+- **v3 (10:15 Lisboa), fundador:** «no final era pro burn. Depois do comenta aí falado, pra colocar a voz dele pedindo pra compartilhar, salvar e baixar o Biden [BINDER]. […] Tira as partes que não for necessárias». Depois do «Comenta aí.», o Burn diz «Segue, salva, compartilha e baixa o BINDER!» e, sobre o fecho, «Senão eu ataco a SUA vó!». Saem as falas que não servem a pauta. +47,5 créditos.
 - **Impacto:** só o MB-ESP08. Para passar a regra da série, o fundador tem de o dizer.
 
 ## 23/12/2026 (17:08 Lisboa) · MB-EP43 v3: logótipo oficial de Star Wars na fala 1 e obituário novo

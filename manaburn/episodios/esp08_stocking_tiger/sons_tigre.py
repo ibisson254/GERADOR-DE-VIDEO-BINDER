@@ -12,16 +12,14 @@ x = x.copy()
 def poe(t, s, v=1.0):
     a = int(t * SR); b = min(len(x), a + len(s)); x[a:b] += (s[:b - a] * v)[:, None]
 poe(.03, sfx.thump(SR), 1.3); poe(em(0, 'booster'), sfx.pop(SR), 1.3); poe(em(0, 'E eu'), sfx.click(SR)); poe(em(0, 'meia'), sfx.thump(SR), .7)
-poe(em(1, 'Esse tigre'), sfx.marker(SR), .8); poe(em(1, 'uma meia'), sfx.pop(SR))
-poe(em(3, 'E ele'), sfx.click(SR), 1.4); poe(em(3, 'E ele') + .03, sfx.thump(SR), .8)          # lacrado
-poe(em(5, 'Tem que'), sfx.marker(SR), .8); poe(em(6, 'No golem'), sfx.flick(SR), 1.2); poe(em(6, 'No golem') + .17, sfx.thump(SR), 1.4)
-poe(em(7, 'Golem'), sfx.thump(SR), .7); poe(em(7, 'Tem que'), sfx.marker(SR), .8)
-poe(em(9, 'desembrulha') + .08, sfx.shuffle(SR, .45), 1.1); poe(em(9, 'desembrulha') + .1, sfx.marker(SR, .4), 1.2); poe(em(9, 'e põe'), sfx.flick(SR), 1.3); poe(em(9, 'e põe') + .3, sfx.pop(SR))
-for k, v in (('Beto', .8), ('Lu,', .8)): poe(em(10, k), sfx.click(SR), v)
-poe(em(10, 'A minha'), sfx.pop(SR), 1.4); poe(em(10, 'A minha') + .02, sfx.thump(SR), .9)
-poe(em(12, 'A:'), sfx.pop(SR), .8); poe(em(12, 'B:'), sfx.pop(SR), .8)
-import cta_final as cta                                               # chamada final: um som por botão
-for k, t in enumerate(cta.ENTRA): poe(D['T_SLAM'] + .52 + cta.CORTE + t, sfx.pop(SR), .55 + .15 * k)
+poe(em(1, 'lacrado'), sfx.click(SR), 1.4); poe(em(1, 'lacrado') + .03, sfx.thump(SR), .8)          # lacrado
+poe(em(3, 'Tem que'), sfx.marker(SR), .8); poe(em(4, 'No golem'), sfx.flick(SR), 1.2); poe(em(4, 'No golem') + .17, sfx.thump(SR), 1.4)
+poe(em(5, 'Golem'), sfx.thump(SR), .7); poe(em(5, 'Tem que'), sfx.marker(SR), .8)
+poe(em(7, 'desembrulha') + .08, sfx.shuffle(SR, .45), 1.1); poe(em(7, 'desembrulha') + .1, sfx.marker(SR, .4), 1.2); poe(em(7, 'e põe'), sfx.flick(SR), 1.3); poe(em(7, 'e põe') + .3, sfx.pop(SR))
+poe(em(8, 'Beto'), sfx.click(SR), .8)
+poe(em(8, 'A minha'), sfx.pop(SR), 1.4); poe(em(8, 'A minha') + .02, sfx.thump(SR), .9)
+poe(em(10, 'A:'), sfx.pop(SR), .8); poe(em(10, 'B:'), sfx.pop(SR), .8)
+for w_, v in (('Segue', .7), ('salva', .8), ('compartilha', .9), ('baixa', 1.2)): poe(em(12, w_), sfx.pop(SR), v)   # um som por pedido
 x /= max(1, np.abs(x).max() * 1.02)
 with wave.open('_mix_sons.wav', 'wb') as o: o.setnchannels(2); o.setsampwidth(2); o.setframerate(SR); o.writeframes((x * 32767).astype('<i2').tobytes())
 g = 0.0

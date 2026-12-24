@@ -266,3 +266,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 24/12/2026 · MB-ESP08 «O melhor presente de Natal de Magic» (pedido do fundador 00:10 UTC): Stocking Tiger, factos confirmados, roteiro de 14 falas, prévia sem voz, capa e textos. EM ANÁLISE, roteiro e vozes por autorizar.
 - 24/12/2026 · MB-ESP08 com vozes (autorizadas pelo fundador às 01:00, 469 créditos): vídeo final 42,24 s com fecho, QC sem problemas. EM PRODUÇÃO; falta a aprovação da versão exata e o post.
 - 24/12/2026 · MB-ESP08 v2 (pedidos do fundador, 09:23): booster real de Reality Fracture no vídeo e na capa; chamada final «Siga, Compartilhe, Baixe» depois do fecho. 44,78 s, 0 créditos.
+- 24/12/2026 · MB-ESP08 v3 (pedido do fundador, 10:15): versão curta, 37,61 s; saem os botões finais e as falas a mais, e o Burn fecha com «Segue, salva, compartilha e baixa o BINDER! Senão eu ataco a SUA vó!». +47,5 créditos (total 516,5).
