@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep45_Sete_Elfos_916.mp4",
+  "video": "ManaBurn_Ep45_Sete_Elfos_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 20.389,
-    "mb": 6.6
+    "mb": 7.9
   },
   "duracao_sem_fecho": 16.53,
   "lufs": -14.1,
@@ -32,16 +32,18 @@
   "fecho": {
     "exigido": true,
     "presente": true,
-    "diferenca_media": 2.92,
+    "diferenca_media": 2.61,
     "inicio_s": 16.53
   },
   "cortes_s": [
-    3.27,
+    1.73,
+    3.23,
     4.13,
     5.33,
     7.87,
     9.8,
-    15.7,
+    13.07,
+    15.1,
     16.03
   ],
   "quadros_na_folha": 20,

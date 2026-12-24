@@ -105,3 +105,8 @@ Só texto, sem fotos dos jogadores, porque não há permissão de imagem.
 1. A pauta pede «um erro». Usei «o preço», porque chamar erro à decisão dele seria interpretação minha.
 2. A mão no ecrã é um esquema e está escrito que não é a mão exata.
 3. O MC-EP10 já contou outra história do Larsen, a do Mundial. O evento aqui é diferente.
+
+## v2 dos três Stories, no design publicado (24/12/2026, 16:25)
+- **Fundador:** manter a identidade de cada série como no publicado. A v2 é a versão a rever; o que está acima descreve a v1.
+- Chuva verde sobre preto, frase em caixa-alta no topo, painéis de contorno verde, fonte em caixa vermelha e o TUBO inteiro na pergunta final (MC-EP11 e EP13). `tubo_s.py` é o da v2.
+- Falas, vozes, tempos e dados iguais; 0 créditos. Originais: `video_v2.mp4` e `capa_v2.jpg` na pasta de cada data em `/mnt/project-files/tubo/stories/`.

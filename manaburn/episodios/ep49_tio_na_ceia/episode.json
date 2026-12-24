@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "versao": "MB-EP49 · Seu tio pegou sua carta na ceia (24/12/2026)",
+ "versao": "MB-EP49 · Seu tio pegou sua carta na ceia (24/12/2026) · v2, design publicado",
  "chamada": "Seu tio",
  "comeca": "B",
  "ordem_livre": true,
@@ -30,21 +30,6 @@
    "quem": "M",
    "tags": "[deadpan]",
    "legenda": "Resposta errada. Agora ele quer *número*."
-  },
-  {
-   "quem": "M",
-   "tags": "[grumpy, mocking an old uncle]",
-   "legenda": "Na minha época, figurinha era *de graça*."
-  },
-  {
-   "quem": "B",
-   "tags": "[nervous]",
-   "legenda": "Tio, essa aí eu guardo *no plástico*."
-  },
-  {
-   "quem": "M",
-   "tags": "[deadpan]",
-   "legenda": "Ele ouviu “plástico”. Agora ele sabe *que vale*."
   },
   {
    "quem": "B",
@@ -84,9 +69,6 @@
  ],
  "gap": [
   0,
-  0.02,
-  0.08,
-  0.02,
   0.02,
   0.08,
   0.02,

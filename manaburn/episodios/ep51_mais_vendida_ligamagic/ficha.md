@@ -63,3 +63,9 @@ Falas, textos na tela, legenda, comentário fixado e texto alternativo: do brief
 
 ## Pendências
 - Rever, ouvir as palavras acima e publicar; métricas a 48 h e 7 dias.
+
+## v2 no design publicado (24/12/2026, 16:25)
+- **Fundador:** o design publicado no Instagram «é muito mais bonito que o do lote novo»; refazer igual, com os áudios prontos. A v2 é a versão a rever; o que está acima descreve a v1.
+- História dentro da TV Telefunken, carta grande com brilho sobre a sala escurecida, dupla no sofá, caixas cinza com texto branco, chiado na troca de canal. `episode.js`, dados e `qc.json` desta pasta são os da v2; os da v1 estão no histórico do git.
+- 27,87 s com fecho, −14,1 LUFS, −2,6 dBTP. Vozes reaproveitadas, 0 créditos. Saíram os 2.º e 3.º lugares, «Bloom Tender em terceiro?» e «Eu comprei a errada, certeza».
+- Ficheiro: `/mnt/project-files/manaburn/ep51/ManaBurn_Ep51_Mais_Vendida_916_v2.mp4`; capa `MB_EP51_CAPA_v2.png`. Registo da entrega: Drive, `02_prontos-revisao/`.

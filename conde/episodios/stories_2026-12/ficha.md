@@ -98,3 +98,8 @@ Sem desvio.
 
 ### Desvios
 Sem desvio.
+
+## v2 dos três Stories, no design publicado (24/12/2026, 16:25)
+- **Fundador:** manter a identidade de cada série como no publicado. A v2 é a versão a rever; o que está acima descreve a v1.
+- Arte da carta a toda a largura com o medalhão, carta inteira grande e carimbos (CM-EP007 e EP008). `arte/` leva os recortes `art_crop` do Scryfall de HHO 6 e de Sorrow's Path (DRK). `conde_s.py` é o da v2.
+- Falas, vozes, tempos e dados iguais; 0 créditos. Originais: `video_v2.mp4` e `capa_v2.jpg` na pasta de cada data em `/mnt/project-files/conde/stories/`.

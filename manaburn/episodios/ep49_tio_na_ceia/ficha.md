@@ -52,3 +52,9 @@ Falas, textos na tela, legenda e comentário fixado: do pacote, à letra. Texto 
 
 ## Pendências
 - Rever, ouvir as palavras acima e publicar; métricas a 48 h e 7 dias.
+
+## v2 no design publicado (24/12/2026, 16:25)
+- **Fundador:** o design publicado no Instagram «é muito mais bonito que o do lote novo»; refazer igual, com os áudios prontos. A v2 é a versão a rever; o que está acima descreve a v1.
+- História dentro da TV Telefunken, carta grande com brilho sobre a sala escurecida, dupla no sofá, caixas cinza com texto branco, chiado na troca de canal. `episode.js`, dados e `qc.json` desta pasta são os da v2; os da v1 estão no histórico do git.
+- 28,13 s com fecho, −14,1 LUFS, −2,4 dBTP. Vozes reaproveitadas, 0 créditos. Saíram as falas 6, 7 e 8 da tabela (na faixa de 20 a 29 s não cabiam).
+- Ficheiro: `/mnt/project-files/manaburn/ep49/ManaBurn_Ep49_Tio_na_Ceia_916_v2.mp4`; capa `MB_EP49_CAPA_v2.png`. Registo da entrega: Drive, `02_prontos-revisao/`.

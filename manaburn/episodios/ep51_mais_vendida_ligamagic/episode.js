@@ -1,8 +1,8 @@
-// MB-EP51 · A carta mais vendida de 2026 na LigaMagic (26/12/2026). Briefing do Muse; falas e textos à letra.
+// MB-EP51 v2 · A carta mais vendida de 2026 na LigaMagic, no design publicado da série: sala, sofá, TV Telefunken, carta grande com brilho.
 const EP = (() => {
-const COR = 'incolor', CR = 'Ranking: LigaMagic, 23/12/2026. © Wizards of the Coast. Conteúdo de fã não oficial.';
-const c_ = a => 'Artes: ' + a + '.<br>' + CR;
-const C1 = c_('Irina Nordsol; Nicholas Gregory; Carlos Palma Cruchaga'), C2 = c_('Randy Gallegos; Iris Compiet'), C3 = c_('Raluca Marinescu; Caio Monteiro; Aurore Folny'), C4 = c_('Olivier Bernard; Jesper Ejsing; Nils Hamm'), C5 = c_('Irina Nordsol; Randy Gallegos; Raluca Marinescu; Olivier Bernard');
+const COR = 'incolor', CR = 'Ranking por raridade: LigaMagic, 23/12/2026.<br>© Wizards of the Coast. Conteúdo de fã não oficial.';
+const c_ = (c, a) => c + '. Arte: ' + a + '. ' + CR;
+const C1 = c_('Sneaky Snacker (MH3)', 'Irina Nordsol'), C2 = c_('Requiting Hex (ECL)', 'Randy Gallegos'), C3 = c_('Practiced Offense (SOS)', 'Raluca Marinescu'), C4 = c_('Moonshadow (ECL)', 'Olivier Bernard'), C5 = 'Artes: I. Nordsol; R. Gallegos; R. Marinescu; O. Bernard. ' + CR;
 const $ = id => document.getElementById(id);
 $('cartazes').style.zIndex = 2; $('sub').style.zIndex = 3; $('cred').style.zIndex = 5; $('sub').style.textWrap = 'balance';
 new MutationObserver(() => { if ($('bug').style.zIndex !== '5') $('bug').style.zIndex = 5; }).observe($('bug'), { attributes: true }); $('bug').style.zIndex = 5;
@@ -36,66 +36,74 @@ const viva = (k, a, b, img, x, y, w, cor = COR) => quadros(k, a, b, (t, j) => `$
 const bate = (k, a, b, img, x, y, w, cor = COR) => quadros(k, a, b, (t, j) => { const q = Math.min(1, t / .2), s = 1.32 - .32 * q * q, tr = t > .2 && t < .42 ? (j % 2 ? 7 : -7) : 0; return `${placaU}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:translate(${tr}px,${-tr}px) scale(${(s * (1 + .012 * Math.sin(2 * Math.PI * t / 1.4))).toFixed(3)})">${aura(x, y, w, j, cor)}${carta(img, x, y, w)}</div>`; });
 const BAIXA = '<style>#sub{transform:translateY(70px)}</style>';
 
-const D = 'position:absolute;left:0;top:0;width:1080px;height:1920px;', VERD = '#3DDC97', AMB = '#FFD84A';
-const clip = h => `<div style="${D}clip-path:inset(293px 17px 473px 17px round 44px)">${h}</div>`;
-const T1 = (a, s = 96) => `<div style="position:absolute;left:34px;right:34px;top:306px;height:150px;font-size:${s}px;line-height:148px;${cx}">${a}</div>`;
-const T2 = (a, b, s1 = 104, s2 = s1, cor = '#fff') => `<div style="position:absolute;left:34px;right:34px;top:306px;height:222px;${cx}padding-top:4px"><div style="font-size:${s1}px;line-height:104px;color:${cor}">${a}</div><div style="font-size:${s2}px;line-height:108px">${b}</div></div>`;
+// ---------- design publicado (v2) ----------
+const D = 'position:absolute;left:0;top:0;width:1080px;height:1920px;';
+const VEU = (o = .7) => `<div style="${D}background:rgba(5,10,16,${o});backdrop-filter:blur(6px)"></div>`;
 const w_ = (t, T, f = 0) => Math.sin(2 * Math.PI * (t / T + f)), cl = q => Math.max(0, Math.min(1, q)), mix = (a, b, q) => a + (b - a) * q;
-const cena = (k, a, b, fn) => quadros(k, a, b, (t, j) => clip(fn(t, j)));
-const LUZ = { azul: '92,180,255', verde: '98,216,126', branco: '255,240,200', preto: '142,92,208', boros: '255,140,90', simic: '90,220,200', incolor: '230,234,240' };
-const grande = (img, cor, x, y, w, t, j, s = 1, r = 0) => `<div style="${D}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:rotate(${r.toFixed(2)}deg) scale(${(s * (1 + .014 * w_(t, 1.3))).toFixed(3)})">${aura(x, y, w, j, cor)}${carta(img, x, y, w)}</div>`;
-const lugar = (n, img, cor, x, y, w, u) => { if (u < 0) return ''; const q = ease_(cl(u / .24)); return `<div style="${D}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:translateX(${(460 * (1 - q)).toFixed(0)}px) scale(${(1 + .018 * w_(u, 1.1)).toFixed(3)})">${carta(img, x, y, w, `border-radius:${w * .047}px;box-shadow:0 0 34px 10px rgba(${LUZ[cor]},.75);`)}<div style="position:absolute;left:${x - 34}px;top:${(y + w * 1.398 - 66).toFixed(0)}px;width:104px;height:84px;border-radius:20px;background:#17171b;border:6px solid #fff;box-sizing:border-box;color:#fff;text-align:center;font-size:54px;line-height:72px;${FT}">${n}º</div></div>`; };
-// carta n.º 1 ao centro; quando entram as seguintes, encosta à esquerda
-const podio = (k, img, cor, seg) => { const s0 = L_[k].start; return cena(k, s0, Z(k), (t, j) => { const T0 = t + s0, u = T0 - seg[0][3], q = ease_(cl(u / .28)), b = .16 * Math.exp(-9 * t), w = mix(610, 540, q), x = mix(235, 52, q), y = mix(552, 590, q); return grande(img, cor, x, y, w, t, j, 1 + b, 0) + seg.map(([n, im, c, at], i) => seg.length > 1 ? lugar(n, im, c, 700, 552 + i * 440, 300, T0 - at) : lugar(n, im, c, 676, 700, 344, T0 - at)).join(''); }); };
-// 0 · a n.º 1 domina o ecrã
-const s0 = L_[0].start, t0 = em(0, 'não'), TA = T2('A CARTA MAIS', 'VENDIDA DE 2026', 108, 104);
-const f0 = (t, j) => { const u = t - t0, b = u > 0 ? .05 * Math.exp(-6 * u) : 0; return grande('snack', 'dimir', 235, 552, 610, t, j, 1 + b, u > 0 && u < .35 ? (j % 2 ? 1.6 : -1.6) : 1.2 * w_(t, 1.8)); };
-const F0 = MESA + vis(0, null, .02, clip(f0(0, 0))) + cena(0, 0, Z(0), f0) + TA, F1 = TA;
-// 2 · É COMUM
-const s2 = L_[2].start, F2 = MESA + cena(2, s2, Z(2), (t, j) => grande('snack', 'dimir', 205, 480, 670, t, j, 1 + .22 * Math.exp(-9 * t), t < .3 ? (j % 2 ? 1.5 : -1.5) : 0)) + T1('É <span style="color:' + AMB + '">COMUM</span>', 132);
-const N1 = T2('COMUM Nº 1:', 'SNEAKY SNACKER', 88, 104, '#E6E6EA'), N2 = T2('INCOMUM Nº 1:', 'REQUITING HEX', 88, 112, '#C9D6E2'), N3 = T2('RARA Nº 1:', 'PRACTICED OFFENSE', 88, 94, '#F0CF7A'), N4 = T2('MÍTICA Nº 1:', 'MOONSHADOW', 88, 120, '#FF9A5C');
-const F3 = MESA + podio(3, 'snack', 'dimir', [[2, 'cam', 'azul', em(3, 'Sewer')], [3, 'charm', 'branco', em(3, 'Thraben')]]) + N1, F4 = N1;
-const F5 = MESA + podio(5, 'hex', 'preto', [[2, 'snare', 'azul', em(5, 'Spell')]]) + N2, F6 = N2;
-const F7 = MESA + podio(7, 'off', 'branco', [[2, 'flock', 'azul', em(7, 'Sunderflock')], [3, 'speaker', 'verde', em(7, 'Formidable')]]) + N3, F8 = N3;
-const F9 = MESA + podio(9, 'moon', 'preto', [[2, 'wist', 'simic', em(9, 'Wistfulness')], [3, 'bloom', 'verde', em(9, 'Bloom')]]) + N4, F10 = N4;
-// 11 · as quatro
-const s11 = L_[11].start, t11 = em(11, 'qual'), Q4 = [['snack', 'dimir', 180, 478], ['hex', 'preto', 560, 478], ['off', 'branco', 180, 962], ['moon', 'preto', 560, 962]], TQ = T1('VOCÊ COMPROU QUAL?', 82);
-const F11 = MESA + cena(11, s11, Z(11), (t, j) => Q4.map(([im, c, x, y], i) => { const u = t - i * .13; if (u < 0) return ''; const v = t + s11 - t11, on = v > 0 && Math.floor(v / .22) % 4 === i; return grande(im, c, x, y, 332, t + i * .3, j, (1.25 - .25 * ease_(cl(u / .2))) * (on ? 1.06 : 1)); }).join('')) + TQ, F12 = TQ;
-// 13 · A ou B
-const s13 = L_[13].start, t13 = em(13, 'B,'), painel = (y, l, a, on, cor, h) => `<div style="position:absolute;left:34px;top:${y}px;width:1012px;height:545px;border-radius:30px;overflow:hidden;background:rgba(40,40,46,.94);box-sizing:border-box;border:8px solid ${on ? cor : 'rgba(255,255,255,.18)'}">${h}<div style="position:absolute;left:30px;top:26px;width:150px;height:150px;border-radius:30px;background:${cor};color:#0B1017;text-align:center;font-size:126px;line-height:150px;${FT}">${l}</div><div style="position:absolute;left:30px;top:226px;color:#fff;font-size:88px;line-height:104px;text-shadow:0 4px 0 rgba(0,0,0,.7);white-space:nowrap;${FT}">${a}</div></div>`;
-const F13 = MESA + cena(13, s13, Z(13), (t, j) => { const on = t + s13 > t13, mini = (g) => [['snack', 'dimir'], ['hex', 'preto'], ['off', 'branco'], ['moon', 'preto']].map(([im, c], i) => { const x = 496 + i * 104, y = 124 + 10 * w_(t, .9, i / 4); return `<div style="${D}transform-origin:${x + 125}px ${y + 250}px;transform:rotate(${-9 + i * 6}deg);${g}">${carta(im, x, y, 214)}</div>`; }).join('');
-  return painel(306, 'A', 'EU<br>COMPREI', !on, AZUL, mini('')) + painel(872, 'B', 'NUNCA<br>VI', on, VERD, mini('filter:brightness(0) drop-shadow(0 0 5px rgba(255,255,255,.85));') + `<div style="position:absolute;left:570px;top:110px;width:330px;text-align:center;font-size:330px;line-height:330px;color:${VERD};-webkit-text-stroke:14px #14161c;paint-order:stroke fill;transform:scale(${(1 + .05 * w_(t, .8)).toFixed(3)});${FT}">?</div>`); });
+// tela da TV no quadro (plano 'tv' inteiro): escala .93 + .012 p; coluna do plantão fica livre à direita
+const TVX = 92, TVY = 694, TVW = 514, TVH = 538;
+const naTVem = (k, T, h) => { const p = cl((T - L_[k].start) / Math.max(.5, L_[k].dur)), s = .93 + .012 * p; return `<div style="position:absolute;left:${(540 + s * (TVX - 539)).toFixed(2)}px;top:${(963 + s * (TVY - 963)).toFixed(2)}px;width:${TVW}px;height:${TVH}px;transform-origin:0 0;transform:scale(${s.toFixed(4)});overflow:hidden;border-radius:26px;background:#0B1420"><div style="${D}transform-origin:0 0;transform:scale(.4915) translate(-17px,-322px)">${h}</div><div style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 2px,transparent 2px 5px),radial-gradient(ellipse at 50% 45%,transparent 60%,rgba(0,0,0,.45))"></div></div>`; };
+const naTV = (k, a, b, fn) => quadros(k, a, b, (t, j) => naTVem(k, a + t, fn(t, j)));
+// carta grande com aura e flutuação (680 px, como no MB-EP40), sobre a sala escurecida
+const CGX = 200, CGY = 444, CGW = 680;
+const grandeC = (img, cor, t, j, o = {}) => { const { x = CGX, y = CGY, w = CGW, s = 1, r = 0 } = o, q = ease_(cl(t / .22)); return `<div style="${D}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:translateY(${(9 * w_(t, 3)).toFixed(1)}px) rotate(${(r + .7 * w_(t, 4.2)).toFixed(2)}deg) scale(${((.88 + .12 * q) * s * (1 + .012 * w_(t, 1.6))).toFixed(4)})">${aura(x, y, w, j, cor)}${carta(img, x, y, w)}</div>`; };
+const cenaG = (k, a, b, fn) => quadros(k, a, b, fn);
+const TT = (h, s = 80, o = {}) => { const { top = 306, a = 124, l = 34, r = 34, cor = '#fff' } = o; return `<div style="position:absolute;left:${l}px;right:${r}px;top:${top}px;height:${a}px;font-size:${s}px;line-height:${a - 4}px;${cx}color:${cor}">${h}</div>`; };
+const TT2 = (a, b, s1 = 78, s2 = s1, cor = '#fff') => `<div style="position:absolute;left:34px;right:34px;top:306px;padding:14px 0 18px;${cx}"><div style="font-size:${s1}px;line-height:1.08;color:${cor}">${a}</div><div style="font-size:${s2}px;line-height:1.1">${b}</div></div>`;
+// A/B sobre a dupla, como no publicado: duas caixas cinza
+const AB = (k, a, b, s = 50, top = 330) => { const tb = em(k, 'B,'), cx1 = (l, r, h, on) => `<div style="position:absolute;left:${l}px;right:${r}px;top:${top}px;padding:20px 8px 24px;font-size:${s}px;line-height:1.12;${cx}${on ? 'box-shadow:inset 0 0 0 7px #fff;' : ''}">${h}</div>`; return vis(k, null, tb, cx1(34, 553, a, true)) + vis(k, tb, null, cx1(34, 553, a, false) + cx1(553, 34, b, true)) + anim(k, tb, .2, q => `<div style="${D}transform-origin:800px ${top + 70}px;transform:scale(${(1 + .14 * Math.sin(Math.PI * q)).toFixed(3)})">${cx1(553, 34, b, true)}</div>`); };
+const CAMS = { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 }, cartaz: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1090 }, cuM: { s: 2.05, cx: 165, cy: 590, tx: 540, ty: 930 } };
+
+const FTV = `<div style="${D}background:radial-gradient(ellipse at 40% 45%,#1C3550,#0B1420 78%)"></div>`;
+const bat = (t, j) => ({ s: 1 + .2 * Math.exp(-9 * t), r: t < .3 ? (j % 2 ? 1.6 : -1.6) : 0 });
+// carta n.º 1 dentro da TV, com o selo ao lado
+const naTela = (k, a, img, cor, rar) => naTV(k, a, Z(k), (t, j) => FTV + grandeC(img, cor, t, j, { x: 60, y: 410, w: 610, ...bat(t, j) }) + `<div style="position:absolute;left:690px;top:560px;width:360px;text-align:center;color:#fff;${FT}"><div style="font-size:${rar.length > 6 ? 66 : 92}px;line-height:110px">${rar}</div><div style="font-size:176px;line-height:190px;transform:scale(${(1 + .05 * w_(t, .9)).toFixed(3)})">Nº 1</div></div>`);
+const emGrande = (k, a, b, img, cor) => vis(k, a, b, VEU(.62)) + quadros(k, a, b == null ? Z(k) : b, (t, j) => grandeC(img, cor, t, j, bat(t, j)));
+const dois = (k, t, a, b, sb = 88) => vis(k, null, t, TT(a, 92)) + vis(k, t, null, TT(b, sb)) + anim(k, t, .25, q => `<div style="${D}transform-origin:540px 368px;transform:scale(${(1 + .07 * Math.sin(Math.PI * q)).toFixed(3)})">${TT(b, sb)}</div>`);
+// 0 · a n.º 1 domina o ecrã; em «não» entra na TV
+const t0 = em(0, 'não'), f0 = (t, j) => grandeC('snack', 'dimir', t + .3, j, { x: 235, y: 548, w: 610, s: 1 + .12 * Math.exp(-8 * t) });
+const F0 = vis(0, null, t0, VEU(.62)) + vis(0, null, .02, f0(0, 0)) + quadros(0, 0, t0, f0) + vis(0, null, t0, TT2('A CARTA MAIS', 'VENDIDA DE 2026', 100, 96)) + naTV(0, t0, Z(0), (t, j) => FTV + grandeC('snack', 'dimir', t + 1, j, { x: 225, y: 400, w: 630 })) + vis(0, t0, null, TT('A MAIS VENDIDA DE 2026', 76)), F1 = '';
+const F2 = emGrande(2, L_[2].start, null, 'snack', 'dimir') + TT('É COMUM', 104);
+const F3 = naTela(3, L_[3].start + .2, 'snack', 'dimir', 'COMUM') + dois(3, em(3, 'Sneaky'), 'COMUM Nº 1', 'SNEAKY SNACKER'), F4 = '';
+const t5 = em(5, 'Requiting'), F5 = naTela(5, L_[5].start + .2, 'hex', 'preto', 'INCOMUM') + emGrande(5, t5, null, 'hex', 'preto') + dois(5, t5, 'INCOMUM Nº 1', 'REQUITING HEX', 96), F6 = '';
+const t7 = em(7, 'Practiced'), F7 = naTela(7, L_[7].start + .2, 'off', 'branco', 'RARA') + emGrande(7, t7, null, 'off', 'branco') + dois(7, t7, 'RARA Nº 1', 'PRACTICED OFFENSE', 80), F8 = '';
+const t9 = em(9, 'Moonshadow'), F9 = naTela(9, L_[9].start + .2, 'moon', 'preto', 'MÍTICA') + emGrande(9, t9, null, 'moon', 'preto') + dois(9, t9, 'MÍTICA Nº 1', 'MOONSHADOW', 104), F10 = '';
+// 11 · as quatro, grandes, sobre a sala
+const t11v = em(11, 'Você'), t11 = em(11, 'qual'), Q4 = [['snack', 'dimir'], ['hex', 'preto'], ['off', 'branco'], ['moon', 'preto']];
+const quatro = (t, j, u, x0, y0, w, dx, dy) => Q4.map(([im, c], i) => { const v = u - i * .1; if (v < 0) return ''; const on = t > 0 && Math.floor(t / .22) % 4 === i; return grandeC(im, c, v, j, { x: x0 + (i % 2) * dx, y: y0 + Math.floor(i / 2) * dy, w, s: on ? 1.07 : 1 }); }).join('');
+const F11 = vis(11, null, t11v, TT('RETROSPECTIVA 2026', 84)) + vis(11, t11v, null, VEU(.62)) + quadros(11, t11v, Z(11), (t, j) => quatro(t + t11v - t11, j, t + .2, 172, 450, 340, 396, 494)) + vis(11, t11v, null, TT('VOCÊ COMPROU QUAL?', 84));
+const F12 = AB(12, 'A<br>EU COMPREI', 'B<br>NUNCA VI', 66);
+const F13 = naTV(13, L_[13].start + .2, Z(13) + .6, (t, j) => FTV + quatro(t, j, t + .5, 190, 350, 330, 370, 490)) + TT('COMENTA A SUA', 98);
 return {
   id: 'ep51_mais_vendida', bug: 'TV SAL', poster: 'comandante',
   fx: { foco: true, tremor: true, poster: true, celular: true, scanner: false, tv_ligada: true },
   outro: { assinatura: 'Escaneie suas cartas e organize sua coleção.' },
   card: { img: 'cards/snack.png', cred: C1 },
   legenda_paginas: 58,
-  legenda_em: { 3: [[0, 'Comum número um: *Sneaky Snacker*.'], [em(3, 'Na frente'), 'Na frente de Sewer-veillance Cam e Thraben Charm.']], 5: [[0, 'Incomum número um: *Requiting Hex*.'], [em(5, 'Spell'), 'Spell Snare em segundo.']], 7: [[0, 'Rara número um: *Practiced Offense*.'], [em(7, 'Sunderflock'), 'Sunderflock em segundo, Formidable Speaker em terceiro.']], 9: [[0, 'E a mítica mais vendida: *Moonshadow*.'], [em(9, 'Wistfulness'), 'Wistfulness em segundo, Bloom Tender em terceiro.']], 11: [[0, 'Retrospectiva da LigaMagic.'], [em(11, 'Você'), 'Você comprou *qual dessas*?']], 13: [[0, 'A, *eu comprei*.'], [t13, 'B, *nunca vi* na vida.']] },
-  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, F13].map((h, k) => ({ "de": k, ate: k, html: BAIXA + h })),
-  cams: { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 }, cuZ: { s: 2.12, cx: 386, cy: 610, tx: 540, ty: 930 } },
+  legenda_em: { 11: [[0, 'Retrospectiva da LigaMagic.'], [t11v, 'Você comprou *qual dessas*?']], 12: [[0, 'A, *eu comprei*.'], [em(12, 'B,'), 'B, *nunca vi* na vida.']] },
+  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, F13].map((h, k) => ({ "de": k, ate: k, html: ([0, 2, 5, 7, 9, 11].includes(k) ? BAIXA : '') + h })),
+  cams: CAMS,
   pose: [
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
+    ['shrug', 'finger', 'cam', 'other', 'up', 'flat', 'cartaz'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
+    ['point_tv', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
+    ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
     ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
+    ['point_tv', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
+    ['shrug', 'rest', 'other', 'cam', 'up', 'flat', 'cuB'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
     ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuZ'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['rest', 'rest', 'other', 'cam', 'up', 'flat', 'cuB'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuZ'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['shrug', 'finger', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
+    ['point_tv', 'rest', 'cam', 'cam', 'up', 'up', 'tv'],
   ],
   quadroDir: 'kit/v3/conde/',
-  quadro: ['desconfiado', 'desconfiado', 'admirado', 'admirado', 'admirado', 'neutro', 'admirado', 'neutro', 'desconfiado', 'neutro', 'admirado', 'neutro', 'indignado', 'neutro', 'admirado'],
+  quadro: ['desconfiado', 'desconfiado', 'admirado', 'admirado', 'admirado', 'neutro', 'admirado', 'neutro', 'desconfiado', 'neutro', 'admirado', 'neutro', 'neutro', 'admirado'],
   inserts: [],
-  canais: [{ de: 0, ch: 26, canal: 'RETROSPECTIVA', img: 'cards/snack.png', cred: C1, meter: null, table: null }, { "de": 5, ch: 26, canal: 'RETROSPECTIVA', img: 'cards/hex.png', cred: C2, meter: null, table: null }, { "de": 7, ch: 26, canal: 'RETROSPECTIVA', img: 'cards/off.png', cred: C3, meter: null, table: null }, { "de": 9, ch: 26, canal: 'RETROSPECTIVA', img: 'cards/moon.png', cred: C4, meter: null, table: null }, { "de": 11, ch: 26, canal: 'RETROSPECTIVA', img: 'cards/snack.png', cred: C5, meter: null, table: null }],
+  canais: [{ de: 0, ch: 26, canal: 'RETROSPECTIVA', img: '', cred: C1, table: null }, { "de": 3, ch: 1, canal: 'RETROSPECTIVA', img: '', cred: C1, table: null }, { "de": 5, ch: 2, canal: 'RETROSPECTIVA', img: '', cred: C2, table: null }, { "de": 7, ch: 3, canal: 'RETROSPECTIVA', img: '', cred: C3, table: null }, { "de": 9, ch: 4, canal: 'RETROSPECTIVA', img: '', cred: C4, table: null }, { "de": 11, ch: 26, canal: 'RETROSPECTIVA', img: '', cred: C5, table: null }],
   tv: { channel: 'TV SAL', clock: '21:15', meter: null, table: null, plantaoCor: '#D8D2C0', inteira: true,
-    news: ['Lanchinho lidera entre as comuns', 'Jogador garante que previu a lista', 'Bloom Tender sobe ao pódio', 'Coleção do Burn segue sem organização'] },
+    news: ['Lanchinho lidera entre as comuns', 'Jogador garante que previu a lista', 'Mítica do ano sai na sombra', 'Coleção do Burn segue sem organização'] },
 };
 })();

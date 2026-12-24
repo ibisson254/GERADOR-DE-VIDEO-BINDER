@@ -54,3 +54,9 @@ Falas, textos na tela, legenda, comentário fixado e texto alternativo: do brief
 
 ## Pendências
 - Rever, ouvir as palavras acima e publicar; métricas a 48 h e 7 dias.
+
+## v2 no design publicado (24/12/2026, 16:25)
+- **Fundador:** o design publicado no Instagram «é muito mais bonito que o do lote novo»; refazer igual, com os áudios prontos. A v2 é a versão a rever; o que está acima descreve a v1.
+- História dentro da TV Telefunken, carta grande com brilho sobre a sala escurecida, dupla no sofá, caixas cinza com texto branco, chiado na troca de canal. `episode.js`, dados e `qc.json` desta pasta são os da v2; os da v1 estão no histórico do git.
+- 26,47 s com fecho, −14,1 LUFS, −1,2 dBTP. Vozes reaproveitadas, 0 créditos. Saíram os pares «jogo pra me divertir» / «Diversão com placar» e «pode atacar, tô fraco» / «Fraco com sete cartas».
+- Ficheiro: `/mnt/project-files/manaburn/ep50/ManaBurn_Ep50_Antes_da_Partida_916_v2.mp4`; capa `MB_EP50_CAPA_v2.png`. Registo da entrega: Drive, `02_prontos-revisao/`.

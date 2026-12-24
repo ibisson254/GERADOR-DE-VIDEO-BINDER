@@ -1,4 +1,4 @@
-// MB-EP50 · Seu amigo pelo que ele fala antes da partida (25/12/2026). Briefing do Muse; falas e textos à letra. Sem carta real, por desenho.
+// MB-EP50 v2 · Seu amigo pelo que ele fala antes da partida, no design publicado da série: sala, sofá, TV Telefunken, objeto grande com brilho.
 const EP = (() => {
 const COR = 'incolor', CR = 'Conteúdo de fã não oficial. Magic: The Gathering é marca da Wizards of the Coast.';
 const $ = id => document.getElementById(id);
@@ -34,74 +34,85 @@ const viva = (k, a, b, img, x, y, w, cor = COR) => quadros(k, a, b, (t, j) => `$
 const bate = (k, a, b, img, x, y, w, cor = COR) => quadros(k, a, b, (t, j) => { const q = Math.min(1, t / .2), s = 1.32 - .32 * q * q, tr = t > .2 && t < .42 ? (j % 2 ? 7 : -7) : 0; return `${placaU}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:translate(${tr}px,${-tr}px) scale(${(s * (1 + .012 * Math.sin(2 * Math.PI * t / 1.4))).toFixed(3)})">${aura(x, y, w, j, cor)}${carta(img, x, y, w)}</div>`; });
 const BAIXA = '<style>#sub{transform:translateY(70px)}</style>';
 
-const D = 'position:absolute;left:0;top:0;width:1080px;height:1920px;', VERD = '#3DDC97', AMB = '#FFD84A';
+// ---------- design publicado (v2) ----------
+const D = 'position:absolute;left:0;top:0;width:1080px;height:1920px;';
+const VEU = (o = .7) => `<div style="${D}background:rgba(5,10,16,${o});backdrop-filter:blur(6px)"></div>`;
+const w_ = (t, T, f = 0) => Math.sin(2 * Math.PI * (t / T + f)), cl = q => Math.max(0, Math.min(1, q)), mix = (a, b, q) => a + (b - a) * q;
+// tela da TV no quadro (plano 'tv' inteiro): escala .93 + .012 p; coluna do plantão fica livre à direita
+const TVX = 92, TVY = 694, TVW = 514, TVH = 538;
+const naTVem = (k, T, h) => { const p = cl((T - L_[k].start) / Math.max(.5, L_[k].dur)), s = .93 + .012 * p; return `<div style="position:absolute;left:${(540 + s * (TVX - 539)).toFixed(2)}px;top:${(963 + s * (TVY - 963)).toFixed(2)}px;width:${TVW}px;height:${TVH}px;transform-origin:0 0;transform:scale(${s.toFixed(4)});overflow:hidden;border-radius:26px;background:#0B1420"><div style="${D}transform-origin:0 0;transform:scale(.4915) translate(-17px,-322px)">${h}</div><div style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 2px,transparent 2px 5px),radial-gradient(ellipse at 50% 45%,transparent 60%,rgba(0,0,0,.45))"></div></div>`; };
+const naTV = (k, a, b, fn) => quadros(k, a, b, (t, j) => naTVem(k, a + t, fn(t, j)));
+// carta grande com aura e flutuação (680 px, como no MB-EP40), sobre a sala escurecida
+const CGX = 200, CGY = 444, CGW = 680;
+const grandeC = (img, cor, t, j, o = {}) => { const { x = CGX, y = CGY, w = CGW, s = 1, r = 0 } = o, q = ease_(cl(t / .22)); return `<div style="${D}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:translateY(${(9 * w_(t, 3)).toFixed(1)}px) rotate(${(r + .7 * w_(t, 4.2)).toFixed(2)}deg) scale(${((.88 + .12 * q) * s * (1 + .012 * w_(t, 1.6))).toFixed(4)})">${aura(x, y, w, j, cor)}${carta(img, x, y, w)}</div>`; };
+const cenaG = (k, a, b, fn) => quadros(k, a, b, fn);
+const TT = (h, s = 80, o = {}) => { const { top = 306, a = 124, l = 34, r = 34, cor = '#fff' } = o; return `<div style="position:absolute;left:${l}px;right:${r}px;top:${top}px;height:${a}px;font-size:${s}px;line-height:${a - 4}px;${cx}color:${cor}">${h}</div>`; };
+const TT2 = (a, b, s1 = 78, s2 = s1, cor = '#fff') => `<div style="position:absolute;left:34px;right:34px;top:306px;padding:14px 0 18px;${cx}"><div style="font-size:${s1}px;line-height:1.08;color:${cor}">${a}</div><div style="font-size:${s2}px;line-height:1.1">${b}</div></div>`;
+// A/B sobre a dupla, como no publicado: duas caixas cinza
+const AB = (k, a, b, s = 50, top = 330) => { const tb = em(k, 'B,'), cx1 = (l, r, h, on) => `<div style="position:absolute;left:${l}px;right:${r}px;top:${top}px;padding:20px 8px 24px;font-size:${s}px;line-height:1.12;${cx}${on ? 'box-shadow:inset 0 0 0 7px #fff;' : ''}">${h}</div>`; return vis(k, null, tb, cx1(34, 553, a, true)) + vis(k, tb, null, cx1(34, 553, a, false) + cx1(553, 34, b, true)) + anim(k, tb, .2, q => `<div style="${D}transform-origin:800px ${top + 70}px;transform:scale(${(1 + .14 * Math.sin(Math.PI * q)).toFixed(3)})">${cx1(553, 34, b, true)}</div>`); };
+const CAMS = { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 }, cartaz: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1090 }, cuM: { s: 2.05, cx: 165, cy: 590, tx: 540, ty: 930 } };
+
 const im = (n, x, y, w, extra = '') => `<img src="cards/am/${n}.png" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;${extra}">`;
-const clip = h => `<div style="${D}clip-path:inset(293px 17px 495px 17px round 44px)">${h}</div>`;
-const T1 = (a, s = 96) => `<div style="position:absolute;left:34px;right:34px;top:306px;height:150px;font-size:${s}px;line-height:148px;${cx}">${a}</div>`;
-const T2 = (a, b, s1 = 104, s2 = s1) => `<div style="position:absolute;left:34px;right:34px;top:306px;height:236px;${cx}padding-top:8px"><div style="font-size:${s1}px;line-height:110px">${a}</div><div style="font-size:${s2}px;line-height:110px">${b}</div></div>`;
-const w_ = (t, T, f = 0) => Math.sin(2 * Math.PI * (t / T + f)), cl = q => Math.max(0, Math.min(1, q));
-const cena = (k, a, b, fn) => quadros(k, a, b, (t, j) => clip(fn(t, j)));
 const FU = n => im(n, 0, 0, 1080);
 // o amigo sentado atrás da mesa (a base do desenho cai na borda da mesa)
 const am = (m, t, o = {}) => { const { x = 540, w = 730, r = 0, s = 1, dx = 0, dy = 0 } = o, h = w * .94; return `<div style="${D}clip-path:inset(0 0 790px 0)">${im(m, x - w / 2 + dx, 1134 - h + dy + 14, w, `transform-origin:50% 100%;transform:rotate(${r.toFixed(2)}deg) scale(${s.toFixed(3)},${(s * (1 + .012 * w_(t, .8))).toFixed(3)})`)}</div>`; };
 const G = (cx0, cy0, rot, s, h) => `<div style="${D}transform-origin:${cx0}px ${cy0}px;transform:rotate(${rot.toFixed(2)}deg) scale(${s.toFixed(3)})">${h}</div>`;
-const TA = T2('SEU AMIGO', 'ANTES DA PARTIDA', 116, 100);
-// 0 e 1 · a dupla no sofá
-const t0 = em(0, 'já'), F1 = TA;
-const F0 = TA + vis(0, t0, null, MESA) + cena(0, t0, Z(0), (t) => FU('fA') + am('malandro', t, { w: 650, r: 2 * w_(t, 1.2) }) + [0, 1, 2, 3, 4].map(i => { const q = ease_(cl((t - i * .09) / .22)); return `<div style="${D}transform-origin:${240 + i * 150}px 1290px;transform:translateY(${(260 * (1 - q)).toFixed(0)}px) rotate(${(-10 + i * 5 + 2 * w_(t, .9, i / 5)).toFixed(1)}deg)">${verso(175 + i * 150, 1195, 130, false)}</div>`; }).join('')) + vis(0, t0, null, TA);
-// 2 · o deckzinho
-const s2 = L_[2].start, t2 = em(2, 'montou'), TB = T1('É SÓ UM DECKZINHO', 92);
-const F2 = MESA + cena(2, s2, t2, (t) => FU('fA') + am('sorriso', t, { r: 1.5 * w_(t, 1.4) }) + im('caixa', 540 - 170 + 8 * w_(t, .7), 1010 + 8 * w_(t, .5), 340)) + cena(2, t2, Z(2), (t, j) => { const q = ease_(cl(t / .4)), tr = t > .3 && t < .6 ? (j % 2 ? 9 : -9) : 0; return FU('fA') + am('malandro', t, { dy: -40 }) + `<div style="${D}transform:translate(${tr}px,${-tr}px)">` + G(540, 1330, 2 * w_(t, .9), (.35 + .65 * q) * (1 + .025 * w_(t, .6)), im('caixa_forte', 100, 660, 880)) + '</div>'; }) + TB;
-const F3 = TB;
-// 4 · não tem combo: os versos entram em órbita
-const s4 = L_[4].start, t4 = em(4, 'ganha'), t4b = em(4, 'Com'), TC = T1('NÃO TEM COMBO', 104);
+
+const naTela = (k, a, b, fn) => naTV(k, a, b, fn);
+const brilho = (x, y, r, cor, o) => `<div style="position:absolute;left:${x - r}px;top:${y - r}px;width:${2 * r}px;height:${2 * r}px;border-radius:50%;background:radial-gradient(circle,rgba(${cor},${o.toFixed(2)}) 0,rgba(${cor},0) 68%)"></div>`;
+// 0 · o amigo em grande, com as cartas na mão; em «já» entra na TV
+const t0 = em(0, 'já'), TA = TT2('SEU AMIGO', 'ANTES DA PARTIDA', 100, 92), TA1 = TT('SEU AMIGO ANTES DA PARTIDA', 64);
+const cartas5 = (t, y, w, p) => [0, 1, 2, 3, 4].map(i => `<div style="${D}transform-origin:${540 + (i - 2) * p}px ${y + 200}px;transform:rotate(${(-12 + i * 6 + 2 * w_(t, .9, i / 5)).toFixed(1)}deg)">${verso(540 + (i - 2) * p - w / 2, y + Math.abs(i - 2) * 12, w, false)}</div>`).join('');
+const g0 = (t, j) => brilho(540, 900, 620, '255,205,110', .42 + .06 * w_(t, 1.1)) + am('malandro', t, { w: 610, r: 2 * w_(t, 1.2) }) + cartas5(t, 1010, 230, 170);
+const F0 = vis(0, null, t0, VEU(.62)) + vis(0, null, .02, g0(0, 0)) + quadros(0, 0, t0, g0) + vis(0, null, t0, TA)
+  + naTela(0, t0, Z(0), (t) => FU('fA') + am('malandro', t + 1, { w: 650, r: 2 * w_(t, 1.2) }) + cartas5(t, 1180, 150, 150)) + vis(0, t0, null, TA1), F1 = '';
+// 2 · o deckzinho: na TV; depois a caixa forte em grande, sobre a sala
+const s2 = L_[2].start + .2, t2 = em(2, 'montou'), TB = TT('É SÓ UM DECKZINHO', 88);
+const F2 = naTela(2, s2, t2, (t) => FU('fA') + am('sorriso', t, { r: 1.5 * w_(t, 1.4) }) + im('caixa', 540 - 170 + 8 * w_(t, .7), 1010 + 8 * w_(t, .5), 340)) + vis(2, t2, null, VEU(.62)) + quadros(2, t2, Z(2), (t, j) => { const q = ease_(cl(t / .4)), tr = t > .3 && t < .6 ? (j % 2 ? 9 : -9) : 0; return brilho(540, 960, 640, '61,220,151', .5 * q + .08 * w_(t, .8)) + `<div style="${D}transform:translate(${tr}px,${-tr}px)">` + G(540, 960, 2 * w_(t, .9), (.35 + .65 * q) * (1 + .025 * w_(t, .6)), im('caixa_forte', 60, 560, 960)) + '</div>'; }) + TB;
+const F3 = '';
+// 4 · não tem combo
+const s4 = L_[4].start + .2, t4 = em(4, 'ganha'), t4b = em(4, 'Com'), TC = TT('NÃO TEM COMBO', 98);
 const dado = (x, y, w, r) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${w}px;border-radius:${w * .2}px;background:#F4EFE4;border:9px solid #24140D;box-sizing:border-box;transform:rotate(${r}deg)">${[[.27, .27], [.73, .27], [.5, .5], [.27, .73], [.73, .73]].map(([a, b]) => `<div style="position:absolute;left:${(a * 100 - 10)}%;top:${b * 100 - 10}%;width:20%;height:20%;border-radius:50%;background:${VERM}"></div>`).join('')}</div>`;
 const orb = (t, n, v, frente) => [...Array(n)].map((_, i) => { const a = 2 * Math.PI * (i / n + t * v), s = Math.sin(a), f = s > 0; if (f !== frente) return ''; const z = .8 + .25 * s, w = 150 * z; return `<div style="${D}transform-origin:${540 + 400 * Math.cos(a)}px ${880 + 150 * s}px;transform:rotate(${(18 * Math.cos(a)).toFixed(1)}deg)">${verso(540 + 400 * Math.cos(a) - w / 2, 880 + 150 * s - w * .7, w, frente)}</div>`; }).join('');
-const F4 = MESA + cena(4, s4, t4, (t) => FU('fA') + am('inocente', t, { r: 2.5 * w_(t, 1.3) })) + cena(4, t4, Z(4), (t) => { const u = t + t4 - t4b, q = ease_(cl(t / .25)), n = u > 0 ? 9 : 4, v = u > 0 ? .75 : .45; return FU('fA') + orb(t, n, v, false) + am('malandro', t, { w: 700, s: 1 + (u > 0 ? .05 * Math.exp(-4 * u) : 0) }) + orb(t, n, v, true) + dado(430, 1160 - 260 * (1 - q), 220, 14 * w_(t, .8)); }) + TC;
-const F5 = TC;
-// 6 · diversão
-const s6 = L_[6].start, t6 = em(6, 'fica'), TD = T2('EU JOGO', 'PRA ME DIVERTIR', 104, 104);
-const F6 = MESA + cena(6, s6, t6, (t) => FU('fA') + am('sorriso', t, { w: 640, r: 5 * w_(t, .9), dy: -14 * Math.abs(w_(t, .9)) }) + [0, 1, 2].map(i => `<div style="${D}transform-origin:${330 + i * 210}px 1260px;transform:rotate(${-8 + i * 8}deg)">${verso(260 + i * 210, 1190 + 6 * w_(t, .7, i / 3), 140, false)}</div>`).join('')) + cena(6, t6, Z(6), (t, j) => { const tr = j % 2 ? 8 : -8; return FU('fV') + `<div style="${D}transform:translate(${t < .7 ? tr : tr / 3}px,0)">${am('bravo', t, { w: 640, s: 1.02 + .03 * w_(t, .4) })}</div>` + [...Array(9)].map((_, i) => { const vx = (i - 4) * 150, u = t * 1.25, x = 540 + vx * u * 1.3, y = 1250 - (1150 + (i * 97) % 300) * u + 1000 * u * u; return `<div style="${D}transform-origin:${x}px ${y}px;transform:rotate(${((i % 2 ? 1 : -1) * 340 * u + i * 20).toFixed(0)}deg)">${verso(x - 62, y - 87, 124, false)}</div>`; }).join(''); }) + TD;
-const F7 = TD;
-// 8 · tô fraco: bandeira branca e, depois, sete cartas na mão
-const s8 = L_[8].start, t8 = em(8, 'está'), TE = T2('PODE ATACAR,', 'TÔ FRACO', 104, 112);
-const leque = (t, q, y = 1330) => [...Array(7)].map((_, i) => { const a = (i - 3) * 11 * q; return `<div style="${D}transform-origin:540px ${y + 420}px;transform:translateY(${(420 * (1 - q)).toFixed(0)}px) rotate(${(a + 1.2 * w_(t, 1.1, i / 9)).toFixed(2)}deg)">${verso(540 - 122, y - 340, 244, false)}</div>`; }).join('');
-const F8 = MESA + cena(8, s8, t8, (t) => FU('fA') + am('inocente', t, { x: 400, w: 640, r: 2 * w_(t, 1.2) }) + G(720, 1150, 9 * w_(t, .55), 1, im('bandeira', 670, 640, 330))) + cena(8, t8, Z(8), (t) => FU('fA') + am('malandro', t, { w: 640, dy: -20 }) + leque(t, ease_(cl(t / .35)))) + TE;
-const F9 = TE;
-// 10 · três da manhã
-const s10 = L_[10].start, t10 = em(10, 'ainda'), t10b = em(10, 'três'), TF = T2('SÓ MAIS', 'UMA PARTIDA', 112, 112);
+
+const F4 = naTela(4, s4, t4, (t) => FU('fA') + am('inocente', t, { r: 2.5 * w_(t, 1.3) })) + naTela(4, t4, Z(4), (t) => { const u = t + t4 - t4b, q = ease_(cl(t / .25)), n = u > 0 ? 9 : 4, v = u > 0 ? .75 : .45; return FU('fA') + orb(t, n, v, false) + am('malandro', t, { w: 700, s: 1 + (u > 0 ? .05 * Math.exp(-4 * u) : 0) }) + orb(t, n, v, true) + dado(430, 1160 - 260 * (1 - q), 220, 14 * w_(t, .8)); }) + TC;
+const F5 = '';
+// 6 · três da manhã
+const s10 = L_[6].start + .2, t10 = em(6, 'ainda'), t10b = em(6, 'três'), TF = TT('SÓ MAIS UMA PARTIDA', 84);
 const relogio = (x, y, w, h) => { const c = w / 2, pont = (a, l, g, cor) => `<div style="position:absolute;left:${x + c - g / 2}px;top:${y + c - l}px;width:${g}px;height:${l}px;border-radius:${g}px;background:${cor};transform-origin:50% 100%;transform:rotate(${a.toFixed(1)}deg)"></div>`; return im('relogio', x, y, w) + pont(h * 30, w * .24, 18, '#24140D') + pont(h * 360, w * .36, 12, VERM) + `<div style="position:absolute;left:${x + c - 14}px;top:${y + c - 14}px;width:28px;height:28px;border-radius:50%;background:#24140D"></div>`; };
-const F10 = MESA + cena(10, s10, Z(10), (t) => { const T0 = t + s10, h = 10 + 5 * ease_(cl((T0 - t10 + .3) / (t10b - t10 + .3))), so = T0 > t10, u = T0 - t10b, b = u > 0 ? .16 * Math.exp(-5 * u) : 0; return FU('fN') + am(so ? 'sono' : 'sorriso', t, { x: 440, w: 640, r: so ? 4 * w_(t, 1.6) : 2 * w_(t, .8), dy: so ? 16 : 0 }) + [0, 1, 2].map(i => verso(230 + i * 170, 1190 + 6 * w_(t, .9, i / 3), 130, false)).join('') + G(870, 760, 0, 1 + b, relogio(715, 605, 310, h)); }) + TF;
-const F11 = TF;
-// 12 · A ou B
-const s12 = L_[12].start, t12 = em(12, 'B,'), painel = (y, l, a, b, on, cor, h) => `<div style="position:absolute;left:34px;top:${y}px;width:1012px;height:545px;border-radius:30px;overflow:hidden;background:rgba(40,40,46,.94);box-sizing:border-box;border:8px solid ${on ? cor : 'rgba(255,255,255,.18)'}">${h}<div style="position:absolute;left:30px;top:26px;width:150px;height:150px;border-radius:30px;background:${cor};color:#0B1017;text-align:center;font-size:126px;line-height:150px;${FT}">${l}</div><div style="position:absolute;left:30px;top:${b ? 218 : 270}px;color:#fff;font-size:${b ? 98 : 112}px;line-height:112px;text-shadow:0 4px 0 rgba(0,0,0,.6);white-space:nowrap;${FT}">${a}${b ? '<br>' + b : ''}</div></div>`;
-const F12 = MESA + cena(12, s12, Z(12), (t) => { const on = t + s12 > t12; return painel(306, 'A', 'SOU EU', '', !on, AZUL, `<div style="position:absolute;right:26px;top:${(56 + 6 * w_(t, .8)).toFixed(0)}px;width:440px;height:391px;border-radius:24px;overflow:hidden;border:8px solid #24140D;box-sizing:border-box">${im('dupla', 0, 0, 440)}</div>`) + painel(872, 'B', 'É MEU', 'AMIGO', on, VERD, im('malandro', 500, 70 + 8 * w_(t, .7), 500, `transform-origin:50% 100%;transform:rotate(${(3 * w_(t, 1)).toFixed(1)}deg)`)); });
-// 13 · toda a gente aponta para o amigo
-const t13 = em(13, 'Quero');
-const F13 = vis(13, t13, null, MESA) + cena(13, t13, Z(13) + .6, (t) => FU('fA') + am('inocente', t, { w: 800, dy: -30, r: 2.5 * w_(t, .5) }) + [['f1', 700, 760, 14], ['f2', 370, 900, 190], ['f3', 700, 1060, -14]].map(([n, x, y, a], i) => { const u = t - i * .16; if (u < 0) return ''; const d = 460 * (1 - ease_(cl(u / .22))) + 16 * w_(u, .5, i * .3); return `<img src="cards/ceia/${n}.png" style="position:absolute;width:1080px;left:${x - 18}px;top:${y - 111}px;transform-origin:18px 111px;transform:rotate(${a}deg) translateX(${d.toFixed(0)}px)${Math.abs(a) > 90 ? ' scaleY(-1)' : ''}">`; }).join(''));
+
+const F6 = naTela(6, s10, Z(6), (t) => { const T0 = t + s10, h = 10 + 5 * ease_(cl((T0 - t10 + .3) / (t10b - t10 + .3))), so = T0 > t10, u = T0 - t10b, b = u > 0 ? .16 * Math.exp(-5 * u) : 0; return FU('fN') + am(so ? 'sono' : 'sorriso', t, { x: 440, w: 640, r: so ? 4 * w_(t, 1.6) : 2 * w_(t, .8), dy: so ? 16 : 0 }) + [0, 1, 2].map(i => verso(230 + i * 170, 1190 + 6 * w_(t, .9, i / 3), 130, false)).join('') + G(840, 700, 0, 1 + b, relogio(660, 520, 370, h)); }) + TF;
+const F7 = '';
+// 8 · A ou B, sobre a dupla
+const F8 = AB(8, 'A<br>SOU EU', 'B<br>É MEU AMIGO', 62);
+// 9 · na TV, toda a gente aponta para o amigo
+const s13 = L_[9].start + .2, t13 = em(9, 'Quero');
+const F9 = naTela(9, s13, Z(9) + .6, (t) => { const v = t + s13 - t13 + .25; return FU('fA') + am('inocente', t, { w: 800, dy: -30, r: 2.5 * w_(t, .5) }) + [['f1', 700, 760, 14], ['f2', 370, 900, 190], ['f3', 700, 1060, -14]].map(([n, x, y, a], i) => { const u = v - i * .16; if (u < 0) return ''; const d = 460 * (1 - ease_(cl(u / .22))) + 16 * w_(u, .5, i * .3); return `<img src="cards/ceia/${n}.png" style="position:absolute;width:1080px;left:${x - 18}px;top:${y - 111}px;transform-origin:18px 111px;transform:rotate(${a}deg) translateX(${d.toFixed(0)}px)${Math.abs(a) > 90 ? ' scaleY(-1)' : ''}">`; }).join(''); }) + TT('MARCA ELE', 104);
 return {
   id: 'ep50_antes_da_partida', bug: 'TV SAL', poster: 'comandante',
   fx: { foco: true, tremor: true, poster: true, celular: true, scanner: false, tv_ligada: true },
   outro: { assinatura: 'Escaneie suas cartas e organize sua coleção.' },
   card: { img: '', cred: CR },
   legenda_paginas: 58,
-  legenda_em: { 2: [[0, 'O que fala “é só um deckzinho”'], [t2, 'montou *o deck mais forte da mesa*.']], 4: [[0, 'O que fala “não tem combo”'], [t4, 'ganha no turno cinco. *Com combo*.']], 6: [[0, 'O que fala “jogo pra me divertir”'], [t6, 'fica bravo se perder *a primeira*.']], 8: [[0, 'O que fala “pode atacar, tô fraco”'], [t8, 'está com a mão *cheia de resposta*.']], 10: [[0, 'E o que fala “só mais uma partida”'], [t10, 'ainda está jogando *às três da manhã*.']], 12: [[0, 'A, *sou eu*.'], [t12, 'B, é *meu amigo*.']] },
-  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, F13].map((h, k) => ({ "de": k, ate: k, html: BAIXA + h })),
-  cams: { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 }, cuZ: { s: 2.12, cx: 386, cy: 610, tx: 540, ty: 930 } },
+  legenda_em: { 2: [[0, 'O que fala “é só um deckzinho”'], [t2, 'montou *o deck mais forte da mesa*.']], 4: [[0, 'O que fala “não tem combo”'], [t4, 'ganha no turno cinco. *Com combo*.']], 6: [[0, 'E o que fala “só mais uma partida”'], [t10, 'ainda está jogando *às três da manhã*.']], 8: [[0, 'A, *sou eu*.'], [em(8, 'B,'), 'B, é *meu amigo*.']] },
+  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9].map((h, k) => ({ "de": k, ate: k, html: ([0, 2].includes(k) ? BAIXA : '') + h })),
+  cams: CAMS,
   pose: [
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cuB'],
-    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuZ'],
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'tv'], ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'tv'], ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuZ'],
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'tv'], ['rest', 'rest', 'other', 'cam', 'normal', 'x', 'cuB'],
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'tv'], ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'tv'], ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuZ'],
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'tv'], ['shrug', 'finger', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
+    ['shrug', 'finger', 'cam', 'other', 'up', 'flat', 'cartaz'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
+    ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['point_tv', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
+    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
+    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
+    ['point_tv', 'finger', 'cam', 'other', 'up', 'up', 'tv'],
   ],
   quadroDir: 'kit/v3/conde/',
-  quadro: ['neutro', 'desconfiado', 'neutro', 'indignado', 'neutro', 'desconfiado', 'neutro', 'admirado', 'neutro', 'indignado', 'neutro', 'admirado', 'neutro', 'admirado'],
+  quadro: ['neutro', 'desconfiado', 'neutro', 'indignado', 'neutro', 'desconfiado', 'neutro', 'admirado', 'neutro', 'admirado'],
   inserts: [],
-  canais: [{ de: 0, ch: 5, canal: 'HORÓSCOPO DE MAGIC', img: '', cred: CR, meter: null, table: null }],
+  canais: [{ de: 0, ch: 5, canal: 'HORÓSCOPO DE MAGIC', img: '', cred: CR, table: null }, { "de": 2, ch: 8, canal: 'HORÓSCOPO DE MAGIC', img: '', cred: CR, table: null }, { "de": 4, ch: 9, canal: 'HORÓSCOPO DE MAGIC', img: '', cred: CR, table: null }, { "de": 6, ch: 3, canal: 'HORÓSCOPO DE MAGIC', img: '', cred: CR, table: null }, { "de": 9, ch: 5, canal: 'HORÓSCOPO DE MAGIC', img: '', cred: CR, table: null }],
   tv: { channel: 'TV SAL', clock: '21:15', meter: null, table: null, plantaoCor: '#D8D2C0', inteira: true,
     news: ['Deckzinho vence a mesa outra vez', 'Jogador sem combo ganha com combo', 'Partida amigável termina em revanche', 'Mesa promete parar depois desta'] },
 };

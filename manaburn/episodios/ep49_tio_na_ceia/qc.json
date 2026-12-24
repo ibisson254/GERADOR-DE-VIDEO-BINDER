@@ -1,22 +1,22 @@
 {
-  "video": "saida.mp4",
+  "video": "ManaBurn_Ep49_Tio_na_Ceia_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 34.533333,
+    "dur": 28.133333,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 34.533333,
+    "vdur": 28.133333,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 34.528,
-    "mb": 13.0
+    "adur": 28.11,
+    "mb": 12.1
   },
-  "duracao_sem_fecho": 30.67,
+  "duracao_sem_fecho": 24.27,
   "lufs": -14.1,
-  "pico_dbtp": -2.1,
+  "pico_dbtp": -2.4,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -25,30 +25,31 @@
   "silencios_s": [],
   "pretos_s": [
     [
-      30.37,
-      30.7
+      23.97,
+      24.3
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
     "diferenca_media": 2.8,
-    "inicio_s": 30.67
+    "inicio_s": 24.27
   },
   "cortes_s": [
-    2.0,
+    1.97,
     3.63,
     6.37,
     7.43,
-    11.67,
-    13.57,
-    24.23,
-    26.7,
-    28.03,
-    30.17,
-    30.2
+    9.57,
+    9.6,
+    11.4,
+    13.6,
+    14.47,
+    14.53,
+    17.8,
+    20.23
   ],
-  "quadros_na_folha": 35,
+  "quadros_na_folha": 28,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,

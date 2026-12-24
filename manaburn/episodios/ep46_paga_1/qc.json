@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep46_Paga_1_916.mp4",
+  "video": "ManaBurn_Ep46_Paga_1_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 23.432,
-    "mb": 6.7
+    "mb": 9.1
   },
   "duracao_sem_fecho": 19.57,
   "lufs": -14.1,
@@ -32,16 +32,20 @@
   "fecho": {
     "exigido": true,
     "presente": true,
-    "diferenca_media": 3.26,
+    "diferenca_media": 2.83,
     "inicio_s": 19.57
   },
   "cortes_s": [
+    2.97,
+    4.03,
+    5.5,
+    6.5,
     8.13,
     9.2,
     11.47,
     12.33,
     14.87,
-    18.8,
+    17.43,
     19.07
   ],
   "quadros_na_folha": 23,

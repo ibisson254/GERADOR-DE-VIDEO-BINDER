@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 24/12/2026 (16:25 Lisboa) · O design publicado no Instagram é o padrão; gráficos em tela cheia rejeitados
+- **Fundador:** «o design do Instagram publicado é muito mais bonito que o do lote novo»; «A ideia é melhorar o que já tinha — não refazer a identidade.»
+- **O quê, no Sofá:** dupla, sala, sofá e TV Telefunken a dominar; carta grande dentro da cena, com brilho atrás na cor dela; caixa cinza com texto branco; nada de painéis amarelos; nunca cortar laterais nem a TV; transições do padrão anterior; scanner real no fim. Conde, TUBO e tirinhas mantêm a identidade publicada de cada série.
+- **O que muda nos Reels da automação:** 20 a 29 s, payoff até 7 s, movimento a cada 0,7 a 1,2 s, gancho visual de Magic nos primeiros 2 s, um CTA Vision até 3,5 s na voz da personagem, vozes já gravadas reaproveitadas.
+- **Impacto:** a v1 do lote (MB-EP45 a EP51 e os seis Stories) foi substituída pela v2 na revisão. Exemplos a copiar: `episode.js` do MB-EP45 ao MB-EP51.
+
 ## 24/12/2026 (14:04 Lisboa) · Prompt mestre do montador: lote de 24/12 e corrida diária às 16:00
 - **Fundador:** mandou o «PROMPT MESTRE — CLAUDE MONTADOR BINDER ORIGINALS · EXECUÇÃO TOTAL» («Análise e se precisar de refine e depois execute») e, às 14:09, «Está liberado» para os pontos que esperavam por ele, entre eles o «Paga 1?», parecido com o MB-EP25.
 - **O quê:** nesta automação, as vozes fixas geram-se sem aprovação por episódio; o CTA do app vai na voz da personagem; a gravação real do scanner já existente serve quando não há uma da carta, declarada no registo. O Muse escreve o briefing às 15:00 e revê às 19:30; o Claude monta às 16:00 o episódio do dia seguinte e entrega só em `02_prontos-revisao/`.

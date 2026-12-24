@@ -1,4 +1,4 @@
-// MB-EP49 · Seu tio pegou sua carta na ceia (24/12/2026). Pacote do Muse em 01_prompts; falas e textos à letra.
+// MB-EP49 v2 · Seu tio pegou sua carta na ceia, no design publicado da série: sala, sofá, TV Telefunken, carta grande com brilho.
 const EP = (() => {
 const COR = 'incolor', CR = '© Wizards of the Coast. © MARVEL. Conteúdo de fã não oficial.';
 const C_1 = 'Iron Man Armor (Marvel Super Heroes), nº 248. Arte: Javier Charro.<br>' + CR;
@@ -35,13 +35,27 @@ const viva = (k, a, b, img, x, y, w, cor = COR) => quadros(k, a, b, (t, j) => `$
 const bate = (k, a, b, img, x, y, w, cor = COR) => quadros(k, a, b, (t, j) => { const q = Math.min(1, t / .2), s = 1.32 - .32 * q * q, tr = t > .2 && t < .42 ? (j % 2 ? 7 : -7) : 0; return `${placaU}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:translate(${tr}px,${-tr}px) scale(${(s * (1 + .012 * Math.sin(2 * Math.PI * t / 1.4))).toFixed(3)})">${aura(x, y, w, j, cor)}${carta(img, x, y, w)}</div>`; });
 const BAIXA = '<style>#sub{transform:translateY(70px)}</style>';
 
-const D = 'position:absolute;left:0;top:0;width:1080px;height:1920px;', CW = 540, CH = CW * 1040 / 744, X0 = 262, Y0 = 566;
-const VERD = '#3DDC97', AMB = '#FFD84A';
+// ---------- design publicado (v2) ----------
+const D = 'position:absolute;left:0;top:0;width:1080px;height:1920px;';
+const VEU = (o = .7) => `<div style="${D}background:rgba(5,10,16,${o});backdrop-filter:blur(6px)"></div>`;
+const w_ = (t, T, f = 0) => Math.sin(2 * Math.PI * (t / T + f)), cl = q => Math.max(0, Math.min(1, q)), mix = (a, b, q) => a + (b - a) * q;
+// tela da TV no quadro (plano 'tv' inteiro): escala .93 + .012 p; coluna do plantão fica livre à direita
+const TVX = 92, TVY = 694, TVW = 514, TVH = 538;
+const naTVem = (k, T, h) => { const p = cl((T - L_[k].start) / Math.max(.5, L_[k].dur)), s = .93 + .012 * p; return `<div style="position:absolute;left:${(540 + s * (TVX - 539)).toFixed(2)}px;top:${(963 + s * (TVY - 963)).toFixed(2)}px;width:${TVW}px;height:${TVH}px;transform-origin:0 0;transform:scale(${s.toFixed(4)});overflow:hidden;border-radius:26px;background:#0B1420"><div style="${D}transform-origin:0 0;transform:scale(.4915) translate(-17px,-322px)">${h}</div><div style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 2px,transparent 2px 5px),radial-gradient(ellipse at 50% 45%,transparent 60%,rgba(0,0,0,.45))"></div></div>`; };
+const naTV = (k, a, b, fn) => quadros(k, a, b, (t, j) => naTVem(k, a + t, fn(t, j)));
+// carta grande com aura e flutuação (680 px, como no MB-EP40), sobre a sala escurecida
+const CGX = 200, CGY = 444, CGW = 680;
+const grandeC = (img, cor, t, j, o = {}) => { const { x = CGX, y = CGY, w = CGW, s = 1, r = 0 } = o, q = ease_(cl(t / .22)); return `<div style="${D}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:translateY(${(9 * w_(t, 3)).toFixed(1)}px) rotate(${(r + .7 * w_(t, 4.2)).toFixed(2)}deg) scale(${((.88 + .12 * q) * s * (1 + .012 * w_(t, 1.6))).toFixed(4)})">${aura(x, y, w, j, cor)}${carta(img, x, y, w)}</div>`; };
+const cenaG = (k, a, b, fn) => quadros(k, a, b, fn);
+const TT = (h, s = 80, o = {}) => { const { top = 306, a = 124, l = 34, r = 34, cor = '#fff' } = o; return `<div style="position:absolute;left:${l}px;right:${r}px;top:${top}px;height:${a}px;font-size:${s}px;line-height:${a - 4}px;${cx}color:${cor}">${h}</div>`; };
+const TT2 = (a, b, s1 = 78, s2 = s1, cor = '#fff') => `<div style="position:absolute;left:34px;right:34px;top:306px;padding:14px 0 18px;${cx}"><div style="font-size:${s1}px;line-height:1.08;color:${cor}">${a}</div><div style="font-size:${s2}px;line-height:1.1">${b}</div></div>`;
+// A/B sobre a dupla, como no publicado: duas caixas cinza
+const AB = (k, a, b, s = 50, top = 330) => { const tb = em(k, 'B,'), cx1 = (l, r, h, on) => `<div style="position:absolute;left:${l}px;right:${r}px;top:${top}px;padding:20px 8px 24px;font-size:${s}px;line-height:1.12;${cx}${on ? 'box-shadow:inset 0 0 0 7px #fff;' : ''}">${h}</div>`; return vis(k, null, tb, cx1(34, 553, a, true)) + vis(k, tb, null, cx1(34, 553, a, false) + cx1(553, 34, b, true)) + anim(k, tb, .2, q => `<div style="${D}transform-origin:800px ${top + 70}px;transform:scale(${(1 + .14 * Math.sin(Math.PI * q)).toFixed(3)})">${cx1(553, 34, b, true)}</div>`); };
+const CAMS = { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 }, cartaz: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1090 }, cuM: { s: 2.05, cx: 165, cy: 590, tx: 540, ty: 930 } };
+
+const CW = 540, X0 = 262, Y0 = 566, AMB = '#FFD84A', verso_ = (x, y, w) => verso(x, y, w, false);
 const im = (n, x, y, w, extra = '') => `<img src="cards/ceia/${n}.png" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;${extra}">`;
 const TELA = im('ceia', 0, 0, 1080);
-const clip = h => `<div style="${D}clip-path:inset(293px 17px 495px 17px round 44px)">${h}</div>`;
-const T2 = (a, b, s1 = 104, s2 = s1) => `<div style="position:absolute;left:34px;right:34px;top:306px;height:236px;${cx}padding-top:8px"><div style="font-size:${s1}px;line-height:110px">${a}</div><div style="font-size:${s2}px;line-height:110px">${b}</div></div>`;
-const T1 = (a, s = 96) => `<div style="position:absolute;left:34px;right:34px;top:306px;height:150px;font-size:${s}px;line-height:148px;${cx}">${a}</div>`;
 // o que o tio segura: a carta oficial ou o verso desenhado do estúdio. gx, gy = ponta do polegar na carta; a = ângulo do braço
 const frente_ = (x, y, w) => carta('iron', x, y, w);
 const plast = (x, y, w, dy = 0) => { const h = w * 1040 / 744; return `<div style="position:absolute;left:${x - 16}px;top:${y - 22 + dy}px;width:${w + 32}px;height:${h + 38}px;box-sizing:border-box;border:5px solid rgba(255,255,255,.75);border-radius:16px;background:linear-gradient(115deg,rgba(255,255,255,.30) 0%,rgba(255,255,255,.05) 22%,rgba(255,255,255,.03) 55%,rgba(255,255,255,.24) 70%,rgba(255,255,255,.04) 84%)"></div>`; };
@@ -49,80 +63,69 @@ const segura = (j, o = {}) => { const { x = X0, y = Y0, w = CW, r = 0, s = 1, dx
   return `<div style="${D}transform-origin:${px}px ${py}px;transform:translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) rotate(${r.toFixed(2)}deg) scale(${s.toFixed(3)})">${brilho && fx > .6 ? aura(x, y, w, j) : ''}<img src="cards/ceia/mao_tras.png" style="position:absolute;${mo}"><div style="${D}transform-origin:${x + w / 2}px ${y + h / 2}px;transform:scaleX(${fx.toFixed(3)}) skewY(${sk.toFixed(2)}deg)">${face(x, y, w)}${por}</div><img src="cards/ceia/mao_frente.png" style="position:absolute;${mo}"></div>`; };
 // farofa a cair: migalhas em posições fixas por índice
 const cai = (t, n = 14, x = 700, y = 1180) => [...Array(n)].map((_, i) => { const p = ((t * 1.1 + i * .137) % 1), r = (i * 53) % 97 / 97; return `<div style="position:absolute;left:${(x - 180 + r * 380 + 24 * Math.sin(i + 4 * p)).toFixed(0)}px;top:${(y + p * p * 420).toFixed(0)}px;width:${9 + i % 4 * 4}px;height:${8 + i % 3 * 3}px;border-radius:50%;background:${['#E8B64C', '#F3CE74', '#C98A2B'][i % 3]};border:2px solid #24140D"></div>`; }).join('');
+
 const zoom = (s, ox, oy, h) => `<div style="${D}transform-origin:${ox}px ${oy}px;transform:scale(${s.toFixed(3)})">${h}</div>`;
-const w_ = (t, T, f = 0) => Math.sin(2 * Math.PI * (t / T + f));
-const cena = (k, a, b, fn) => quadros(k, a, b, (t, j) => clip(fn(t, j)));
-const verso_ = (x, y, w) => verso(x, y, w, false);
-// 0 · a mão entra com a carta
-const f0 = (t, j) => { const q = ease_(Math.min(1, t / .35)); return TELA + segura(j, { dy: 8 * w_(t, .9), r: 3.2 * w_(t, 1.1), s: 1.03 - .03 * q }) + cai(t); };
-const F0 = MESA + vis(0, null, .02, clip(f0(0, 0))) + cena(0, 0, Z(0), f0) + T2('SEU TIO PEGOU', 'SUA CARTA');
-// 1 · a dupla; depois a mão da farofa em grande plano
-const t1 = em(1, 'Com'), F1 = T2('SEU TIO PEGOU', 'SUA CARTA') + vis(1, t1, null, MESA) + cena(1, t1, Z(1), (t, j) => zoom(1.55 + .1 * Math.min(1, t / 1), 760, 1240, TELA + segura(j, { r: 2.5 * w_(t, .8), dy: 6 * w_(t, .5) }) + cai(t, 20))) + vis(1, t1, null, T2('SEU TIO PEGOU', 'SUA CARTA'));
-// 2 · o tio traz a carta para perto dos olhos
-const s2_ = L_[2].start, TV_ = T1('ISSO VALE QUANTO?', 94), Y1 = 520;
-const F2 = MESA + cena(2, s2_, Z(2), (t, j) => TELA + segura(j, { y: Y1, s: .92 + .13 * ease_(Math.min(1, t / .9)), r: -4 + 7 * w_(t, 1.3), dy: 10 * w_(t, .7) })) + TV_;
-const F3 = TV_;
-// 4 · ele quer número: três pontos de interrogação
-const s4 = L_[4].start, t4 = em(4, 'Agora'), t4b = em(4, 'número'), IN = [[150, 640, -14], [900, 600, 12], [170, 1010, -8]];
-const F4 = MESA + cena(4, s4, Z(4), (t, j) => { const u = t + s4 - t4b, g = u > 0 && u < .3 ? (j % 2 ? 9 : -9) : 0; return TELA + segura(j, { y: Y1, r: 2 + 3 * w_(t, .9), dx: g, dy: 7 * w_(t, .6), s: 1 + .03 * w_(t, 1.6) }) + IN.map(([x, y, a], n) => { const v = t + s4 - t4 - n * .28; if (v < 0) return ''; const z = 1.5 - .5 * ease_(Math.min(1, v / .18)) + .06 * w_(v, .8); return `<div style="position:absolute;left:${x - 100}px;top:${y - 130}px;width:200px;text-align:center;font-size:250px;line-height:260px;color:${AMB};-webkit-text-stroke:14px #24140D;paint-order:stroke fill;transform:rotate(${a}deg) scale(${z.toFixed(3)});${FT}">?</div>`; }).join(''); }) + TV_;
-// 5 · abana a carta como leque
-const s5 = L_[5].start, TP = T2('É SÓ UM PEDAÇO', 'DE PAPEL', 96, 112);
-const F5 = MESA + cena(5, s5, Z(5), (t, j) => TELA + segura(j, { r: 13 * w_(t, .62), sk: 3 * w_(t, .62, .2), dx: 16 * w_(t, .62), s: .97 }) + cai(t, 18)) + TP;
-const F6 = TP;
-// 7 · a capa plástica desce sobre a carta
-const s7 = L_[7].start, t7 = em(7, 'plástico'), t7b = em(7, 'que vale');
-const F7 = MESA + cena(7, s7, Z(7), (t, j) => { const u = t + s7 - t7, v = t + s7 - t7b, q = ease_(Math.max(0, Math.min(1, u / .35))), b = v > 0 ? .1 * Math.exp(-5 * v) : 0; return TELA + segura(j, { r: 2.4 * w_(t, 1), dy: 6 * w_(t, .7), s: 1 + b + (v > 0 ? .02 * w_(v, .5) : 0), por: u > 0 ? plast(X0, Y0, CW, -700 * (1 - q)) : '' }); }) + TP;
-// 8 · vira a carta; a cada «não dobra» ela verga
-const s8 = L_[8].start, d8 = L_[8].dur / 3, TC = T1('ELE VIROU A CARTA', 98);
-const F8 = MESA + cena(8, s8, Z(8), (t, j) => { const q = Math.min(1, t / .42), c = Math.cos(Math.PI * ease_(q)), n = (t % d8) / d8; return TELA + segura(j, { y: Y1, s: 1.04 + .05 * Math.min(1, t / 1.6), fx: Math.max(.04, Math.abs(c)), face: c > 0 ? frente_ : verso_, brilho: c > 0, sk: q < 1 ? 0 : 7 * Math.sin(Math.PI * Math.min(1, n * 1.6)), r: q < 1 ? -5 * Math.sin(Math.PI * q) : 3 * w_(t, .5) }); }) + TC;
-// 9 · lê o verso com a lupa
-const s9 = L_[9].start, lupa = (x, y) => `<svg style="${D}" viewBox="0 0 1080 1920"><g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) rotate(38)"><rect x="118" y="-18" width="190" height="36" rx="16" fill="#3A2A20" stroke="#24140D" stroke-width="8"/><circle r="122" fill="rgba(200,230,255,.24)" stroke="#24140D" stroke-width="30"/><circle r="122" fill="none" stroke="#C9CED6" stroke-width="16"/><path d="M-74 -40 Q-50 -84 0 -88" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" opacity=".8"/></g></svg>`;
-const F9 = MESA + cena(9, s9, Z(9), (t, j) => TELA + segura(j, { y: Y1, face: verso_, brilho: false, r: 1.6 * w_(t, 1.2), s: 1.09 }) + lupa(470 + 150 * w_(t, 1.7), 800 + 170 * w_(t, 2.6, .1))) + TC;
-// 10 · o scanner real (gravação do app, quadros 9 a 24)
-const TE = T1('ESCANEIA E MOSTRA', 90), tel = (j, x, y, w) => im('tel' + String(j).padStart(2, '0'), x, y, w), PW = 566, PX = (1080 - PW) / 2, PY = 480;
-const s10 = L_[10].start, t10 = em(10, 'escaneio');
-const F10 = MESA + cena(10, s10, Z(10), (t, j) => { const u = t + s10 - t10, q = ease_(Math.max(0, Math.min(1, u / .3))); return TELA + segura(j, { y: Y1, r: 2 * w_(t, .9), s: 1 - .12 * q, dy: 6 * w_(t, .7) }) + (u > 0 ? `<div style="${D}transform:translateY(${(960 * (1 - q)).toFixed(0)}px)">${tel(Math.min(24, 9 + Math.floor(u * 10)), PX, PY, PW)}</div>` : ''); }) + TE;
-// 11 · a família aponta para o telefone
-const s11 = L_[11].start, A11 = [['f1', em(11, 'Agora'), 640, 800, 12], ['f2', em(11, 'inteira'), 430, 1010, 192], ['f3', em(11, 'quer'), 650, 1190, -14]];
-const F11 = MESA + cena(11, s11, Z(11), (t, j) => TELA + zoom(1 + .03 * Math.min(1, t / 3), 540, 900, tel(24, PX, PY + 5 * w_(t, 1.1), PW)) + A11.map(([n, at, x, y, a], i) => { const u = t + s11 - at; if (u < 0) return ''; const q = ease_(Math.min(1, u / .25)), d = 460 * (1 - q) + 14 * w_(u, .55, i * .3); return `<img src="cards/ceia/${n}.png" style="position:absolute;width:1080px;left:${x - 18}px;top:${y - 111}px;transform-origin:18px 111px;transform:rotate(${a}deg) translateX(${d.toFixed(0)}px)${Math.abs(a) > 90 ? ' scaleY(-1)' : ''}">`; }).join('')) + TE;
-// 12 · A ou B
-const s12 = L_[12].start, t12 = em(12, 'B,'), painel = (y, l, a, b, on, cor, h) => `<div style="position:absolute;left:34px;top:${y}px;width:1012px;height:545px;border-radius:30px;overflow:hidden;background:rgba(40,40,46,.94);box-sizing:border-box;border:8px solid ${on ? cor : 'rgba(255,255,255,.18)'}">${h}<div style="position:absolute;left:30px;top:26px;width:150px;height:150px;border-radius:30px;background:${cor};color:#0B1017;text-align:center;font-size:126px;line-height:150px;${FT}">${l}</div><div style="position:absolute;left:30px;top:218px;color:#fff;font-size:98px;line-height:112px;text-shadow:0 4px 0 rgba(0,0,0,.6);white-space:nowrap;${FT}">${a}<br>${b}</div></div>`;
-const F12 = MESA + cena(12, s12, Z(12), (t, j) => { const ub = t + s12 - t12, on = ub > 0, q = on ? ease_(Math.min(1, ub / .5)) : 0;
-  const a = `<div style="position:absolute;left:0;top:0;width:996px;height:529px;overflow:hidden">${segura(j, { x: 640, y: 66, w: 280, gx: .7, gy: .7, a: 46, r: 4 * w_(t, .8) })}</div>`;
-  const b = `<div style="position:absolute;left:0;top:0;width:996px;height:529px;overflow:hidden">${aura(640, 66, 280, j)}${carta('iron', 640, 66, 280)}${on ? `<img src="cards/ceia/mao_tras.png" style="position:absolute;width:640px;left:${(900 - 48).toFixed(0)}px;top:${400 - 123}px;transform-origin:48px 123px;transform:rotate(38deg) translateX(${(330 * (1 - q) + 12 * w_(ub, .5)).toFixed(0)}px)">` : ''}</div>`;
-  return painel(306, 'A', 'MEU TIO', 'JÁ FEZ', !on, AZUL, a) + painel(872, 'B', 'VAI FAZER', 'HOJE', on, VERD, b); });
-// 13 · a dupla; depois o tio aprende a segurar pela borda
-const t13 = em(13, 'Pra'), t13b = em(13, 'pela');
-const F13 = vis(13, t13, null, MESA) + cena(13, t13, Z(13) + .6, (t, j) => { const v = t + t13 - t13b, b = v > 0 ? .07 * Math.exp(-5 * v) : 0; return TELA + segura(j, { x: 250, y: 420, w: 570, gx: .985, gy: .62, a: 24, r: 2 * w_(t, 1.2), dy: 6 * w_(t, .8), s: 1 + b }); });
+const lupa = (x, y) => `<svg style="${D}" viewBox="0 0 1080 1920"><g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) rotate(38)"><rect x="118" y="-18" width="190" height="36" rx="16" fill="#3A2A20" stroke="#24140D" stroke-width="8"/><circle r="122" fill="rgba(200,230,255,.24)" stroke="#24140D" stroke-width="30"/><circle r="122" fill="none" stroke="#C9CED6" stroke-width="16"/><path d="M-74 -40 Q-50 -84 0 -88" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" opacity=".8"/></g></svg>`;
+// mão e carta em grande na sala: carta de 640 px
+const G = { x: 206, y: 480, w: 640 };
+// 0 · abertura: a carta grande na mão do tio e voo para dentro da TV
+const s0 = 0, t0 = em(0, 'segura') - .05, TIT = TT2('SEU TIO PEGOU', 'SUA CARTA', 88, 88), TIT1 = TT('SEU TIO PEGOU SUA CARTA', 70);
+const f0 = (t, j) => { const q = ease_(cl(t / .3)); return segura(j, { ...G, y: 560, r: 3 * w_(t, 1.1), dy: 8 * w_(t, .9), s: 1.05 - .05 * q }) + cai(t, 14, 760, 1330); };
+const F0 = vis(0, null, t0, VEU(.62)) + vis(0, null, .02, f0(0, 0)) + quadros(0, 0, t0, f0) + vis(0, null, t0, TIT)
+  + anim(0, t0, .3, q => { const e = ease_(q); return VEU(.62 * (1 - e)) + `<div style="${D}transform-origin:526px 1005px;transform:translate(${(-196 * e).toFixed(1)}px,${(-60 * e).toFixed(1)}px) scale(${mix(1, .4, e).toFixed(3)})">${f0(t0, 8)}</div>`; })
+  + naTV(0, t0 + .3, Z(0), (t, j) => TELA + segura(j, { r: 3 * w_(t, 1), dy: 8 * w_(t, .8) }) + cai(t)) + vis(0, t0, null, TIT1);
+// 1 · a dupla; «com a mão da farofa» em grande
+const t1 = em(1, 'Com'), F1 = vis(1, t1, null, VEU(.62)) + cenaG(1, t1, Z(1), (t, j) => zoom(1.02 + .1 * ease_(cl(t / .9)), 760, 1240, segura(j, { ...G, y: 500, r: 2.5 * w_(t, .8), dy: 6 * w_(t, .5) }) + cai(t, 24, 780, 1260))) + TIT1;
+// 2 · traz a carta para perto dos olhos
+const TV_ = TT('ISSO VALE QUANTO?', 92), s2_ = L_[2].start;
+const F2 = VEU(.62) + cenaG(2, s2_, Z(2), (t, j) => segura(j, { ...G, s: .9 + .12 * ease_(cl(t / .8)), r: -3 + 6 * w_(t, 1.3), dy: 10 * w_(t, .7) })) + TV_;
+const F3 = '';
+// 4 · na TV: ele quer número
+const s4 = L_[4].start + .2, t4 = em(4, 'Agora'), t4b = em(4, 'número'), IN = [[170, 640, -14], [900, 560, 12], [190, 1080, -8]];
+const F4 = naTV(4, s4, Z(4), (t, j) => { const u = t + s4 - t4b, g = u > 0 && u < .3 ? (j % 2 ? 14 : -14) : 0; return TELA + segura(j, { y: 520, r: 2 + 3 * w_(t, .9), dx: g, dy: 7 * w_(t, .6), s: 1 + .05 * w_(t, 1.6) }) + IN.map(([x, y, a], n) => { const v = t + s4 - t4 - n * .28; if (v < 0) return ''; const z = 1.5 - .5 * ease_(cl(v / .18)) + .06 * w_(v, .8); return `<div style="position:absolute;left:${x - 150}px;top:${y - 170}px;width:300px;text-align:center;font-size:340px;line-height:340px;color:#fff;-webkit-text-stroke:18px #24140D;paint-order:stroke fill;transform:rotate(${a}deg) scale(${z.toFixed(3)});${FT}">?</div>`; }).join(''); }) + TT('AGORA ELE QUER NÚMERO', 74);
+// 5 · vira a carta; a cada «não dobra» ela verga
+const s8 = L_[5].start, d8 = L_[5].dur / 3, TC = TT('ELE VIROU A CARTA', 92);
+const F5 = VEU(.62) + cenaG(5, s8, Z(5), (t, j) => { const q = cl(t / .42), c = Math.cos(Math.PI * ease_(q)), n = (t % d8) / d8; return segura(j, { ...G, s: 1 + .05 * cl(t / 1.6), fx: Math.max(.04, Math.abs(c)), face: c > 0 ? frente_ : verso_, brilho: c > 0, sk: q < 1 ? 0 : 7 * Math.sin(Math.PI * Math.min(1, n * 1.6)), r: q < 1 ? -5 * Math.sin(Math.PI * q) : 3 * w_(t, .5) }); }) + TC;
+// 6 · na TV: lê o verso com a lupa
+const F6 = naTV(6, L_[6].start + .2, Z(6), (t, j) => TELA + segura(j, { y: 520, face: verso_, brilho: false, r: 1.6 * w_(t, 1.2), s: 1.09 }) + lupa(470 + 170 * w_(t, 1.7), 800 + 190 * w_(t, 2.6, .1))) + TC;
+// 7 · Burn; depois o scanner real (gravação do app, quadros 9 a 24)
+const TE = TT('ESCANEIA E MOSTRA', 90), tel = (j, x, y, w) => im('tel' + String(j).padStart(2, '0'), x, y, w), PW = 590, PX = (1080 - PW) / 2, PY = 452, t10 = em(7, 'escaneio');
+const F7 = quadros(7, t10, Z(7), (t, j) => { const q = ease_(cl(t / .3)); return VEU(.62 * q) + `<div style="${D}transform:translateY(${(960 * (1 - q)).toFixed(0)}px)">${tel(Math.min(24, 9 + Math.floor(t * 10)), PX, PY, PW)}</div>`; }) + vis(7, t10, null, TE);
+// 8 · a família aponta para o telefone
+const A8 = [['f1', em(8, 'Agora'), 640, 800, 12], ['f2', em(8, 'inteira'), 430, 1010, 192], ['f3', em(8, 'quer'), 650, 1190, -14]], s11 = L_[8].start;
+const F8 = VEU(.62) + cenaG(8, s11, Z(8), (t, j) => zoom(1 + .03 * cl(t / 3), 540, 900, tel(24, PX, PY + 5 * w_(t, 1.1), PW)) + A8.map(([n, at, x, y, a], i) => { const u = t + s11 - at; if (u < 0) return ''; const q = ease_(cl(u / .25)), d = 460 * (1 - q) + 14 * w_(u, .55, i * .3); return `<img src="cards/ceia/${n}.png" style="position:absolute;width:1080px;left:${x - 18}px;top:${y - 111}px;transform-origin:18px 111px;transform:rotate(${a}deg) translateX(${d.toFixed(0)}px)${Math.abs(a) > 90 ? ' scaleY(-1)' : ''}">`; }).join('')) + TE;
+// 9 · A/B sobre a dupla
+const F9 = AB(9, 'A · MEU TIO<br>JÁ FEZ', 'B · VAI FAZER<br>HOJE', 58);
+// 10 · na TV: o tio aprende a segurar pela borda
+const t13b = em(10, 'pela');
+const F10 = naTV(10, L_[10].start + .2, Z(10) + .6, (t, j) => { const v = t + L_[10].start + .2 - t13b, b = v > 0 ? .09 * Math.exp(-5 * v) : 0; return TELA + segura(j, { x: 250, y: 460, w: 570, gx: .985, gy: .62, a: 24, r: 2 * w_(t, 1.2), dy: 6 * w_(t, .8), s: 1 + b }); }) + TT('MARCA O SEU TIO', 92);
+const GR = new Set([0, 1, 2, 5, 7, 8]);
 return {
   id: 'ep49_tio_na_ceia', bug: 'TV SAL', poster: 'comandante',
   fx: { foco: true, tremor: true, poster: true, celular: true, scanner: false, tv_ligada: true },
   outro: { assinatura: 'Escaneie suas cartas e organize sua coleção.' },
   card: { img: 'cards/iron.png', cred: C_1 },
   legenda_paginas: 58,
-  legenda_em: { 12: [[0, 'A, meu tio *já fez*.'], [t12, 'B, *vai fazer* hoje à noite.']], 13: [[0, 'Marca ele antes da ceia.'], [t13, 'Pra ele já ir treinando segurar *pela borda*.']] },
-  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, F13].map((h, k) => ({ "de": k, ate: k, html: BAIXA + h })),
-  cams: { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 } },
+  legenda_em: { 9: [[0, 'A, meu tio *já fez*.'], [em(9, 'B,'), 'B, *vai fazer* hoje à noite.']], 10: [[0, 'Marca ele antes da ceia.'], [em(10, 'Pra'), 'Pra ele já ir treinando segurar *pela borda*.']] },
+  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10].map((h, k) => ({ "de": k, ate: k, html: (GR.has(k) ? BAIXA : '') + h })),
+  cams: CAMS,
   pose: [
-    ['rest', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
-    ['arms_up', 'finger', 'tv', 'cam', 'up', 'x', 'cuB'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
+    ['arms_up', 'finger', 'tv', 'cam', 'up', 'x', 'cartaz'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
     ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
+    ['point_tv', 'rest', 'cam', 'other', 'angry', 'flat', 'tv'],
     ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['rest', 'rest', 'tv', 'tv', 'normal', 'flat', 'tv'],
-    ['shrug', 'finger', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['point_tv', 'rest', 'tv', 'tv', 'up', 'flat', 'tv'],
+    ['point_cam', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
+    ['point_cam', 'rest', 'cam', 'cam', 'up', 'up', 'tv'],
   ],
   quadroDir: 'kit/v3/conde/',
-  quadro: ['indignado', 'indignado', 'desconfiado', 'desconfiado', 'desconfiado', 'indignado', 'indignado', 'desconfiado', 'indignado', 'desconfiado', 'neutro', 'admirado', 'neutro', 'admirado'],
+  quadro: ['indignado', 'indignado', 'indignado', 'desconfiado', 'desconfiado', 'indignado', 'desconfiado', 'admirado', 'neutro', 'neutro', 'admirado'],
   inserts: [],
-  canais: [{ de: 0, ch: 12, canal: 'POV DE CEIA', img: 'cards/iron.png', cred: C_1, meter: null, table: null }],
+  canais: [{ de: 0, ch: 24, canal: 'POV DE CEIA', img: '', cred: C_1, table: null }, { "de": 4, ch: 12, canal: 'VALE QUANTO?', img: '', cred: C_1, table: null }, { "de": 6, ch: 13, canal: 'POV DE CEIA', img: '', cred: C_1, table: null }, { "de": 10, ch: 24, canal: 'POV DE CEIA', img: '', cred: C_1, table: null }],
   tv: { channel: 'TV SAL', clock: '21:15', meter: null, table: null, plantaoCor: '#D8D2C0', inteira: true,
     news: ['Tio pega carta com a mão da farofa', 'Família pede para ver a coleção', 'Sobrinho pede calma e borda', 'Peru esfria enquanto tio procura o preço'] },
 };

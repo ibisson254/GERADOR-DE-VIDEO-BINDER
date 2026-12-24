@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "versao": "MB-EP51 · A carta mais vendida de 2026 na LigaMagic (26/12/2026)",
+ "versao": "MB-EP51 · A carta mais vendida de 2026 na LigaMagic (26/12/2026) · v2, design publicado",
  "chamada": "A carta mais vendida",
  "comeca": "M",
  "ordem_livre": true,
@@ -24,7 +24,7 @@
   {
    "quem": "M",
    "tags": "[deadpan]",
-   "legenda": "Comum número um: *Sneaky Snacker*. Na frente de Sewer-veillance Cam e Thraben Charm."
+   "legenda": "Comum número um: *Sneaky Snacker*."
   },
   {
    "quem": "B",
@@ -34,7 +34,7 @@
   {
    "quem": "M",
    "tags": "[deadpan]",
-   "legenda": "Incomum número um: *Requiting Hex*. Spell Snare em segundo."
+   "legenda": "Incomum número um: *Requiting Hex*."
   },
   {
    "quem": "B",
@@ -44,7 +44,7 @@
   {
    "quem": "M",
    "tags": "[deadpan]",
-   "legenda": "Rara número um: *Practiced Offense*. Sunderflock em segundo, Formidable Speaker em terceiro."
+   "legenda": "Rara número um: *Practiced Offense*."
   },
   {
    "quem": "B",
@@ -54,22 +54,17 @@
   {
    "quem": "M",
    "tags": "[deadpan]",
-   "legenda": "E a mítica mais vendida: *Moonshadow*. Wistfulness em segundo, Bloom Tender em terceiro."
+   "legenda": "E a mítica mais vendida: *Moonshadow*."
   },
   {
    "quem": "B",
    "tags": "[excited]",
-   "legenda": "Bloom Tender em terceiro? *Essa eu comprei*."
+   "legenda": "*Essa eu comprei*."
   },
   {
    "quem": "M",
    "tags": "[deadpan]",
    "legenda": "Retrospectiva da LigaMagic. Você comprou *qual dessas*?"
-  },
-  {
-   "quem": "B",
-   "tags": "[resigned]",
-   "legenda": "Eu comprei *a errada*, certeza."
   },
   {
    "quem": "M",
@@ -100,7 +95,6 @@
   0.03,
   0,
   0.03,
-  0,
   0.03,
   0,
   0

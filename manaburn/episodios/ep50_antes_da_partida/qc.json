@@ -1,22 +1,22 @@
 {
-  "video": "saida.mp4",
+  "video": "ManaBurn_Ep50_Antes_da_Partida_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 36.433333,
+    "dur": 26.466667,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 36.433333,
+    "vdur": 26.466667,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 36.428,
-    "mb": 7.4
+    "adur": 26.465,
+    "mb": 10.4
   },
-  "duracao_sem_fecho": 32.57,
+  "duracao_sem_fecho": 22.6,
   "lufs": -14.1,
-  "pico_dbtp": -2.8,
+  "pico_dbtp": -1.2,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -25,36 +25,31 @@
   "silencios_s": [],
   "pretos_s": [
     [
-      32.27,
-      32.6
+      22.3,
+      22.63
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
-    "diferenca_media": 2.8,
-    "inicio_s": 32.57
+    "diferenca_media": 2.78,
+    "inicio_s": 22.6
   },
   "cortes_s": [
     1.87,
-    2.97,
+    2.93,
     3.83,
+    5.63,
     7.4,
     9.57,
-    12.7,
+    12.67,
     14.17,
-    17.47,
-    18.83,
-    22.4,
-    24.13,
-    27.57,
-    28.5,
-    30.2,
-    30.8,
-    32.07,
-    32.1
+    17.57,
+    18.53,
+    20.2,
+    22.1
   ],
-  "quadros_na_folha": 36,
+  "quadros_na_folha": 26,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,

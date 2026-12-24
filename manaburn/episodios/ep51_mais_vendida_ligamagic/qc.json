@@ -1,22 +1,22 @@
 {
-  "video": "saida.mp4",
+  "video": "ManaBurn_Ep51_Mais_Vendida_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 37.033333,
+    "dur": 27.866667,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 37.033333,
+    "vdur": 27.866667,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 37.014,
-    "mb": 13.9
+    "adur": 27.852,
+    "mb": 14.3
   },
-  "duracao_sem_fecho": 33.17,
+  "duracao_sem_fecho": 24.0,
   "lufs": -14.1,
-  "pico_dbtp": -1.9,
+  "pico_dbtp": -2.6,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -25,34 +25,38 @@
   "silencios_s": [],
   "pretos_s": [
     [
-      32.87,
-      33.2
+      23.7,
+      24.03
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
     "diferenca_media": 2.83,
-    "inicio_s": 33.17
+    "inicio_s": 24.0
   },
   "cortes_s": [
+    3.03,
     3.83,
     4.93,
+    5.5,
+    7.1,
     8.73,
-    10.33,
-    13.13,
-    13.93,
-    15.63,
-    17.7,
-    19.03,
-    22.7,
-    24.73,
-    27.03,
-    28.4,
-    30.37,
-    32.67
+    9.7,
+    10.53,
+    11.33,
+    12.1,
+    12.97,
+    14.3,
+    15.53,
+    16.2,
+    16.93,
+    18.3,
+    19.23,
+    21.17,
+    23.5
   ],
-  "quadros_na_folha": 37,
+  "quadros_na_folha": 28,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,

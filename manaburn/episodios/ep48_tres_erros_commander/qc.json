@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep48_3_Erros_916.mp4",
+  "video": "ManaBurn_Ep48_3_Erros_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 22.623,
-    "mb": 6.1
+    "mb": 8.4
   },
   "duracao_sem_fecho": 18.77,
   "lufs": -14.1,
@@ -32,17 +32,21 @@
   "fecho": {
     "exigido": true,
     "presente": true,
-    "diferenca_media": 4.21,
+    "diferenca_media": 2.89,
     "inicio_s": 18.77
   },
   "cortes_s": [
+    1.43,
     3.03,
     3.83,
+    4.37,
     6.87,
     10.37,
     10.5,
     10.57,
     11.17,
+    12.7,
+    13.47,
     16.47,
     18.27
   ],

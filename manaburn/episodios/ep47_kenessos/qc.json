@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep47_Kenessos_916.mp4",
+  "video": "ManaBurn_Ep47_Kenessos_916_v2.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 29.0,
-    "mb": 8.8
+    "mb": 10.7
   },
   "duracao_sem_fecho": 25.13,
   "lufs": -14.1,
@@ -32,18 +32,22 @@
   "fecho": {
     "exigido": true,
     "presente": true,
-    "diferenca_media": 2.96,
+    "diferenca_media": 2.56,
     "inicio_s": 25.13
   },
   "cortes_s": [
-    6.8,
+    2.2,
+    3.7,
+    4.83,
+    6.77,
     8.47,
     12.23,
+    13.7,
     14.8,
+    17.03,
     18.57,
     19.93,
-    19.97,
-    22.37,
+    22.33,
     24.63
   ],
   "quadros_na_folha": 29,

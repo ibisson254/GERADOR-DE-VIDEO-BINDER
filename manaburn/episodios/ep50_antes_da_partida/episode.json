@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "versao": "MB-EP50 · Seu amigo pelo que ele fala antes da partida (25/12/2026)",
+ "versao": "MB-EP50 · Seu amigo pelo que ele fala antes da partida (25/12/2026) · v2, design publicado",
  "chamada": "Seu amigo",
  "comeca": "M",
  "fala_fecho": true,
@@ -38,26 +38,6 @@
   {
    "quem": "M",
    "tags": "[deadpan]",
-   "legenda": "O que fala “jogo pra me divertir” fica bravo se perder *a primeira*."
-  },
-  {
-   "quem": "B",
-   "tags": "[sarcastic]",
-   "legenda": "Diversão *com placar*."
-  },
-  {
-   "quem": "M",
-   "tags": "[deadpan]",
-   "legenda": "O que fala “pode atacar, tô fraco” está com a mão *cheia de resposta*."
-  },
-  {
-   "quem": "B",
-   "tags": "[outraged]",
-   "legenda": "Fraco com *sete cartas* na mão."
-  },
-  {
-   "quem": "M",
-   "tags": "[deadpan]",
    "legenda": "E o que fala “só mais uma partida” ainda está jogando *às três da manhã*."
   },
   {
@@ -85,10 +65,6 @@
   0,
   0.02,
   0.06,
-  0.02,
-  0.08,
-  0.02,
-  0.08,
   0.02,
   0.08,
   0.02,
