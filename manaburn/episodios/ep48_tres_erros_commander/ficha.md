@@ -7,7 +7,7 @@
 
 ## Tese e gancho
 - Classe: erro comum em duração curta. Tese: Os três erros que toda mesa reconhece, cada um com a sua carta.
-- Quadro 0: «3 ERROS» com o Sol Ring grande e aura.
+- Quadro 0: «3 ERROS» com Sol Ring, Wrath of God e Phyrexian Arena em leque.
 - Rubrica: não pontuada; a pauta veio fechada do fundador.
 
 ## Roteiro
