@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP53 · 10 terrenos. 1.024 insetos. (lote de janeiro, 24/12/2026)",
+ "chamada": "10 terrenos. 1.024 insetos.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Dez terrenos. *Mil e vinte e quatro* insetos."
+  },
+  {
+   "quem": "B",
+   "tags": "[alarmed]",
+   "legenda": "Isso é carta ou *infestação*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Scute Swarm*. Com seis terrenos na mesa, cada terreno novo *dobra tudo*."
+  },
+  {
+   "quem": "B",
+   "tags": "[nervous]",
+   "legenda": "*Tudo* quanto?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Dois. Quatro. Oito. Dezesseis. No décimo, *mil e vinte e quatro*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shouting]",
+   "legenda": "Não cabe *na mesa*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Não cabe nem *na casa*."
+  },
+  {
+   "quem": "B",
+   "tags": "[defeated]",
+   "legenda": "Eu só queria *baixar um terreno*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *pago o inseticida*. B, *eu jogo com ela*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Eu jogo. Com *o inseticida na mão*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Tem uma dessas? Escaneia no *BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

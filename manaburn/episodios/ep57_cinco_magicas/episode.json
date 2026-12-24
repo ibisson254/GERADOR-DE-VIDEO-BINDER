@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP57 · 5 mágicas. 50 de dano. (lote de janeiro, 24/12/2026)",
+ "chamada": "5 mágicas. 50 de dano.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Cinco mágicas. *Cinquenta* de dano."
+  },
+  {
+   "quem": "B",
+   "tags": "[suspicious]",
+   "legenda": "Que mágica faz *isso*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Nenhuma. É o *Aetherflux Reservoir*."
+  },
+  {
+   "quem": "B",
+   "tags": "[confused]",
+   "legenda": "Parece um *aquário*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Mais um de vida. Mais dois. Na quinta, você tem *cinquenta e cinco*."
+  },
+  {
+   "quem": "B",
+   "tags": "[happy]",
+   "legenda": "Olha eu, *saudável*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Aí você paga *cinquenta*. E alguém *some*."
+  },
+  {
+   "quem": "B",
+   "tags": "[amazed]",
+   "legenda": "Eu fiquei com *cinco*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "E ele ficou com *menos dez*."
+  },
+  {
+   "quem": "B",
+   "tags": "[proud]",
+   "legenda": "O aquário *funciona*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia a sua no BINDER. Vê *quanto vale*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

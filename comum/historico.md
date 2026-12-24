@@ -271,3 +271,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 24/12/2026 · MB-EP49 «Seu tio pegou sua carta na ceia» entregue para revisão no Drive, para publicar às 21:15 (pacote do Muse, publicação aprovada pelo fundador). Ainda não publicado.
 - 24/12/2026 · MB-EP50 «Seu amigo pelo que ele fala antes da partida» (25/12) e MB-EP51 «A carta mais vendida de 2026 na LigaMagic» (26/12) entregues para revisão no Drive. Ainda não publicados. No MB-EP51 falta confirmar se há um nº 1 geral.
 - 24/12/2026 · Lote refeito no design publicado a pedido do fundador (16:25): v2 de MB-EP45 a MB-EP51, CM-ST01 a CM-ST03 e MC-ST01 a MC-ST03 entregues para revisão no Drive, sem créditos novos. CB-T09 e CB-T10 ficam na v1. Nada publicado.
+- 24/12/2026 · Lote de janeiro (pedido do fundador às 19:24): MB-EP52 a MB-EP61, CM-ST04 a CM-ST06, MC-ST04, MC-ST05, CB-T11 e CB-T12, com caixa de perguntas em cada Reel e tirinha, entregues para revisão no Drive. Nada publicado.

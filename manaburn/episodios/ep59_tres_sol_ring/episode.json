@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP59 · Ele comprou o mesmo Sol Ring três vezes (lote de janeiro, 24/12/2026)",
+ "chamada": "Ele comprou o mesmo Sol Ring três vezes",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele comprou o mesmo Sol Ring *três vezes*."
+  },
+  {
+   "quem": "B",
+   "tags": "[defensive]",
+   "legenda": "Eu *precisava*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Um está no fichário. Um está na caixa. Um está *na sua mão*."
+  },
+  {
+   "quem": "B",
+   "tags": "[offended]",
+   "legenda": "E ninguém *me avisou*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O vendedor avisou. *Duas vezes*."
+  },
+  {
+   "quem": "B",
+   "tags": "[embarrassed]",
+   "legenda": "Achei que era *técnica de venda*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Vai na sua loja. Só saiba *o que você já tem*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Então eu troco os três. Por um *quarto*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *nunca fiz isso*. B, *já tenho cinco*."
+  },
+  {
+   "quem": "B",
+   "tags": "[whispering]",
+   "legenda": "Cinco é *reserva técnica*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia antes de comprar. *BINDER Vision*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

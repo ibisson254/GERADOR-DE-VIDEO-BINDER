@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP58 · Essa bota protege seu comandante. De você. (lote de janeiro, 24/12/2026)",
+ "chamada": "Essa bota protege seu comandante. De você.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Essa bota protege seu comandante. Até *de você*."
+  },
+  {
+   "quem": "B",
+   "tags": "[offended]",
+   "legenda": "De mim? Eu sou *o dono*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Lightning Greaves* dá manto. Ninguém pode dar alvo. *Nem você*."
+  },
+  {
+   "quem": "B",
+   "tags": "[worried]",
+   "legenda": "E a minha *espada*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Não equipa*."
+  },
+  {
+   "quem": "B",
+   "tags": "[worried]",
+   "legenda": "E o meu *encantamento*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Não encanta*."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "Eu protegi ele *de ajuda*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Passa a bota pra outra criatura. Equipar custa *zero*."
+  },
+  {
+   "quem": "B",
+   "tags": "[tender]",
+   "legenda": "Meu comandante vai ficar *descalço*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia seu deck no BINDER *antes da próxima mesa*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

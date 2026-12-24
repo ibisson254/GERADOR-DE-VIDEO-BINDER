@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP54 · 21 de dano de comandante. Você não morreu. (lote de janeiro, 24/12/2026)",
+ "chamada": "21 de dano de comandante. Você não morreu.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Vinte e um de dano de comandante. E você *não morreu*."
+  },
+  {
+   "quem": "B",
+   "tags": "[confused]",
+   "legenda": "Morri sim. *Eu fiz a conta*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Fez errado. Catorze *do Gishath*. Sete *do Etali*."
+  },
+  {
+   "quem": "B",
+   "tags": "[confident]",
+   "legenda": "Catorze mais sete: *vinte e um*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Só vale se for tudo do *mesmo comandante*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Então eu saí da mesa *vivo*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Três partidas. Com *dezenove de vida*."
+  },
+  {
+   "quem": "B",
+   "tags": "[defeated]",
+   "legenda": "E ainda fui *buscar a pizza*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *eu sabia*. B, *já morri assim*."
+  },
+  {
+   "quem": "B",
+   "tags": "[embarrassed]",
+   "legenda": "Eu morri assim *ontem*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Organiza seus comandantes no BINDER. *Esses somam*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

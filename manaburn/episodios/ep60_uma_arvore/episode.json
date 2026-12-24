@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP60 · 40 de vida. Uma árvore. Sobraram 13. (lote de janeiro, 24/12/2026)",
+ "chamada": "40 de vida. Uma árvore. Sobraram 13.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Quarenta de vida. Uma árvore. Sobraram *treze*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mocking]",
+   "legenda": "Uma *árvore*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Tree of Perdition*. Ela troca a sua vida pela *resistência dela*."
+  },
+  {
+   "quem": "B",
+   "tags": "[outraged]",
+   "legenda": "E ela fica com os *meus quarenta*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Fica. Com *quarenta* de resistência."
+  },
+  {
+   "quem": "B",
+   "tags": "[defeated]",
+   "legenda": "Perdi vinte e sete pra uma *planta*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Sem atacar. Sem *causar dano*."
+  },
+  {
+   "quem": "B",
+   "tags": "[angry]",
+   "legenda": "Vou cobrar *aluguel* dela."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *corto a árvore*. B, *eu jogo com ela*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Eu rego. *Com ácido*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Essa está no seu fichário? Escaneia *no BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

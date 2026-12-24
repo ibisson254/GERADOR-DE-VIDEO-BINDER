@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP55 · A loja fecha em cinco minutos (lote de janeiro, 24/12/2026)",
+ "chamada": "A loja fecha em cinco minutos",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A loja fecha em *cinco minutos*."
+  },
+  {
+   "quem": "B",
+   "tags": "[confident]",
+   "legenda": "Relaxa. É o meu *último turno*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "E ele desceu um *Farewell*."
+  },
+  {
+   "quem": "B",
+   "tags": "[triumphant]",
+   "legenda": "Limpei a mesa! Agora *recomeça*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O dono apagou *metade da luz*."
+  },
+  {
+   "quem": "B",
+   "tags": "[amused]",
+   "legenda": "Isso é *clima*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Empilhou as cadeiras. *Com a gente em cima*."
+  },
+  {
+   "quem": "B",
+   "tags": "[pleading]",
+   "legenda": "Falta só *a revanche*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *o dono tem razão*. B, *deixa ele jogar*."
+  },
+  {
+   "quem": "B",
+   "tags": "[proud]",
+   "legenda": "Eu *moro* aqui agora."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Vai pra sua loja com tudo organizado *no BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

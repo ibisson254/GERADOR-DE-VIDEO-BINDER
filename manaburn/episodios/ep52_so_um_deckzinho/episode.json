@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP52 · Ele disse que era só um deckzinho (lote de janeiro, 24/12/2026)",
+ "chamada": "Ele disse que era só um deckzinho",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele disse que era só um *deckzinho*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Eu *adoro* deckzinho!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Primeiro terreno: *Gaea's Cradle*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Isso aí é a *entrada* do meu apartamento!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Turno três. “Posso fazer só *uma coisinha*?”"
+  },
+  {
+   "quem": "B",
+   "tags": "[exhausted]",
+   "legenda": "A coisinha durou *vinte minutos*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "No fim, ele olhou pra mesa e disse: “*dei sorte*”."
+  },
+  {
+   "quem": "B",
+   "tags": "[sarcastic]",
+   "legenda": "Sorte é sair do grupo *antes dele*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *eu jogo contra ele*. B, *eu sou ele*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Marca o *deckzinho* da sua mesa."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia o deckzinho no BINDER. Vê *o que tem lá*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

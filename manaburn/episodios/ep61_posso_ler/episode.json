@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP61 · Ele pediu pra ler a carta (lote de janeiro, 24/12/2026)",
+ "chamada": "Ele pediu pra ler a carta",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele pediu pra *ler a carta*."
+  },
+  {
+   "quem": "B",
+   "tags": "[casual]",
+   "legenda": "Rapidinho. *Deixa eu ver*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Era *Chains of Mephistopheles*."
+  },
+  {
+   "quem": "B",
+   "tags": "[confused]",
+   "legenda": "Isso é carta ou *contrato*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Leu uma vez. Leu de novo. *Chamou o juiz*."
+  },
+  {
+   "quem": "B",
+   "tags": "[nervous]",
+   "legenda": "E o juiz pediu *pra ler*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A mesa já está na *terceira pizza*."
+  },
+  {
+   "quem": "B",
+   "tags": "[defeated]",
+   "legenda": "Pode seguir. *Não entendi nada*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *eu leio tudo*. B, *eu finjo que li*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Marca quem *finge*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Escaneia no BINDER e lê *com calma*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

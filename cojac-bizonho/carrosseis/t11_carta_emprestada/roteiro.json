@@ -1,0 +1,87 @@
+{
+ "id": "T11",
+ "titulo": "Me empresta uma carta?",
+ "estado": "EM ANÁLISE (24/12/2026)",
+ "quadros": [
+  {
+   "fundo": "verde",
+   "descricao": "Bizonho em plano próximo com cartas",
+   "baloes": [
+    {
+     "quem": "B",
+     "texto": "Me empresta uma carta?",
+     "x": 0.5,
+     "alvo": [
+      0.487,
+      0.711
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "amarelo",
+   "descricao": "Cojac e Bizonho de frente um para o outro",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Quando você devolve?",
+     "x": 0.36,
+     "alvo": [
+      0.28,
+      0.871
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Assim que eu ganhar.",
+     "x": 0.64,
+     "alvo": [
+      0.708,
+      0.627
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "azul",
+   "descricao": "Cojac de lado olha para o Bizonho na mesa",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Você nunca ganha.",
+     "x": 0.36,
+     "alvo": [
+      0.346,
+      0.696
+     ]
+    },
+    {
+     "quem": "B",
+     "texto": "Então ela está segura comigo.",
+     "x": 0.64,
+     "alvo": [
+      0.678,
+      0.619
+     ]
+    }
+   ],
+   "corpo": 64
+  },
+  {
+   "fundo": "rosa",
+   "descricao": "Cojac em plano próximo",
+   "baloes": [
+    {
+     "quem": "C",
+     "texto": "Perdi a carta e a discussão.",
+     "x": 0.5,
+     "alvo": [
+      0.5,
+      0.817
+     ]
+    }
+   ]
+  }
+ ]
+}

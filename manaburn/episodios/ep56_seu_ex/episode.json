@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "versao": "MB-EP56 · Seu ex pela carta favorita dele (lote de janeiro, 24/12/2026)",
+ "chamada": "Seu ex pela carta favorita dele",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Seu ex pela *carta favorita* dele."
+  },
+  {
+   "quem": "B",
+   "tags": "[nervous]",
+   "legenda": "*Vai doer*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Lightning Bolt*. Terminou por mensagem. Em *três segundos*."
+  },
+  {
+   "quem": "B",
+   "tags": "[hurt]",
+   "legenda": "Três de *dano*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Swords to Plowshares*. Disse que era *pro seu bem*."
+  },
+  {
+   "quem": "B",
+   "tags": "[sarcastic]",
+   "legenda": "E eu ainda *ganhei vida*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Reanimate*. Volta toda *sexta à noite*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Do cemitério direto *pra minha DM*!"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, *bloqueei*. B, *respondi*."
+  },
+  {
+   "quem": "B",
+   "tags": "[embarrassed]",
+   "legenda": "Bloqueei. *Depois de responder*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "O ex vai. A coleção fica. *No BINDER*."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}
