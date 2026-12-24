@@ -268,3 +268,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 24/12/2026 · MB-ESP08 v2 (pedidos do fundador, 09:23): booster real de Reality Fracture no vídeo e na capa; chamada final «Siga, Compartilhe, Baixe» depois do fecho. 44,78 s, 0 créditos.
 - 24/12/2026 · MB-ESP08 v3 (pedido do fundador, 10:15): versão curta, 37,61 s; saem os botões finais e as falas a mais, e o Burn fecha com «Segue, salva, compartilha e baixa o BINDER! Senão eu ataco a SUA vó!». +47,5 créditos (total 516,5).
 - 24/12/2026 · Lote do prompt mestre do fundador (14:04): MB-EP45, MB-EP46, MB-EP47, MB-EP48, CM-ST01 a CM-ST03, MC-ST01 a MC-ST03, CB-T09 e CB-T10 entregues para revisão no Drive (`02_prontos-revisao/`). Nada publicado. Itens 1 a 3 sem ficheiro de origem.
+- 24/12/2026 · MB-EP49 «Seu tio pegou sua carta na ceia» entregue para revisão no Drive, para publicar às 21:15 (pacote do Muse, publicação aprovada pelo fundador). Ainda não publicado.

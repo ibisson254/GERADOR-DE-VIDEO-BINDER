@@ -1,0 +1,131 @@
+{
+ "schema": 2,
+ "versao": "MB-EP49 · Seu tio pegou sua carta na ceia (24/12/2026)",
+ "chamada": "Seu tio",
+ "comeca": "B",
+ "ordem_livre": true,
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "B",
+   "tags": "[tense, contained panic]",
+   "legenda": "Tio. Tio, segura *pela borda*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele pegou. Na ceia. *Com a mão da farofa*."
+  },
+  {
+   "quem": "M",
+   "tags": "[nosy, mocking an old uncle]",
+   "legenda": "Isso aqui *vale quanto*, hein?"
+  },
+  {
+   "quem": "B",
+   "tags": "[nervous]",
+   "legenda": "*Depende*, tio."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Resposta errada. Agora ele quer *número*."
+  },
+  {
+   "quem": "M",
+   "tags": "[grumpy, mocking an old uncle]",
+   "legenda": "Na minha época, figurinha era *de graça*."
+  },
+  {
+   "quem": "B",
+   "tags": "[nervous]",
+   "legenda": "Tio, essa aí eu guardo *no plástico*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele ouviu “plástico”. Agora ele sabe *que vale*."
+  },
+  {
+   "quem": "B",
+   "tags": "[panicking]",
+   "legenda": "Não dobra, não dobra, *não dobra*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Ele está lendo o verso. *Procurando o preço*."
+  },
+  {
+   "quem": "B",
+   "tags": "[relieved]",
+   "legenda": "Peraí, tio. Eu *escaneio* e te mostro."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Pronto. Agora a ceia inteira quer ver *a coleção*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A, meu tio *já fez*. B, *vai fazer* hoje à noite."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Marca ele antes da ceia. Pra ele já ir treinando segurar *pela borda*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Organiza sua coleção no BINDER Vision. *Link na bio*."
+  }
+ ],
+ "gap": [
+  0,
+  0.02,
+  0.08,
+  0.02,
+  0.02,
+  0.08,
+  0.02,
+  0.02,
+  0.06,
+  0.04,
+  0.06,
+  0.04,
+  0.08,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.17,
+  "M": 1.2
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}
