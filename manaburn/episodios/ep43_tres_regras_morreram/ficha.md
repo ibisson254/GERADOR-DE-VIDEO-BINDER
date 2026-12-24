@@ -74,7 +74,7 @@ Sem impulso nas primeiras 24 h.
 - Easter egg: relógio da TV «20:09» = 2009, o ano em que morreram o dano na pilha e o mana burn.
 - Sem putômetro (não há Salt no episódio).
 
-## Controlo de qualidade (v2)
+## Controlo de qualidade (v3; som e tempos iguais aos da v2)
 Medido nos ficheiros finais (`qc.json` = versão A, `qc_fecho.json` = versão B).
 
 | Critério | Alvo | Versão A (publicar) | Versão B (reserva) |
@@ -92,9 +92,27 @@ Medido nos ficheiros finais (`qc.json` = versão A, `qc_fecho.json` = versão B)
 - Voz: transcrição independente do som final (Whisper local). Datas, «Star Wars», «Vader», «Mogg Fanático» e «mana burn» certos. Por ouvir: «Magic» (leu «Medic»), «Isamaru» (leu «ensamado»), «Dano na pilha» (leu «Piano», só na mistura), «E a quarta?» (leu «a corta»), «Sobrou mana?» e «Peraí. Mana... Burn?!».
 - Correções depois da prévia: aura das duas cartas sem costura; letreiro «STAR WARS» acende em corte seco; legenda uma frase de cada vez.
 
+## Revisão de direção (R3, 23/12/2026, ordem 3.1 do fundador): v2 → v3
+
+| # | Pedido | Prioridade | Entregue | Tempo |
+|---|---|---|---|---|
+| 1 | «O Burn morreu» só quando é dito | P1 | feito: a página entra aos 40,85 s e o letreiro apaga aos 41,31 s | 39,70–41,71 |
+| 2 | «1ª REGRA · LENDAS / SÓ UM NA MESA» | P1 | feito, uma linha dentro da caixa | 7,27–8,13 |
+| 3 | Créditos a 24 px, numa linha, também sobre os dois Isamaru | P1 | feito; sem crédito nas cartas «?» (16–18 s) | vídeo todo |
+| 4 | Obituário: «4» gigante e quatro lápides, a 4.ª com «?» | fundador | feito pela descrição da ordem (o `obituario_v3.js` e o protótipo não chegaram); quatro lápides completas aos 5,83 s | 5,09–6,30 |
+| 5 | Logótipo oficial de Star Wars, na placa e na TV | fundador | feito, com placa e ecrã pretos; pulso aos 3,44 s | 2,48–4,13 |
+| 6 | Decisão, ficha e legenda do post | fundador | feito | — |
+| 7 | Legenda da fala 1 fora das caixas BOOSTER | P2 | feito, borda direita a ~700 px | 0,35–4,13 |
+| 8 | «E SE FOR LENDÁRIO»: a 2.ª carta entra 0,5 s depois e as duas flutuam | P2 | feito | 15,93–18,03 |
+
+- **Logótipo:** ficheiro `263.png`, enviado pelo fundador no projeto a 23/12/2026, 17:17 (1280×774, fundo preto opaco). A ordem pedia fundo transparente; ele escolheu usar este com placa preta (17:25). O logótipo entra inteiro, sem retoque; só a margem preta do ficheiro sai da janela. Cópia em `/mnt/project-files/manaburn/ep43/starwars_logo_fundador.png`; não vai para o Git. No kit: `cards/starwars_logo.png`.
+- **Som:** idêntico ao da v2 nas duas versões (MD5 do áudio). Guardado em `som_v2/`, na pasta do projeto. A mistura da v2 usou os sons de troca de canal de uma versão anterior do `episode.js`; correr de novo o `process.py` muda-os. Para refazer a v3, usar o `som_v2/` e o `data.js` desta pasta.
+- **Comparação com a v2:** o `comparar_videos.py` dá «FALHOU», como se esperava: exige quadros iguais e a linha de crédito mudou no vídeo todo. Medido à parte, fora da faixa do crédito só há diferenças em 0,4–4,1 · 5,1–6,2 · 7,3–8,1 · 16,0–18,0 · 39,7–41,9 s, os trechos da ordem.
+- **Herdado da v2:** no corte dos 4,13 s, a placa e a legenda da fala 1 ficam um quadro a mais (1/30 s) sobre o plano seguinte.
+
 ## Ficheiros finais (não se versionam; pasta `/mnt/project-files/manaburn/ep43/`)
-- A, a publicar: `ManaBurn_Ep43_Quatro_Regras_Morreram_916_v2.mp4`
-- B, reserva: `ManaBurn_Ep43_Quatro_Regras_Morreram_fecho_916_v2.mp4`
+- A, a publicar: `ManaBurn_Ep43_Quatro_Regras_Morreram_916_v3.mp4`
+- B, reserva: `ManaBurn_Ep43_Quatro_Regras_Morreram_fecho_916_v3.mp4`
 - Capa: `MB_EP43_CAPA_v2.png` (na pasta do episódio, `MB_EP43_CAPA.png`, com o recorte 3:4)
 
 Recomendação A ou B: sem leitura do MB-EP41 nem do MB-EP42 (ainda por publicar), fica a A. Se uma dessas leituras mostrar que o loop não reduziu a queda final (~23 pontos no MB-EP13), publicar a B.
@@ -104,5 +122,6 @@ Recomendação A ou B: sem leitura do MB-EP41 nem do MB-EP42 (ainda por publicar
 - No dia da publicação, reler o anúncio de Star Wars. Se já houver data, cartas ou Vader, mudar o comentário e rever as falas 5 e 6.
 
 ## Handoff
+- 23/12/2026 (v3) · Claude. Feito: ordem 3.1 completa, duas versões, QC e comparação com a v2.
 - 23/12/2026 (v2) · Claude. Feito: quatro regras, carta grande com aura, cortes, vozes novas, duas versões, QC, capa e textos.
 - 23/12/2026 · Claude. Feito: factos, vozes, montagem, duas versões, QC, capa e textos. Falta: aprovação e publicação pelo fundador; leitura a 48 h e 7 dias.

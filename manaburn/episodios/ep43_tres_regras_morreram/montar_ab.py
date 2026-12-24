@@ -1,11 +1,11 @@
-"""MB-EP43 v2: sons das quatro mortes e montagem da versão A, sem alterar o kit. Copiado do MB-EP42; muda só a lista de sons.
+"""MB-EP43 v3: sons das quatro mortes e montagem da versão A, sem alterar o kit. Copiado do MB-EP42; muda só a lista de sons.
 1) `sons`: soma à mistura do process.py (_mix.wav) a mesma pancada curta e grave em cada carimbo (2013, 2024, 2009, 2009), um toque leve em cada
    linha do obituário, ponto de dano e perda de vida, e regrava trilha_final.wav. Os instantes vêm de DATA.m (processar_vozes_cortes.py)
    e são os mesmos do episode.js.
 2) `montar`: versão A (loop: corta depois da última fala + silêncio seco, sem fecho) a partir dos quadros do render.
    A versão B sai do juntar_fecho.py da série.
 Uso, na pasta do kit, depois do processamento:  python3 montar_ab.py sons ; (render.py) ; python3 montar_ab.py montar SAIDA_A.mp4"""
-import sys, json, re, subprocess, wave
+import os, sys, json, re, subprocess, wave
 import numpy as np
 SR = 44100; SILENCIO = 0.34   # 0,34 s: a pancada do fecho começa logo a seguir
 D = json.loads(open('data.js').read()[11:-1]); L = D['lines']; M = D['m']
@@ -60,6 +60,7 @@ if sys.argv[1] == 'sons':
     poe(M['vida'], toque(.22, 150))
     gravar('_mix_mortes.wav', x / max(1, np.abs(x).max() * 1.02)); normalizar('_mix_mortes.wav', 'trilha_final.wav')
 else:
+    assert os.path.exists('cards/starwars_logo.png'), 'falta o logótipo oficial de Star Wars (cards/starwars_logo.png)'
     n = int(np.ceil((L[-1]['start'] + L[-1]['dur'] + SILENCIO) * 30)); assert n / 30 < D['T_SLAM'] - 0.16, 'o clique da pancada entrava na versão A'
     normalizar('_mix_mortes.wav', '_a.wav', n / 30)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '30', '-i', 'frames/%05d.jpg', '-i', '_a.wav', '-frames:v', str(n), '-t', f'{n / 30:.4f}',

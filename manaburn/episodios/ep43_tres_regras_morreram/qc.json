@@ -1,5 +1,5 @@
 {
-  "video": "ManaBurn_Ep43_Quatro_Regras_Morreram_916_v2.mp4",
+  "video": "ManaBurn_Ep43_Quatro_Regras_Morreram_916_v3.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 42.048,
-    "mb": 24.9
+    "mb": 25.3
   },
   "duracao_sem_fecho": 42.07,
   "lufs": -14.2,
@@ -27,7 +27,7 @@
   "fecho": {
     "exigido": true,
     "presente": false,
-    "diferenca_media": 90.81,
+    "diferenca_media": 90.54,
     "inicio_s": 38.2
   },
   "cortes_s": [
@@ -48,7 +48,7 @@
   "problemas": [
     [
       "P0",
-      "fecho do scanner não encontrado no fim (diferença média 90.81)"
+      "fecho do scanner não encontrado no fim (diferença média 90.54)"
     ]
   ],
   "zona_segura_aprox_px": {
