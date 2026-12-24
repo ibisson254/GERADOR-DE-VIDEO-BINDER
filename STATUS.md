@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-ST01 «Feliz Natal, seu animal imundo» (fundador, 24/12/2026 23:21)**: Story mudo de 8,1 s, sincronizado com o áudio do Reel indicado, em `/mnt/project-files/manaburn/st01/`. **Falta** o fundador pôr o áudio no Instagram, conferir a sincronia e publicar. Ficha: `manaburn/episodios/st01_animal_imundo/ficha.md`.
+
 **Lote de janeiro (fundador, 24/12/2026 19:24)**: 17 peças novas no Drive (`02_prontos-revisao/`), com originais em `/mnt/project-files/`. Reels às 21:15: MB-EP52 a EP59, de 31/12 a 07/01 (**05/01 choca com o MB-EP43 v3**); banco sem data: MB-EP60 e EP61. Stories às 19:00: CM-ST04 04/01, CM-ST05 06/01, CM-ST06 08/01, MC-ST04 07/01, MC-ST05 12/01. Tirinhas às 13:00: CB-T11 10/01, CB-T12 17/01. Cada Reel e tirinha traz o Story da caixa de perguntas. **Falta** ouvir, rever e publicar.
 
 **Lote v2 no design publicado (fundador, 24/12/2026 16:25)**: 7 Reels (MB-EP45 a EP51) e 6 Stories refeitos com os mesmos áudios, no Drive com sufixo `_v2`. As v2 são as versões a rever, menos MB-EP46, EP48, EP49 e EP50: nesses vale a `_v3`, com o verso oficial da carta (fundador, 24/12 18:25 e 18:29); tirinhas ficam na v1. Hoje às 21:15 sai a v3 do MB-EP49 (verso oficial da carta, pedido do fundador às 18:25), depois da revisão.
