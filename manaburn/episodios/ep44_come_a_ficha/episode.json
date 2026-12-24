@@ -1,0 +1,29 @@
+{
+ "schema": 2,
+ "versao": "MB-EP44 · A carta que manda comer a ficha (23/12/2026): Feldon's Candy Cane, promo Holiday 2026",
+ "chamada": "a carta que manda comer a ficha",
+ "falas": [
+  {"quem": "B", "tags": "[shouting]", "legenda": "*Vinte cartas* saem juntas do cemitério… e essa bengala cria *UMA* comida! E depois manda você *comer*!"},
+  {"quem": "M", "tags": "[bored]", "legenda": "Lê a carta. *Uma ou mais* cartas saindo do seu cemitério no mesmo evento criam *uma única* ficha de Comida."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Vinte cartas e só um docinho? Isso é *racionamento*!"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "E calma: isso é uma promo Holiday com *selo Acorn*. Não é legal em *nenhum formato oficial*, nem Commander."},
+  {"quem": "B", "tags": "[outraged]", "legenda": "Então não posso nem levar *pra mesa*?"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Em jogo oficial, *não*. Na mesa casual, só se *o grupo topar*."},
+  {"quem": "B", "tags": "[curious]", "legenda": "Mas ela não faz comida só pra *decorar*, né?"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "Quando você sacrifica uma Comida *comendo-a*, exila o topo do seu grimório e *pode jogar* aquela carta neste turno."},
+  {"quem": "B", "tags": "[excited]", "legenda": "Ou seja: comi a ficha e *comprei* uma carta!"},
+  {"quem": "M", "tags": "[bored]", "legenda": "Não comprou. *Exilou*. A carta fica no exílio e só pode ser jogada *naquele turno*."},
+  {"quem": "B", "tags": "[curious]", "legenda": "E se eu sacrificar a Comida *sem comer*?"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "A segunda habilidade *não dispara*. O texto exige que você sacrifique a ficha *comendo-a*."},
+  {"quem": "B", "tags": "[excited]", "legenda": "Na sua mesa, isso seria *A*: uma ficha de Comida… ou *B*: doce de verdade?", "tts": "Na sua mesa, isso seria Á: uma ficha de Comida… ou Bê: doce de verdade?"},
+  {"quem": "M", "tags": "[deadpan]", "legenda": "*Comenta aí.*"}
+ ],
+ "gap": [0, 0, -0.04, 0.02, -0.04, 0, -0.02, 0.02, -0.04, 0, -0.02, 0.02, 0, 0.05],
+ "ins": [],
+ "respiro_max": 0.14,
+ "abertura": {"ate": 0.2},
+ "tempo": {"B": 1.12, "M": 1.15},
+ "mix": {"intro_db": 0, "fala_db": -14, "pausa_db": -6, "fecho_db": 0},
+ "sfx": {"tv": true, "destaque": true, "carta": "flick", "raiva": true},
+ "outro": {"scanner": 0, "hold": 2.75}
+}

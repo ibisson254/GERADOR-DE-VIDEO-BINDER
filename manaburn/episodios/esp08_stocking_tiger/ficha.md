@@ -13,7 +13,7 @@
 ## Originalidade
 - Objeto: Stocking Tiger. `memoria.py pauta` (24/12/2026), objeto e tema do pedido: LIVRE. Coal Golem (carta de apoio): LIVRE.
 - Comparação manual: CM-EP008 (Goblin Snowman) é crítica de arte, outra carta e outra frente; MB-EP09 (Dack Fayden) já brinca com «presente», mas é dar criaturas aos adversários; MB-EP44 (Feldon's Candy Cane) também é promo de Natal, com outra carta, outra mecânica e outra piada. Nenhum conta a história de atacar alguém para abrir um presente.
-- Relações: MB-EP44, CM-EP008.
+- Relações: MB-EP44. O episódio do Conde sobre o Goblin Snowman (CM-EP008) ainda não tem linha no registo da main; comparado pelo tema, sem ligação formal.
 
 ## Editorial
 - Tese: em Magic, até o presente de Natal pode exigir dano de combate.
@@ -84,7 +84,7 @@ Escalada: desejo (1–4) → descoberta da condição (5–10) → consequência
 - Maior intervalo entre cortes detetados: 3,1 s (33,2–36,3 s, fala 13). Conferido a olho: dentro dele entram o cartaz B, o destaque do Coal Golem e a legenda nova, por isso nenhum trecho fica mais de 3 s sem mudança.
 - A olho (folha de contacto e quadros ampliados): destaques «combat damage» e «to a player» alinhados; carta sem nada por cima do texto; cartazes dentro da caixa.
 - Por conferir só com vozes: pronúncia, sincronia por palavra, mistura.
-- Limitação: na prévia, o preview da página avisa de um ficheiro em falta (ERR_FILE_NOT_FOUND) não identificado; nenhum quadro visto mostra falta de imagem.
+- Avisos de ficheiro em falta no preview: `lote.js` (opcional) e `cards/google_play.png` (só do fecho antigo do kit, cortado pelo fecho do scanner). Sem efeito no vídeo.
 
 ## Ficheiros (não se versionam; pasta `/mnt/project-files/manaburn/esp08/`)
 - Vídeo (prévia sem voz): `MB_ESP08_PREVIA_SEM_VOZ.mp4`
@@ -93,3 +93,36 @@ Escalada: desejo (1–4) → descoberta da condição (5–10) → consequência
 ## Pendências
 - Fundador: aprovar o roteiro e autorizar as vozes (~470 créditos).
 - Depois: vozes, tempos por palavra, render final, QC, aprovação da versão exata e publicação até 25/12.
+
+## Handoff
+```
+HANDOFF · 24/12/2026 · Claude
+Repositório: ibisson254/GERADOR-DE-VIDEO-BINDER · branch manaburn/esp08-stocking-tiger (com a main d159041 já junta) · último commit: ver `git log` da branch
+
+Objetivo atual: publicar o MB-ESP08 até 25/12, depois de roteiro e vozes aprovados.
+
+Conteúdos tocados (comum/REGISTRO_EDITORIAL.md):
+- MB-ESP08 · (novo) → EM ANÁLISE
+
+Encerramento: não se aplica (sem vozes, sem versão final).
+- Prévia e capa: /mnt/project-files/manaburn/esp08/ (vídeo não versionado)
+
+Decisões tomadas nesta sessão:
+- Nenhuma regra nova (nucleo/DECISOES.md sem alterações)
+
+Documentos consultados:
+- AGENTS.md, STATUS.md, nucleo/SHOWRUNNER.md, nucleo/DECISOES.md, manaburn/PERFIL.md, manaburn/LEIA-ME.md, padroes/sofa/, comum/REGISTRO_EDITORIAL.md, comum/easter_eggs.md, fichas MB-EP43 e MB-EP44
+
+Alterações realizadas:
+- manaburn/episodios/esp08_stocking_tiger/ · pasta nova
+- STATUS.md, comum/REGISTRO_EDITORIAL.md, comum/easter_eggs.md, comum/historico.md · entrada do MB-ESP08
+
+Insights (domingo): não se aplica
+
+Tarefas pendentes:
+- aprovar roteiro e autorizar vozes (~470 créditos) · depende do fundador
+- vozes, tempos por palavra, render final, QC, junção à main · depende do agente
+- aprovar a versão exata e publicar até 25/12 · depende do fundador
+
+Próximo passo concreto: com a autorização, gerar as duas faixas de `faixas_elevenlabs.txt` (uma geração por personagem) e gravar os tempos em `DATA.m`.
+```
