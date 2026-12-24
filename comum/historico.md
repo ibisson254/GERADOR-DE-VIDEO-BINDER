@@ -262,3 +262,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 23/12/2026, 10h35 · MC-EP13 v2 final com voz (182,5 créditos + 2 frases da v1), 32,37 s, com a última lista pública do campeão. À espera da mensagem à loja e da publicação pelo fundador.
 - 23/12/2026, 17h30 · MB-EP43 v3 (ordem de revisão 3.1 do fundador): logótipo oficial de Star Wars na fala 1, obituário com quatro lápides, créditos a 24 px e legendas acertadas. 0 créditos; som igual ao da v2; QC conferido.
 - 23/12/2026 · MB-EP44 «A carta que manda comer a ficha» (pacote do fundador 16:08 UTC): Feldon's Candy Cane, factos confirmados, prévia sem voz 55,37 s, capa e textos. EM ANÁLISE, vozes por autorizar.
+- 24/12/2026 · MB-EP44 com vozes (autorizadas pelo fundador às 00:10, 616 créditos): vídeo final 56,00 s com fecho, QC sem problemas. PUBLICADO pela regra de 28/11; falta a aprovação da versão exata e o post.
