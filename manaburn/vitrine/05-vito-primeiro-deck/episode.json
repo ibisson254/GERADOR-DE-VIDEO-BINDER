@@ -1,0 +1,83 @@
+{
+ "schema": 2,
+ "versao": "MB-VIT05 · 1 comandante. 2 verbos. (vitrine, 26/12/2026)",
+ "chamada": "1 comandante. 2 verbos.",
+ "comeca": "B",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "B",
+   "tags": "[confident]",
+   "legenda": "*Um comandante. Dois verbos.* A mesa inteira entende."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Vito: quando você *ganha vida*, um oponente *perde* a mesma quantidade."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Verbo um, *ganhar*. Cada carta que entra, entra *escaneada*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Verbo dois, *drenar*. O contador dele cai, o seu sobe, e a coleção mostra quanto isso *vale*."
+  },
+  {
+   "quem": "B",
+   "tags": "[mischievous]",
+   "legenda": "Deck escaneado exporta para a *LigaMagic*. Sem planilha, sem foto torta de caixa."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Escaneie o Vito do seu deck* para saber quanto a sua coleção *vale*"
+  },
+  {
+   "quem": "M",
+   "tags": "",
+   "legenda": "antes de emprestar esse deck de novo."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.2,
+ "tempo": {
+  "B": 1.0,
+  "M": 1.0
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ },
+ "ordem_livre": true
+}
