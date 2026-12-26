@@ -68,4 +68,4 @@ def s21():
             if t<k: bate(f,carimbo('FESTA INFANTIL?',860,190,86,INK),W/2+20,640,t,fe,-4)
             else: bate(f,carimbo('CULPADO?',600,190,100),560,640,t,k,-6); bate(f,carimbo('INOCENTE?',600,190,96,(62,92,70)),640,880,t,v.em('inocente'),5)
         d=ImageDraw.Draw(f); leg(v,d,t); gancho(d,'Vote. O tribunal acata.' if t>v.fim-.5 else 'Sete manas para brincar de esconder.' if t<a else ''); base(d,'Na tela: Goblin Game (Planeshift, 2001), nº 61.\nArte: DiTerlizzi. © Wizards of the Coast.'); return f
-    dur=round(v.fim+2.8,1); corre('s21',v,q,dur,dict(musica=MUS,ini=30,db_musica=24,sons=[(0,'thump',1),(gg,'flick',.6),(a,'flick',.8),(b,'marker',.6),(to,'flick',.7),(c,'marker',.6),(me,'thump',1),(fe,'thump',1),(k,'thump',1.1),(v.em('inocente'),'thump',1.1)]),[0,a+.5,b+.8,c+1,me+.5,fe+.5,dur-.3])
+    dur=round(v.fim+1.1,1); corre('s21',v,q,dur,dict(musica=MUS,ini=30,db_musica=20,sons=[(0,'thump',1),(gg,'flick',.6),(a,'flick',.8),(b,'marker',.6),(to,'flick',.7),(c,'marker',.6),(me,'thump',1),(fe,'thump',1),(k,'thump',1.1),(v.em('inocente'),'thump',1.1)]),[0,a+.5,b+.8,c+1,me+.5,fe+.5,dur-.3])

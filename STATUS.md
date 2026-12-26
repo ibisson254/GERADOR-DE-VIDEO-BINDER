@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**Corrida diária de 26/12/2026 (16:00)**: MB-EP71 «1 de mana. 12/12. E ele se mata.» (15/01/2027 21:15, 22,2 s) no Drive (`02_prontos-revisao/`), com a v2 do MC-ST06 (14/01) e a v2 do CM-ST09 (15/01), correções pedidas no manifesto. Regra nova «CHAMADA FINAL» (26/12): o fim liga o gancho à carta escaneada, e o comentário fixado pede a carta, a frase ou o deck da pessoa. **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-16.md` (Lightning Bolt).
+
 **Terceiro lote (fundador, 24/12/2026 22:44)**: 18 peças novas e uma correção prontas em `/mnt/project-files/automacao-diaria/lote-janeiro-2027-parte-2/entrega/`. Tudo no Drive (`02_prontos-revisao/`) desde 25/12 às 16:15. Reels às 21:15: MB-EP62 a EP68, de 08 a 14/01; banco sem data: MB-EP69 e EP70. Stories às 19:00: CM-ST07 11/01, CM-ST08 13/01, CM-ST09 15/01, MC-ST06 14/01, MC-ST07 19/01. Tirinhas às 13:00: CB-T13 a T16, em 10, 17, 24 e 31/01 (**10 e 17/01 chocam com a CB-T11 e a CB-T12**). O MB-EP62 (promo do Sol Ring) não pode sair antes de 08/01. **MB-EP51: vale a v3**, com o gancho corrigido para «a comum mais vendida». **Falta** ouvir, rever e publicar.
 
 **MB-ST01 «Feliz Natal, seu animal imundo» (fundador, 24/12/2026 23:21)**: Story mudo de 8,1 s, sincronizado com o áudio do Reel indicado, em `/mnt/project-files/manaburn/st01/`. **Falta** o fundador pôr o áudio no Instagram, conferir a sincronia e publicar. Ficha: `manaburn/episodios/st01_animal_imundo/ficha.md`.

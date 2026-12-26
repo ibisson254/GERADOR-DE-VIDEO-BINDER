@@ -13,3 +13,7 @@ MB-EP62 a EP70, com os mesmos `J.py`, `vozes.py`, `fila.py`, `capas.py` e `caixa
 
 - `e3.py`: roteiro, cenas e sons. `pega.py`: descarrega as vozes do ElevenLabs. `dados3.py`, `regs3.py`: dados e texto dos registos, já com evidência, hipótese e métrica.
 - `compor_l3.py`: quadros das tirinhas T13 a T16. Os Stories estão em `conde/` e `oraculo/episodios/stories_2027-01/` (`conde_l3.py`, `tubo_l3.py`).
+
+## Corrida diária (desde 26/12/2026)
+
+Um episódio por briefing, com os mesmos motores. `e4.py`: roteiro, cenas e sons (MB-EP71 em diante). `dia71.py`: registo da entrega e ficha. `ent_v2.py`: v2 dos Stories de 14 e 15/01 pedidas no manifesto.

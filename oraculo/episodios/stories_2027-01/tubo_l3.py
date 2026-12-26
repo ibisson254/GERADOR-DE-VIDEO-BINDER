@@ -31,7 +31,7 @@ def s22():
             poe(f,'foi',282,880,470,t,VERMC,-1); poe(f,'foi',798,880,470,t,VERMC,-1); selo(f,'BRASIL × PORTUGAL',W/2,1290,t,br if t<ho else -1,-3,86,PH)
         elif t<di: nome(f,'BRASIL','PAULO VITOR','AZORIUS CONTROL',730,t,pv); nome(f,'PORTUGAL','MÁRCIO CARVALHO','JESKAI FIRES',1110,t,mc)
         elif t<ca:
-            d.text((W/2,800),'US$',font=I(150),fill=EM_,anchor='mm'); k=ease((t-di)/.45); d.text((W/2,985),f'{int(300*k)}.000',font=I(230),fill=PH,anchor='mm'); d.text((W/2,1160),'PARA O CAMPEÃO',font=J(52),fill=BRA,anchor='mm')
+            d.text((W/2,800),'US$',font=I(150),fill=EM_,anchor='mm'); k=ease((t-di)/.45); d.text((W/2,985),'300.000',font=I(230),fill=PH,anchor='mm'); d.text((W/2,1160),'PARA O CAMPEÃO',font=J(52),fill=BRA,anchor='mm')
         elif t<ch:
             if t<do:
                 for i in range(7): cola(f,VB(250),180+i*120,900+abs(i-3)*14,ease((t-ca-i*.04)/.2),1,(3-i)*5)

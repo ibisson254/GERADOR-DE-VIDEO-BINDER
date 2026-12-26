@@ -1,0 +1,60 @@
+{
+  "video": "saida.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 22.166667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 22.166667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 22.138,
+    "mb": 10.7
+  },
+  "duracao_sem_fecho": 18.3,
+  "lufs": -14.0,
+  "pico_dbtp": -1.5,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      18.0,
+      18.33
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 2.7,
+    "inicio_s": 18.3
+  },
+  "cortes_s": [
+    2.57,
+    4.9,
+    6.83,
+    10.73,
+    17.77,
+    17.8
+  ],
+  "quadros_na_folha": 22,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

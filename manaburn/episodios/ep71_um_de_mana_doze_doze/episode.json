@@ -1,0 +1,76 @@
+{
+ "schema": 2,
+ "versao": "MB-EP71 · 1 de mana. 12/12. E ele se mata. (lote de janeiro, 24/12/2026)",
+ "chamada": "1 de mana. 12/12. E ele se mata.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Um de mana. *Doze, doze*."
+  },
+  {
+   "quem": "B",
+   "tags": "[suspicious]",
+   "legenda": "Isso aí tá errado. Cadê o resto *do custo*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Tá aqui. Quando ele entra, ou você sacrifica criaturas somando *doze de poder*, ou ele *se sacrifica sozinho*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Ou seja: ele *come o seu exército* pra entrar."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "E ainda tem *atropelar*. Um de mana, *doze de dano*, se a mesa deixar."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Escaneia a sua *carta antiga* e vê qual edição você tem."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.14,
+  "M": 1.16
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}
