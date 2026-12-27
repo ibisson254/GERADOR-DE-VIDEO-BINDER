@@ -275,3 +275,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 24/12/2026 · Terceiro lote (pedido do fundador às 22:44): MB-EP62 a MB-EP70, CM-ST07 a CM-ST09, MC-ST06, MC-ST07 e CB-T13 a CB-T16, com caixa de perguntas em cada Reel e tirinha, mais a v3 do MB-EP51 («A comum mais vendida de 2026 na LigaMagic»). Prontos para revisão; o Drive encheu a meio do envio. Nada publicado.
 - 26/12/2026 · Corrida diária das 16:00: MB-EP71 (Phyrexian Dreadnought, slot 15/01/2027) e v2 dos Stories MC-ST06 e CM-ST09, entregues para revisão no Drive. Nada publicado.
 - 26/12/2026 · MB-VIT05 «1 comandante. 2 verbos.» (Vito, ordem de trabalho do fundador, banco evergreen), entregue para revisão no Drive. Nada publicado.
+- 27/12/2026 · Corrida diária das 16:00: MB-EP72 (Lightning Bolt, slot 16/01/2027), entregue para revisão no Drive. Nada publicado.

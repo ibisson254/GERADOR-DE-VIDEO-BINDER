@@ -1,0 +1,76 @@
+{
+ "schema": 2,
+ "versao": "MB-EP72 · Mesma carta. Outra borda. (lote de janeiro, 24/12/2026)",
+ "chamada": "Mesma carta. Outra borda.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Mesma carta. *Outra borda*."
+  },
+  {
+   "quem": "B",
+   "tags": "[suspicious]",
+   "legenda": "É o mesmo raio, *três de dano*. Mudou *o quê*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A *edição*. Borda *preta*: Alpha e Beta, *mil novecentos e noventa e três*. Borda *branca*: Unlimited e Revised."
+  },
+  {
+   "quem": "B",
+   "tags": "[curious]",
+   "legenda": "E a arte *é a mesma*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "A mesma. O que muda é *a impressão*. Pra quem coleciona, *não é a mesma carta*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Escaneia a sua e descobre *qual edição* você tem."
+  }
+ ],
+ "gap": [
+  0,
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.07,
+  "M": 1.05
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}
