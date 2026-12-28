@@ -277,3 +277,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 26/12/2026 · MB-VIT05 «1 comandante. 2 verbos.» (Vito, ordem de trabalho do fundador, banco evergreen), entregue para revisão no Drive. Nada publicado.
 - 27/12/2026 · Corrida diária das 16:00: MB-EP72 (Lightning Bolt, slot 16/01/2027), entregue para revisão no Drive. Nada publicado.
 - 28/12/2026 · LL-ST01 «Venda. Compre. Troque. Descubra jogadores perto de você» (Story Lambe-lambe, Rhystic Study J22 114, pedido do fundador de 27/12 às 23:51), entregue para revisão no Drive. Nada publicado.
+- 28/12/2026 · Corrida diária das 16:00: MB-EP73 (Blasphemous Act, slot 17/01/2027) e v2 do MB-EP72, entregues para revisão no Drive. Nada publicado.

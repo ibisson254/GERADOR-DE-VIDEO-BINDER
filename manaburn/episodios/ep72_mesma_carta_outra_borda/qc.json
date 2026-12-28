@@ -5,18 +5,18 @@
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 22.466667,
+    "dur": 22.433333,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 22.466667,
+    "vdur": 22.433333,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 22.451,
-    "mb": 19.6
+    "adur": 22.431,
+    "mb": 19.4
   },
-  "duracao_sem_fecho": 18.6,
+  "duracao_sem_fecho": 18.57,
   "lufs": -14.1,
-  "pico_dbtp": -2.0,
+  "pico_dbtp": -2.2,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -25,22 +25,23 @@
   "silencios_s": [],
   "pretos_s": [
     [
-      18.3,
-      18.63
+      18.27,
+      18.6
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
-    "diferenca_media": 2.66,
-    "inicio_s": 18.6
+    "diferenca_media": 2.77,
+    "inicio_s": 18.57
   },
   "cortes_s": [
     2.73,
-    6.5,
-    9.9,
+    6.47,
+    9.87,
     12.07,
-    14.13,
+    14.1,
+    15.47,
     18.07
   ],
   "quadros_na_folha": 22,
