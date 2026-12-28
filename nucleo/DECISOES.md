@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 27/12/2026 (23:51 Lisboa) · LL-ST01: Story «Venda. Compre. Troque.» com a Rhystic Study
+- **Fundador:** mandou o prompt da peça, com os textos exatos e a Rhystic Study como carta preferida.
+- **O quê:** libera, só no LL-ST01, a pauta que o `memoria.py` bloqueia por repetir a carta (MB-EP25, MB-EP46, LL-R03). Autoriza também os textos «Venda. Compre. Troque.» e «quem está na loja», com a condição visível de que a negociação é combinada entre as pessoas, fora do app.
+- **Impacto:** só o LL-ST01. `binder-vision/PRODUTO.md` não muda: presença em loja continua «não anunciar» até o fundador confirmar a função na versão pública.
+
 ## 24/12/2026 (16:25 Lisboa) · O design publicado no Instagram é o padrão; gráficos em tela cheia rejeitados
 - **Fundador:** «o design do Instagram publicado é muito mais bonito que o do lote novo»; «A ideia é melhorar o que já tinha — não refazer a identidade.»
 - **O quê, no Sofá:** dupla, sala, sofá e TV Telefunken a dominar; carta grande dentro da cena, com brilho atrás na cor dela; caixa cinza com texto branco; nada de painéis amarelos; nunca cortar laterais nem a TV; transições do padrão anterior; scanner real no fim. Conde, TUBO e tirinhas mantêm a identidade publicada de cada série.

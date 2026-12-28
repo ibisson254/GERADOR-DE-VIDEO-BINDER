@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**LL-ST01 «Venda. Compre. Troque. Descubra jogadores perto de você» (Lambe-lambe, Story; pedido do fundador 27/12/2026 23:51)**: imagem v1 no Drive (`02_prontos-revisao/2026-12-28_0010_lambe_descubra-jogadores-perto_v1`), zero créditos. **Falta** confirmar que ver quem está na loja funciona na versão pública, escolher um slot longe do MB-EP46 (mesma carta), aprovar e publicar com o autocolante de link. Ficha: `lambe-lambe/episodios/ll-st01_descubra_jogadores_perto/ficha.md`.
+
 **Corrida diária de 27/12/2026 (16:00)**: MB-EP72 «Mesma carta. Outra borda.» (Lightning Bolt, 16/01/2027 21:15, 22,5 s) no Drive (`02_prontos-revisao/`). **Falta** confirmar que o BINDER Vision distingue Alpha, Beta, Unlimited e Revised (a fala final promete a edição), ouvir, rever e publicar. Próximo: `briefing-2027-01-17.md` (Blasphemous Act).
 
 **MB-VIT05 «1 comandante. 2 verbos.» (ordem de trabalho do fundador, 26/12/2026)**: Vito, 30,9 s, no Drive (`02_prontos-revisao/`, `2026-12-26_0000_…_v1`), banco evergreen. **Falta** ouvir «Vito» e «LigaMagic», confirmar a sincronia, atribuir o slot e publicar. Melhorava com uma gravação real do scanner a ler o Vito. Ficha: `manaburn/vitrine/05-vito-primeiro-deck/ficha.md`.
