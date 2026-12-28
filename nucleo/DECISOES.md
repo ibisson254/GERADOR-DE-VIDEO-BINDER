@@ -5,6 +5,7 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 ## 28/12/2026 (16:51 Lisboa) · LL-REACT01: react narrado pelo fundador com a Tree of Perdition
 - **Fundador:** mandou o episódio completo, com roteiro exato, só com o clone da voz dele, carta gigante com aura e o Reel de @notthethreatmtg como vídeo original.
 - **O quê:** libera, só no LL-REACT01, a pauta que o `memoria.py` bloqueia por repetir a carta do MB-EP60. Sem Remix nem autorização, o trecho original não se baixa nem se edita. Sem personagens, sem música, fecho com a marca e sem o fecho do scanner.
+- **17:18, fundador:** escolheu «Usar a montagem sem trecho»: a v1 sai sem imagem nem som do Reel dela, com crédito.
 - **Impacto:** só o LL-REACT01.
 
 ## 27/12/2026 (23:51 Lisboa) · LL-ST01: Story «Venda. Compre. Troque.» com a Rhystic Study
