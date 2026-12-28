@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**LL-REACT01 «40 de vida. Perdeu 54. Ninguém atacou.» (react narrado pelo fundador; pedido 28/12/2026 16:51)**: **bloqueado** pelo direito de uso do Reel de @notthethreatmtg (sem autorização; Remix só se confirma na app). Prontos: voz do clone (320,5 créditos), capa, textos e uma montagem de 37,8 s sem o trecho, em `/mnt/project-files/react/tree-perdition-54-vida/`. **Falta** o fundador escolher a via e ouvir a narração. Ficha: `lambe-lambe/episodios/ll-react01_tree_perdition_54_vida/ficha.md`.
+
 **Corrida diária de 28/12/2026 (16:00)**: MB-EP73 «13 de dano. Por 1 de mana.» (Blasphemous Act, 17/01/2027 21:15, 20,7 s) e v2 do MB-EP72 (última fala corrigida, 22,4 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-18.md` (Force of Will).
 
 **LL-ST01 «Venda. Compre. Troque. Descubra jogadores perto de você» (Lambe-lambe, Story; pedido do fundador 27/12/2026 23:51)**: imagem v1 no Drive (`02_prontos-revisao/2026-12-28_0010_lambe_descubra-jogadores-perto_v1`), zero créditos. **Falta** confirmar que ver quem está na loja funciona na versão pública, escolher um slot longe do MB-EP46 (mesma carta), aprovar e publicar com o autocolante de link. Ficha: `lambe-lambe/episodios/ll-st01_descubra_jogadores_perto/ficha.md`.

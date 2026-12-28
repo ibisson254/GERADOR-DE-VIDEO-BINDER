@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 28/12/2026 (16:51 Lisboa) · LL-REACT01: react narrado pelo fundador com a Tree of Perdition
+- **Fundador:** mandou o episódio completo, com roteiro exato, só com o clone da voz dele, carta gigante com aura e o Reel de @notthethreatmtg como vídeo original.
+- **O quê:** libera, só no LL-REACT01, a pauta que o `memoria.py` bloqueia por repetir a carta do MB-EP60. Sem Remix nem autorização, o trecho original não se baixa nem se edita. Sem personagens, sem música, fecho com a marca e sem o fecho do scanner.
+- **Impacto:** só o LL-REACT01.
+
 ## 27/12/2026 (23:51 Lisboa) · LL-ST01: Story «Venda. Compre. Troque.» com a Rhystic Study
 - **Fundador:** mandou o prompt da peça, com os textos exatos e a Rhystic Study como carta preferida.
 - **O quê:** libera, só no LL-ST01, a pauta que o `memoria.py` bloqueia por repetir a carta (MB-EP25, MB-EP46, LL-R03). Autoriza também os textos «Venda. Compre. Troque.» e «quem está na loja», com a condição visível de que a negociação é combinada entre as pessoas, fora do app.
