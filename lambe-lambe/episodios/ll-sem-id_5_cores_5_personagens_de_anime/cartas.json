@@ -1,0 +1,57 @@
+[
+ {
+  "ficheiro": "chandra.png",
+  "nome": "Chandra, Fire Artisan",
+  "edicao": "WAR",
+  "numero": "119★",
+  "lingua": "ja",
+  "cor": "R",
+  "artista": "Ryota-H",
+  "scryfall_id": "3b129f92-e6c4-4967-bd0c-02ff85f09636",
+  "imagem": "https://api.scryfall.com/cards/3b129f92-e6c4-4967-bd0c-02ff85f09636?format=image&version=png"
+ },
+ {
+  "ficheiro": "jace.png",
+  "nome": "Jace, Wielder of Mysteries",
+  "edicao": "WAR",
+  "numero": "54★",
+  "lingua": "ja",
+  "cor": "U",
+  "artista": "Toshiaki Takayama",
+  "scryfall_id": "d50eb8cf-dc8d-4c7e-bff7-db9254ff8a90",
+  "imagem": "https://api.scryfall.com/cards/d50eb8cf-dc8d-4c7e-bff7-db9254ff8a90?format=image&version=png"
+ },
+ {
+  "ficheiro": "liliana.png",
+  "nome": "Liliana, Dreadhorde General",
+  "edicao": "WAR",
+  "numero": "97★",
+  "lingua": "ja",
+  "cor": "B",
+  "artista": "Yoshitaka Amano",
+  "scryfall_id": "199e3667-33be-415f-8f10-1c42a78d7637",
+  "imagem": "https://api.scryfall.com/cards/199e3667-33be-415f-8f10-1c42a78d7637?format=image&version=png"
+ },
+ {
+  "ficheiro": "gideon.png",
+  "nome": "Gideon Blackblade",
+  "edicao": "WAR",
+  "numero": "13★",
+  "lingua": "ja",
+  "cor": "W",
+  "artista": "Tada",
+  "scryfall_id": "b9581ba4-8b7a-410c-9a7d-d4a976880435",
+  "imagem": "https://api.scryfall.com/cards/b9581ba4-8b7a-410c-9a7d-d4a976880435?format=image&version=png"
+ },
+ {
+  "ficheiro": "nissa.png",
+  "nome": "Nissa, Who Shakes the World",
+  "edicao": "WAR",
+  "numero": "169★",
+  "lingua": "ja",
+  "cor": "G",
+  "artista": "Hitowa",
+  "scryfall_id": "25d63632-c019-4f34-926a-42f829a4665c",
+  "imagem": "https://api.scryfall.com/cards/25d63632-c019-4f34-926a-42f829a4665c?format=image&version=png"
+ }
+]
