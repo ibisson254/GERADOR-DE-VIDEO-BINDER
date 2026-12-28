@@ -31,7 +31,7 @@ Imagem: Cartaz cinzento com o Senku em pedra; em «Ciência!» ganha cor; carta 
 | 19.00 | 20.94 | Azul resolve tudo com a cabeça. |
 
 ## Light Yagami · preto
-Imagem: Cartaz escuro com luz vermelha, meio rosto na sombra, caderno e maçã; carta Liliana.
+Imagem: Cartaz escuro com luz vermelha, meio rosto na sombra, maçã na mão; carta Liliana.
 
 | Início | Fim | Fala |
 |---|---|---|

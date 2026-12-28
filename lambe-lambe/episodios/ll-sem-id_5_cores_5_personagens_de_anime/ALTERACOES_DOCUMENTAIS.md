@@ -6,7 +6,7 @@ Aplicar só depois de o fundador validar o ID. `LL-ANI01` é uma proposta: não 
 ```
 ## 28/12/2026 (16:49 Lisboa) · LL-ANI01: cinco cores × cinco personagens de anime, exceção de pauta
 - **Fundador:** pediu a produção completa do Reel «5 cores de Magic. 5 personagens de anime.», com a ordem Naruto, Senku, Light Yagami, Tanjiro e Goku e a primeira fala exata.
-- **O quê:** libera, só no LL-ANI01, a pauta que o `memoria.py` bloqueia pelo tema das cinco cores (MB-EP37, MB-EP39; aviso MB-EP38). O ângulo autorizado é «personagens de anime × cores». Autoriza também, só nesta peça, voz e pulso rítmico próprio no Lambe-lambe.
+- **O quê:** libera, só no LL-ANI01, a pauta que o `memoria.py` bloqueia pelo tema das cinco cores (MB-EP37, MB-EP39; aviso MB-EP38). O ângulo autorizado é «personagens de anime × cores». Autoriza também, só nesta peça, voz e pulso rítmico próprio no Lambe-lambe, e o uso de arte oficial dos personagens (pedido das 18:27: «Use fotos oficiais dos personagens»), com créditos e risco assumido.
 - **Impacto:** só o LL-ANI01. MB-EP37, MB-EP39 e MB-VIT04 não se reabrem. O Lambe-lambe continua sem voz e sem trilha por defeito.
 ```
 

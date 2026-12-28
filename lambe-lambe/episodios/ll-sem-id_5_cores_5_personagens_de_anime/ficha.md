@@ -14,7 +14,7 @@
 ## Briefing
 - **Objetivo:** comentários e marcações. **Público:** quem joga Magic e vê anime.
 - **Tese:** cada cor de Magic tem uma personalidade, e estes cinco personagens explicam-na mais depressa do que uma definição.
-- **Porque o Lambe-lambe:** é a frente para peças fora de série, e o papel colado permite desenhar os personagens sem imitar arte oficial.
+- **Porque o Lambe-lambe:** é a frente para peças fora de série, e o papel colado combina com recortes.
 - **Ângulos comparados:** (A) definição da cor e depois o personagem, claro mas repetitivo; (B) o personagem age e a cor explica-o, com estrutura diferente em cada um. Ficou o B.
 
 ## Gancho visual
@@ -38,18 +38,18 @@
 ## Lacunas da bíblia do Lambe-lambe
 - **Voz:** a frente não tem voz definida (`vozes: {}`). A locução é uma exceção pontual, porque o pedido traz uma primeira fala obrigatória.
 - **Trilha:** a frente não tem trilha (`trilha: []`). Usou-se percussão sintetizada própria. Não cria padrão.
-- **Personagens de terceiros:** não há regra. Desenho próprio, créditos e aviso de conteúdo de fã. A decisão de publicar é do fundador.
+- **Personagens de terceiros:** não há regra. A v1 usava desenho próprio; a v2 usa arte oficial por pedido do fundador (28/12/2026, 18:27: «Use fotos oficiais dos personagens»), com créditos e aviso de conteúdo de fã. A decisão de publicar é do fundador.
 
 ## Produção
 - **Roteiro e storyboard:** `roteiro.md` · **Fontes:** `fontes.md` · **QC:** `QC.md`
 - **Créditos externos gastos:** zero.
-- **Refazer:** `sh comum/ferramentas/preparar_ambiente.sh`; descarregar as cartas de `cartas.json` para `cartas/`; `python3 personagens.py figuras <CaveatBrush.woff2>`; `python3 voz.py <modelo kokoro> voz`; `python3 reel.py voz figuras cartas saida.mp4`; `python3 capa.py voz figuras cartas capa.jpg`. A conferência da voz (`ouvir.py`) pede `ASR_DIR`.
+- **Refazer:** `sh comum/ferramentas/preparar_ambiente.sh`; descarregar as cartas de `cartas.json` para `cartas/`; pôr as imagens de `fontes.md` e o modelo `m/isnet-anime.onnx` numa pasta, com os nomes usados em `figuras.py`, e correr lá `python3 figuras.py figuras`; `python3 voz.py <modelo kokoro> voz`; `python3 reel.py voz figuras cartas saida.mp4`; `python3 capa.py voz figuras cartas capa.jpg`. A conferência da voz (`ouvir.py`) pede `ASR_DIR`.
 
 ## Ficheiros finais
-Fora do Git, na pasta do projeto `lambe-lambe/5-cores-anime/`: `Lambe_5_Cores_5_Personagens_de_Anime.mp4`, `Lambe_5_Cores_5_Personagens_de_Anime_capa.jpg` e `projeto_edicao.zip` (código, voz, figuras e cartas).
+Fora do Git, na pasta do projeto `lambe-lambe/5-cores-anime/`: `Lambe_5_Cores_5_Personagens_de_Anime_v2.mp4`, `Lambe_5_Cores_5_Personagens_de_Anime_v2_capa.jpg` e `projeto_edicao_v2.zip` (código, voz, figuras e cartas).
 
 ## Limitações reais
-1. **Direitos:** Naruto, Senku, Light, Tanjiro e Goku têm donos. Desenho próprio e aviso de fã reduzem o risco, mas não são licença.
+1. **Direitos:** a v2 usa arte oficial sem licença. O risco é maior do que com os desenhos próprios da v1: o Instagram pode remover o Reel ou limitar o alcance por queixa dos titulares. Créditos e aviso de fã não evitam isso. A v1 fica disponível como alternativa.
 2. **Voz sintética:** percebe-se bem na transcrição, mas tem menos emoção do que um narrador do ElevenLabs. Trocá-la exige autorização de créditos.
 3. **Som não ouvido por uma pessoa:** ver as duas falas marcadas no `QC.md`.
 4. **Duração:** 58,7 s é longo para a frente; é o custo de cinco personagens com fala própria.

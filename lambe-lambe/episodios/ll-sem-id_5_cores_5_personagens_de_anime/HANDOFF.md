@@ -1,6 +1,6 @@
 ```
 HANDOFF · 28/12/2026 · Claude
-Repositório: ibisson254/GERADOR-DE-VIDEO-BINDER · branch lambe/5-cores-anime · produção no commit 3883497 (este handoff vai no commit seguinte)
+Repositório: ibisson254/GERADOR-DE-VIDEO-BINDER · branch lambe/5-cores-anime · produção no commit 3883497 ; v2 com arte oficial no último commit da branch
 
 Objetivo atual: aprovar o Reel «5 cores de Magic. 5 personagens de anime.»
 

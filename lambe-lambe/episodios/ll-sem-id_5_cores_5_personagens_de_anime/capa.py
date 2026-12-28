@@ -8,9 +8,9 @@ t2['c'] = caixa(960, 150, T('E o último ganha de todos!', cabe('E o último gan
 V.render_textos()
 P = [Peca(folha_cor((26, 20, 16), 12), 540, 960, 0, modo='fixa')]
 def fig(n, larg, cx, cy, ang=0): P.append(Peca(recorte(n, larg, 14), cx, cy, 0, modo='fixa', ang=ang))
-fig(FIG['senku'], 450, 215, 830, 4); fig(FIG['tanjiro'], 450, 865, 830, -4)
-P.append(Peca(recorte(png('interr'), 330, 14), 540, 850, 0, modo='fixa'))
-fig(FIG['naruto'], 500, 285, 1120, 2); fig(FIG['light'], 500, 795, 1120, -2)
+fig(FIG['senku'], 470, 250, 800, 3); fig(FIG['tanjiro'], 500, 850, 850, -3)
+P.append(Peca(recorte(png('interr'), 270, 14), 540, 800, 0, modo='fixa'))
+fig(FIG['naruto'], 480, 270, 1215, 2); fig(FIG['light'], 480, 790, 1130, -2)
 P.append(Peca(V.peca_folha(1000, 190, 'amarelo', 4, -1.5, t2['a']), 540, 375, 0, modo='fixa'))
 P.append(Peca(V.peca_folha(1000, 170, 'preto', 5, 1.2, t2['b'], True), 540, 535, 0, modo='fixa'))
 for i, c in enumerate('RUBWG'): P.append(Peca(mana(c, 170), 166 + i * 187, 1385, 0, modo='fixa', ang=(-8, 5, -4, 7, -6)[i]))

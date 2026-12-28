@@ -1,5 +1,5 @@
 {
-  "video": "out.mp4",
+  "video": "out2.mp4",
   "frente": "lambe",
   "formato": {
     "w": 1080,
@@ -12,7 +12,7 @@
     "acodec": "aac",
     "arate": 48000,
     "adur": 58.7,
-    "mb": 44.0
+    "mb": 44.8
   },
   "duracao_sem_fecho": 54.83,
   "lufs": -19.1,
@@ -44,6 +44,11 @@
     31.23,
     42.67,
     47.63,
+    47.8,
+    48.6,
+    48.87,
+    49.43,
+    54.63,
     54.83
   ],
   "quadros_na_folha": 59,

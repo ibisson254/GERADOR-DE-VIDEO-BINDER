@@ -63,10 +63,6 @@ def pedra(f):
     g = cv2.cvtColor(f[..., :3], cv2.COLOR_BGR2GRAY).astype(np.float32); r = np.random.default_rng(4)
     n = cv2.GaussianBlur(r.normal(0, 1, g.shape).astype(np.float32), (0, 0), 2.2) * 34 + cv2.GaussianBlur(r.normal(0, 1, g.shape).astype(np.float32), (0, 0), 22) * 260
     g = np.clip(70 + g * .47 + n, 18, 235); o = f.copy(); o[..., :3] = np.stack([g * .93, g * .99, g], -1).clip(0, 255).astype(np.uint8)
-    for s in range(9):                                                        # fendas
-        x, y = r.uniform(230, 770), r.uniform(260, 1080)
-        for _ in range(9):
-            x2, y2 = x + r.normal(0, 34), y + r.uniform(8, 36); cv2.line(o, (int(x), int(y)), (int(x2), int(y2)), (28, 28, 28, 255), 5, cv2.LINE_AA); x, y = x2, y2
     o[..., 3] = f[..., 3]; return o
 def silhueta(f, cor=(20, 14, 12)): o = f.copy(); o[..., :3] = cor; return o
 
@@ -132,7 +128,7 @@ t['cta1'] = caixa(930, 300, T(f'Qual dos cinco<br>{AM}é você?{Z}', cabe('Qual 
 for c, n in zip('RUBWG', ('Naruto', 'Senku', 'Light', 'Tanjiro', 'Goku')):
     t['op' + c] = caixa(560, 108, f'<div style="position:relative;width:560px;text-align:left;padding-left:26px;box-sizing:border-box;font-family:AB;text-transform:uppercase;font-size:70px;line-height:1;letter-spacing:-1px;color:{PRETO}">{n}</div>')
 t['cta2'] = caixa(940, 230, T(f'Marca o amigo<br>que é {K_}igualzinho!{Z}', cabe('que é igualzinho!', 88, 850), w=940))
-t['cred'] = caixa(940, 120, '<div style="position:relative;width:940px;text-align:center;font-family:Geist;font-weight:500;font-size:26px;line-height:1.25;color:#fff">Conteúdo de fã não oficial. Desenhos nossos.<br>Personagens dos seus titulares. Cartas © Wizards of the Coast.</div>')
+t['cred'] = caixa(940, 120, '<div style="position:relative;width:940px;text-align:center;font-family:Geist;font-weight:500;font-size:26px;line-height:1.25;color:#fff">Vídeo de fã, sem afiliação. Imagens dos animes © dos seus titulares.<br>Cartas © Wizards of the Coast.</div>')
 V.render_textos()
 png = lambda k: V._TX[_ad[k]]
 
@@ -190,7 +186,7 @@ for i, (n, c) in enumerate((('naruto', 'R'), ('senku', 'U'), ('light', 'B'), ('t
     cena(folha_cor(c, 3 + i), ti, .2, de=((1200, 0), (-1200, 0), (0, -1900), (1200, 0))[i])
     add(recorte(FIG[n], 960), 540, 790, ti + .03 - .16, .16, de=((1200, 0), (-1200, 0), (0, -1900), (1200, 0))[i], rot0=6, z0=1.05, som='nada')
     if i == 0: legenda('h2', ti + .08)
-    else: add(V.peca_folha(960, 178, 'creme', 8, .6, t['leg_h2']), 540, 1418, ti + .02 - .16, .16, de=((1200, 0), (-1200, 0), (0, -1900), (1200, 0))[i], rot0=2, z0=1.02, som='nada')
+    else: add(V.peca_folha(960, 178, 'creme', 8, .6, t['leg_h2']), 540, 1418, ti + .045 - .16, .16, de=((1200, 0), (-1200, 0), (0, -1900), (1200, 0))[i], rot0=2, z0=1.02, som='nada')
 x = S['h3'] + .05
 cena(V.peca_folha(1010, 1560, 'kraft', 6), x)
 add(strip('tit1', 640, 190, 'amarelo', 4, ang=-3), 400, 420, x + .02, .2, de=(-900, 0))
@@ -218,11 +214,11 @@ def prova(n, ti, seed, fimc):
 # 1 · NARUTO · vermelho: explosivo, palavras a bater
 x = S['n1'] - .08; fim = S['s1'] - .1
 cena(folha_cor('R', 14), x); pal = [fr('n2', k) for k in (.02, .24, .42, .55, .80)]
-add(recorte(FIG['naruto'], 1010), 540, 830, x - .02, .24, de=(0, 1700), rot0=-10, fim=fim, f=bole(1.6, 0, [S['n1'] + .5] + pal, .07))
+add(recorte(FIG['naruto'], 1010), 540, 905, x - .02, .24, de=(0, 1700), rot0=-10, fim=fim, f=bole(1.6, 0, [S['n1'] + .5] + pal, .07))
 cabecalho('R', x + .02); nome('naruto', fr('n1', .45), 3); legenda('n1', S['n1'] + .1)
 legenda('n2', S['n2'])
-for k, ti, (cx, cy), a in zip(('grita', 'chora', 'cai', 'levanta', 'grita2'), pal, ((235, 590), (850, 640), (215, 985), (840, 960), (540, 600)), (-10, 9, 12, -8, -4)):
-    tag(recorte(png(k), 430 if k != 'grita2' else 720, 9), cx, cy, ti + .06, ang=a, dur=.1)
+for k, ti, (cx, cy), a in zip(('grita', 'chora', 'cai', 'levanta', 'grita2'), pal, ((215, 575), (860, 590), (865, 805), (835, 1015), (540, 520)), (-10, 9, 12, -8, -4)):
+    tag(recorte(png(k), 400 if k != 'grita2' else 640, 9), cx, cy, ti + .06, ang=a, dur=.1)
 legenda('n3', S['n3']); prova('chandra', fr('n3', .36), 3, fim)
 
 # 2 · SENKU · azul: entra de pedra, a ciência devolve a cor
@@ -243,9 +239,9 @@ def clarao(img):                                                              # 
     return np.clip(img + g * np.array((40, 22, 165), np.float32) * .85, 0, 255).astype(np.uint8)
 cena(folha_cor('B', 17, mais=clarao), x, .34)
 def espreita(t, st, x=x): st = bole(.5, 2, (fr('l2', .75),), .05)(t, st); st['esc'] *= 1 + .045 * cl((t - x) / 5); return st
-add(recorte(FIG['light'], 980), 540, 850, x + .06, .34, de=(0, 1700), rot0=2, fim=fim, f=espreita)
+add(recorte(FIG['light'], 820), 500, 775, x + .06, .34, de=(0, 1700), rot0=2, fim=fim, f=espreita)
 cabecalho('B', x + .1); legenda('l1', S['l1'] + .24); nome('light', fr('l1', .62), 7)
-legenda('l2', S['l2']); tag(recorte(png('mundo'), 560, 9), 745, 590, fr('l2', .62), ang=8)
+legenda('l2', S['l2']); tag(recorte(png('mundo'), 470, 9), 800, 905, fr('l2', .62), ang=8)
 legenda('l3', S['l3']); prova('liliana', fr('l3', .34), 5, fim)
 
 # 4 · TANJIRO · branco: calmo, coração

@@ -21,7 +21,18 @@ Os textos no ecrã («O mundo é meu», «Grita!», «Ciência!») são nossos. 
 
 ## Recursos
 - **Cartas:** cinco planeswalkers japoneses de War of the Spark, imagens do Scryfall (`cartas.json`). © Wizards of the Coast; artistas creditados no ecrã e na legenda.
-- **Personagens:** desenhos vetoriais próprios (`personagens.py`). Não copiam fotogramas nem arte oficial. Os personagens pertencem aos titulares das obras.
+- **Personagens (v2, a pedido do fundador):** arte oficial, recortada (`figuras.py`), sem redesenho nem IA generativa. O recorte usa o modelo isnet-anime; a ampliação é interpolação simples. Obtida sem licença nem autorização escrita. As imagens não entram no Git.
+
+| Personagem | Imagem | Origem | Titulares |
+|---|---|---|---|
+| Naruto | Visual da 1.ª série | https://naruto-official.com/anime/series/naruto1_visual.webp | Masashi Kishimoto / Shueisha, TV Tokyo, Pierrot |
+| Senku | Visual da 1.ª temporada | https://dr-stone.jp/wp-content/uploads/2026/07/06.jpg | Riichiro Inagaki, Boichi / Shueisha, Dr. STONE Project |
+| Light Yagami | Cabeçalho da série na VIZ | https://dw9to29mmj727.cloudfront.net/promo/2016/6226-SeriesHeaders_DN_2000x800.jpg (página https://www.viz.com/death-note) | Tsugumi Ohba, Takeshi Obata / Shueisha, VAP, Madhouse, NTV, D.N. Dream Partners |
+| Tanjiro | Portal oficial | https://kimetsu.com/anime/portal/assets/img/chara/half/img_chara_half_1.png | Koyoharu Gotoge / Shueisha, Aniplex, ufotable |
+| Goku | Visual de Dragon Ball Super: The Galactic Patrol | https://en.dragon-ball-official.com/news/01_4162.html | Bird Studio / Shueisha, Toei Animation |
+
+Os titulares de Death Note vêm da [loja da VAP](https://store.vap.co.jp/syousai.asp?item=VPXY-71482). Os restantes são os créditos habituais das obras e não foram confirmados um a um nas páginas.
+
 - **Voz:** Kokoro-82M v1.0 (Apache-2.0), voz pt-BR 43, gerada localmente com sherpa-onnx 1.12.40. Zero créditos.
 - **Som:** efeitos do kit Lambe-lambe e um pulso de percussão sintetizado para este vídeo. Nenhuma trilha de outra frente.
 - **Muro, papéis e fecho:** `lambe-lambe/kit_video` e `comum/outro/outro_binder_916.mp4`.

@@ -1,6 +1,6 @@
-# Relatório de QC · ficheiro final `Lambe_5_Cores_5_Personagens_de_Anime.mp4`
+# Relatório de QC · ficheiro final `Lambe_5_Cores_5_Personagens_de_Anime_v2.mp4`
 
-Feito a 28/12/2026 no ficheiro final. Imagem revista em folhas de contacto do vídeo inteiro (4 quadros por segundo). Som medido e conferido por transcrição automática; **ninguém o ouviu ainda**.
+Feito a 28/12/2026 no ficheiro final. Imagem revista em folhas de contacto do vídeo inteiro (v1 a 4 quadros por segundo, v2 a 2,5). Som medido e conferido por transcrição automática; **ninguém o ouviu ainda**.
 
 | Medição | Resultado |
 |---|---|
@@ -27,7 +27,12 @@ Feito a 28/12/2026 no ficheiro final. Imagem revista em folhas de contacto do v�
 | Identidade editorial | OK para o Lambe-lambe, com as exceções da ficha |
 | Montagem revista do princípio ao fim | OK na imagem; falta a audição humana |
 
-## Corrigido durante a revisão
+## v2 · arte oficial
+- Só mudou a imagem: a faixa de som é idêntica à da v1 (mesmo MD5), por isso a conferência da fala continua válida. A imagem foi revista em 2,5 quadros por segundo.
+- Adesivos do Naruto e do Light deslocados para não tapar os rostos.
+- O texto gótico sobre a camisa do Light faz parte da imagem oficial.
+
+## Corrigido durante a revisão da v1
 1. Goku escondido pelo fundo de raios na revelação.
 2. Legendas tapadas pelo Light e pela silhueta do Goku.
 3. «Não é luta» caía já sobre a cena seguinte.
