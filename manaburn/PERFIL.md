@@ -39,7 +39,7 @@ Formato derivado **Giro de domingo**: três notícias da semana na TV SAL, reaç
 
 ### Os dois formatos da série (fundador, 08/12/2026 00:12–00:28; `nucleo/DECISOES.md`)
 
-> **Qual usar (fundador, 14/12/2026 19:54):** «mana burn» → **Sofá** (`padroes/sofa/`); «vitrine» → **Vitrine** (`padroes/vitrine/`, só cartas + vozes off); Paradoxo só quando pedido pelo nome. Índice: `padroes/README.md`.
+> **Qual usar (fundador, 14/12/2026 19:54):** «mana burn» → **Sofá** (`padroes/sofa/`); «vitrine» → **Vitrine** (`padroes/vitrine/`, só cartas + narração na VOZ IBISSON desde 29/12/2026, sem Burn nem Mana); Paradoxo só quando pedido pelo nome. Índice: `padroes/README.md`.
 
 Cada episódio diz na ficha, no registo e na faixa da capa qual dos dois formatos usa. A numeração MB-EPNN é a mesma para os dois.
 

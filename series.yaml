@@ -31,6 +31,16 @@ series:
     trilha:
       - {nome: midnight_throttle, ficheiro: manaburn/musica.mp3, uso: "Ep. 1–2 e padrão do trilha.py v2"}
       - {nome: concrete_teeth, ficheiro: null, uso: "Ep. 5–7 (ficheiro em falta no repositório)"}
+    formatos:                                  # só o que difere das vozes e da trilha acima (Sofá e Paradoxo usam as de cima)
+      vitrine:                                 # regra: nucleo/DECISOES.md 29/12/2026 «VOZ IBISSON»
+        ids: MB-VITNN
+        padrao: padroes/vitrine/PADRAO.md
+        vozes:
+          ibisson: {fornecedor: elevenlabs, nome: "Ibisson (clone da voz do fundador)", voice_id: oS20b1i76568OLHHI5St, modelo: eleven_v4, atempo: 1.0}
+        trilha:
+          - {nome: midnight_throttle, ficheiro: manaburn/musica.mp3, uso: "todas as Vitrines novas; sem substituição"}
+        mix: {musica_lufs_pausas: -22, musica_db_abaixo_voz_min: 20, master_lufs: -14, pico_dbtp_max: -1}
+        referencia: manaburn/vitrine/06-como-funciona-um-turno/
     referencia: manaburn/episodios/ep09_dack/
 
   - slug: tubo

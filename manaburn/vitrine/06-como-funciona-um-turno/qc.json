@@ -1,0 +1,67 @@
+{
+  "video": "ManaBurn_Vitrine06_Como_Funciona_Um_Turno.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 47.466667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 47.466667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 47.466,
+    "mb": 58.5
+  },
+  "duracao_sem_fecho": 47.47,
+  "lufs": -14.0,
+  "pico_dbtp": -1.9,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
+  },
+  "cortes_s": [
+    6.17,
+    8.63,
+    8.67,
+    10.7,
+    10.73,
+    12.63,
+    14.8,
+    18.0,
+    18.03,
+    24.87,
+    26.4,
+    27.5,
+    27.53,
+    30.9,
+    32.73,
+    32.77,
+    39.5,
+    43.13
+  ],
+  "quadros_na_folha": 47,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

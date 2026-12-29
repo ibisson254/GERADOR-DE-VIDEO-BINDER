@@ -279,3 +279,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 28/12/2026 · LL-ST01 «Venda. Compre. Troque. Descubra jogadores perto de você» (Story Lambe-lambe, Rhystic Study J22 114, pedido do fundador de 27/12 às 23:51), entregue para revisão no Drive. Nada publicado.
 - 28/12/2026 · Corrida diária das 16:00: MB-EP73 (Blasphemous Act, slot 17/01/2027) e v2 do MB-EP72, entregues para revisão no Drive. Nada publicado.
 - 28/12/2026 · LL-ST01: versão em vídeo do cartaz (frases coladas uma a uma, 13 s), pedida pelo fundador às 16:48, entregue para revisão no Drive com e sem o fecho do scanner. Nada publicado.
+- 29/12/2026 · MB-VIT06 «Magic sem mistério: como funciona um turno?» (Mana & Burn · Vitrine), vídeo final com a VOZ IBISSON (47,47 s, 328 créditos), PUBLICADO pela regra de 28/11; ainda não saiu no Instagram. Regra nova: todas as Vitrines com VOZ IBISSON e `manaburn/musica.mp3`.

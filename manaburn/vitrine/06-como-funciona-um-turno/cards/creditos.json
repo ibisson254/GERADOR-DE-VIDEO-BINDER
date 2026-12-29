@@ -1,0 +1,132 @@
+{
+ "fire_elemental_538.png": {
+  "name": "Fire Elemental",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "538",
+  "ano": "2024",
+  "artist": "Joe Slucher",
+  "illustration_id": "e5cd7fef-4ea9-4b6f-ac4c-699541e7d827",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox"
+  ],
+  "uri": "https://scryfall.com/card/fdn/538/fire-elemental?utm_source=api",
+  "oracle": "",
+  "cost": "{3}{R}{R}"
+ },
+ "nyx_fleece_ram_231.png": {
+  "name": "Nyx-Fleece Ram",
+  "set": "J25",
+  "setname": "Foundations Jumpstart",
+  "num": "231",
+  "ano": "2024",
+  "artist": "Hasani Claxton",
+  "illustration_id": "81bfddb8-acba-44fe-95b7-ccdc05b82f24",
+  "fe": [
+   "enchantment"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/j25/231/nyx-fleece-ram?utm_source=api",
+  "oracle": "At the beginning of your upkeep, you gain 1 life.",
+  "cost": "{1}{W}"
+ },
+ "mountain_279.png": {
+  "name": "Mountain",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "279",
+  "ano": "2024",
+  "artist": "Rebecca Guay",
+  "illustration_id": "ac4e86b1-b6b5-4047-b53c-27adaaad6566",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox",
+   "startercollection"
+  ],
+  "uri": "https://scryfall.com/card/fdn/279/mountain?utm_source=api",
+  "oracle": "({T}: Add {R}.)",
+  "cost": ""
+ },
+ "swab_goblin_548.png": {
+  "name": "Swab Goblin",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "548",
+  "ano": "2024",
+  "artist": "Josu Hernaiz",
+  "illustration_id": "ff2cca34-517b-4cd8-83f6-13c7c91648b6",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox"
+  ],
+  "uri": "https://scryfall.com/card/fdn/548/swab-goblin?utm_source=api",
+  "oracle": "",
+  "cost": "{1}{R}"
+ },
+ "searslicer_goblin_93.png": {
+  "name": "Searslicer Goblin",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "93",
+  "ano": "2024",
+  "artist": "Wayne Reynolds",
+  "illustration_id": "36ed71da-11aa-41ca-bdb2-6c139bf3e25f",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/fdn/93/searslicer-goblin?utm_source=api",
+  "oracle": "Raid — At the beginning of your end step, if you attacked this turn, create a 1/1 red Goblin creature token.",
+  "cost": "{1}{R}"
+ },
+ "bear_cub_552.png": {
+  "name": "Bear Cub",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "552",
+  "ano": "2024",
+  "artist": "Ron Spencer",
+  "illustration_id": "808de0eb-5a0e-4b2a-bcd4-155059c9ecb3",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "beginnerbox"
+  ],
+  "uri": "https://scryfall.com/card/fdn/552/bear-cub?utm_source=api",
+  "oracle": "",
+  "cost": "{1}{G}"
+ },
+ "gleaming_barrier_252.png": {
+  "name": "Gleaming Barrier",
+  "set": "FDN",
+  "setname": "Foundations",
+  "num": "252",
+  "ano": "2024",
+  "artist": "Jason Felix",
+  "illustration_id": "137771fa-583c-4a81-ba8b-70ed793489d8",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/fdn/252/gleaming-barrier?utm_source=api",
+  "oracle": "Defender\nWhen this creature dies, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "cost": "{2}"
+ }
+}

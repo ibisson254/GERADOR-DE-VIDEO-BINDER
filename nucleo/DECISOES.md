@@ -2,6 +2,16 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 29/12/2026 (01:38 UTC) · Vitrine: VOZ IBISSON e `manaburn/musica.mp3` em todos os vídeos novos
+- **Fundador:** ordem de trabalho «MISSÃO MASTER — BINDER ORIGINALS · MB-VIT · MAGIC SEM MISTÉRIO». Regra permanente, só do formato Mana & Burn · Vitrine.
+- **Voz:** todo o episódio novo da Vitrine é narrado só pela **VOZ IBISSON**, o clone que já existe no ElevenLabs (`voice_id` em `series.yaml`, `manaburn.formatos.vitrine`; sempre o mesmo, sem clonar de novo). Sai da Vitrine a dupla Burn e Mana em off, e não entra nenhuma outra voz (Talis, Erik, genérica ou de personagem). Sem efeitos nem mudança de velocidade; entoação e pausas naturais. Conferir nomes de cartas e expressões de Magic: «Magic» escreve-se «Médjic» só no texto da voz.
+- **Trilha:** sempre `manaburn/musica.mp3`. Nada de trilha aleatória, do Conde, do TUBO, de outra frente, gerada ou somada a outra. Se o ficheiro faltar, parar e avisar; nunca substituir em silêncio.
+- **Mistura:** trilha a −22 LUFS nas pausas e ≥ 20 dB abaixo da voz na fala; efeitos abaixo da narração; master −14 LUFS; pico < −1 dBTP. Não subir a trilha para compensar.
+- **Se a voz não estiver disponível:** não trocar; fazer o resto e registar o bloqueio.
+- **Não muda:** Sofá, Paradoxo e as outras frentes ficam com as suas vozes e trilhas. As Vitrines anteriores (MB-VIT01 a MB-VIT05) não se refazem. O visual continua o da entrada de 14/12/2026 (18:39).
+- **Só no MB-VIT06:** o fundador pediu uma ação própria por fase (desvirar, comprar, atacar, bloquear, passar a vez). Por isso há planos com 2 ou 3 cartas ao mesmo tempo e o verso oficial de Magic; as cartas sozinhas mantêm os 85 % da largura.
+- **Impacto:** `series.yaml`, `padroes/README.md`, `padroes/vitrine/` (PADRAO, QC, FICHA_MODELO), `AGENTS.md` §1 e `manaburn/PERFIL.md` apontam para aqui. Teste: `comum/qc/test_vitrine_voz.py`. Primeiro episódio: MB-VIT06.
+
 ## 27/12/2026 (23:51 Lisboa) · LL-ST01: Story «Venda. Compre. Troque.» com a Rhystic Study
 - **Fundador:** mandou o prompt da peça, com os textos exatos e a Rhystic Study como carta preferida.
 - **O quê:** libera, só no LL-ST01, a pauta que o `memoria.py` bloqueia por repetir a carta (MB-EP25, MB-EP46, LL-R03). Autoriza também os textos «Venda. Compre. Troque.» e «quem está na loja», com a condição visível de que a negociação é combinada entre as pessoas, fora do app.

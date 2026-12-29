@@ -1,0 +1,8 @@
+Qual foi a primeira carta que você jogou? Escreve o nome dela aqui. E se ainda tem dúvida em alguma parte do turno, pergunta também.
+
+O que não coube no vídeo:
+1. Em partida de dois jogadores, quem começa não compra carta no primeiro turno.
+2. Você pode jogar um terreno por turno, em uma das duas fases principais. Se já jogou na primeira, não joga outro na segunda.
+3. Criatura que acabou de entrar não ataca nesse turno, a não ser que tenha ímpeto.
+4. Mágica instantânea não fica presa à fase principal: dá para usar em quase todas as etapas, até no turno do oponente.
+5. Etapa final e limpeza são momentos diferentes. Os efeitos de «no início da etapa final» vêm primeiro; o descarte até o limite da mão, normalmente sete cartas, só acontece na limpeza.

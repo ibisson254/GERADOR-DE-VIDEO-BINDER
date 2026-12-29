@@ -10,16 +10,17 @@ Partir de `nucleo/modelos/FICHA_EPISODIO.md` (campos obrigatórios marcados *) e
 - **Factos:** `ficha_factos.md` (cada facto com fonte e data). **Fronteiras** com outras frentes.
 
 ## Gancho (7 campos) · Roteiro definitivo
-- Tabela de falas: n.º, voz (Burn/Mana), texto, carta em ecrã, palavras destacadas.
+- **Narrador:** Ibisson (único). **Trilha:** `manaburn/musica.mp3`. Regra: `nucleo/DECISOES.md` 29/12/2026.
+- Tabela de falas: n.º, texto, carta em ecrã, palavras destacadas.
 
 ## Cartas e auras
 | Carta | Impressão (coleção, n.º, ano) | Artista | Cor → tipo de aura | Momentos a 100 % |
 |---|---|---|---|---|
 
 ## Produção
-- Vozes: data, créditos por personagem e total, flow do ElevenLabs.
+- Voz: data, `voice_id` usado, créditos, flow do ElevenLabs.
 - Visual: largura da carta, punch-ins (foco e escala), sheen, inserts, encolher para o A/B.
-- Áudio: trilha, níveis medidos (LUFS nas pausas, dB abaixo da voz), final LUFS/dBTP.
+- Áudio: `manaburn/musica.mp3` (segundo de entrada), níveis medidos (LUFS nas pausas, dB abaixo da voz), final LUFS/dBTP.
 - Final: resolução, fps, duração, n.º de quadros, pasta em `/mnt/project-files/`.
 
 ## QC (`padroes/vitrine/QC.md`)
