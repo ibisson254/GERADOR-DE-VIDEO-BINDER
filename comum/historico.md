@@ -281,3 +281,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 28/12/2026 · LL-ST01: versão em vídeo do cartaz (frases coladas uma a uma, 13 s), pedida pelo fundador às 16:48, entregue para revisão no Drive com e sem o fecho do scanner. Nada publicado.
 - 29/12/2026 · MB-VIT06 «Magic sem mistério: como funciona um turno?» (Mana & Burn · Vitrine), vídeo final com a VOZ IBISSON (47,47 s, 328 créditos), PUBLICADO pela regra de 28/11; ainda não saiu no Instagram. Regra nova: todas as Vitrines com VOZ IBISSON e `manaburn/musica.mp3`.
 - 29/12/2026 · MB-VIT07 «Magic sem mistério: prioridade e pilha» (Mana & Burn · Vitrine), vídeo final com a VOZ IBISSON (75,27 s, 519 créditos), PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.
+- 29/12/2026 · Corrida diária das 16:00: MB-EP74 (Force of Will, slot 18/01/2027), entregue para revisão no Drive. Nada publicado.

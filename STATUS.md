@@ -6,13 +6,15 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**Corrida diária de 29/12/2026 (16:00)**: MB-EP74 «Terrenos virados. Ainda não.» (Force of Will, 18/01/2027 21:15, 21,3 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-19.md` (Cabal Coffers).
+
 **MB-VIT07 «Magic sem mistério: prioridade e pilha» (Mana & Burn · Vitrine; ordem de trabalho do fundador 29/12/2026 09:33 UTC)**: final com a VOZ IBISSON, 75,27 s, 519 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/07-prioridade-e-pilha/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir os quatro nomes de cartas, aceitar os 75 s (pedido: 45 a 55 s), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/07-prioridade-e-pilha/ficha.md`.
 
 **MB-VIT06 «Magic sem mistério: como funciona um turno?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 29/12/2026 01:38 UTC)**: final com a VOZ IBISSON, 47,47 s, 328 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/06-como-funciona-um-turno/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Magic» sobretudo), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/06-como-funciona-um-turno/ficha.md`.
 
 **Regra nova da Vitrine (29/12/2026)**: narrador único VOZ IBISSON e trilha `manaburn/musica.mp3` (`nucleo/DECISOES.md` 29/12/2026; `series.yaml`, `manaburn.formatos.vitrine`). Sofá e Paradoxo não mudam.
 
-**Corrida diária de 28/12/2026 (16:00)**: MB-EP73 «13 de dano. Por 1 de mana.» (Blasphemous Act, 17/01/2027 21:15, 20,7 s) e v2 do MB-EP72 (última fala corrigida, 22,4 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-18.md` (Force of Will).
+**Corrida diária de 28/12/2026 (16:00)**: MB-EP73 «13 de dano. Por 1 de mana.» (Blasphemous Act, 17/01/2027 21:15, 20,7 s) e v2 do MB-EP72 (última fala corrigida, 22,4 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar.
 
 **LL-ST01 «Venda. Compre. Troque. Descubra jogadores perto de você» (Lambe-lambe, Story; pedido do fundador 27/12/2026 23:51)**: imagem v1 no Drive (`02_prontos-revisao/2026-12-28_0010_lambe_descubra-jogadores-perto_v1`), zero créditos. Vídeo v1 de 28/12 (o cartaz a ser colado, 13 s) na mesma pasta, com e sem o fecho do scanner: falta escolher. **Falta** confirmar que ver quem está na loja funciona na versão pública, escolher um slot longe do MB-EP46 (mesma carta), aprovar e publicar com o autocolante de link. Ficha: `lambe-lambe/episodios/ll-st01_descubra_jogadores_perto/ficha.md`.
 
