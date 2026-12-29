@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-VIT07 «Magic sem mistério: prioridade e pilha» (Mana & Burn · Vitrine; ordem de trabalho do fundador 29/12/2026 09:33 UTC)**: final com a VOZ IBISSON, 75,27 s, 519 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/07-prioridade-e-pilha/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir os quatro nomes de cartas, aceitar os 75 s (pedido: 45 a 55 s), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/07-prioridade-e-pilha/ficha.md`.
+
 **MB-VIT06 «Magic sem mistério: como funciona um turno?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 29/12/2026 01:38 UTC)**: final com a VOZ IBISSON, 47,47 s, 328 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/06-como-funciona-um-turno/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Magic» sobretudo), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/06-como-funciona-um-turno/ficha.md`.
 
 **Regra nova da Vitrine (29/12/2026)**: narrador único VOZ IBISSON e trilha `manaburn/musica.mp3` (`nucleo/DECISOES.md` 29/12/2026; `series.yaml`, `manaburn.formatos.vitrine`). Sofá e Paradoxo não mudam.

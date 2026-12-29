@@ -1,0 +1,58 @@
+{
+ "opt.png": {
+  "name": "Opt",
+  "set": "DOM",
+  "setname": "Dominaria",
+  "num": "60",
+  "ano": "2018",
+  "artist": "Tyler Jacobson",
+  "illustration_id": "8be8d8ae-97c1-4da1-bc21-0aeb6c7082e9",
+  "image_status": "highres_scan",
+  "uri": "https://scryfall.com/card/dom/60/opt?utm_source=api",
+  "oracle": "Scry 1. (Look at the top card of your library. You may put that card on the bottom.)\nDraw a card.",
+  "cost": "{U}",
+  "type": "Instant"
+ },
+ "consider.png": {
+  "name": "Consider",
+  "set": "MID",
+  "setname": "Innistrad: Midnight Hunt",
+  "num": "44",
+  "ano": "2021",
+  "artist": "Zezhou Chen",
+  "illustration_id": "ae8017d0-f56b-43a9-ab21-8ebc1f51d2c9",
+  "image_status": "highres_scan",
+  "uri": "https://scryfall.com/card/mid/44/consider?utm_source=api",
+  "oracle": "Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\nDraw a card.",
+  "cost": "{U}",
+  "type": "Instant"
+ },
+ "impulse.png": {
+  "name": "Impulse",
+  "set": "DMU",
+  "setname": "Dominaria United",
+  "num": "55",
+  "ano": "2022",
+  "artist": "Sam Guay",
+  "illustration_id": "08596c17-8592-4846-a3f1-9a464fb6c9c4",
+  "image_status": "highres_scan",
+  "uri": "https://scryfall.com/card/dmu/55/impulse?utm_source=api",
+  "oracle": "Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.",
+  "cost": "{1}{U}",
+  "type": "Instant"
+ },
+ "think.png": {
+  "name": "Think Twice",
+  "set": "ISD",
+  "setname": "Innistrad",
+  "num": "83",
+  "ano": "2011",
+  "artist": "Anthony Francisco",
+  "illustration_id": "47d9121c-7988-4e8f-a78b-c560ad412709",
+  "image_status": "highres_scan",
+  "uri": "https://scryfall.com/card/isd/83/think-twice?utm_source=api",
+  "oracle": "Draw a card.\nFlashback {2}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+  "cost": "{1}{U}",
+  "type": "Instant"
+ }
+}

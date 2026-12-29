@@ -1,0 +1,7 @@
+Você já sabia que a pilha resolve de cima para baixo ou ainda se confundia? Qual das quatro cartas você colocaria por último?
+
+O que não coube no vídeo:
+1. Quem joga uma mágica recebe a prioridade de volta. Dá para responder à própria mágica.
+2. Prioridade não é turno: ela circula entre os jogadores no turno de qualquer um.
+3. Jogar um terreno não usa a pilha, então ninguém responde a isso.
+4. Em mesa com mais gente, todos precisam passar em sequência para a mágica do topo resolver.

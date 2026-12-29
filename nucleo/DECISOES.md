@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 29/12/2026 (09:33 UTC) · MB-VIT07: quatro cartas ao mesmo tempo na pilha
+- **Fundador:** ordem de trabalho «MISSÃO MASTER — BINDER ORIGINALS · MB-VIT07».
+- **O quê:** só no MB-VIT07, as quatro cartas (Opt, Consider, Impulse, Think Twice) podem aparecer juntas para mostrar a pilha. Nas outras cenas, uma carta dominante de cada vez.
+- **Porquê:** a ordem de resolução só se entende com a pilha inteira à vista.
+- **Impacto:** só o MB-VIT07. O resto da Vitrine não muda.
+
 ## 29/12/2026 (01:38 UTC) · Vitrine: VOZ IBISSON e `manaburn/musica.mp3` em todos os vídeos novos
 - **Fundador:** ordem de trabalho «MISSÃO MASTER — BINDER ORIGINALS · MB-VIT · MAGIC SEM MISTÉRIO». Regra permanente, só do formato Mana & Burn · Vitrine.
 - **Voz:** todo o episódio novo da Vitrine é narrado só pela **VOZ IBISSON**, o clone que já existe no ElevenLabs (`voice_id` em `series.yaml`, `manaburn.formatos.vitrine`; sempre o mesmo, sem clonar de novo). Sai da Vitrine a dupla Burn e Mana em off, e não entra nenhuma outra voz (Talis, Erik, genérica ou de personagem). Sem efeitos nem mudança de velocidade; entoação e pausas naturais. Conferir nomes de cartas e expressões de Magic: «Magic» escreve-se «Médjic» só no texto da voz.
