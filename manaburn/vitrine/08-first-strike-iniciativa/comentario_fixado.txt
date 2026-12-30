@@ -1,0 +1,7 @@
+Qual criatura com iniciativa não sai do seu deck?
+
+O que não coube no vídeo:
+1. Se as duas criaturas têm iniciativa, as duas causam dano juntas na primeira etapa.
+2. Se a outra criatura aguenta o primeiro dano, ela revida na etapa normal.
+3. Golpe duplo é outra habilidade: causa dano na primeira etapa e de novo na normal.
+4. Sem iniciativa nem golpe duplo no combate, só existe a etapa de dano normal.

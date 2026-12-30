@@ -1,0 +1,38 @@
+{
+ "knight": {
+  "name": "Blood Knight",
+  "printed_name": "Cavaleiro Sangüinário",
+  "mana_cost": "{R}{R}",
+  "type_line": "Creature — Human Knight",
+  "oracle_text": "First strike, protection from white",
+  "printed_text": "Iniciativa, proteção contra o branco",
+  "power": "2",
+  "toughness": "2",
+  "set": "plc",
+  "set_name": "Planar Chaos",
+  "collector_number": "115",
+  "lang": "pt",
+  "released_at": "2007-02-02",
+  "artist": "Matt Cavotta",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/plc/115/pt/cavaleiro-sang%C3%BCin%C3%A1rio-(blood-knight)?utm_source=api"
+ },
+ "bear": {
+  "name": "Runeclaw Bear",
+  "printed_name": "Urso Garra de Runa",
+  "mana_cost": "{1}{G}",
+  "type_line": "Creature — Bear",
+  "oracle_text": "",
+  "printed_text": null,
+  "power": "2",
+  "toughness": "2",
+  "set": "m12",
+  "set_name": "Magic 2012",
+  "collector_number": "193",
+  "lang": "pt",
+  "released_at": "2011-07-15",
+  "artist": "Jesper Ejsing",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/m12/193/pt/urso-garra-de-runa-(runeclaw-bear)?utm_source=api"
+ }
+}
