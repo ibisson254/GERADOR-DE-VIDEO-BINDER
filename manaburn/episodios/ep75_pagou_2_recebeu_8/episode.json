@@ -1,0 +1,76 @@
+{
+ "schema": 2,
+ "versao": "MB-EP75 · Pagou 2. Recebeu 8. (lote de janeiro, 24/12/2026)",
+ "chamada": "Pagou 2. Recebeu 8.",
+ "comeca": "M",
+ "fala_fecho": true,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Pagou *dois*. Recebeu *oito*."
+  },
+  {
+   "quem": "B",
+   "tags": "[suspicious]",
+   "legenda": "Um terreno fez isso? *Um terreno só*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Cabal Coffers*. Paga dois, vira, e entra *uma preta* por cada *Pântano* seu."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Então ele não gera mana. Ele *devolve com juros*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Quem vê oito Pântanos e *relaxa*, descobre na *jogada seguinte*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Escaneia o seu *Cabal Coffers* e guarda na sua coleção."
+  }
+ ],
+ "gap": [
+  0,
+  0.08,
+  0.12,
+  0.25,
+  0.15,
+  0
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.0,
+  "M": 1.0
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}
