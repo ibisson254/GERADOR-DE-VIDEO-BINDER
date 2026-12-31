@@ -1,0 +1,86 @@
+{
+ "artist": {
+  "name": "Blood Artist",
+  "mana_cost": "{1}{B}",
+  "type_line": "Creature — Vampire",
+  "oracle_text": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life.",
+  "power": "0",
+  "toughness": "1",
+  "colors": [
+   "B"
+  ],
+  "set": "ema",
+  "set_name": "Eternal Masters",
+  "collector_number": "81",
+  "lang": "en",
+  "released_at": "2016-06-10",
+  "artist": "Johannes Voss",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/ema/81/blood-artist?utm_source=api",
+  "rulings": [
+   "If Blood Artist and one or more other creatures die at the same time, its ability will trigger for each of those creatures."
+  ]
+ },
+ "fecundity": {
+  "name": "Fecundity",
+  "mana_cost": "{2}{G}",
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever a creature dies, that creature's controller may draw a card.",
+  "power": null,
+  "toughness": null,
+  "colors": [
+   "G"
+  ],
+  "set": "uma",
+  "set_name": "Ultimate Masters",
+  "collector_number": "165",
+  "lang": "en",
+  "released_at": "2018-12-07",
+  "artist": "Terese Nielsen",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/uma/165/fecundity?utm_source=api",
+  "rulings": [
+   "In a multiplayer game, if a player loses the game, triggered abilities that player controls are removed from the stack and no more from that player can be added. This means that if a creature an opponent controls dies while you control Fecundity, and you lose the game before Fecundity’s triggered ability resolves (perhaps because you lost the game at the same time that the creature died), that player won’t draw a card."
+  ]
+ },
+ "sharp": {
+  "name": "Goblin Sharpshooter",
+  "mana_cost": "{2}{R}",
+  "type_line": "Creature — Goblin",
+  "oracle_text": "This creature doesn't untap during your untap step.\nWhenever a creature dies, untap this creature.\n{T}: This creature deals 1 damage to any target.",
+  "power": "1",
+  "toughness": "1",
+  "colors": [
+   "R"
+  ],
+  "set": "c13",
+  "set_name": "Commander 2013",
+  "collector_number": "111",
+  "lang": "en",
+  "released_at": "2013-11-01",
+  "artist": "Wayne Reynolds",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/c13/111/goblin-sharpshooter?utm_source=api",
+  "rulings": []
+ },
+ "lions": {
+  "name": "Savannah Lions",
+  "mana_cost": "{W}",
+  "type_line": "Creature — Cat",
+  "oracle_text": "",
+  "power": "2",
+  "toughness": "1",
+  "colors": [
+   "W"
+  ],
+  "set": "fdn",
+  "set_name": "Foundations",
+  "collector_number": "146",
+  "lang": "en",
+  "released_at": "2024-11-15",
+  "artist": "Winona Nelson",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/fdn/146/savannah-lions?utm_source=api",
+  "rulings": []
+ }
+}
