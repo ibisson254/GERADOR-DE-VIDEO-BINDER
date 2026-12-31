@@ -1,13 +1,14 @@
 """MB-VIT10 «Quem começa? APNAP!» · plano: põe as falas na linha do tempo. Base: plano.py da MB-VIT09.
 Uma só voz (Ibisson, regra permanente da Vitrine de 29/12/2026). Uso: python3 plano.py <trabalho>
+v2 (31/12/2026): abertura regravada («O @…» e «Valeu»); o resto é a primeira tomada.
 Com <trabalho>/words.json + audio/ibisson.mp3 (ElevenLabs) corta as falas pelas marcas de palavra e grava voz.wav.
 Sem words.json (prévia sem voz) estima o tempo de cada palavra (16 caracteres/s) e não grava voz."""
 import json, os, re, subprocess, sys
 import numpy as np, scipy.io.wavfile as wf
 WK = sys.argv[1]; SR = 48000; CPS = 16.0; V = "ibisson"
 # (id, texto com *destaque*, pausa antes)
-L = [("F1", "Um seguidor, do perfil *@minhascartinhasmtg,* percebeu uma coisa que ficou *faltando* no nosso episódio sobre *prioridade* e *pilha.*", 0.0),
-     ("F1b", "E tem *razão!* Obrigado por *apontar!*", 0.20),
+L = [("F1", "O *@minhascartinhasmtg* percebeu uma coisa que ficou *faltando* no nosso episódio sobre *prioridade* e *pilha.*", 0.0),
+     ("F1b", "E tem *razão!* *Valeu* por *apontar!*", 0.20),
      ("F2", "*APNAP:* jogador *ativo* *primeiro,* jogadores *não* *ativos* *depois.*", 0.30),
      ("F2b", "O jogador ativo é quem está no próprio *turno.*", 0.22),
      ("F3", "A *prioridade* também começa com ele.", 0.28),
@@ -27,7 +28,7 @@ L = [("F1", "Um seguidor, do perfil *@minhascartinhasmtg,* percebeu uma coisa qu
      ("F9", "Tem alguma *dúvida* ou *dica* de Magic? Deixe aqui nos *comentários.*", 0.35),
      ("F9b", "Sua *pergunta* pode virar o *próximo* episódio!", 0.20)]
 # palavra da legenda → quantas palavras tem na voz (o perfil diz-se «Minhas Cartinhas, eme tê gê»)
-NVOZ = {"@minhascartinhasmtg,": 5}
+NVOZ = {"@minhascartinhasmtg": 5}
 FON = {"apnap": ("apnap", "ápnap", "apináp", "ápinap"), "magic": ("magic", "médjic")}
 tem_voz = os.path.exists(f"{WK}/words.json")
 norm = lambda s: re.sub(r"\W", "", s).lower()
@@ -80,7 +81,7 @@ G = {f["id"]: f for f in falas}
 def e(fid, w, d=0.05, n=0): return round([p for p in G[fid]["palavras"] if p[0].lower().startswith(w)][n][1] - d, 3)
 c = lambda fid: round(G[fid]["ini"] - 0.12, 3)
 fim = lambda fid: G[fid]["fim"]
-ev = dict(c_com=e("F1", "do", 0.05), perfil=e("F1", "@"), c_zoom=e("F1", "faltando", 0.45), falta=e("F1", "faltando"), c_razao=c("F1b"), razao=e("F1b", "razão"), obrig=e("F1b", "obrigado"),
+ev = dict(c_com=0.8, perfil=1.05, c_zoom=e("F1", "faltando", 0.45), falta=e("F1", "faltando"), c_razao=c("F1b"), razao=e("F1b", "razão"), obrig=e("F1b", "valeu"),
           c_ap=c("F2"), ativo=e("F2", "ativo"), nao=e("F2", "não"), depois=e("F2", "depois"), c_turno=c("F2b"), turno=e("F2b", "turno", 0.15),
           c_prio=c("F3"), ele=e("F3", "com", 0.05), outra=e("F3b", "apnap"), ordem=e("F3b", "ordem"), simult=e("F3b", "simultâneas"),
           c_mesa=c("F4"), a=e("F4", "turno"), b=e("F4", "b"), c=e("F4", "c,", 0.05) if any(p[0] == "C," for p in G["F4"]["palavras"]) else e("F4", "c.", 0.05),

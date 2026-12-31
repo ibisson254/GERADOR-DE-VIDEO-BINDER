@@ -190,7 +190,7 @@ def s_falta(img, t, t0):
     d.rounded_rectangle((W / 2 - w - 22, 566, W / 2 - w - 22 + (2 * w + 44) * ramp(t, h, 8), 706), 16, fill=AM + (255,)); d.text((W / 2, 638), "DE QUEM É O TURNO", font=f, fill=(17, 17, 20), anchor="mm"); d.text((W / 2, 752), "@minhascartinhasmtg", font=F("Geist-Bold", 44), fill=(70, 70, 80), anchor="mm")
     img.alpha_composite(alfa(lay, u)); credito(img, ["artist"], 1690)
 def s_razao(img, t, t0):
-    grande(img, t, t0, "artist", 560, 1230, cinza=0.35 * (1 - ramp(t, EV["razao"], 8))); comentario(img, 420, 1, 1); carimbo(img, t, EV["razao"], W / 2, 1000, 170, s="TEM RAZÃO!", rot=-6); carimbo(img, t, EV["obrig"], W / 2, 1270, 130, s="OBRIGADO!", cor=AM, fundo=(46, 36, 8), rot=4); credito(img, ["artist"], 1690)
+    grande(img, t, t0, "artist", 560, 1230, cinza=0.35 * (1 - ramp(t, EV["razao"], 8))); comentario(img, 420, 1, 1); carimbo(img, t, EV["razao"], W / 2, 1000, 170, s="TEM RAZÃO!", rot=-6); carimbo(img, t, EV["obrig"], W / 2, 1270, 150, s="VALEU!", cor=AM, fundo=(46, 36, 8), rot=4); credito(img, ["artist"], 1690)
 def s_ap(img, t, t0):
     a, n = EV["ativo"], EV["nao"]; grande(img, t, t0, "artist", 540, 1262); par(img, 420, "AP", "JOGADOR ATIVO: PRIMEIRO", "Active Player", AM, ramp(t, a - 0.1, 5)); par(img, 592, "NAP", "NÃO ATIVOS: DEPOIS", "Nonactive Players, na ordem dos turnos", (150, 200, 255), ramp(t, n - 0.1, 5))
     if t < a - 0.1: titulo(img, [("AP", AM), ("NAP", (150, 200, 255))], ramp(t, t0, 4), y=560, fs=300)
