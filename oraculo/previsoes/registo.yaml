@@ -291,3 +291,25 @@ previsoes:
     conferencias: []
     estado: PENDENTE
     erro_de_sistema_se_refutada: true
+
+  # --- MC-ESP05 · especial de Ano Novo, registada a 31/12/2026 antes de qualquer voz ---
+  - id: PR-2027-01
+    episodio: MC-ESP05
+    data_registo: 2026-12-31
+    publicacao: publica
+    texto_original: "Em 2027, o deck mais jogado não ganha nenhum dos três Pro Tours nem o Mundial 33: zero títulos em quatro"
+    fala_no_video: "O deck mais jogado não ganha nenhum Pro Tour. Nem o Mundial. Previsão registrada: zero de quatro."
+    grau_certeza: 3
+    evidencias: "magic.gg: em 2026 o deck mais jogado ganhou 0 dos 4 grandes torneios (Simic Rhythm 48/306, Izzet Prowess 99/325, Boros Energy e Izzet Affinity empatados 46/362, Boros Pixie 24/128); em 2025 ganhou 1 de 4 (Izzet Lessons, Mundial 31). Ver oraculo/episodios/esp05_previsao_2027/fontes.md"
+    riscos: "amostra de 8 torneios; se a hipótese de título fosse igual à fatia do campo, zero em quatro teria cerca de 41 %; basta um título em quatro para falhar"
+    criterio:
+      fonte: "magic.gg: contagem oficial de arquétipos de Construído (Metagame Breakdown) e página da final de Pro Tour Nauctis (Detroit, 26–28/02), Pro Tour de Tóquio (14–16/05), Pro Tour de Las Vegas (27–29/08) e Mundial 33 (Amsterdã, 3–5/12)"
+      confirma: "nenhum dos quatro campeões jogou, na parte de Construído, o arquétipo com mais jogadores na contagem oficial (empate no 1.º lugar: contam todos os empatados); vale o deck de Construído do campeão mesmo que o Top 8 seja em Draft"
+      parcial: "não se aplica"
+      refuta: "pelo menos um dos quatro campeões jogou o arquétipo mais jogado"
+      inconclusiva: "torneio cancelado ou sem contagem oficial publicada, sem que outro já a tenha refutado"
+    prazo: 2027-12-06
+    conferencias_marcadas: [2027-03-01, 2027-05-17, 2027-08-30, 2027-12-06]
+    conferencias: []
+    estado: PENDENTE
+    erro_de_sistema_se_refutada: true

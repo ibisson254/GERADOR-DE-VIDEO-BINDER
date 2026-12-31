@@ -1,0 +1,576 @@
+{
+ "_leia": "MC-ESP05 · TUBO prevê o Magic competitivo de 2027 (PR-2027-01). voz_tempos e legendas_partes medidos na voz gerada a 31/12/2026 (tempos por palavra do ElevenLabs).",
+ "confirmado": true,
+ "formato": "aposta",
+ "ducking_db": 20,
+ "previa": null,
+ "faixa": "META EM CURTO · ESP. 05",
+ "carta_A": "cartas/nature_s_rhythm_150.png",
+ "carta_B": "cartas/nurturing_pixie_20.png",
+ "aposta": {
+  "estado": "pendente",
+  "estilo": "classico",
+  "chuva": 0.32,
+  "luz": "auto",
+  "luz_estilo": "borda",
+  "luz_int": 0.75,
+  "luz_pulso": 1.1,
+  "rodape": null
+ },
+ "tubo": "v2",
+ "led_previa": true,
+ "sem_fecho": true,
+ "legenda_neutra": true,
+ "ano": {
+  "mais_jogados": [
+   {
+    "img": "cartas/nature_s_rhythm_150.png",
+    "cor": "G",
+    "deck": "SIMIC RHYTHM",
+    "evento": "PRO TOUR · JANEIRO · STANDARD",
+    "n": "48 DE 306"
+   },
+   {
+    "img": "cartas/stormchaser_s_talent_75.png",
+    "cor": "U",
+    "deck": "IZZET PROWESS",
+    "evento": "PRO TOUR · MAIO · STANDARD",
+    "n": "99 DE 325"
+   },
+   {
+    "img": "cartas/guide_of_souls_29.png",
+    "cor": "W",
+    "deck": "BOROS ENERGY*",
+    "evento": "PRO TOUR · JULHO · MODERN",
+    "n": "46 DE 362"
+   },
+   {
+    "img": "cartas/nurturing_pixie_20.png",
+    "cor": "W",
+    "deck": "BOROS PIXIE",
+    "evento": "MUNDIAL · NOVEMBRO · STANDARD",
+    "n": "24 DE 128"
+   }
+  ],
+  "apaga": [
+   "@0+0.9",
+   "@0+1.4",
+   "@0+2.05",
+   "@0+2.6"
+  ],
+  "rotulo_q0": "MAIS JOGADOS NOS 4 GRANDES DE 2026",
+  "numero": "0 DE 4",
+  "numero_sub": "TÍTULOS EM 2027",
+  "selo": "OPINIÃO DO TUBO",
+  "eventos": [
+   {
+    "nome": "PRO TOUR 1",
+    "nome2": "PRO TOUR · DETROIT",
+    "data": "26–28/02"
+   },
+   {
+    "nome": "PRO TOUR 2",
+    "nome2": "PRO TOUR · TÓQUIO",
+    "data": "14–16/05"
+   },
+   {
+    "nome": "PRO TOUR 3",
+    "nome2": "PRO TOUR · LAS VEGAS",
+    "data": "27–29/08"
+   },
+   {
+    "nome": "MUNDIAL 33",
+    "nome2": "MUNDIAL · AMSTERDÃ",
+    "data": "03–05/12"
+   }
+  ],
+  "total_sub": "TÍTULOS DO MAIS JOGADO",
+  "fonte": "FONTE: MAGIC.GG · *EMPATE COM AFFINITY",
+  "duelo_fonte": "FONTE: MAGIC.GG · MUNDIAL 32 · 128 JOGADORES",
+  "duelo": [
+   {
+    "img": "cartas/nurturing_pixie_20.png",
+    "cor": "W",
+    "n": 24,
+    "sub": "JOGADORES",
+    "deck": "BOROS PIXIE"
+   },
+   {
+    "img": "cartas/anthropological_mission_46.png",
+    "cor": "U",
+    "n": 2,
+    "sub": "JOGADORES",
+    "deck": "IZZET MISSION"
+   }
+  ],
+  "excecao": {
+   "img": "cartas/gran_gran_54.png",
+   "cor": "U",
+   "num": "1 DE 4",
+   "l1": "MUNDIAL 31 · 2025",
+   "l2": "IZZET LESSONS",
+   "l3": "23 DE 126 JOGADORES"
+  },
+  "id_txt": "PREVISÃO PR-2027-01 · REGISTRADA EM 31/12/2026",
+  "placar": [
+   3,
+   1,
+   6
+  ],
+  "ab": [
+   [
+    "A",
+    "ZERO",
+    "O MAIS JOGADO NÃO VENCE"
+   ],
+   [
+    "B",
+    "PELO MENOS UM",
+    "DIGA O DECK"
+   ]
+  ],
+  "volto": "01/03/2027",
+  "loop": 0.4
+ },
+ "frases": [
+  "JÁ CALCULEI 2027. O DECK MAIS JOGADO NÃO GANHA NENHUM PRO TOUR.",
+  "NEM O MUNDIAL.",
+  "EM 2026: 4 GRANDES TORNEIOS. TÍTULOS DO MAIS JOGADO: ZERO.",
+  "NO MUNDIAL, 24 FORAM DE BOROS PIXIE. O CAMPEÃO? UM DECK QUE SÓ 2 ESCOLHERAM.",
+  "EM 2025, ELE VENCEU UMA VEZ. ERRO HUMANO.",
+  "VOCÊS COPIAM O DECK DA MODA. EU AGRADEÇO: FICA FÁCIL CALCULAR.",
+  "PREVISÃO REGISTRADA: ZERO DE 4.",
+  "UM TÍTULO, E EU ASSUMO: ERRO DE SISTEMA.",
+  "ZERO, OU PELO MENOS UM? COMENTA A OU B, E COM QUE DECK.",
+  "VOLTO EM 1.º DE MARÇO. FELIZ ANO NOVO. EU JÁ VI COMO TERMINA."
+ ],
+ "lidas": [
+  "Já calculei dois mil e vinte e sete. O deck mais jogado não ganha nenhum Pro Tour.",
+  "Nem o Mundial.",
+  "Em dois mil e vinte e seis: quatro grandes torneios. Títulos do mais jogado: zero.",
+  "No Mundial, vinte e quatro foram de Boros Pixie. O campeão? Um deck que só dois escolheram.",
+  "Em dois mil e vinte e cinco, ele venceu uma vez. Erro humano.",
+  "Vocês copiam o deck da moda. Eu agradeço: fica fácil calcular.",
+  "Previsão registrada: zero de quatro.",
+  "Um título, e eu assumo: erro de sistema.",
+  "Zero, ou pelo menos um? Comenta A ou B, e com que deck.",
+  "Volto em primeiro de março. Feliz ano novo. Eu já vi como termina."
+ ],
+ "voz_cfg": {
+  "atempo": 1.1,
+  "alvo_s": 42.0,
+  "pausa": 0.22,
+  "pausa_min": 0.15,
+  "pausas_longas": {
+   "7": 0.6,
+   "8": 0.35
+  }
+ },
+ "voz": {
+  "arquivo": "ElevenLabs flow Y9T18zQTUyBPk3NbFBqu, geração vFNv5AVm4IlfiwgzI0Cn (299 créditos)",
+  "atempo": 1.1,
+  "lead": 0,
+  "pausas": []
+ },
+ "voz_tempos": [
+  [
+   0.0,
+   4.31,
+   "JÁ CALCULEI 2027. O DECK MAIS JOGADO NÃO GANHA NENHUM PRO TOUR."
+  ],
+  [
+   4.53,
+   5.29,
+   "NEM O MUNDIAL."
+  ],
+  [
+   5.51,
+   9.87,
+   "EM 2026: 4 GRANDES TORNEIOS. TÍTULOS DO MAIS JOGADO: ZERO."
+  ],
+  [
+   10.09,
+   15.15,
+   "NO MUNDIAL, 24 FORAM DE BOROS PIXIE. O CAMPEÃO? UM DECK QUE SÓ 2 ESCOLHERAM."
+  ],
+  [
+   15.37,
+   18.47,
+   "EM 2025, ELE VENCEU UMA VEZ. ERRO HUMANO."
+  ],
+  [
+   18.69,
+   22.14,
+   "VOCÊS COPIAM O DECK DA MODA. EU AGRADEÇO: FICA FÁCIL CALCULAR."
+  ],
+  [
+   22.36,
+   24.4,
+   "PREVISÃO REGISTRADA: ZERO DE 4."
+  ],
+  [
+   25.0,
+   27.27,
+   "UM TÍTULO, E EU ASSUMO: ERRO DE SISTEMA."
+  ],
+  [
+   27.62,
+   31.3,
+   "ZERO, OU PELO MENOS UM? COMENTA A OU B, E COM QUE DECK."
+  ],
+  [
+   31.52,
+   34.79,
+   "VOLTO EM 1.º DE MARÇO. FELIZ ANO NOVO. EU JÁ VI COMO TERMINA."
+  ]
+ ],
+ "beats": {
+  "END": 35.24,
+  "DIF": 99
+ },
+ "seq": [
+  [
+   0,
+   "ano_gancho"
+  ],
+  [
+   "@0+3.05",
+   "ano_torneios",
+   "@0+3.3",
+   "@0+3.65",
+   "@0+4.0",
+   "@1+0.25"
+  ],
+  [
+   "@2-0.1",
+   "ano_quadro",
+   "@2+0.0",
+   "@2+0.6",
+   "@2+1.2",
+   "@2+1.8",
+   "@2+2.85"
+  ],
+  [
+   "@3-0.1",
+   "ano_duelo",
+   "@3+2.8"
+  ],
+  [
+   "@4-0.1",
+   "ano_excecao",
+   "@4+2.5"
+  ],
+  [
+   "@5-0.1",
+   "ano_multidao",
+   "@5+1.65"
+  ],
+  [
+   "@6-0.1",
+   "ano_registo",
+   "@6+0.25",
+   "@6+0.55",
+   "@6+0.85",
+   "@6+1.15"
+  ],
+  [
+   "@7-0.1",
+   "ano_erro",
+   "@7+1.45"
+  ],
+  [
+   "@8-0.1",
+   "ano_ab",
+   "@8+0.0",
+   "@8+0.85"
+  ],
+  [
+   "@9-0.1",
+   "ano_fecho",
+   "@9+0.2"
+  ]
+ ],
+ "abalos": [
+  [
+   "@3+2.8",
+   5
+  ],
+  [
+   "@4+2.5",
+   6
+  ],
+  [
+   "@7+1.45",
+   7
+  ]
+ ],
+ "sfx": [
+  [
+   0,
+   "impacto",
+   0.6
+  ],
+  [
+   "@0+0.9",
+   "tique",
+   0.6
+  ],
+  [
+   "@0+1.4",
+   "tique",
+   0.6
+  ],
+  [
+   "@0+2.05",
+   "tique",
+   0.6
+  ],
+  [
+   "@0+2.6",
+   "tique",
+   0.6
+  ],
+  [
+   "@0+3.05",
+   "woosh",
+   0.5
+  ],
+  [
+   "@0+3.3",
+   "ui",
+   0.5
+  ],
+  [
+   "@0+3.65",
+   "ui",
+   0.5
+  ],
+  [
+   "@0+4.0",
+   "ui",
+   0.5
+  ],
+  [
+   "@1+0.25",
+   "carimbo",
+   0.7
+  ],
+  [
+   "@2+0.0",
+   "carta",
+   0.5
+  ],
+  [
+   "@2+0.6",
+   "carta",
+   0.5
+  ],
+  [
+   "@2+1.2",
+   "carta",
+   0.5
+  ],
+  [
+   "@2+1.8",
+   "carta",
+   0.5
+  ],
+  [
+   "@2+2.85",
+   "carimbo",
+   0.8
+  ],
+  [
+   "@3-0.1",
+   "woosh",
+   0.4
+  ],
+  [
+   "@3+2.8",
+   "impacto",
+   0.6
+  ],
+  [
+   "@4-0.1",
+   "carta",
+   0.5
+  ],
+  [
+   "@4+2.5",
+   "modem",
+   0.5
+  ],
+  [
+   "@5-0.1",
+   "papel",
+   0.5,
+   1.3
+  ],
+  [
+   "@5+1.65",
+   "woosh",
+   0.5
+  ],
+  [
+   "@6-0.1",
+   "carimbo",
+   0.8
+  ],
+  [
+   "@6+0.25",
+   "tique",
+   0.5
+  ],
+  [
+   "@6+0.55",
+   "tique",
+   0.5
+  ],
+  [
+   "@6+0.85",
+   "tique",
+   0.5
+  ],
+  [
+   "@6+1.15",
+   "tique",
+   0.5
+  ],
+  [
+   "@7+1.45",
+   "modem",
+   0.7
+  ],
+  [
+   "@7+1.45",
+   "impacto",
+   0.5
+  ],
+  [
+   "@8+0.0",
+   "ui",
+   0.5
+  ],
+  [
+   "@8+0.85",
+   "ui",
+   0.5
+  ],
+  [
+   "@9-0.1",
+   "woosh",
+   0.4
+  ],
+  [
+   "@9+0.0",
+   "brilho",
+   0.5
+  ],
+  [
+   "@9+1.7",
+   "brilho",
+   0.4
+  ]
+ ],
+ "capa_sistema": 3,
+ "capa_magic": true,
+ "capa_parceiro": null,
+ "capa_estado": "pendente",
+ "capa_l1": "O MAIS JOGADO",
+ "capa_l2": "NÃO GANHA NADA?",
+ "capa_foco": "0 DE 4",
+ "capa_unidade": "A PREVISÃO DO TUBO PARA 2027",
+ "capa_tubo_x": 40,
+ "saida": "MC_ESP05_FINAL.mp4",
+ "saida_previa": "MC_ESP05_PREVIA_SEM_VOZ.mp4",
+ "legendas_partes": [
+  [
+   [
+    "JÁ CALCULEI 2027.",
+    2.24
+   ],
+   [
+    "O DECK MAIS JOGADO NÃO GANHA NENHUM PRO TOUR.",
+    2.72
+   ]
+  ],
+  [
+   [
+    "NEM O MUNDIAL.",
+    14
+   ]
+  ],
+  [
+   [
+    "EM 2026: 4 GRANDES TORNEIOS.",
+    2.96
+   ],
+   [
+    "TÍTULOS DO MAIS JOGADO: ZERO.",
+    1.96
+   ]
+  ],
+  [
+   [
+    "NO MUNDIAL, 24 FORAM DE BOROS PIXIE.",
+    3.04
+   ],
+   [
+    "O CAMPEÃO? UM DECK QUE SÓ 2 ESCOLHERAM.",
+    2.64
+   ]
+  ],
+  [
+   [
+    "EM 2025, ELE VENCEU UMA VEZ.",
+    2.8
+   ],
+   [
+    "ERRO HUMANO.",
+    0.72
+   ]
+  ],
+  [
+   [
+    "VOCÊS COPIAM O DECK DA MODA.",
+    1.84
+   ],
+   [
+    "EU AGRADEÇO: FICA FÁCIL CALCULAR.",
+    2.08
+   ]
+  ],
+  [
+   [
+    "PREVISÃO REGISTRADA: ZERO DE 4.",
+    36
+   ]
+  ],
+  [
+   [
+    "UM TÍTULO, E EU ASSUMO: ERRO DE SISTEMA.",
+    40
+   ]
+  ],
+  [
+   [
+    "ZERO, OU PELO MENOS UM?",
+    1.92
+   ],
+   [
+    "COMENTA A OU B, E COM QUE DECK.",
+    2.4
+   ]
+  ],
+  [
+   [
+    "VOLTO EM 1.º DE MARÇO.",
+    1.44
+   ],
+   [
+    "FELIZ ANO NOVO. EU JÁ VI COMO TERMINA.",
+    2.32
+   ]
+  ]
+ ]
+}

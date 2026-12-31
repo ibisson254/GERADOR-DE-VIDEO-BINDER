@@ -399,6 +399,11 @@ def _prova(n):
     return Image.open(p).convert('RGB') if os.path.exists(p) else None
 LOGO, MATRIZ, TOP5 = _prova('recorte_cabecalho_portal.png'), _prova('recorte_matriz.png'), _prova('recorte_galeria_top5.png')
 TL = D.get('legendas') or D.get('voz_tempos') or []   # MC-EP12: legendas mais finas que as frases (âncoras continuam nas frases)
+if D.get('legendas_partes'):                                 # MC-ESP05: cada frase em pedaços curtos, com o tempo repartido pelo que a voz diz: [[[texto, letras faladas], ...], ...]
+    TL = []
+    for (_a, _b, _s), _ps in zip(D.get('voz_tempos') or [], D['legendas_partes']):
+        _tot = sum(q[1] for q in _ps); _x = _a
+        for _q in _ps: _y = _x + (_b - _a) * _q[1] / _tot; TL.append([_x, _y, _q[0]]); _x = _y
 
 def fundo(t):
     im, d = term_base(t, 22); return im.convert('RGBA')
@@ -421,11 +426,13 @@ def legenda_topo(im, txt, t0, t, verde=()):
     for i, l in enumerate(linhas):
         x = 540 - d.textlength(l, font=f) / 2; y = y0 + 20 + i * lh
         for w_ in l.split(' '):
-            col = PH if any(ch.isdigit() for ch in w_) or w_.strip('?:,.') in verde else WHITE
+            col = PH if (any(ch.isdigit() for ch in w_) and not D.get('legenda_neutra')) or w_.strip('?:,.') in verde else WHITE   # legenda_neutra (MC-ESP05): verde só para acerto
             d.text((x + 3, y + 3), w_, font=f, fill=(0, 0, 0, int(160 * k))); d.text((x, y), w_, font=f, fill=col + (int(255 * k),))
             x += d.textlength(w_ + ' ', font=f)
     return y0 + h
 def fala(t):
+    if D.get('legendas_partes'):                             # pedaços contíguos: vale o último que já começou
+        z = [r for r in TL if r[0] - 0.05 <= t < r[1] + 0.25]; return (z[-1][0], z[-1][2]) if z else None
     for a, b, s in TL:
         if a - 0.05 <= t < b + 0.25: return a, s
     return None
@@ -1373,10 +1380,10 @@ ESTADO_COR = {'acerto': PH, 'erro': RED, 'pendente': AMBER, 'neutro': WHITE}
 AP = D.get('aposta', {})
 CLASSICO = AP.get('estilo') == 'classico'                          # fundador 09/12/2026 23:44: «mudar esse estilo para o que tínhamos antes»: chuva, legenda no topo, fecho; sem glitch nem loop
 def _cor(x): return ESTADO_COR.get(x, x if isinstance(x, tuple) else WHITE)
-def glitch(im, k, seed=0):
+def glitch(im, k, seed=0, forca=False):
     """Glitch/CRT curto (só veredito, erro e cobrança): separação RGB e faixas deslocadas, intensidade k 0–1."""
     im = im.convert('RGB')
-    if k <= 0.01 or CLASSICO: return im
+    if k <= 0.01 or (CLASSICO and not forca): return im
     r, g, b = im.split(); o = int(16 * k)
     im = Image.merge('RGB', (r.transform(im.size, Image.AFFINE, (1, 0, -o, 0, 1, 0)), g, b.transform(im.size, Image.AFFINE, (1, 0, o, 0, 1, 0))))
     rg = np.random.default_rng(seed); a = np.asarray(im).copy()
@@ -1659,6 +1666,147 @@ def cena_ab(t, i):
         k = (t - (te - lp)) / lp; out = Image.blend(out, frame(0.0), eio(k)); out = glitch(out, math.sin(math.pi * k) * .8, int(t * 30))
     return out
 CENAS.update(heroi=cena_heroi, veredito=cena_veredito, confronto=cena_confronto, consequencia=cena_consequencia, placar=cena_placar, ab=cena_ab, rota=cena_rota)
+
+# ---------- previsão do ano (MC-ESP05, 31/12/2026): cenas com o TUBO recortado e inteiro; dados em D['ano'] ----------
+ANO = D.get('ano', {})
+def _tubo_recorte(t, expr='confiante', tela=None, w=430, erro=False):
+    """TUBO inteiro sem o fundo da imagem-mestra (não redesenha nada). erro = «erro de sistema»: o mesmo rosto, só com luz vermelha no ecrã e no LED."""
+    tb = tubo_falando(t, expr, tela=tela).convert('RGB'); bg = np.asarray(tb.crop((208, 138, 240, 170))).reshape(-1, 3).mean(0)
+    tb = tb.crop((200, 465, 860, 1535)); a = np.asarray(tb).astype(np.int16)
+    al = np.clip((np.abs(a - bg).sum(2) - 18) * 9, 0, 255); al = np.where(a[..., 2] - a[..., 0] > 9, al * .16, al).astype(np.uint8)   # o halo azul da imagem-mestra não se recorta: quase some
+    m = Image.fromarray(al).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5)); fl = Image.new('L', (tb.width + 2, tb.height + 2), 0); fl.paste(m.point(lambda x: 255 if x > 60 else 0), (1, 1))
+    ImageDraw.floodfill(fl, (0, 0), 128); den = fl.crop((1, 1, tb.width + 1, tb.height + 1)).point(lambda x: 0 if x == 128 else 255)   # buracos interiores ficam opacos
+    m = Image.fromarray(np.maximum(np.asarray(m), np.asarray(den.filter(ImageFilter.MinFilter(3))))).filter(ImageFilter.GaussianBlur(.8))
+    if erro:
+        ex = (int(SCR[0] - 200), int(SCR[1] - 465), int(SCR[2] - 200), int(SCR[3] - 465)); lx, ly = int(LED[0] - 200), int(LED[1] - 465)
+        for bx in (ex, (lx - 40, ly - 40, lx + 40, ly + 40)):
+            q = np.asarray(tb.crop(bx)).astype(np.float32); verde = np.clip((q[..., 1] - q[..., 0] - 6) / 14, 0, 1)[..., None]       # só os píxeis verdes (luz); o chassi não muda
+            verm = np.stack([q[..., 1], q[..., 0] * .3, q[..., 0] * .3], 2); tb.paste(Image.fromarray(np.clip(q * (1 - verde) + verm * verde, 0, 255).astype(np.uint8)), bx[:2])
+    tb = tb.convert('RGBA'); tb.putalpha(m); return tb.resize((int(w), int(tb.height * w / tb.width)), Image.LANCZOS)
+def _tubo_em(im, t, x, y, **k):
+    c = _tubo_recorte(t, **k); im.alpha_composite(c, (int(x), int(y + 5 * math.sin(t * 1.7)))); return c
+def _txt(d, x, y, s, size, col=WHITE, a=255, maxw=900, anc='mm'):
+    f = fit(d, s, INTB, size, maxw); d.text((x + 3, y + 4), s, font=f, fill=(0, 0, 0, int(a * .6)), anchor=anc); d.text((x, y), s, font=f, fill=tuple(col) + (int(a),), anchor=anc)
+def _selo(d, cx, y, s, col, size=36, a=255, maxw=860):
+    f = fit(d, s, INTB, size, maxw); w = d.textlength(s, font=f) + 48; h = f.size * 1.7
+    d.rounded_rectangle((cx - w / 2, y, cx + w / 2, y + h), 14, fill=(8, 16, 20, int(238 * a / 255)), outline=tuple(col) + (int(a),), width=4); d.text((cx, y + h / 2), s, font=f, fill=tuple(col) + (int(a),), anchor='mm'); return y + h
+def _carta_ano(im, t, c, x, y, w, t0=None, apag=0.0):
+    """Carta real com o brilho da sua cor; apag 0–1 = apagada (cinzenta e escura)."""
+    img = _carta_f(c['img'], w); h = img.height
+    if apag < .98 and w > 90: luz_borda(im, (x, y, x + w, y + h), t, COR_IDENTIDADE[c['cor']], t0)
+    if apag > 0:
+        al = img.getchannel('A'); g = Image.blend(img.convert('RGB'), Image.blend(img.convert('L').convert('RGB'), Image.new('RGB', img.size, BG), .62), apag); img = g.convert('RGBA'); img.putalpha(al)
+    im.alpha_composite(img, (int(x), int(y))); return h
+def _fim_ano(im, t):
+    topo_fala(im, t); marca(ImageDraw.Draw(im, 'RGBA')); return im.convert('RGB')
+def cena_ano_gancho(t, i):
+    """Quadro 0: as cartas dos quatro decks mais jogados + TUBO + a previsão. As cartas apagam uma a uma (ANO['apaga'] = tempos)."""
+    im = fundo_aposta(t); C = ANO['mais_jogados']; w = 212; gap = 20; x0 = (W - 4 * w - 3 * gap) / 2; y = 480
+    for j, c in enumerate(C):
+        q = ease((t - _tempo(ANO['apaga'][j])) / .16); _carta_ano(im, t, c, x0 + j * (w + gap), y, w, apag=q)
+        if 0 < q < 1: d = ImageDraw.Draw(im, 'RGBA'); d.rounded_rectangle((x0 + j * (w + gap), y, x0 + j * (w + gap) + w, y + w * 1.396), 12, fill=(255, 255, 255, int(150 * (1 - q))))
+    d = ImageDraw.Draw(im, 'RGBA'); _txt(d, 540, 818, ANO['rotulo_q0'], 38, (190, 205, 210))
+    _tubo_em(im, t, 60, 930, expr='confiante', w=370)
+    d = ImageDraw.Draw(im, 'RGBA'); z = 1 + .05 * max(0, math.sin((t - .2) * 3)) * math.exp(-t)
+    _txt(d, 712, 1040, ANO['numero'], int(290 * z), AMBER, maxw=560); _txt(d, 700, 1215, ANO['numero_sub'], 46, WHITE, maxw=560); _selo(d, 700, 1290, ANO['selo'], AMBER, 38, maxw=540)
+    return _fim_ano(im, t)
+def cena_ano_torneios(t, i):
+    """Os quatro torneios do ano novo (2 × 2): cada um entra e recebe o zero da previsão, em âmbar (por acontecer). p[2:] = entradas."""
+    p = SEQ[i]; im = fundo_aposta(t); _tubo_em(im, t, 375, 1015, expr='desconfiado' if t < p[2] else 'confiante', w=330); d = ImageDraw.Draw(im, 'RGBA')
+    for j, ev in enumerate(ANO['eventos']):
+        k = eio((t - p[0] - .06 * j) / .25); x = 80 + 470 * (j % 2); y = 480 + 262 * (j // 2); kz = eio((t - p[2 + j]) / .16)
+        d.rounded_rectangle((x, y, x + 450, y + 240), 22, fill=(8, 14, 18, int(245 * k)), outline=(AMBER if kz > 0 else GREY) + (int(255 * k),), width=5)
+        _txt(d, x + 225, y + 48, ev['nome'], 42, WHITE, 255 * k, 420)
+        if kz > 0: _txt(d, x + 225, y + 148, '0', int(150 * (1.5 - .5 * kz)), AMBER, 255 * kz)
+    return _fim_ano(im, t)
+def cena_ano_quadro(t, i):
+    """Prova: quatro linhas (carta, evento, deck, número de jogadores) e o total. p[2:6] = entradas, p[6] = total."""
+    p = SEQ[i]; im = fundo_aposta(t); y0 = 480; lh = 172
+    for j, c in enumerate(ANO['mais_jogados']):
+        k = eio((t - p[2 + j]) / .22)
+        if k <= 0: continue
+        y = y0 + j * lh; dx = int(60 * (1 - k)); d = ImageDraw.Draw(im, 'RGBA'); d.rounded_rectangle((70 + dx, y, 1010 + dx, y + 158), 18, fill=(12, 20, 25, int(240 * k)))
+        _carta_ano(im, t, c, 90 + dx, y + 8, 101, p[2 + j]); d = ImageDraw.Draw(im, 'RGBA')
+        _txt(d, 220 + dx, y + 48, c['deck'], 46, WHITE, 255 * k, 440, 'lm'); _txt(d, 220 + dx, y + 108, c['evento'], 32, (170, 186, 192), 255 * k, 440, 'lm')
+        _txt(d, 980 + dx, y + 48, c['n'], 38, WHITE, 255 * k, 300, 'rm'); kn = eio((t - p[2 + j] - .3) / .15); _txt(d, 980 + dx, y + 108, 'NÃO VENCEU', 34, (170, 186, 192), 255 * kn, 280, 'rm')
+    k = eio((t - p[6]) / .2)
+    _tubo_em(im, t, 80, 1180, expr='confiante', w=228)
+    if k > 0: d = ImageDraw.Draw(im, 'RGBA'); _txt(d, 640, 1290, '0 DE 4', int(220 * (1.25 - .25 * k)), WHITE, 255 * k, 640); _txt(d, 640, 1420, ANO['total_sub'], 38, (190, 205, 210), 255 * k, 640)
+    d = ImageDraw.Draw(im, 'RGBA'); _txt(d, 640, 1500, ANO['fonte'], 28, (150, 168, 174), 255, 640); return _fim_ano(im, t)
+def cena_ano_duelo(t, i):
+    """24 × 2: o mais jogado e o campeão do Mundial. p[2] = entrada do campeão."""
+    p = SEQ[i]; im = fundo_aposta(t); A, B = ANO['duelo']; q = eio((t - p[2]) / .25)
+    for j, (c, t0) in enumerate(((A, p[0]), (B, p[2]))):
+        if t < t0: continue
+        k = eio((t - t0) / .25); w = 400 * (1 + .07 * (1 - k)); x = 100 + 480 * j + (400 - w) / 2 + (240 * (1 - q) if j == 0 else 0); y = 490
+        _carta_ano(im, t, c, x, y, w, t0, apag=.75 * q if j == 0 else 0); d = ImageDraw.Draw(im, 'RGBA'); cx = x + w / 2
+        cor = WHITE if j or q < 1 else (150, 165, 172); _txt(d, cx, 1165, str(max(1, round(c['n'] * min(1, (t - t0) / 1.6))) if j == 0 else c['n']), 190, cor, 255 * k); _txt(d, cx, 1280, c['sub'], 38, cor, 255 * k, 420); _txt(d, cx, 1335, c['deck'], 38, (170, 186, 192), 255 * k, 420)
+        if j: _selo(d, cx, 1375, 'CAMPEÃO', WHITE, 44, 255 * k)
+    _txt(ImageDraw.Draw(im, 'RGBA'), 540, 1500, ANO['duelo_fonte'], 28, (150, 168, 174)); return _fim_ano(im, t)
+def cena_ano_excecao(t, i):
+    """A única vitória do ano anterior; o TUBO não gostou."""
+    p = SEQ[i]; im = fundo_aposta(t); c = ANO['excecao']; tx = p[2]; _carta_ano(im, t, c, 90, 500, 440 + 14 * ease((t - p[0]) / 3), p[0]); d = ImageDraw.Draw(im, 'RGBA')
+    k = eio((t - p[0] - .15) / .2); _txt(d, 775, 650, c['num'], int(230 * (1.25 - .25 * k)), WHITE, 255 * k, 430); _txt(d, 775, 800, c['l1'], 40, WHITE, 255 * k, 430); _txt(d, 775, 855, c['l2'], 32, (170, 186, 192), 255 * k, 430); _txt(d, 775, 902, c['l3'], 32, (170, 186, 192), 255 * k, 430)
+    _tubo_em(im, t, 620, 1000, expr='desconfiado', w=310)
+    if t >= tx: _selo(ImageDraw.Draw(im, 'RGBA'), 320, 1220, 'ERRO HUMANO', WHITE, int(62 * (1.3 - .3 * eio((t - tx) / .18))))
+    _txt(ImageDraw.Draw(im, 'RGBA'), 320, 1500, 'FONTE: MAGIC.GG', 28, (150, 168, 174), 255, 480)
+    return glitch(_fim_ano(im, t), max(0, 1 - (t - tx) / .3) * .7 if t >= tx else 0, int(t * 30), True)
+def cena_ano_multidao(t, i):
+    """As 24 cópias do deck mais jogado enchem o quadro à volta do TUBO. p[2] = as cópias apagam e o TUBO agradece."""
+    p = SEQ[i]; im = fundo_aposta(t); c = ANO['duelo'][0]; n = c['n']; w = 150; h = w * 1.396; q = ease((t - p[2]) / .35)
+    for j in range(n):
+        t0 = p[0] + .055 * j
+        if t < t0: break
+        x = 60 + (j % 6) * 162; y = 490 + (j // 6) * 262; img = _carta_f(c['img'], w); k = eio((t - t0) / .14); cop = img.copy()
+        cop = Image.blend(cop, Image.composite(Image.new('RGBA', cop.size, BG + (255,)), Image.new('RGBA', cop.size, (0, 0, 0, 0)), cop.getchannel('A')), .72 * q); cop.putalpha(img.getchannel('A').point(lambda v_: int(v_ * k)))
+        im.alpha_composite(cop, (int(x), int(y + 24 * (1 - k))))
+    if q > 0:
+        tb = _tubo_recorte(t, 'confiante', w=540); tb.putalpha(tb.getchannel('A').point(lambda v_: int(v_ * q))); im.alpha_composite(tb, (270, int(560 + 60 * (1 - q))))
+    return _fim_ano(im, t)
+def cena_ano_registo(t, i):
+    """A previsão registada: número, os quatro torneios com data e o ID. p[2:6] = datas."""
+    p = SEQ[i]; im = fundo_aposta(t); d = ImageDraw.Draw(im, 'RGBA'); k = eio((t - p[0]) / .25)
+    d.rounded_rectangle((70, 480, 1010, 1440), 26, fill=(20, 17, 8, 238), outline=AMBER + (255,), width=6)
+    _tubo_em(im, t, 100, 555, expr='confiante', w=205); d = ImageDraw.Draw(im, 'RGBA')
+    _txt(d, 640, 640, ANO['numero'], int(230 * (1.2 - .2 * k)), AMBER, 255, 640); _txt(d, 640, 780, ANO['numero_sub'], 42, WHITE, 255, 640); _selo(d, 640, 820, ANO['selo'], AMBER, 32, maxw=600)
+    for j, ev in enumerate(ANO['eventos']):
+        kk = eio((t - p[2 + j]) / .2); y = 940 + j * 104
+        if kk <= 0: continue
+        d.rounded_rectangle((110, y, 970, y + 90), 14, fill=(8, 14, 18, int(240 * kk))); _txt(d, 140, y + 45, ev['nome2'], 40, WHITE, 255 * kk, 520, 'lm'); _txt(d, 940, y + 45, ev['data'], 38, AMBER, 255 * kk, 300, 'rm')
+    _txt(d, 540, 1390, ANO['id_txt'], 32, (190, 205, 210), 255, 820); return _fim_ano(im, t)
+def cena_ano_erro(t, i):
+    """«Erro de sistema»: o que acontece ao TUBO se falhar. Condicional, por isso com «SE EU ERRAR»; o placar é o de hoje."""
+    p = SEQ[i]; te = p[2]; on = t >= te; im = fundo_aposta(t); w = 430 + 14 * ease((t - p[0]) / 3); _tubo_em(im, t, 540 - w / 2, 590, expr='desconfiado' if on else 'confiante', w=w, erro=on); d = ImageDraw.Draw(im, 'RGBA')
+    for j, (n, r, col) in enumerate(zip(ANO['placar'], ('ACERTOS', 'ERRO' if ANO['placar'][1] == 1 else 'ERROS', 'PENDENTES'), (PH, RED, AMBER))): _txt(d, 220 + 320 * j, 1405, str(n), 130, col); _txt(d, 220 + 320 * j, 1505, r, 40, col)
+    if on: _selo(d, 540, 468, 'SE EU ERRAR', RED, 46)
+    out = _fim_ano(im, t); g = max(.0, 1 - (t - te) / .45) if on else 0
+    return glitch(out, max(g, .35 if on and int((t - te) * 30) % 23 < 2 else 0), int(t * 30), True)
+def cena_ano_ab(t, i):
+    """A ou B, com o mesmo peso, e o TUBO à espera."""
+    p = SEQ[i]; im = fundo_aposta(t); _tubo_em(im, t, 360, 490, expr='desconfiado', w=360); d = ImageDraw.Draw(im, 'RGBA')
+    for j, (l, s1, s2) in enumerate(ANO['ab']):
+        k = eio((t - p[2 + j]) / .2)
+        if k <= 0: continue
+        x = 80 + 470 * j; y = 1120 + 24 * (1 - k); d.rounded_rectangle((x, y, x + 450, y + 330), 24, fill=(12, 20, 25, int(250 * k)), outline=WHITE + (int(255 * k),), width=6 + (8 if t > p[2] + 1.6 and int((t - p[2] - 1.6) / .8) % 2 == j else 0)); _txt(d, x + 225, y + 100, l, 150, WHITE, 255 * k); _txt(d, x + 225, y + 215, s1, 62, WHITE, 255 * k, 410); _txt(d, x + 225, y + 280, s2, 34, (180, 196, 202), 255 * k, 410)
+    return _fim_ano(im, t)
+_FOGO = [(230, 640, .0), (850, 600, .35), (170, 960, .8), (910, 930, 1.15), (300, 560, 1.7), (800, 700, 2.1), (200, 760, 2.6), (880, 800, 3.0), (300, 600, 3.5)]
+def cena_ano_fecho(t, i):
+    """Regresso marcado e Ano Novo: fogo de artifício feito dos caracteres do terminal, atrás do TUBO; no fim funde com o quadro 0 (loop)."""
+    p = SEQ[i]; im = fundo_aposta(t); d = ImageDraw.Draw(im, 'RGBA'); f = F(MONOB, 30)
+    for n, (x, y, dt) in enumerate(_FOGO):
+        u = (t - p[0] - dt) / 1.25
+        if not 0 < u < 1: continue
+        col = (AMBER, WHITE, (120, 190, 200))[n % 3]
+        for a in range(18):
+            for r_ in range(3):
+                rr = (300 - 62 * r_) * eio(u); an = a * math.pi / 9 + n; d.text((x + rr * math.cos(an), y + rr * math.sin(an) + 70 * u * u), GLY[(a * 3 + r_ + n + int(t * 9)) % len(GLY)], font=f, fill=col + (int(235 * (1 - u) * (1 - .25 * r_)),), anchor='mm')
+    _tubo_em(im, t, 325, 490, expr='confiante', w=430); d = ImageDraw.Draw(im, 'RGBA'); k = eio((t - p[2]) / .2)
+    d.rounded_rectangle((90, 1225, 990, 1450), 26, fill=(30, 22, 4, 248), outline=AMBER + (255,), width=6); _txt(d, 540, 1285, 'VOLTO DIA', 48, WHITE); _txt(d, 540, 1378, ANO['volto'], 104, AMBER, 255, 840)
+    out = _fim_ano(im, t); te = BEAT['END']; lp = ANO.get('loop', .4)
+    if t >= te - lp: out = Image.blend(out, frame(0.0), ease((t - (te - lp)) / lp))
+    return out
+CENAS.update(ano_gancho=cena_ano_gancho, ano_torneios=cena_ano_torneios, ano_quadro=cena_ano_quadro, ano_duelo=cena_ano_duelo, ano_excecao=cena_ano_excecao,
+             ano_multidao=cena_ano_multidao, ano_registo=cena_ano_registo, ano_erro=cena_ano_erro, ano_ab=cena_ano_ab, ano_fecho=cena_ano_fecho)
 
 # ---------- áudio da prévia: trilha do TUBO + SFX do ESP01 (sem voz) ----------
 OUTRO = None

@@ -1,0 +1,16 @@
+Em 2027, o deck mais jogado ganha algum dos quatro grandes? A (zero) ou B (pelo menos um). Diga também com que deck.
+
+PREVISÃO DO TUBO (PR-2027-01, opinião): zero de quatro. O deck mais jogado não vence nenhum dos três Pro Tours nem o Mundial 33.
+
+Como vamos conferir: "mais jogado" é o deck com mais jogadores na contagem oficial do magic.gg (parte de Standard ou Modern). Se houver empate, valem todos os empatados. Comparamos com o deck do campeão nessa parte, mesmo se a final for em Draft.
+Acerta: nenhum dos quatro campeões usou o mais jogado.
+Erra: um só título já basta.
+
+O que já aconteceu, do mais jogado ao campeão:
+2026: 0 de 4. Simic Rhythm (48 de 306); campeão com Dimir Excruciator. Izzet Prowess (99 de 325); campeão com Selesnya Landfall. Boros Energy e Izzet Affinity empataram (46 de 362 cada) e o campeão usou Simic Neoform; essa final foi em Draft. Boros Pixie (24 de 128); campeão com Izzet Mission, que tinha 2 jogadores.
+2025: 1 de 4. A exceção foi Seth Manfield, com Izzet Lessons, no Mundial 31.
+São só oito torneios: a amostra é pequena e o TUBO pode errar feio.
+
+O TUBO volta em 01/03, depois do Pro Tour de Detroit (26 a 28/02). Depois: Tóquio (14 a 16/05), Las Vegas (27 a 29/08) e Amsterdã (3 a 5/12).
+
+Fontes: magic.gg (contagens e finais de cada torneio) e magic.wizards.com (calendário de 2027).

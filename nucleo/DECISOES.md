@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 31/12/2026 (14:19 UTC) · MC-ESP05: pauta do especial do TUBO liberada
+- **Fundador:** escolheu «Liberar pauta e gerar a voz» no cartão «Libera a pauta do especial do TUBO (MC-ESP05) e a voz de 299 créditos?».
+- **O quê:** só no MC-ESP05, libera a previsão sobre os Pro Tours de 2027 e o Mundial 33, que o `memoria.py` bloqueia por palavras em comum com o MC-EP10 (Mundial 32), e autoriza uma geração de voz (299 créditos).
+- **Porquê:** o MC-EP10 conta a virada do Larsen em 2026; este é uma aposta sobre 2027. O dado do Mundial 32 já saiu no MC-EP08 e volta só como prova.
+- **Impacto:** só o MC-ESP05. A aposta, o placar e o «VOLTO DIA» entram porque ele os pediu (regra de 23/12).
+
 ## 31/12/2026 (10:24 UTC) · MB-VIT09: repetir a Cólera de Deus no episódio de Hexproof
 - **Fundador:** escolheu «Liberar e gerar a voz» no cartão «Libera repetir a carta Cólera de Deus neste episódio de Hexproof?». O pedido (31/12/2026 10:15 UTC) já mandava usar esta carta.
 - **O quê:** só no MB-VIT09, libera a Wrath of God, que o `memoria.py` bloqueia por já estar no MB-VIT01 e no MB-EP48. O tema (Hexproof) estava livre.

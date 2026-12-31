@@ -1,0 +1,112 @@
+{
+ "nature_s_rhythm_150.png": {
+  "name": "Nature's Rhythm",
+  "set": "TDM",
+  "setname": "Tarkir: Dragonstorm",
+  "num": "150",
+  "ano": "2025",
+  "artist": "Liiga Smilshkalne",
+  "illustration_id": "f4603b2e-5934-466c-8b5e-9f4959d7eb0f",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/tdm/150/natures-rhythm?utm_source=api",
+  "oracle": "Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.\nHarmonize {X}{G}{G}{G}{G} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by an amount of generic mana equal to its power. Then exile this spell.)",
+  "cost": "{X}{G}{G}"
+ },
+ "guide_of_souls_29.png": {
+  "name": "Guide of Souls",
+  "set": "MH3",
+  "setname": "Modern Horizons 3",
+  "num": "29",
+  "ano": "2024",
+  "artist": "Ryan Valle",
+  "illustration_id": "84b5b9c4-bc13-42cb-8f16-e189464ef755",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/mh3/29/guide-of-souls?utm_source=api",
+  "oracle": "Whenever another creature you control enters, you gain 1 life and get {E} (an energy counter).\nWhenever you attack, you may pay {E}{E}{E}. When you do, put two +1/+1 counters and a flying counter on target attacking creature. It becomes an Angel in addition to its other types.",
+  "cost": "{W}"
+ },
+ "nurturing_pixie_20.png": {
+  "name": "Nurturing Pixie",
+  "set": "OTJ",
+  "setname": "Outlaws of Thunder Junction",
+  "num": "20",
+  "ano": "2024",
+  "artist": "Iris Compiet",
+  "illustration_id": "ebfda249-d074-4135-aa57-a1f3018e88e0",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/otj/20/nurturing-pixie?utm_source=api",
+  "oracle": "Flying\nWhen this creature enters, return up to one target non-Faerie, nonland permanent you control to its owner's hand. If a permanent was returned this way, put a +1/+1 counter on this creature.",
+  "cost": "{W}"
+ },
+ "anthropological_mission_46.png": {
+  "name": "Anthropological Mission",
+  "set": "TRK",
+  "setname": "Star Trek",
+  "num": "46",
+  "ano": "2026",
+  "artist": "Pablo Mendoza",
+  "illustration_id": "204c886e-75f7-43ae-8406-04f0ad317165",
+  "fe": [
+   "enchantment"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/trk/46/anthropological-mission?utm_source=api",
+  "oracle": "Whenever you cast a noncreature spell, put a quest counter on this enchantment. Draw a card. Then discard a card unless this enchantment has three or more quest counters on it.",
+  "cost": "{2}{U}"
+ },
+ "gran_gran_54.png": {
+  "name": "Gran-Gran",
+  "set": "TLA",
+  "setname": "Avatar: The Last Airbender",
+  "num": "54",
+  "ano": "2025",
+  "artist": "Arou",
+  "illustration_id": "21fa8e92-b859-43e6-bf12-15ddff80e775",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/tla/54/gran-gran?utm_source=api",
+  "oracle": "Whenever Gran-Gran becomes tapped, draw a card, then discard a card.\nNoncreature spells you cast cost {1} less to cast as long as there are three or more Lesson cards in your graveyard.",
+  "cost": "{U}"
+ },
+ "stormchaser_s_talent_75.png": {
+  "name": "Stormchaser's Talent",
+  "set": "BLB",
+  "setname": "Bloomburrow",
+  "num": "75",
+  "ano": "2024",
+  "artist": "Christina Kraus",
+  "illustration_id": "fc07cae6-474f-4a9e-aa35-c84fdf54ef82",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/blb/75/stormchasers-talent?utm_source=api",
+  "oracle": "(Gain the next level as a sorcery to add its ability.)\nWhen this Class enters, create a 1/1 blue and red Otter creature token with prowess.\n{3}{U}: Level 2\nWhen this Class becomes level 2, return target instant or sorcery card from your graveyard to your hand.\n{5}{U}: Level 3\nWhenever you cast an instant or sorcery spell, create a 1/1 blue and red Otter creature token with prowess.",
+  "cost": "{U}"
+ }
+}

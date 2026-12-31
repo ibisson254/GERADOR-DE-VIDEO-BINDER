@@ -37,3 +37,31 @@ eventos:
     fim: 2026-12-01
     formatos: [Sealed]
     fonte: "oraculo/previsoes/registo.yaml"
+  - id: PT-2027-1
+    nome: "Pro Tour Nauctis (MagicCon: Detroit)"
+    inicio: 2027-02-26
+    fim: 2027-02-28
+    formatos: [Booster Draft, Modern]
+    notas: "Conferência da PR-2027-01 (MC-ESP05) na segunda-feira seguinte."
+    fonte: "https://magic.wizards.com/en/news/announcements/magiccon-heads-to-japan-europe-and-the-us-in-2027"
+  - id: PT-2027-2
+    nome: "Pro Tour 2 de 2027 (Tóquio)"
+    inicio: 2027-05-14
+    fim: 2027-05-16
+    formatos: [Booster Draft, Standard]
+    notas: "Conferência da PR-2027-01 (MC-ESP05) na segunda-feira seguinte."
+    fonte: "https://magic.wizards.com/en/news/announcements/magiccon-heads-to-japan-europe-and-the-us-in-2027"
+  - id: PT-2027-3
+    nome: "Pro Tour 3 de 2027 (Las Vegas)"
+    inicio: 2027-08-27
+    fim: 2027-08-29
+    formatos: [Booster Draft, Standard]
+    notas: "Conferência da PR-2027-01 (MC-ESP05) na segunda-feira seguinte."
+    fonte: "https://magic.wizards.com/en/news/announcements/magiccon-heads-to-japan-europe-and-the-us-in-2027"
+  - id: WC33
+    nome: "Magic World Championship 33 (Amsterdã)"
+    inicio: 2027-12-03
+    fim: 2027-12-05
+    formatos: [Booster Draft, Standard]
+    notas: "Conferência da PR-2027-01 (MC-ESP05) na segunda-feira seguinte."
+    fonte: "https://magic.wizards.com/en/news/announcements/magiccon-heads-to-japan-europe-and-the-us-in-2027"

@@ -288,3 +288,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 31/12/2026 · MB-ESP09 «12 badaladas. Mão nova.» (pedido do fundador): Midnight Clock, vídeo final v1 de 29,0 s, 525 créditos, entregue para revisão no Drive. EM PRODUÇÃO; nada publicado.
 - 31/12/2026 · MB-VIT10 «Magic sem mistério: quem começa? APNAP!» (Mana & Burn · Vitrine), a partir de um comentário de @minhascartinhasmtg; vídeo final com a VOZ IBISSON (69,10 s, 476,5 créditos), PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.
 - 31/12/2026 · MB-VIT10 v2: abertura regravada a pedido do fundador («O @minhascartinhasmtg percebeu…», «Valeu por apontar!»), 67,40 s, mais 72,5 créditos. A v2 é a versão a publicar.
+- 31/12/2026 · MC-ESP05 «O TUBO já calculou 2027», especial de Ano Novo (pedido do fundador): previsão PR-2027-01, vídeo final com voz de 35,2 s (299 créditos). Pauta liberada pelo fundador apesar do MC-EP10. PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.
