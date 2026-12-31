@@ -1,0 +1,63 @@
+{
+  "video": "ManaBurn_Vitrine10_Quem_Comeca_APNAP.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 69.1,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 69.1,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 69.1,
+    "mb": 79.4
+  },
+  "duracao_sem_fecho": 69.1,
+  "lufs": -14.0,
+  "pico_dbtp": -2.4,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
+  },
+  "cortes_s": [
+    0.9,
+    5.13,
+    11.63,
+    16.6,
+    19.53,
+    25.77,
+    31.67,
+    32.6,
+    33.1,
+    35.1,
+    36.4,
+    52.3,
+    59.03,
+    61.3
+  ],
+  "quadros_na_folha": 69,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

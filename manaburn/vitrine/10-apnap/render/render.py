@@ -278,7 +278,7 @@ def paginas(pal):
             cur.append(lin); lin, n = [], 0
             if len(cur) == 2: pags.append(cur); cur = []
         lin = lin + [j]; n += len(txt) + 1
-        if txt[-1] in ".?!" or txt[-1] in ",:" and j > 2 and len(pal) - j > 3: cur.append(lin); lin, n = [], 0; pags.append(cur); cur = []
+        if txt[-1] in ".?!" or txt[-1] in ",:" and j > 1 and len(pal) - j > 3: cur.append(lin); lin, n = [], 0; pags.append(cur); cur = []
     if lin: cur.append(lin)
     if cur: pags.append(cur)
     return pags
