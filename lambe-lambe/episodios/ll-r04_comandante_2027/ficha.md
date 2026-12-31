@@ -20,7 +20,7 @@ Fonte: `registo_posts.csv` do Drive (Muse), leitura de 7 dias fechada a 24/12/20
 - 61 % pularam no início, 9 s de tempo médio, 1 seguidor novo.
 - Leitura: o que está provado é a conversa (22 comentários, mais do que qualquer outro post desse registo). A descoberta orgânica não está. A comparação justa para este Reel é 1.079, não 3.481.
 
-## Factos
+## Fontes e evidências
 | Afirmação | Resultado | Fonte |
 |---|---|---|
 | Y'shtola 30.686 decks em 2026, n.º 1; 19.883 sem listas quase-precon | Confirmado | EDHREC, 23/12/2026 |
@@ -60,7 +60,9 @@ Scryfall, 31/12/2026: as 18 são legais em Commander.
 ## Gancho visual (§4.1)
 1. Quadro 0: Y'shtola inteira e grande, «PAUSE. SEU COMANDANTE DE 2027». 2. Objeto: a carta real. 3. Ação: a carta bate e a roleta arranca a 1,7 s. 4. Som: batida própria do kit. 5. Até 3 s: o jogo já se percebe, as cartas estão a passar. 6. Promessa: um comandante só seu. 7. Pagamento: no momento em que a pessoa pausa; regra e pergunta aos 11,3 s.
 
-## Roteiro final (30 fps, 425 quadros, 14,17 s, sem narração)
+Rubrica do gancho (1–5, opinião interna, medida na folha de contacto): relevância 4 · impacto 4 · clareza 5 · curiosidade 3 (a pergunta é genérica por desenho: serve a qualquer pessoa) · pagamento 5 · identidade 3 (sem o muro rosa, exceção pedida). A escolha entre candidatos veio feita do roteiro de origem (§4.3).
+
+## Roteiro definitivo (30 fps, 425 quadros, 14,17 s, sem narração)
 Tudo cai numa grelha de 17 quadros, para cada corte bater com a música (105,9 BPM).
 
 | Tempo | Imagem | Texto |
@@ -107,4 +109,7 @@ Aprovar o roteiro aprova-as, só para esta peça:
 - Montagem: `render/montar.sh <cartas> <saida>` (`render.py`, `capa.py`); cartas por `comum/ferramentas/cartas.py`, dados em `creditos.json`. Aura do kit Vitrine.
 - Nenhum quadro tem fusão ou desfoque: qualquer pausa na roleta dá uma carta nítida.
 - Medido no ficheiro final: `qc.json`. O perfil do Lambe-lambe pede pico abaixo de −6 dBFS por contar com música do Instagram; aqui a música vai no ficheiro (Instagram, TikTok e YouTube), por isso o alvo é −14 LUFS e pico até −1 dBTP. Desvio declarado.
-- Vídeo e capa: `/mnt/project-files/lambe-lambe/ll-r04/`.
+
+## Ficheiros finais
+- Vídeo final: `LL-R04_comandante-2027-pause_v1.mp4`, 14,17 s, em `/mnt/project-files/lambe-lambe/ll-r04/`.
+- Capa: `LL-R04_capa.jpg`, na mesma pasta.
