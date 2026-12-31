@@ -1,16 +1,16 @@
 # Ficha · LAMBE-LAMBE · LL-R04 · «Pause. Seu comandante de 2027»
 
-**PROPOSTA de 31/12/2026, à espera da decisão do fundador. Nada produzido, 0 créditos.** Slug: `comandante-2027-pause`.
+**Vídeo v1 montado a 31/12/2026, 0 créditos. Falta o fundador ver, aprovar a versão exata e publicar.** Slug: `comandante-2027-pause`.
 
 ## Identificação e classificação
-- ID: `LL-R04` (livre a 31/12/2026). Estado: EM ANÁLISE.
+- ID: `LL-R04` (livre a 31/12/2026). Estado: EM PRODUÇÃO. Pauta liberada pelo fundador a 31/12/2026 21:28 UTC (cartão, «Liberar com as correções»; `nucleo/DECISOES.md`).
 - Frente: Lambe-lambe, formato «Pause e descubra» (`lambe-lambe/CONTEXTO.md` §3; antecessores LL-R02 e LL-R03). Não é Vitrine: a Vitrine exige narração na VOZ IBISSON.
 - Origem: roteiro do fundador (31/12/2026 21:21 UTC), tratado pelo `SHOWRUNNER.md` §4.3: ideação e candidatos não foram refeitos.
 - Tese: o ano de 2026 escolhe o seu comandante de 2027; a pessoa só pausa.
 
 ## Originalidade
 - `memoria.py pauta --objeto "Y'shtola, Night's Blessed" --tema "roleta de pausa: seu comandante de 2027"` (31/12/2026): **BLOQUEADA**. MB-EP40 (Y'shtola, mesma carta, vozes de 22/12) e MB-EP58 (só palavras em comum).
-- Ângulo novo: no MB-EP40 a carta descreve um amigo; aqui é o resultado de uma roleta. Edgar Markov, The Ur-Dragon e Atraxa também estão no MB-EP40. **Precisa da liberação do fundador.**
+- Ângulo novo: no MB-EP40 a carta descreve um amigo; aqui é o resultado de uma roleta. Edgar Markov, The Ur-Dragon e Atraxa também estão no MB-EP40. Liberada pelo fundador a 31/12/2026.
 - O Reel-modelo de 17/12 (DhDwH2cMJY2) não tem linha no registo editorial.
 
 ## O modelo de 17/12, com os números completos
@@ -58,15 +58,17 @@ Scryfall, 31/12/2026: as 18 são legais em Commander.
 | 18 | Hearthhull, the Worldseed | 17.766 | EOC 1 | Daniel Ljunggren |
 
 ## Gancho visual (§4.1)
-1. Quadro 0: Y'shtola inteira e grande, «PAUSE. SEU COMANDANTE DE 2027». 2. Objeto: a carta real. 3. Ação: a carta bate e a roleta arranca a 1,5 s. 4. Som: batida própria do kit. 5. Até 3 s: o jogo já se percebe, as cartas estão a passar. 6. Promessa: um comandante só seu. 7. Pagamento: no momento em que a pessoa pausa; regra e pergunta aos 11,1 s.
+1. Quadro 0: Y'shtola inteira e grande, «PAUSE. SEU COMANDANTE DE 2027». 2. Objeto: a carta real. 3. Ação: a carta bate e a roleta arranca a 1,7 s. 4. Som: batida própria do kit. 5. Até 3 s: o jogo já se percebe, as cartas estão a passar. 6. Promessa: um comandante só seu. 7. Pagamento: no momento em que a pessoa pausa; regra e pergunta aos 11,3 s.
 
-## Roteiro proposto (30 fps, 409 quadros, 13,63 s, sem narração)
+## Roteiro final (30 fps, 425 quadros, 14,17 s, sem narração)
+Tudo cai numa grelha de 17 quadros, para cada corte bater com a música (105,9 BPM).
+
 | Tempo | Imagem | Texto |
 |---|---|---|
-| 0,00–1,50 | Y'shtola | PAUSE. / SEU COMANDANTE DE 2027 |
-| 1,50–11,13 | as outras 17, uma vez cada, 17 quadros (0,57 s), carta a 85 % da largura com aura na cor | só o nome |
-| 11,13–12,63 | Y'shtola | VALE O PRIMEIRO. / COMENTA O SEU. |
-| 12,63–13,63 | cartão BINDER, volta ao quadro 0 | marca |
+| 0,00–1,70 | Y'shtola | PAUSE. / SEU COMANDANTE DE 2027 |
+| 1,70–11,33 | as outras 17, uma vez cada, 17 quadros (0,57 s), carta a 85 % da largura com aura na cor | só o nome |
+| 11,33–13,03 | Y'shtola | VALE O PRIMEIRO. / COMENTA O SEU. |
+| 13,03–14,17 | cartão BINDER, volta ao quadro 0 | marca |
 
 Ordem da roleta: Krenko, Atraxa, Vivi, Ashling, Giada, Sauron, Maralen, The Ur-Dragon, Edgar Markov, Ms. Bumbleflower, Azula, Witherbloom, Jace, Auntie Ool, Toph, Teval, Hearthhull.
 
@@ -75,7 +77,7 @@ Ordem da roleta: Krenko, Atraxa, Vivi, Ashling, Giada, Sauron, Maralen, The Ur-D
 |---|---|---|
 | High Perfect Morcant e Doctor Doom no pool | Teval e Ms. Bumbleflower | O pool passa a ser o top 18 exato e a frase da legenda fica verdadeira |
 | Y'shtola na abertura, no fecho e nas 18 | Só na abertura e no fecho; 17 na roleta | No rascunho aparecia 3 vezes; assim são 2, como diz a legenda |
-| «2 vezes em 18» como peso | «duas vezes, e fica mais tempo na tela» | Tem 3,0 s de 12,6 s de cartas: cerca de 24 % do tempo, contra 4,5 % de cada outra |
+| «2 vezes em 18» como peso | «duas vezes, e fica mais tempo na tela» | Tem 3,4 s de 13,0 s de cartas: 26 % do tempo, contra 4,3 % de cada outra |
 | «mais apareceram nos decks de 2026» | «com mais decks criados em 2026 no EDHREC» | É o que a fonte mede |
 | 0,55 s por carta | 17 quadros (0,57 s) | 0,55 s não dá quadros inteiros a 30 fps |
 | Fixado aberto com A/B | Abre a pedir o nome do comandante | Regra «Chamada final» (26/12): A/B só quando é dito no vídeo |
@@ -98,4 +100,11 @@ Aprovar o roteiro aprova-as, só para esta peça:
 
 ## Limitações
 - O Reel de 17/12 não foi visto, só os seus números.
-- Rodapés de copyright das cartas licenciadas (Final Fantasy, Avatar, O Senhor dos Anéis) a conferir na produção.
+- Rodapés de copyright das cartas licenciadas visíveis e inteiros nas próprias cartas.
+- O som foi medido, não ouvido por uma pessoa.
+
+## Produção e controlo de qualidade
+- Montagem: `render/montar.sh <cartas> <saida>` (`render.py`, `capa.py`); cartas por `comum/ferramentas/cartas.py`, dados em `creditos.json`. Aura do kit Vitrine.
+- Nenhum quadro tem fusão ou desfoque: qualquer pausa na roleta dá uma carta nítida.
+- Medido no ficheiro final: `qc.json`. O perfil do Lambe-lambe pede pico abaixo de −6 dBFS por contar com música do Instagram; aqui a música vai no ficheiro (Instagram, TikTok e YouTube), por isso o alvo é −14 LUFS e pico até −1 dBTP. Desvio declarado.
+- Vídeo e capa: `/mnt/project-files/lambe-lambe/ll-r04/`.

@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 31/12/2026 (21:28 UTC) · LL-R04: «Comandante de 2027» liberado com correções
+- **Fundador:** escolheu «Liberar com as correções» no cartão «Liberar o 'Comandante de 2027', repetindo a Y'shtola do MB-EP40?».
+- **O quê:** só no LL-R04, libera a Y'shtola, que o `memoria.py` bloqueia por já estar no MB-EP40, e o pool corrigido (top 18 do EDHREC em 2026, com Teval e Ms. Bumbleflower no lugar de High Perfect Morcant e Doctor Doom).
+- **Exceções só desta peça (pedidas no roteiro dele):** cartão BINDER de cerca de 1 s em vez do fecho do scanner, para fazer loop; carta com aura e corte seco em vez do muro rosa.
+- **Impacto:** só o LL-R04. A versão exata continua por aprovar antes de publicar.
+
 ## 31/12/2026 (14:19 UTC) · MC-ESP05: pauta do especial do TUBO liberada
 - **Fundador:** escolheu «Liberar pauta e gerar a voz» no cartão «Libera a pauta do especial do TUBO (MC-ESP05) e a voz de 299 créditos?».
 - **O quê:** só no MC-ESP05, libera a previsão sobre os Pro Tours de 2027 e o Mundial 33, que o `memoria.py` bloqueia por palavras em comum com o MC-EP10 (Mundial 32), e autoriza uma geração de voz (299 créditos).
