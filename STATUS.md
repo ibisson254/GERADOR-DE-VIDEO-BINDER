@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-ESP09 «12 badaladas. Mão nova.» (especial de Ano Novo, Mana & Burn · Sofá; pedido do fundador 31/12/2026)**: Midnight Clock (ELD 54), vídeo final v1 de 29,0 s com fecho (525 créditos) no Drive (`02_prontos-revisao/`) e em `/mnt/project-files/manaburn/esp09/`. **Falta** ouvir «décima segunda badalada», «cemitério», «grimório» e «sete cartas», aprovar a versão exata e escolher o slot (31/12 21:15 está com o MB-EP52). Perde força depois de 01/01/2027.
+
 **MB-VIT09 «Hexproof não é imortal!» (Mana & Burn · Vitrine; ordem de trabalho do fundador 31/12/2026 10:15 UTC)**: final com a VOZ IBISSON, 32,70 s, 230,5 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/09-hexproof-nao-e-imortal/`. Cólera de Deus repetida com autorização (`nucleo/DECISOES.md` 31/12/2026). PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Hexproof», «menos xis, menos xis», «Cólera»), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/09-hexproof-nao-e-imortal/ficha.md`.
 
 **Corrida diária de 30/12/2026 (16:00)**: MB-EP75 «Pagou 2. Recebeu 8.» (Cabal Coffers, 19/01/2027 21:15, 22,3 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-20.md` (Bitterblossom).

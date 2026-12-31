@@ -1,0 +1,82 @@
+{
+ "schema": 2,
+ "versao": "MB-ESP09 · 12 badaladas. Mão nova. (especial de Ano Novo, 31/12/2026)",
+ "chamada": "12 badaladas. Mão nova.",
+ "comeca": "B",
+ "fala_fecho": false,
+ "falas": [
+  {
+   "quem": "B",
+   "tags": "[anxious]",
+   "legenda": "*Dez*… *onze*…"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Para de contar. Isso aí é um *relógio*, não é Ano Novo."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "É o *Relógio da Meia-noite*. Doze marcadores de hora…"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "E ele marca em *toda manutenção*. Da mesa inteira."
+  },
+  {
+   "quem": "B",
+   "tags": "[nervous]",
+   "legenda": "Na *décima segunda badalada*, mão e cemitério voltam pro *grimório*…"
+  },
+  {
+   "quem": "M",
+   "tags": "[calm]",
+   "legenda": "E você compra *sete cartas*. Mão nova. Ano novo."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Escaneia o *Relógio da Meia-noite* no BINDER e conta: qual carta você quer na sua *mão nova de 2027*?"
+  }
+ ],
+ "gap": [
+  0,
+  0.1,
+  0.12,
+  0.08,
+  0.12,
+  0.12,
+  0.15
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.06,
+  "M": 1.06
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}
