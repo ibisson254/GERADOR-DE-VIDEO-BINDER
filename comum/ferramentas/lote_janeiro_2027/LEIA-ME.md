@@ -16,4 +16,5 @@ MB-EP62 a EP70, com os mesmos `J.py`, `vozes.py`, `fila.py`, `capas.py` e `caixa
 
 ## Corrida diária (desde 26/12/2026)
 
-Um episódio por briefing, com os mesmos motores. `e4.py`: roteiro, cenas e sons (MB-EP71 em diante). `dia71.py`, `dia72.py`, `dia73.py`, `dia74.py`, `dia75.py`: registo da entrega e ficha de cada dia. `ent_v2.py`: v2 dos Stories de 14 e 15/01 pedidas no manifesto.
+Um episódio por briefing, com os mesmos motores. `e4.py`: roteiro, cenas e sons (MB-EP71 em diante). `dia71.py`, `dia72.py`, `dia73.py`, `dia74.py`, `dia75.py`, `dia76.py`: registo da entrega e ficha de cada dia. `ent_v2.py`: v2 dos Stories de 14 e 15/01 pedidas no manifesto.
+- `sala=True` em `e4.py` (desde o MB-EP75 v2): dupla e TV inteiras em baixo, carta e conta na parede. `capa_sala.py` faz a capa com a carta inteira; `fecho_sala.py` faz a cópia do fecho sem «decks».

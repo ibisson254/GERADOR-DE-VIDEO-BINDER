@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**Corrida diária de 31/12/2026 (16:00)**: MB-EP76 «1 de vida. 1 fada. Todo turno.» (Bitterblossom, 20/01/2027 21:15, 24,0 s) e v2 do MB-EP75 (sala, capa e fecho refeitos) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-21.md` (Bolas's Citadel).
+
 **MC-ESP05 «O TUBO já calculou 2027» (especial de Ano Novo, Meta em Curto; pedido do fundador 31/12/2026)**: previsão PR-2027-01 (o deck mais jogado ganha 0 dos 4 grandes de 2027). Vídeo final com voz, 35,2 s (299 créditos), capa e textos em `/mnt/project-files/tubo/mc-esp05/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Pro Tour», «Boros Pixie», «A ou B»), aprovar a versão exata, publicar e fixar o comentário. Perde força depois dos primeiros dias de janeiro. **Conferências:** 01/03, 17/05, 30/08 e 06/12/2027. Ficha: `oraculo/episodios/esp05_previsao_2027/ficha.md`.
 
 **MB-VIT10 «Magic sem mistério: quem começa? APNAP!» (Mana & Burn · Vitrine; ordem de trabalho do fundador 31/12/2026 12:19 UTC)**: continua a MB-VIT07 a partir do comentário de @minhascartinhasmtg. Final v2 (abertura «O @minhascartinhasmtg percebeu…» e «Valeu», pedido das 13:12 UTC) com a VOZ IBISSON, 67,40 s, 549 créditos no total, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/10-apnap/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Ápnap», «eme tê gê», «Commander», «Magic»), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/10-apnap/ficha.md`.
@@ -14,7 +16,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 **MB-VIT09 «Hexproof não é imortal!» (Mana & Burn · Vitrine; ordem de trabalho do fundador 31/12/2026 10:15 UTC)**: final com a VOZ IBISSON, 32,70 s, 230,5 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/09-hexproof-nao-e-imortal/`. Cólera de Deus repetida com autorização (`nucleo/DECISOES.md` 31/12/2026). PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Hexproof», «menos xis, menos xis», «Cólera»), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/09-hexproof-nao-e-imortal/ficha.md`.
 
-**Corrida diária de 30/12/2026 (16:00)**: MB-EP75 «Pagou 2. Recebeu 8.» (Cabal Coffers, 19/01/2027 21:15, 22,3 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-20.md` (Bitterblossom).
+**Corrida diária de 30/12/2026 (16:00)**: MB-EP75 «Pagou 2. Recebeu 8.» (Cabal Coffers, 19/01/2027 21:15, 22,3 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Vale a v2 de 31/12.
 
 **MB-VIT08 «First Strike: bate primeiro!» (Mana & Burn · Vitrine; ordem de trabalho do fundador 30/12/2026 09:55 UTC)**: final com a VOZ IBISSON, 29,47 s, 208,5 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/08-first-strike-iniciativa/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («First Strike», «dois-dois»), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/08-first-strike-iniciativa/ficha.md`.
 

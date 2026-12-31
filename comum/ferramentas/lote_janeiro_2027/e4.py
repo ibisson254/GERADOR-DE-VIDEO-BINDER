@@ -137,5 +137,67 @@ const F4 = TV(4, L_[4].start + .02, t4a, (t) => { const T = t + L_[4].start; ret
 news=['Terreno paga a conta e deixa troco','Pântano número oito fecha o caixa','Cofre abre com duas manas na mão','Mesa relaxa e o cofre agradece'],
 sons=[[0,0,-.12,"thump",1.2],[0,"Recebeu",0,"thump",1.2],[0,"Recebeu",.25,"flick",.8],[0,"Recebeu",.5,"pop",1],[1,0,.1,"flick",.8],[1,0,.45,"flick",.8],[1,0,.8,"flick",.8],[1,0,1.15,"flick",.8],[1,"só?",-.2,"thump",1.1],[2,0,.02,"flick",.9],[2,"Paga",-.1,"pop",.8],[2,"vira,",.05,"shuffle",1],[2,"entra",.1,"pop",.9],[2,"entra",.45,"pop",.8],[2,"entra",.8,"pop",.8],[2,"entra",1.15,"pop",.8],[2,"entra",1.45,"thump",1.2],[3,0,.02,"pop",.7],[3,0,.6,"marker",1],[3,0,.85,"marker",.9],[3,"Ele",0,"thump",1.2],[3,"juros.",0,"pop",1],[4,0,.02,"flick",.9],[4,"relaxa,",0,"thump",1],[4,"descobre",0,"shuffle",.9],[4,"jogada",0,"pop",.8],[4,"jogada",.3,"flick",.8],[4,"jogada",.7,"thump",1.2]],
 fecho='Escaneia o seu *Cabal Coffers*|e guarda na sua coleção.',capa=('coffers','PAGOU 2.','RECEBEU 8','O TERRENO'))
+# v2 do EP75 (31/12): desenho «sala» pedido na revisão do Muse de 30/12
+E75v1=E[75]
+E[75]={**E75v1,'sala':True,'tv_img':'cards/coffers.png','falas':[(*f[:3],p) for f,p in zip(E75v1['falas'],['M/duo','B/perto','M/duo','B/duo','M/duo',''])],'js':r"""
+const PK = ['p1', 'p2', 'p3', 'p4', 'p2', 'p1', 'p4', 'p3'];
+// símbolo de mana preta: recorte exato da caveira impressa no Swamp de Odyssey
+const cav = (x, y, s, off = 0) => { const e = s / 222; return `<div style="position:absolute;left:${x - s / 2}px;top:${y - s / 2}px;width:${s}px;height:${s}px;overflow:hidden;border-radius:50%;outline:${Math.max(4, s * .045)}px solid ${off ? VERM : '#fff'};filter:${off ? 'grayscale(1) brightness(.5)' : 'none'}"><img src="cards/p1.png" style="position:absolute;width:${745 * e}px;left:${-262 * e}px;top:${-667 * e}px"></div>`; };
+const px = i => 128 + (i % 4) * 196, py = (i, a, b) => i < 4 ? a : b;
+const terras = (t, n, w = 176, a = 455, b = 712) => PK.slice(0, n).map((k, i) => { const y = py(i, a, b) + 4 * w_(t, .9, i / 8); return carta(k, px(i) - w / 2, y - w * .699, w, 'filter:drop-shadow(0 8px 10px rgba(0,0,0,.55));'); }).join('');
+const conta = (n, sub, o = {}) => { const { x = 822, y = 420, w = 224, s = 1, cor = '#fff' } = o; return G(x + w / 2, y + 130, 0, s, `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:262px;border-radius:18px;${cx}background:rgba(58,58,62,.95);color:${cor}"><div style="font-size:150px;line-height:178px;letter-spacing:-4px">${n}</div><div style="font-size:35px;line-height:46px">${sub}</div></div>`); };
+const sk = i => [122 + (i % 4) * 119, i < 4 ? 800 : 916];
+// 0 · carta e as duas contas no quadro 0; as oito caveiras entram em «Recebeu»
+const t0 = em(0, 'Recebeu'), F0 = SALA(0, null, null, (t, j) => { const u = t - t0; return CD('coffers', t, j, { s: 1 + .015 * t }) + G(300, 420, 0, t < t0 ? 1 + .03 * w_(t, .5) : 1, caixa(['PAGOU 2'], 44, 340, 512, 106)) + G(300, 590, 0, bate_(u, .35, .14), caixa(['RECEBEU 8'], 44, 528, 512, 82)) + [...Array(8)].map((_, i) => pop_(u - i * .07 + .02, ...sk(i), cav(...sk(i), 104))).join(''); });
+// 1 · os Pântanos entram um a um
+const t1 = em(1, 'só?') - .15, F1 = SALA(1, null, null, (t) => { const d = (t1 - L_[1].start - .1) / 8, n = Math.max(0, Math.min(8, Math.floor((t - .1) / d) + 1)), v = (t - .1) - (n - 1) * d; return terras(t, n, 168, 440, 688) + conta(n, n === 1 ? 'PÂNTANO' : 'PÂNTANOS', { s: n ? bate_(v, .2, n > 7 ? .16 : .08) : 1, cor: n > 7 ? VD : '#fff', y: 400 }); });
+// 2 · nome · texto real e terreno a virar · uma preta por Pântano
+const t2 = em(2, 'Paga') - .1, t2v = em(2, 'vira,'), t2e = em(2, 'entra');
+const F2 = SALA(2, null, t2, (t, j) => CD('coffers', t, j, { s: 1 + .03 * t }) + surge(t - .05, 300, 520, caixa(['CABAL', 'COFFERS'], 44, 400, 512, 100)))
+  + SALA(2, t2, t2e, (t, j) => { const T = t + t2, q = ease_(cl((T - t2v) / .28)); return rec('coffers', 40, 330, 1000, [84, 652, 562, 96], T > t2v ? [[92, 662, 88, 40]] : [[90, 662, 40, 40]]) + G(540, 750, 90 * q, 1 + .012 * w_(t, .8), aura(400, 554, 280, j) + carta('coffers', 400, 554, 280)) + pop_(t - .12, 190, 750, caixa(['PAGA 2'], 50, 690, 290, 72)) + pop_(T - t2v - .2, 900, 750, caixa(['VIRA'], 770, 690, 260, 72)); })
+  + SALA(2, t2e, null, (t) => { const d = Math.min(.17, (fimk(2) - t2e - .5) / 8), n = Math.max(0, Math.min(8, Math.floor((t - .08) / d) + 1)), v = t - .08 - (n - 1) * d; return terras(t, 8) + PK.map((_, i) => pop_(t - .08 - i * d, px(i), py(i, 455, 712), cav(px(i), py(i, 455, 712), 118))).join('') + conta('+' + n, n === 1 ? 'PRETA' : 'PRETAS', { s: n ? bate_(v, .2, n > 7 ? .18 : .08) : 1, cor: n > 7 ? VD : '#fff' }); });
+// 3 · oito menos as duas que pagou
+const t3 = em(3, 'Ele') - .05, t3b = em(3, 'juros.');
+const F3 = SALA(3, null, null, (t, j) => { const T = t + L_[3].start, p = t - .35, on = T >= t3; return CD('coffers', t, j, { s: 1 + .012 * t }) + [...Array(8)].map((_, i) => { const q = i > 5 ? ease_(cl((p - (i - 6) * .22) / .25)) : 0, [x, y0] = sk(i), y = y0 - 420; return G(x, y, 0, 1 - .14 * q, cav(x, y + 4 * w_(t, .9, i / 8), 104, q > .5)); }).join('') + (on ? G(300, 720, 0, Math.max(bate_(T - t3, .3, .16), bate_(T - t3b, .35, .12)), `<div style="${D}">${caixa(['LÍQUIDO', `<span style="color:${VD};font-size:170px;line-height:1">+6</span>`], 44, 590, 512, 84)}</div>`) : pop_(p, 300, 680, caixa(['8 − 2'], 44, 600, 512, 130))); });
+// 4 · a mesa relaxa · arte · as oito prontas
+const t4 = em(4, 'relaxa,') - .05, t4a = em(4, 'descobre'), t4b = em(4, 'jogada');
+const F4 = SALA(4, null, t4a, (t) => { const T = t + L_[4].start; return terras(t, 8) + conta(8, 'PÂNTANOS', { s: 1 + .03 * w_(t, .6) }) + pop_(T - t4, 430, 590, G(430, 590, -5, 1, cxa('RELAXOU', 100, 500, 660, 180, 126))); })
+  + SALA(4, t4a, t4b, (t) => `<div style="position:absolute;left:110px;top:330px;width:860px;height:640px;overflow:hidden;border-radius:14px;outline:6px solid #fff"><img src="cards/coffers.png" style="position:absolute;width:1100px;left:-120px;top:-152px;transform-origin:560px 440px;transform:scale(${(1 + .16 * t).toFixed(3)})"></div>` + surge(t - .02, 540, 410, caixa(['NÃO RELAXA'], 190, 350, 700, 92)) + surge(t - .12, 540, 920, cxa('ARTE: DON HAZELTINE', 210, 882, 660, 74, 50)))
+  + SALA(4, t4b, null, (t, j) => CD('coffers', t, j, { s: 1 + .012 * t }) + [...Array(8)].map((_, i) => { const u = t - i * .08; if (u < 0) return ''; const q = ease_(cl(u / .28)), [x, y0] = sk(i); return cav(x, mix(300, y0 - 420, q) + 4 * w_(t, .9, i / 8), 104); }).join('') + surge(t - .1, 300, 700, caixa(['8 PRONTAS', 'PRA JOGAR'], 44, 600, 512, 84)));
+"""}
+E[76]=dict(n=76,pasta='ep76_1_de_vida_1_fada',titulo='1 de vida. 1 fada. Todo turno.',sala=True,cta_sala=True,tv_img='cards/bitter.png',tempo={'B':1.0,'M':1.0},gap=[0,.1,.14,.18,.2],cartas={'bitter':'preto','fada':'preto'},falas=[
+("M","[deadpan]","Um de *vida*. Uma *fada*. Todo turno.",'M/duo'),
+("B","[suspicious]","Ela cobra *aluguel em vida*?",'B/perto'),
+("M","[deadpan]","*Bitterblossom*. Na sua manutenção, perde *um de vida* e entra uma fada *1/1* com *voar*.",'M/duo'),
+("B","[shocked]","Cinco turnos depois são *cinco fadas* voando na *minha cara*.",'B!/duo'),
+("M","[calm]","Escaneia a sua *Bitterblossom* e guarda ela na *sua coleção* no BINDER Vision.",'MC/duo')],
+js=r"""
+const fada = (x, y, w, r = 0, s = 1) => G(x, y, r, s, carta('fada', x - w / 2, y - w * .699, w, 'filter:drop-shadow(0 10px 14px rgba(0,0,0,.6));'));
+const linha = (a, b, y, cor, s = 1) => G(300, y + 90, 0, s, `<div style="position:absolute;left:44px;top:${y}px;width:512px;height:180px;border-radius:18px;${cx}background:rgba(58,58,62,.95)"><span style="font-size:140px;line-height:176px;color:${cor}">${a}</span><span style="font-size:74px;line-height:176px"> ${b}</span></div>`);
+// 0 · carta e a conta inteira no quadro 0
+const t0 = em(0, 'Uma'), t0b = em(0, 'Todo'), v0 = em(0, 'vida.');
+const F0 = SALA(0, null, null, (t, j) => CD('bitter', t, j, { s: 1 + .015 * t }) + linha('−1', 'VIDA', 340, '#FF7A6E', bate_(t - v0, .3, .12)) + linha('+1', 'FADA', 545, VD, bate_(t - t0, .3, .12)) + (t < t0b ? '' : surge(t - t0b, 300, 820, caixa(['TODO TURNO'], 44, 752, 512, 70))));
+// 1 · o aluguel cai do contador
+const t1 = em(1, 'aluguel') - .05, t1b = em(1, 'vida?');
+const F1 = SALA(1, null, null, (t, j) => { const T = t + L_[1].start, u = T - t1b + .1; return CD('bitter', t, j, { x: 650, y: 322, w: 370 }) + (T < t1 ? caixa(['ELA', 'COBRA?'], 44, 360, 550, 112) : surge(T - t1, 320, 480, caixa(['ALUGUEL', 'EM VIDA?'], 44, 360, 550, 104))) + pop_(u, 190, 760, G(190, 730, -4, 1, cxa('−1', 80, 650, 240, 160, 124, '#FF7A6E'))); });
+// 2 · nome · a linha da carta · a fada entra
+const t2 = em(2, 'Na') - .08, t2p = em(2, 'perde'), t2e = em(2, 'entra') - .05, t2v = em(2, 'voar.');
+const F2 = SALA(2, null, t2, (t, j) => CD('bitter', t, j, { s: 1 + .03 * t }) + surge(t - .05, 300, 520, caixa(['BITTER-', 'BLOSSOM'], 44, 400, 512, 94)))
+  + SALA(2, t2, t2e, (t, j) => { const T = t + t2, on = T > t2p, u = T - t2p - .1; return G(540, 420, 0, 1 + .012 * t, rec('bitter', 40, 330, 1000, [64, 676, 624, 118], on ? [[610, 682, 68, 42], [66, 714, 86, 42]] : [[68, 682, 484, 42]])) + aura(400, 566, 280, j) + carta('bitter', 400, 566 + 6 * w_(t, 1.4), 280) + (on ? pop_(u, 190, 750, caixa(['−1'], 60, 670, 270, 120).replace('color:#fff', 'color:#FF7A6E')) + pop_(u - .12, 890, 750, caixa(['VIDA'], 750, 690, 280, 80)) : surge(t - .1, 190, 750, caixa(['SUA MANU-', 'TENÇÃO'], 36, 680, 330, 54))); })
+  + SALA(2, t2e, null, (t, j) => { const T = t + t2e, q = ease_(cl(t / .4)), z = T - t2v; return CD('bitter', t, j, { x: 640, y: 330, w: 390 }) + fada(mix(840, 215, q), mix(560, 590, q) + 14 * w_(t, 1.1) - 90 * Math.sin(Math.PI * q), 330, mix(20, -4, q) + 3 * w_(t, 1.7), .45 + .55 * q) + pop_(t - .4, 500, 470, cxa('1/1', 396, 390, 210, 150, 110, VD)) + pop_(z, 500, 660, cxa('VOAR', 396, 580, 210, 120, 72)); });
+// 3 · turno a turno: vida a descer, fadas a subir; no fim voam para a cara dele
+const t3 = em(3, 'são'), t3c = em(3, 'minha') - .05, N3 = T => Math.max(1, Math.min(5, Math.floor((T - L_[3].start - .05) / ((t3 - L_[3].start + .25) / 5)) + 1));
+const F3 = SALA(3, null, null, (t, j) => { const T = t + L_[3].start, n = N3(T), d = (t3 - L_[3].start + .25) / 5, v = t - .05 - (n - 1) * d, q = ease_(cl((T - t3c) / .55)), b = bate_(v, .2, .1);
+  return [...Array(n)].map((_, i) => { const u = t - .05 - i * d, e = ease_(cl(u / .25)), x0 = 128 + i * 206, y0 = 730 + (i % 2 ? 26 : -8) + 12 * w_(t, .9 + i * .07, i / 5), x = mix(x0, 560 + (i - 2) * 66, q), y = mix(y0, 985 - Math.abs(i - 2) * -14, q); return u < 0 ? '' : fada(x, mix(420, y, e), 196, (i - 2) * (3 + 6 * q) + 3 * w_(t, 1.3, i / 5), (.5 + .5 * e) * (1 - .12 * q)); }).join('')
+    + G(208, 440, 0, b, cxa(n + (n > 1 ? ' TURNOS' : ' TURNO'), 44, 340, 330, 200, 58)) + G(540, 440, 0, b, cxa('−' + n + ' VIDA', 390, 340, 310, 200, 74, '#FF7A6E')) + G(880, 440, 0, b, cxa(n + (n > 1 ? ' FADAS' : ' FADA'), 716, 340, 320, 200, 68, VD))
+    + (T > t3 ? surge(T - t3, 540, 580, cxa('SE ELA FICAR EM CAMPO', 250, 552, 580, 62, 40)) : ''); });
+// 4 · a chamada na sala, com a carta inteira
+const t4 = em(4, 'guarda') - .05, t4b = em(4, 'BINDER') - .05;
+const F4 = SALA(4, null, null, (t, j) => { const T = t + L_[4].start; return CD('bitter', t, j, { s: 1 + .008 * t }) + (T < t4 ? surge(t - .05, 300, 500, caixa(['ESCANEIA', 'A SUA'], 44, 400, 512, 98)) : T < t4b ? surge(T - t4, 300, 500, caixa(['GUARDA', 'NA SUA', 'COLEÇÃO'], 44, 370, 512, 100)) : surge(T - t4b, 300, 500, caixa(['BINDER', 'VISION'], 44, 400, 512, 118))); });
+""",cred=[(0,'O ALUGUEL','Bitterblossom (Morningtide), nº 58. Arte: Rebecca Guay.<br>'+WOTC),(2,'O ALUGUEL','Bitterblossom: Rebecca Guay. Ficha Faerie Rogue: Jim Nelson.<br>'+WOTC),(4,'O ALUGUEL','Bitterblossom (Morningtide), nº 58. Arte: Rebecca Guay.<br>'+WOTC)],
+news=['Aluguel vence todo turno','Fada nova chega na manutenção','Vida desce, asas sobem','Quinta fada pede passagem'],
+sons=[[0,0,-.12,"thump",1.2],[0,"vida.",0,"thump",1],[0,"Uma",0,"pop",1],[0,"Todo",0,"pop",.9],[1,0,.05,"flick",.8],[1,"aluguel",0,"pop",.9],[1,"vida?",-.1,"thump",1],[2,0,.02,"flick",.9],[2,"Na",-.05,"flick",.8],[2,"perde",.1,"thump",1.1],[2,"entra",0,"shuffle",1],[2,"entra",.4,"pop",1],[2,"voar.",0,"pop",.9],[3,0,.05,"pop",.8],[3,0,.35,"pop",.8],[3,0,.65,"pop",.8],[3,0,.95,"pop",.8],[3,"são",.1,"thump",1.2],[3,"minha",0,"shuffle",1.1],[3,"minha",.45,"thump",1],[4,0,.03,"flick",.9],[4,"guarda",0,"pop",.8],[4,"BINDER",0,"pop",.8]],
+fecho='',capa2=('bitter',['1 DE VIDA.','1 FADA.'],'preto','−1','VIDA','TODO TURNO',('fada',)))
+E[75]['capa2']=('coffers',['PAGOU 2.','RECEBEU 8.'],'preto','+6','MANAS PRETAS','TERRENO',())
 if __name__=='__main__':
     for n in map(int,sys.argv[1:] or E): previa(E[n])

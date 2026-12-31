@@ -41,14 +41,22 @@
 - **Cartas de apoio, escolhidas por mim:** os quatro Swamps de Odyssey (nº 339 a 342), repetidos para somar 8. São reais, com os artistas creditados na tela. O símbolo de mana preta é um recorte do próprio Swamp.
 - **«Não gera mana» (fala do Burn):** é piada do briefing; a tela mostra «+8 PRETAS» antes e «LÍQUIDO +6» na mesma cena. O vídeo não diz «mana grátis».
 - **Tempos:** a promessa «PAGOU 2 / RECEBEU 8» está no primeiro quadro e as 8 manas aparecem aos 1,6 a 2,2 s; a conta dos 8 Pântanos fecha aos 5 s, a explicação aos 9,7 s e o líquido +6 aos 12,1 s, dentro dos prazos do briefing (12 s e 18 s).
-- **Scanner do fecho:** é a gravação real que existe, com a Iron Man Armor. Não simula o scan do Cabal Coffers. O fecho padrão ainda diz «organize seus decks», dívida já anotada no manifesto; não mexi.
+- **Scanner do fecho:** é a gravação real que existe, com a Iron Man Armor. Não simula o scan do Cabal Coffers. Na v2, o fecho é uma cópia com «organize sua coleção».
 - Preço: não aparece, como o briefing pede.
 
+## v2 (31/12/2026)
+- **Correções pedidas no manifesto (30/12) e o que foi feito:**
+  1. **Fecho:** saiu «organize seus decks»; ficou «Escaneie suas cartas e organize sua coleção.» Como o scanner mostra outra carta, a tela avisa «Demonstração real do app, com outra carta».
+  2. **Dupla e sala:** todas as cenas foram refeitas. Mana, Burn e a TV aparecem grandes na metade de baixo (na primeira fala do Burn o plano fecha só na dupla); a carta e a conta ficam na parede. Não há vazio roxo.
+  3. **Capa:** nova, com o Cabal Coffers inteiro à vista e o título fora da carta.
+- **Ponto ainda aberto, o benefício do fecho:** o manifesto aceita o do briefing («binder público») ou uma decisão registada do Ibisson. Não encontrei essa decisão, e a fonte do produto (`PRODUTO.md`) diz para não anunciar perfil e coleção públicos. Mantive «guarda na sua coleção». Se houver decisão, muda só a última fala e as legendas.
+- **Vozes:** as mesmas da v1, 0 créditos.
+
 ## Controlo de qualidade (`qc.json`)
-- 1080×1920, 30 fps, 22,3 s, −14,1 LUFS, pico −1,2 dBTP, 6,17 MB
+- v2: 1080×1920, 30 fps, 22,3 s, −14,0 LUFS, pico −2,6 dBTP, 6,15 MB
 
 ## Ficheiros finais (não se versionam)
-- Original: `/mnt/project-files/manaburn/ep75/`. Entrega: Drive, `02_prontos-revisao/`, radical `2027-01-19_2115_manaburn_pagou-2-recebeu-8_v1`.
+- Original: `/mnt/project-files/manaburn/ep75/`. Entrega: Drive, `02_prontos-revisao/`, radical `2027-01-19_2115_manaburn_pagou-2-recebeu-8_v2` (vale esta; a v1 fica guardada).
 - Cenas geradas por `comum/ferramentas/lote_janeiro_2027/e4.py`.
 
 ## Pendências

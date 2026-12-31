@@ -1,0 +1,70 @@
+{
+ "schema": 2,
+ "versao": "MB-EP76 · 1 de vida. 1 fada. Todo turno. (lote de janeiro, 24/12/2026)",
+ "chamada": "1 de vida. 1 fada. Todo turno.",
+ "comeca": "M",
+ "fala_fecho": false,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Um de *vida*. Uma *fada*. Todo turno."
+  },
+  {
+   "quem": "B",
+   "tags": "[suspicious]",
+   "legenda": "Ela cobra *aluguel em vida*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Bitterblossom*. Na sua manutenção, perde *um de vida* e entra uma fada *1/1* com *voar*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Cinco turnos depois são *cinco fadas* voando na *minha cara*."
+  },
+  {
+   "quem": "M",
+   "tags": "[calm]",
+   "legenda": "Escaneia a sua *Bitterblossom* e guarda ela na *sua coleção* no BINDER Vision."
+  }
+ ],
+ "gap": [
+  0,
+  0.1,
+  0.14,
+  0.18,
+  0.2
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.0,
+  "M": 1.0
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}
