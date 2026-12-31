@@ -291,3 +291,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 31/12/2026 · MC-ESP05 «O TUBO já calculou 2027», especial de Ano Novo (pedido do fundador): previsão PR-2027-01, vídeo final com voz de 35,2 s (299 créditos). Pauta liberada pelo fundador apesar do MC-EP10. PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.
 - 31/12/2026 · Corrida diária das 16:00: MB-EP76 (Bitterblossom, slot 20/01/2027) e v2 do MB-EP75, entregues para revisão no Drive. Nada publicado.
 - 31/12/2026 · LL-R04 «Pause. Seu comandante de 2027» (Lambe-lambe, roteiro do fundador): pauta liberada com correções às 21:28 UTC; vídeo v1 de 14,17 s em loop, 0 créditos, entregue para revisão. Nada publicado.
+- 31/12/2026 · LL-R04 v2: roleta a 0,1 s por carta, embaralhada (pedido do fundador às 21:39 UTC); 14,40 s, 0 créditos. Substitui a v1.

@@ -6,7 +6,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**LL-R04 «Pause. Seu comandante de 2027» (Lambe-lambe, roleta de pausa; roteiro do fundador 31/12/2026)**: vídeo v1 de 14,17 s em loop, sem narração, 0 créditos, em `/mnt/project-files/lambe-lambe/ll-r04/`. **Falta** o fundador ver e ouvir, aprovar a versão exata e publicar (alvo 02/01/2027, fora das 19:30 e das 21:15). A legenda promete dizer em março qual comandante mais saiu. Ficha: `lambe-lambe/episodios/ll-r04_comandante_2027/ficha.md`.
+**LL-R04 «Pause. Seu comandante de 2027» (Lambe-lambe, roleta de pausa; roteiro do fundador 31/12/2026)**: vídeo v2 de 14,40 s em loop (roleta a 0,1 s por carta, pedido do fundador), sem narração, 0 créditos, em `/mnt/project-files/lambe-lambe/ll-r04/`. **Falta** o fundador ver e ouvir, aprovar a versão exata e publicar (alvo 02/01/2027, fora das 19:30 e das 21:15). A legenda promete dizer em março qual comandante mais saiu. Ficha: `lambe-lambe/episodios/ll-r04_comandante_2027/ficha.md`.
 
 **Corrida diária de 31/12/2026 (16:00)**: MB-EP76 «1 de vida. 1 fada. Todo turno.» (Bitterblossom, 20/01/2027 21:15, 24,0 s) e v2 do MB-EP75 (sala, capa e fecho refeitos) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-21.md` (Bolas's Citadel).
 

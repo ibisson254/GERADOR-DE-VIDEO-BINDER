@@ -1,6 +1,6 @@
 # Ficha · LAMBE-LAMBE · LL-R04 · «Pause. Seu comandante de 2027»
 
-**Vídeo v1 montado a 31/12/2026, 0 créditos. Falta o fundador ver, aprovar a versão exata e publicar.** Slug: `comandante-2027-pause`.
+**Vale a v2 (31/12/2026, 0 créditos): roleta muito mais rápida e aleatória, pedido do fundador às 21:39 UTC. Falta o fundador ver, aprovar a versão exata e publicar.** Slug: `comandante-2027-pause`.
 
 ## Identificação e classificação
 - ID: `LL-R04` (livre a 31/12/2026). Estado: EM PRODUÇÃO. Pauta liberada pelo fundador a 31/12/2026 21:28 UTC (cartão, «Liberar com as correções»; `nucleo/DECISOES.md`).
@@ -58,30 +58,30 @@ Scryfall, 31/12/2026: as 18 são legais em Commander.
 | 18 | Hearthhull, the Worldseed | 17.766 | EOC 1 | Daniel Ljunggren |
 
 ## Gancho visual (§4.1)
-1. Quadro 0: Y'shtola inteira e grande, «PAUSE. SEU COMANDANTE DE 2027». 2. Objeto: a carta real. 3. Ação: a carta bate e a roleta arranca a 1,7 s. 4. Som: batida própria do kit. 5. Até 3 s: o jogo já se percebe, as cartas estão a passar. 6. Promessa: um comandante só seu. 7. Pagamento: no momento em que a pessoa pausa; regra e pergunta aos 11,3 s.
+1. Quadro 0: Y'shtola inteira e grande, «PAUSE. SEU COMANDANTE DE 2027». 2. Objeto: a carta real. 3. Ação: a carta bate e a roleta arranca a 1,2 s. 4. Som: batida própria do kit. 5. Até 3 s: o jogo já se percebe, as cartas estão a passar. 6. Promessa: um comandante só seu. 7. Pagamento: no momento em que a pessoa pausa; regra e pergunta aos 12,0 s.
 
 Rubrica do gancho (1–5, opinião interna, medida na folha de contacto): relevância 4 · impacto 4 · clareza 5 · curiosidade 3 (a pergunta é genérica por desenho: serve a qualquer pessoa) · pagamento 5 · identidade 3 (sem o muro rosa, exceção pedida). A escolha entre candidatos veio feita do roteiro de origem (§4.3).
 
-## Roteiro definitivo (30 fps, 425 quadros, 14,17 s, sem narração)
-Tudo cai numa grelha de 17 quadros, para cada corte bater com a música (105,9 BPM).
+## Roteiro definitivo (v2; 30 fps, 432 quadros, 14,40 s, sem narração)
+Grelha de 18 quadros (100 BPM); cada corte bate com a música.
 
 | Tempo | Imagem | Texto |
 |---|---|---|
-| 0,00–1,70 | Y'shtola | PAUSE. / SEU COMANDANTE DE 2027 |
-| 1,70–11,33 | as outras 17, uma vez cada, 17 quadros (0,57 s), carta a 85 % da largura com aura na cor | só o nome |
-| 11,33–13,03 | Y'shtola | VALE O PRIMEIRO. / COMENTA O SEU. |
-| 13,03–14,17 | cartão BINDER, volta ao quadro 0 | marca |
+| 0,00–1,20 | Y'shtola | PAUSE. / SEU COMANDANTE DE 2027 |
+| 1,20–12,00 | as 18, 6 voltas embaralhadas, 3 quadros (0,1 s) por carta, 108 cartas; a mesma carta não volta em menos de 8 posições | PAUSE AGORA! |
+| 12,00–13,80 | Y'shtola | VALE O PRIMEIRO. / COMENTA O SEU. |
+| 13,80–14,40 | cartão BINDER, volta ao quadro 0 | marca |
 
-Ordem da roleta: Krenko, Atraxa, Vivi, Ashling, Giada, Sauron, Maralen, The Ur-Dragon, Edgar Markov, Ms. Bumbleflower, Azula, Witherbloom, Jace, Auntie Ool, Toph, Teval, Hearthhull.
+Na roleta, as 18 têm o mesmo tempo (0,6 s cada). A v1 (17 cartas, 0,57 s cada, 14,17 s) foi substituída.
 
 ## Alterações ao roteiro de origem
 | Rascunho | Final | Porquê |
 |---|---|---|
 | High Perfect Morcant e Doctor Doom no pool | Teval e Ms. Bumbleflower | O pool passa a ser o top 18 exato e a frase da legenda fica verdadeira |
-| Y'shtola na abertura, no fecho e nas 18 | Só na abertura e no fecho; 17 na roleta | No rascunho aparecia 3 vezes; assim são 2, como diz a legenda |
-| «2 vezes em 18» como peso | «duas vezes, e fica mais tempo na tela» | Tem 3,4 s de 13,0 s de cartas: 26 % do tempo, contra 4,3 % de cada outra |
+| Y'shtola com peso maior | Abre e fecha o vídeo; na roleta tem o mesmo tempo das outras 17 | v2: o fundador pediu escolha aleatória |
+| «Aparece duas vezes» | «Abre o vídeo porque foi a número 1; na roleta, todos têm a mesma chance» | É o que a v2 mostra |
 | «mais apareceram nos decks de 2026» | «com mais decks criados em 2026 no EDHREC» | É o que a fonte mede |
-| 0,55 s por carta | 17 quadros (0,57 s) | 0,55 s não dá quadros inteiros a 30 fps |
+| 0,55 s por carta | 0,1 s por carta | Pedido do fundador (31/12/2026 21:39 UTC): «muito mais rápido» |
 | Fixado aberto com A/B | Abre a pedir o nome do comandante | Regra «Chamada final» (26/12): A/B só quando é dito no vídeo |
 | CTA sem Android | «No Android, link na bio: baixe o BINDER Vision» | Fórmula da legenda |
 
@@ -92,7 +92,7 @@ Aprovar o roteiro aprova-as, só para esta peça:
 - Som: batida sintetizada própria, 0 créditos. Vai no ficheiro, portanto serve para Instagram, TikTok e YouTube.
 
 ## Previsão e cobrança
-- Aposta: Y'shtola é o nome mais comentado. É uma brincadeira com peso declarado, **não prova nada sobre a procura em 2027**.
+- Aposta: Y'shtola é o nome mais comentado. É uma brincadeira, com a mesma chance para todos na roleta, **não prova nada sobre a procura em 2027**.
 - Contagem: um nome por conta, o primeiro comentado, até 28/02/2027. Com menos de 20 nomes, diz-se a contagem sem declarar vencedor.
 - A legenda promete a cobrança em março. O TUBO já tem a conferência da PR-2027-01 a 01/03/2027; esta não entra em `oraculo/previsoes/registo.yaml`, porque não é uma previsão de torneio.
 
@@ -104,6 +104,8 @@ Aprovar o roteiro aprova-as, só para esta peça:
 - O Reel de 17/12 não foi visto, só os seus números.
 - Rodapés de copyright das cartas licenciadas visíveis e inteiros nas próprias cartas.
 - O som foi medido, não ouvido por uma pessoa.
+- Cintilação: dez cortes por segundo; em metade deles, 30 % ou mais do ecrã muda ≥ 10 % de luminância. Pode incomodar quem é fotossensível: fundo e texto ficam parados e a legenda leva aviso.
+- Nitidez na pausa conferida numa recompressão simulada a 3,5 Mb/s; a do Instagram não foi testada.
 
 ## Produção e controlo de qualidade
 - Montagem: `render/montar.sh <cartas> <saida>` (`render.py`, `capa.py`); cartas por `comum/ferramentas/cartas.py`, dados em `creditos.json`. Aura do kit Vitrine.
@@ -111,5 +113,5 @@ Aprovar o roteiro aprova-as, só para esta peça:
 - Medido no ficheiro final: `qc.json`. O perfil do Lambe-lambe pede pico abaixo de −6 dBFS por contar com música do Instagram; aqui a música vai no ficheiro (Instagram, TikTok e YouTube), por isso o alvo é −14 LUFS e pico até −1 dBTP. Desvio declarado.
 
 ## Ficheiros finais
-- Vídeo final: `LL-R04_comandante-2027-pause_v1.mp4`, 14,17 s, em `/mnt/project-files/lambe-lambe/ll-r04/`.
+- Vídeo final: `LL-R04_comandante-2027-pause_v2.mp4`, 14,40 s, em `/mnt/project-files/lambe-lambe/ll-r04/`.
 - Capa: `LL-R04_capa.jpg`, na mesma pasta.

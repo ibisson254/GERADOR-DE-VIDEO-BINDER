@@ -6,6 +6,7 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 - **Fundador:** escolheu «Liberar com as correções» no cartão «Liberar o 'Comandante de 2027', repetindo a Y'shtola do MB-EP40?».
 - **O quê:** só no LL-R04, libera a Y'shtola, que o `memoria.py` bloqueia por já estar no MB-EP40, e o pool corrigido (top 18 do EDHREC em 2026, com Teval e Ms. Bumbleflower no lugar de High Perfect Morcant e Doctor Doom).
 - **Exceções só desta peça (pedidas no roteiro dele):** cartão BINDER de cerca de 1 s em vez do fecho do scanner, para fazer loop; carta com aura e corte seco em vez do muro rosa.
+- **Ritmo (fundador, 31/12/2026 21:39 UTC):** «muito mais rápido a brincadeira e o seguidor escolher aleatoriamente»: 0,1 s por carta, 18 cartas embaralhadas com o mesmo tempo.
 - **Impacto:** só o LL-R04. A versão exata continua por aprovar antes de publicar.
 
 ## 31/12/2026 (14:19 UTC) · MC-ESP05: pauta do especial do TUBO liberada
