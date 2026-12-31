@@ -1,0 +1,8 @@
+Qual foi a última criatura com Hexproof que você perdeu, e para qual carta?
+
+O que não coube no vídeo:
+1. Hexproof só barra os oponentes. Você ainda pode escolher a sua criatura como alvo.
+2. Dano global só destrói se for igual ou maior que a resistência. Pyroclasm causa 2: mata uma 1/1, não mata uma 3/3.
+3. Com resistência 0 ou menos, a criatura vai para o cemitério. Isso não é destruição, então nem indestrutível salva.
+4. No sacrifício, quem controla a criatura escolhe qual perder. Se você tiver outra, pode salvar a que tem Hexproof.
+5. Contra a Cólera de Deus, indestrutível resolve. Hexproof não.

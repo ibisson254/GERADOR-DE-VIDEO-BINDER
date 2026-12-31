@@ -284,3 +284,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 29/12/2026 · Corrida diária das 16:00: MB-EP74 (Force of Will, slot 18/01/2027), entregue para revisão no Drive. Nada publicado.
 - 30/12/2026 · MB-VIT08 «First Strike: bate primeiro!» (Mana & Burn · Vitrine), vídeo final com a VOZ IBISSON (29,47 s, 208,5 créditos), PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.
 - 30/12/2026 · Corrida diária das 16:00: MB-EP75 (Cabal Coffers, slot 19/01/2027), entregue para revisão no Drive. Nada publicado.
+- 31/12/2026 · MB-VIT09 «Hexproof não é imortal!» (Mana & Burn · Vitrine), vídeo final com a VOZ IBISSON (32,70 s, 230,5 créditos), PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.

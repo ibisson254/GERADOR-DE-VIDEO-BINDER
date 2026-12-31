@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-VIT09 «Hexproof não é imortal!» (Mana & Burn · Vitrine; ordem de trabalho do fundador 31/12/2026 10:15 UTC)**: final com a VOZ IBISSON, 32,70 s, 230,5 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/09-hexproof-nao-e-imortal/`. Cólera de Deus repetida com autorização (`nucleo/DECISOES.md` 31/12/2026). PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Hexproof», «menos xis, menos xis», «Cólera»), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/09-hexproof-nao-e-imortal/ficha.md`.
+
 **Corrida diária de 30/12/2026 (16:00)**: MB-EP75 «Pagou 2. Recebeu 8.» (Cabal Coffers, 19/01/2027 21:15, 22,3 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-20.md` (Bitterblossom).
 
 **MB-VIT08 «First Strike: bate primeiro!» (Mana & Burn · Vitrine; ordem de trabalho do fundador 30/12/2026 09:55 UTC)**: final com a VOZ IBISSON, 29,47 s, 208,5 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/08-first-strike-iniciativa/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («First Strike», «dois-dois»), escrever a aprovação final, publicar e fixar o comentário. Ficha: `manaburn/vitrine/08-first-strike-iniciativa/ficha.md`.

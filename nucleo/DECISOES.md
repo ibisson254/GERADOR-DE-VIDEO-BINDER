@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 31/12/2026 (10:24 UTC) · MB-VIT09: repetir a Cólera de Deus no episódio de Hexproof
+- **Fundador:** escolheu «Liberar e gerar a voz» no cartão «Libera repetir a carta Cólera de Deus neste episódio de Hexproof?». O pedido (31/12/2026 10:15 UTC) já mandava usar esta carta.
+- **O quê:** só no MB-VIT09, libera a Wrath of God, que o `memoria.py` bloqueia por já estar no MB-VIT01 e no MB-EP48. O tema (Hexproof) estava livre.
+- **Porquê:** a carta é só o quarto exemplo; a tese e o ângulo são novos.
+- **Impacto:** só o MB-VIT09. A regra de não repetir cartas não muda.
+
 ## 29/12/2026 (09:33 UTC) · MB-VIT07: quatro cartas ao mesmo tempo na pilha
 - **Fundador:** ordem de trabalho «MISSÃO MASTER — BINDER ORIGINALS · MB-VIT07».
 - **O quê:** só no MB-VIT07, as quatro cartas (Opt, Consider, Impulse, Think Twice) podem aparecer juntas para mostrar a pilha. Nas outras cenas, uma carta dominante de cada vez.

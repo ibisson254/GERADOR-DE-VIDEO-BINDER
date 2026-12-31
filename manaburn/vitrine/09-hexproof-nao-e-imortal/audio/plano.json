@@ -1,0 +1,546 @@
+{
+ "total": 32.71,
+ "com_voz": true,
+ "falas": [
+  {
+   "id": "F1",
+   "voz": "ibisson",
+   "ini": 0.12,
+   "fim": 6.85,
+   "palavras": [
+    [
+     "Hexproof",
+     0.12,
+     0.76,
+     true
+    ],
+    [
+     "significa",
+     0.84,
+     1.4,
+     false
+    ],
+    [
+     "que",
+     1.48,
+     1.52,
+     false
+    ],
+    [
+     "seus",
+     1.56,
+     1.72,
+     false
+    ],
+    [
+     "oponentes",
+     1.8,
+     2.36,
+     false
+    ],
+    [
+     "não",
+     2.52,
+     2.68,
+     true
+    ],
+    [
+     "podem",
+     2.84,
+     3.08,
+     false
+    ],
+    [
+     "escolher",
+     3.16,
+     3.56,
+     false
+    ],
+    [
+     "essa",
+     3.68,
+     3.8,
+     false
+    ],
+    [
+     "permanente",
+     3.88,
+     4.44,
+     false
+    ],
+    [
+     "como",
+     4.56,
+     4.68,
+     false
+    ],
+    [
+     "alvo",
+     4.76,
+     5.0,
+     true
+    ],
+    [
+     "de",
+     5.08,
+     5.16,
+     false
+    ],
+    [
+     "mágicas",
+     5.24,
+     5.8,
+     false
+    ],
+    [
+     "ou",
+     5.88,
+     6.04,
+     false
+    ],
+    [
+     "habilidades.",
+     6.12,
+     6.84,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "F2",
+   "voz": "ibisson",
+   "ini": 7.07,
+   "fim": 10.03,
+   "palavras": [
+    [
+     "Mas",
+     7.1,
+     7.18,
+     false
+    ],
+    [
+     "atenção:",
+     7.26,
+     7.98,
+     true
+    ],
+    [
+     "isso",
+     8.14,
+     8.46,
+     false
+    ],
+    [
+     "não",
+     8.62,
+     8.86,
+     true
+    ],
+    [
+     "a",
+     8.9,
+     8.94,
+     false
+    ],
+    [
+     "torna",
+     9.1,
+     9.34,
+     false
+    ],
+    [
+     "imortal!",
+     9.42,
+     10.06,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3",
+   "voz": "ibisson",
+   "ini": 10.28,
+   "fim": 13.83,
+   "palavras": [
+    [
+     "Ela",
+     10.32,
+     10.4,
+     false
+    ],
+    [
+     "ainda",
+     10.48,
+     10.64,
+     false
+    ],
+    [
+     "pode",
+     10.8,
+     11.04,
+     false
+    ],
+    [
+     "morrer",
+     11.12,
+     11.36,
+     true
+    ],
+    [
+     "por",
+     11.44,
+     11.6,
+     false
+    ],
+    [
+     "dano",
+     11.64,
+     11.84,
+     true
+    ],
+    [
+     "global,",
+     12.08,
+     12.4,
+     true
+    ],
+    [
+     "se",
+     12.48,
+     12.56,
+     false
+    ],
+    [
+     "o",
+     12.6,
+     12.64,
+     false
+    ],
+    [
+     "dano",
+     12.68,
+     12.8,
+     false
+    ],
+    [
+     "for",
+     12.88,
+     13.04,
+     false
+    ],
+    [
+     "suficiente,",
+     13.08,
+     14.08,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3b",
+   "voz": "ibisson",
+   "ini": 14.05,
+   "fim": 16.87,
+   "palavras": [
+    [
+     "por",
+     14.08,
+     14.12,
+     false
+    ],
+    [
+     "um",
+     14.2,
+     14.24,
+     false
+    ],
+    [
+     "efeito",
+     14.28,
+     14.6,
+     false
+    ],
+    [
+     "global",
+     14.68,
+     15.08,
+     false
+    ],
+    [
+     "de",
+     15.16,
+     15.24,
+     false
+    ],
+    [
+     "−X/−X,",
+     15.32,
+     16.84,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3c",
+   "voz": "ibisson",
+   "ini": 17.23,
+   "fim": 18.78,
+   "palavras": [
+    [
+     "por",
+     17.25,
+     17.33,
+     false
+    ],
+    [
+     "ter",
+     17.41,
+     17.57,
+     false
+    ],
+    [
+     "que",
+     17.61,
+     17.65,
+     false
+    ],
+    [
+     "ser",
+     17.73,
+     17.81,
+     false
+    ],
+    [
+     "sacrificada,",
+     17.89,
+     19.01,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3d",
+   "voz": "ibisson",
+   "ini": 19.28,
+   "fim": 23.0,
+   "palavras": [
+    [
+     "ou",
+     19.37,
+     19.45,
+     false
+    ],
+    [
+     "até",
+     19.57,
+     19.77,
+     false
+    ],
+    [
+     "pela",
+     19.85,
+     20.01,
+     false
+    ],
+    [
+     "Cólera",
+     20.17,
+     20.57,
+     true
+    ],
+    [
+     "de",
+     20.61,
+     20.65,
+     true
+    ],
+    [
+     "Deus,",
+     20.73,
+     21.077,
+     true
+    ],
+    [
+     "que",
+     21.103,
+     21.13,
+     false
+    ],
+    [
+     "destrói",
+     21.21,
+     21.77,
+     false
+    ],
+    [
+     "todas",
+     21.89,
+     22.17,
+     true
+    ],
+    [
+     "as",
+     22.21,
+     22.25,
+     false
+    ],
+    [
+     "criaturas!",
+     22.33,
+     22.97,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "F4",
+   "voz": "ibisson",
+   "ini": 23.4,
+   "fim": 25.64,
+   "palavras": [
+    [
+     "Nenhum",
+     23.47,
+     23.87,
+     true
+    ],
+    [
+     "deles",
+     23.95,
+     24.19,
+     false
+    ],
+    [
+     "escolhe",
+     24.31,
+     24.59,
+     false
+    ],
+    [
+     "a",
+     24.63,
+     24.67,
+     false
+    ],
+    [
+     "criatura",
+     24.71,
+     25.07,
+     false
+    ],
+    [
+     "como",
+     25.19,
+     25.31,
+     false
+    ],
+    [
+     "alvo.",
+     25.43,
+     26.03,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F5",
+   "voz": "ibisson",
+   "ini": 26.64,
+   "fim": 31.71,
+   "palavras": [
+    [
+     "Resumindo:",
+     26.69,
+     27.49,
+     false
+    ],
+    [
+     "Hexproof",
+     27.65,
+     28.13,
+     true
+    ],
+    [
+     "impede",
+     28.21,
+     28.77,
+     false
+    ],
+    [
+     "ser",
+     28.85,
+     29.01,
+     false
+    ],
+    [
+     "alvo.",
+     29.13,
+     29.73,
+     true
+    ],
+    [
+     "Não",
+     29.81,
+     29.97,
+     true
+    ],
+    [
+     "impede",
+     30.09,
+     30.37,
+     false
+    ],
+    [
+     "todos",
+     30.61,
+     30.93,
+     true
+    ],
+    [
+     "os",
+     30.97,
+     31.01,
+     false
+    ],
+    [
+     "efeitos!",
+     31.09,
+     31.89,
+     true
+    ]
+   ]
+  }
+ ],
+ "eventos": {
+  "signif": 0.79,
+  "escolher": 2.4,
+  "alvo": 4.71,
+  "magicas": 5.19,
+  "c_mas": 6.95,
+  "nao2": 8.57,
+  "imortal": 9.37,
+  "c_formas": 10.16,
+  "c_dano": 11.54,
+  "c_dano2": 12.38,
+  "sufic": 13.03,
+  "c_menos": 13.93,
+  "c_menos2": 15.76,
+  "zero": 16.18,
+  "c_sac": 17.11,
+  "c_sac2": 18.19,
+  "sac": 18.51,
+  "c_col": 19.16,
+  "colera": 20.12,
+  "destroi": 21.16,
+  "c_col2": 21.84,
+  "explode": 22.14,
+  "c_nenhum": 23.28,
+  "alvo4": 25.76,
+  "afeta": 26.21,
+  "c_res": 26.52,
+  "alvo5": 29.46,
+  "c_fim": 29.71,
+  "todos": 30.56,
+  "logo": 30.56
+ }
+}

@@ -1,0 +1,68 @@
+{
+  "video": "ManaBurn_Vitrine09_Hexproof_Nao_E_Imortal.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 32.7,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 32.7,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 32.7,
+    "mb": 44.3
+  },
+  "duracao_sem_fecho": 32.7,
+  "lufs": -14.0,
+  "pico_dbtp": -2.5,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
+  },
+  "cortes_s": [
+    0.8,
+    2.4,
+    4.73,
+    10.17,
+    11.57,
+    12.4,
+    12.63,
+    13.93,
+    15.77,
+    17.13,
+    18.2,
+    19.17,
+    21.87,
+    21.9,
+    22.17,
+    23.3,
+    26.53,
+    29.47,
+    29.73
+  ],
+  "quadros_na_folha": 33,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}
