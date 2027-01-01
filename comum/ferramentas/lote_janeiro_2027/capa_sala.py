@@ -4,11 +4,11 @@ sys.path.insert(0,'/home/user/jan')
 from playwright.sync_api import sync_playwright
 from e4 import E as EP
 from fila import rad, VS
-CRED={75:'Arte: Don Hazeltine.',76:'Arte: Rebecca Guay. Ficha: Jim Nelson.'}; T={75:12.3,76:2.6}; COR={75:'#5BE39A',76:'#C9A2FF'}
+CRED={75:'Arte: Don Hazeltine.',76:'Arte: Rebecca Guay. Ficha: Jim Nelson.',78:'Arte: Jonas De Ro. Fichas: Simon Dominic, Victor Adame Minguez.'}; T={75:12.3,76:2.6,78:3.2}; COR={75:'#5BE39A',76:'#C9A2FF',78:'#FF7A6E'}
 def js(n):
     img,L,au,num,rot,tag,ex=EP[n]['capa2']; c=COR[n]; fs=[min(200,int(1000/(len(l)*.40))) for l in L]
-    fada='<img src="cards/fada.png" style="position:absolute;left:52px;top:880px;width:218px;transform:rotate(-4deg)">' if ex else ''
-    ty,tl,tw,tf=(985,284,236,50) if ex else (1070,108,340,66); bh,nf=(196,136) if ex else (320,210)
+    fada=('<img src="cards/%s.png" style="position:absolute;left:52px;top:880px;width:218px;transform:rotate(-4deg)">'%ex[0] if len(ex)==1 else ''.join(f'<img src="cards/{k}.png" style="position:absolute;left:{44+i*78}px;top:{886+i*10}px;width:176px;transform:rotate({-7+i*11}deg)">' for i,k in enumerate(ex))) if ex else ''
+    ty,tl,tw,tf=(985,284,236,50 if len(tag)<11 else 45) if ex else (1070,108,340,66); bh,nf=(196,136) if ex else (320,210)
     return '''(() => { EP.cams.duo = {s:1,cx:540,cy:675,tx:540,ty:1515}; render(%s); render(%s);
  for (const i of ['sub','bug','cred']) { const e=document.getElementById(i); if(e) e.style.display='none'; }
  const c=document.getElementById('cartazes'), x=556,y=620,w=486,k=w/920;
@@ -22,7 +22,7 @@ def js(n):
  <div style="${B}${G}left:%dpx;top:%dpx;width:%dpx;height:92px;line-height:98px;font-size:%dpx;letter-spacing:2px">%s</div>
  <div style="${B}${G}left:330px;top:1560px;width:420px;height:88px;line-height:94px;font-size:66px;letter-spacing:4px;background:rgba(20,18,16,.92);color:#F2EBDA">MANA &amp; BURN</div>
  <div style="position:absolute;left:0;right:0;top:1656px;text-align:center;font:700 26px Geist;letter-spacing:5px;color:#fff;text-shadow:0 1px 4px #000">BINDER ORIGINALS</div>
- <div style="position:absolute;left:40px;right:40px;top:1850px;text-align:center;font:500 20px Geist;color:#F5EEDC;text-shadow:0 1px 3px #000">%s © Wizards of the Coast. Conteúdo de fã não oficial.</div>`;
+ <div style="position:absolute;left:10px;right:10px;top:1850px;text-align:center;white-space:nowrap;font:500 18px Geist;color:#F5EEDC;text-shadow:0 1px 3px #000">%s © Wizards of the Coast. Conteúdo de fã não oficial.</div>`;
  document.getElementById('stage').appendChild(st); if(c) c.style.display='none'; })()''' % (T[n],T[n]+.05,fs[0],L[0],fs[1],c,L[1],au,img,bh,nf,int(nf*1.02) if ex else 236,num,rot,fada,tl,ty,tw,tf,tag,CRED[n])
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome')

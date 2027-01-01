@@ -32,7 +32,7 @@ const bate_ = (u, d = .26, a = .16) => u >= 0 && u < d ? 1 + a * Math.sin(Math.P
 const caixa = (ls, x, y, w, s, lh = 1.12) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;padding:20px 0 24px;border-radius:18px;font-size:${s}px;line-height:${lh};${cx}background:rgba(58,58,62,.95)">${ls.join('<br>')}</div>`;
 const FUNDO = `<div style="${D}background:radial-gradient(ellipse 900px 1000px at 50% 44%,rgba(150,100,215,.36) 0,rgba(60,30,110,.24) 60%,rgba(5,10,16,0) 100%)"></div>`;
 """
-CAMSALA="const CAMS = { duo: { s: 1, cx: 540, cy: 675, tx: 540, ty: 1230 }, perto: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1090 } };"
+CAMSALA="const CAMS = { duo: { s: 1, cx: 540, cy: 675, tx: 540, ty: 1230 }, perto: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1185 } };"
 def pose_sala(p): return {'M':['rest','finger','other','cam','normal','x'],'B':['shrug','rest','cam','other','up','flat'],'B!':['arms_up','rest','cam','other','up','flat'],'BC':['shrug','rest','cam','cam','up','flat'],'MC':['rest','finger','cam','cam','up','flat']}[p.split('/')[0]]+[p.split('/')[1]]
 def kit(E,vozes=False):
     n=E['n']; K=H/f'x{n}/kit'

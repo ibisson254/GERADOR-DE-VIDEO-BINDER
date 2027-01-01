@@ -199,5 +199,46 @@ news=['Aluguel vence todo turno','Fada nova chega na manutenção','Vida desce, 
 sons=[[0,0,-.12,"thump",1.2],[0,"vida.",0,"thump",1],[0,"Uma",0,"pop",1],[0,"Todo",0,"pop",.9],[1,0,.05,"flick",.8],[1,"aluguel",0,"pop",.9],[1,"vida?",-.1,"thump",1],[2,0,.02,"flick",.9],[2,"Na",-.05,"flick",.8],[2,"perde",.1,"thump",1.1],[2,"entra",0,"shuffle",1],[2,"entra",.4,"pop",1],[2,"voar.",0,"pop",.9],[3,0,.05,"pop",.8],[3,0,.35,"pop",.8],[3,0,.65,"pop",.8],[3,0,.95,"pop",.8],[3,"são",.1,"thump",1.2],[3,"minha",0,"shuffle",1.1],[3,"minha",.45,"thump",1],[4,0,.03,"flick",.9],[4,"guarda",0,"pop",.8],[4,"BINDER",0,"pop",.8]],
 fecho='',capa2=('bitter',['1 DE VIDA.','1 FADA.'],'preto','−1','VIDA','TODO TURNO',('fada',)))
 E[75]['capa2']=('coffers',['PAGOU 2.','RECEBEU 8.'],'preto','+6','MANAS PRETAS','TERRENO',())
+E[78]=dict(n=78,pasta='ep78_10_permanentes_10_de_vida',titulo='10 permanentes. 10 de vida. A mesa toda.',sala=True,cta_sala=True,tv_img='cards/citadel.png',tempo={'B':1.12,'M':1.12},gap=[0,.1,.14,.16,.2],cartas={'citadel':'preto','zumbi':'preto','servo':'preto','liliana':'preto'},falas=[
+("M","[deadpan]","*10* permanentes. *10 de vida*. A mesa toda.",'M/duo'),
+("B","[suspicious]","Dez? Tu vais sacrificar *dez coisas*?",'B/perto'),
+("M","[deadpan]","*Bolas's Citadel*. Vira, sacrifica *dez permanentes* que não sejam terrenos: *cada oponente* perde *10 de vida*.",'M/duo'),
+("B","[shocked]","E o *resto do texto*? Jogar do topo *pagando vida*?",'B/duo'),
+("M","[calm]","Escaneia a tua *Bolas's Citadel* e guarda ela na *tua coleção* no BINDER Vision.",'MC/duo')],
+js=r"""
+const PK = ['zumbi', 'servo', 'zumbi', 'servo', 'zumbi', 'servo', 'zumbi', 'servo', 'zumbi', 'servo'], VM = '#FF7A6E';
+const px = i => 118 + (i % 5) * 152, py = (i, a, b) => i < 5 ? a : b;
+const ficha = (i, x, y, w, r = 0, s = 1) => G(x, y, r, s, carta(PK[i], x - w / 2, y - w * .699, w, 'filter:drop-shadow(0 8px 10px rgba(0,0,0,.55));'));
+const lin = (a, b, y, cor, s = 1) => G(300, y + 100, 0, s, `<div style="position:absolute;left:44px;top:${y}px;width:512px;height:204px;border-radius:18px;${cx}background:rgba(58,58,62,.95)"><div style="font-size:132px;line-height:132px;letter-spacing:-3px;color:${cor}">${a}</div><div style="font-size:54px;line-height:56px">${b}</div></div>`);
+// 0 · carta e a conta inteira no quadro 0
+const t0 = em(0, 'de') - .35, t0b = em(0, 'A');
+const F0 = SALA(0, null, null, (t, j) => CD('citadel', t, j, { s: 1 + .015 * t }) + lin('10', 'PERMANENTES', 334, '#fff', bate_(t, .35, .1)) + lin('−10', 'DE VIDA', 556, VM, bate_(t - t0, .35, .14)) + (t < t0b ? '' : surge(t - t0b, 300, 830, caixa(['A MESA TODA'], 44, 778, 512, 62))));
+// 1 · as dez entram uma a uma
+const t1 = em(1, 'coisas?');
+const F1 = SALA(1, null, null, (t) => { const d = (t1 - L_[1].start) / 10, n = Math.max(1, Math.min(10, Math.floor((t - .04) / d) + 1)), v = t - .04 - (n - 1) * d; return caixa(['CONTA COMIGO'], 44, 322, 992, 74) + PK.map((_, i) => { const u = t - .04 - i * d; if (u < 0) return ''; const e = ease_(cl(u / .2)); return ficha(i, px(i), py(i, 560, 774) - 90 * (1 - e) + 4 * w_(t, .9, i / 8), 142, 2 * w_(t, 1.3, i / 6), .6 + .4 * e); }).join('')
+  + G(926, 664, 0, bate_(v, .18, n > 9 ? .2 : .08), `<div style="position:absolute;left:816px;top:534px;width:222px;height:262px;border-radius:18px;${cx}background:rgba(58,58,62,.95);color:${n > 9 ? VD : '#fff'}"><div style="font-size:150px;line-height:180px;letter-spacing:-4px">${n}</div><div style="font-size:27px;line-height:46px">PERMANENTES</div></div>`); });
+// 2 · nome · vira e sacrifica as dez · os três oponentes descem juntos
+const t2 = em(2, 'Vira,') - .08, t2s = em(2, 'sacrifica'), t2n = em(2, 'não') - .05, t2e = em(2, 'cada') - .05, t2p = em(2, 'perde');
+const F2 = SALA(2, null, t2, (t, j) => CD('citadel', t, j, { s: 1 + .03 * t }) + surge(t - .05, 300, 520, caixa(["BOLAS'S", 'CITADEL'], 44, 400, 512, 100)))
+  + SALA(2, t2, t2e, (t, j) => { const T = t + t2, q = ease_(cl((t - .1) / .3)), d = (t2e - t2s - .45) / 10, k = Math.max(0, Math.min(10, Math.floor((T - t2s) / d) + 1)), v = T - t2s - (k - 1) * d;
+    return rec('citadel', 40, 326, 1000, [56, 872, 632, 74], T > t2s ? [[104, 873, 494, 38]] : [[58, 873, 46, 38]]) + PK.map((_, i) => { const u = T - t2s - i * d, e = ease_(cl(u / .3)), x0 = [96, 206, 316, 780, 900][i % 5], y0 = py(i, 575, 765); return e >= 1 ? '' : ficha(i, mix(x0, 540, e), mix(y0, 690, e) + 4 * w_(t, .9, i / 8), 104, 220 * e, 1 - .85 * e); }).join('')
+      + G(540, 690, 90 * q, 1 + .03 * (k ? bate_(v, .16, 1) - 1 : 0), aura(430, 536, 220, j) + carta('citadel', 430, 536, 220))
+      + (k ? G(540, 890, 0, bate_(v, .16, .08), cxa('SACRIFICOU ' + k, 300, 850, 480, 92, 58)) : cxa('VIRA', 400, 850, 280, 92, 64)) + (T > t2n ? surge(T - t2n, 540, 500, cxa('TERRENO NÃO CONTA', 250, 462, 580, 64, 42)) : ''); })
+  + SALA(2, t2e, null, (t) => { const T = t + t2e, u = cl((T - t2p) / .8), n = 40 - Math.round(10 * ease_(u)), b = bate_(T - t2p - .8, .35, .14); return surge(t, 540, 390, cxa(`CADA OPONENTE <span style="color:${VM}">−10</span>`, 44, 326, 992, 130, 82)) + [0, 1, 2].map(i => pop_(t - .1 - i * .12, 198 + i * 342, 610, G(198 + i * 342, 610, 0, b, `<div style="position:absolute;left:${50 + i * 342}px;top:482px;width:296px;height:262px;border-radius:18px;${cx}background:rgba(58,58,62,.95)"><div style="font-size:158px;line-height:184px;letter-spacing:-4px;color:${T > t2p ? VM : '#fff'}">${n}</div><div style="font-size:34px;line-height:44px">OPONENTE ${i + 1}</div></div>`))).join('') + pop_(t - .3, 540, 820, rec('citadel', 250, 782, 580, [56, 904, 336, 42], [])); });
+// 3 · o resto do texto · o topo vira · paga vida igual ao valor de mana
+const t3 = em(3, 'Jogar') - .1, t3t = em(3, 'topo'), t3p = em(3, 'pagando') - .05;
+const F3 = SALA(3, null, t3, (t, j) => CD('citadel', t, j, { s: 1 + .03 * t }) + surge(t - .05, 300, 520, caixa(['E O RESTO', 'DO TEXTO?'], 44, 400, 512, 84)))
+  + SALA(3, t3, null, (t, j) => { const T = t + t3, q = cl((T - t3t + .1) / .4), e = ease_(q), f = Math.cos(Math.PI * q), x = mix(175, 450, e), y = 748 - 40 * Math.sin(Math.PI * q);
+    return rec('citadel', 40, 326, 1000, [56, 732, 632, 132], T > t3p ? [[436, 767, 244, 36]] : [[60, 735, 600, 36]]) + [2, 1, 0].map(i => carta('verso_oficial', 65 - i * 7, 594 - i * 7, 220, 'filter:drop-shadow(0 6px 8px rgba(0,0,0,.5));')).join('')
+      + G(x, y, 0, 1, `<div style="${D}transform-origin:${x}px ${y}px;transform:scaleX(${Math.max(.03, Math.abs(f)).toFixed(3)})">${f < 0 ? aura(x - 110, y - 154, 220, j) + carta('liliana', x - 110, y - 154, 220) : carta('verso_oficial', x - 110, y - 154, 220)}</div>`)
+      + (T > t3p ? surge(T - t3p, 816, 690, lin2()) : pop_(t - .1, 816, 700, caixa(['DO TOPO'], 600, 640, 436, 82))); });
+function lin2() { return `<div style="position:absolute;left:600px;top:560px;width:436px;height:340px;border-radius:18px;${cx}background:rgba(58,58,62,.95)"><div style="font-size:42px;line-height:70px">VALOR DE MANA 6</div><div style="font-size:150px;line-height:168px;letter-spacing:-4px;color:${VM}">−6</div><div style="font-size:54px;line-height:70px">DE VIDA</div></div>`; }
+// 4 · a chamada na sala, com a carta inteira
+const t4 = em(4, 'guarda') - .05, t4b = em(4, 'BINDER') - .05;
+const F4 = SALA(4, null, null, (t, j) => { const T = t + L_[4].start; return CD('citadel', t, j, { s: 1 + .008 * t }) + (T < t4 ? surge(t - .05, 300, 500, caixa(['ESCANEIA', 'A TUA'], 44, 400, 512, 98)) : T < t4b ? surge(T - t4, 300, 500, caixa(['GUARDA', 'NA TUA', 'COLEÇÃO'], 44, 370, 512, 100)) : surge(T - t4b, 300, 500, caixa(['BINDER', 'VISION'], 44, 400, 512, 118))); });
+""",cred=[(0,'A ÚLTIMA LINHA',"Bolas's Citadel (War of the Spark), nº 79. Arte: Jonas De Ro.<br>"+WOTC),(1,'A ÚLTIMA LINHA','Fichas: Zombie, Simon Dominic. Servo, Victor Adame Minguez.<br>'+WOTC),(2,'A ÚLTIMA LINHA',"Bolas's Citadel: Jonas De Ro. Fichas: Simon Dominic, Victor Adame Minguez.<br>"+WOTC),(3,'A ÚLTIMA LINHA',"Bolas's Citadel: Jonas De Ro. Liliana, Dreadhorde General: Chris Rallis.<br>"+WOTC),(4,'A ÚLTIMA LINHA',"Bolas's Citadel (War of the Spark), nº 79. Arte: Jonas De Ro.<br>"+WOTC)],
+news=['Última linha muda a mesa','Dez fichas somem de uma vez','Topo do grimório cobra em vida','Três oponentes, uma conta'],
+sons=[[0,0,-.12,"thump",1.2],[0,"de",-.3,"thump",1],[0,"A",0,"pop",1],[1,0,.05,"pop",.7],[1,0,.35,"pop",.7],[1,0,.65,"pop",.7],[1,0,.95,"pop",.7],[1,0,1.25,"pop",.7],[1,"coisas?",0,"thump",1.1],[2,0,.02,"flick",.9],[2,"Vira,",0,"shuffle",1],[2,"sacrifica",0,"pop",.9],[2,"dez",0,"pop",.9],[2,"permanentes",0,"pop",.9],[2,"não",0,"pop",.8],[2,"cada",0,"flick",.9],[2,"perde",.1,"thump",1.2],[3,0,.03,"flick",.9],[3,"Jogar",0,"flick",.8],[3,"topo",0,"shuffle",1],[3,"pagando",0,"thump",1],[4,0,.03,"flick",.9],[4,"guarda",0,"pop",.8],[4,"BINDER",0,"pop",.8]],
+fecho='',capa2=('citadel',['10 PERMANENTES.','−10 DE VIDA.'],'preto','−10','CADA OPONENTE','A MESA TODA',('zumbi','servo')))
 if __name__=='__main__':
     for n in map(int,sys.argv[1:] or E): previa(E[n])

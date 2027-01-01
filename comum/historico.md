@@ -297,3 +297,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 01/01/2027 · MB-VIT12 «Afinal, o que é cEDH?»: prévia sem voz de 34,27 s, capa e textos; pauta e voz à espera do fundador. 0 créditos.
 - 01/01/2027 · MB-VIT12 «Afinal, o que é cEDH?»: pauta liberada e vídeo final com a VOZ IBISSON, 31,50 s, 419 créditos. Nada publicado no Instagram.
 - 01/01/2027 · MB-VIT11 «Magic sem mistério: o que são Brackets?» (Mana & Burn · Vitrine), vídeo final com a VOZ IBISSON (33,20 s, 481 créditos), PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.
+- 01/01/2027 · Corrida diária das 16:00: MB-EP78 (Bolas's Citadel, slot 21/01/2027), entregue para revisão no Drive. Nada publicado.
