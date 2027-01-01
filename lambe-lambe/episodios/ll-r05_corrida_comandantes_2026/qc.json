@@ -1,0 +1,55 @@
+{
+  "video": "LL-R05_corrida-comandantes-2026_v1.mp4",
+  "frente": "lambe",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 36.466667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 36.466667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 36.466,
+    "mb": 11.5
+  },
+  "duracao_sem_fecho": 32.6,
+  "lufs": -24.5,
+  "pico_dbtp": -7.0,
+  "alvo_audio": {
+    "lufs": null,
+    "pico_max": -6.0,
+    "som_obrigatorio": null
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      34.13,
+      34.6
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 1.89,
+    "inicio_s": 32.6
+  },
+  "cortes_s": [
+    32.6
+  ],
+  "quadros_na_folha": 36,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

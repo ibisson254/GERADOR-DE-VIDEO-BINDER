@@ -1,0 +1,63 @@
+{
+ "y_shtola_night_s_blessed_7.png": {
+  "name": "Y'shtola, Night's Blessed",
+  "set": "FIC",
+  "setname": "Final Fantasy Commander",
+  "num": "7",
+  "ano": "2025",
+  "artist": "Magali Villeneuve",
+  "illustration_id": "83bcb7a9-911d-4002-85d9-02e8a692fa3f",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "ffxiv",
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/fic/7/yshtola-nights-blessed?utm_source=api",
+  "oracle": "Vigilance\nAt the beginning of each end step, if a player lost 4 or more life this turn, you draw a card.\nWhenever you cast a noncreature spell with mana value 3 or greater, Y'shtola deals 2 damage to each opponent and you gain 2 life.",
+  "cost": "{1}{W}{U}{B}"
+ },
+ "maralen_fae_ascendant_233.png": {
+  "name": "Maralen, Fae Ascendant",
+  "set": "ECL",
+  "setname": "Lorwyn Eclipsed",
+  "num": "233",
+  "ano": "2026",
+  "artist": "Steve Prescott",
+  "illustration_id": "e3436948-40ea-4efe-94ac-fba8733cc184",
+  "fe": [
+   "legendary"
+  ],
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/ecl/233/maralen-fae-ascendant?utm_source=api",
+  "oracle": "Flying\nWhenever Maralen or another Elf or Faerie you control enters, exile the top two cards of target opponent's library.\nOnce each turn, you may cast a spell with mana value less than or equal to the number of Elves and Faeries you control from among cards exiled with Maralen this turn without paying its mana cost.",
+  "cost": "{2}{B}{G}{U}"
+ },
+ "ashling_the_limitless_1.png": {
+  "name": "Ashling, the Limitless",
+  "set": "ECC",
+  "setname": "Lorwyn Eclipsed Commander",
+  "num": "1",
+  "ano": "2026",
+  "artist": "Kai Carpenter",
+  "illustration_id": "0c118fdb-5431-4dce-bff5-6a704c9ef009",
+  "fe": [
+   "legendary",
+   "inverted"
+  ],
+  "full_art": false,
+  "border": "borderless",
+  "textless": false,
+  "promo": null,
+  "uri": "https://scryfall.com/card/ecc/1/ashling-the-limitless?utm_source=api",
+  "oracle": "Elemental permanent spells you cast from your hand gain evoke {4} as you cast them. (If you cast a spell for its evoke cost, it's sacrificed when it enters.)\nWhenever you sacrifice a nontoken Elemental, create a token that's a copy of it. The token gains haste until end of turn. At the beginning of your next end step, sacrifice it unless you pay {W}{U}{B}{R}{G}.",
+  "cost": "{2}{R}"
+ }
+}
