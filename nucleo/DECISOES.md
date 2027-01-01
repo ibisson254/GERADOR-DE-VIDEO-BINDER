@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 01/01/2027 (14:09 UTC) · MB-VIT12: pauta do cEDH liberada e voz autorizada
+- **Fundador:** respondeu «Pode colocar a voz» ao cartão «Liberar o vídeo do cEDH e gerar a voz (até 419 créditos)?», cuja opção recomendada era «Liberar e gerar a voz». O pedido (01/01/2027 13:48 UTC) já trazia o tema e o ID.
+- **O quê:** só no MB-VIT12, libera o tema cEDH, que o `memoria.py` bloqueia pelo MC-EP09, pelo MC-EP11, pelo MB-EP09 e pelo MB-VIT11, e autoriza uma geração com a VOZ IBISSON (419 créditos).
+- **Porquê:** os do TUBO analisam torneios; este explica o conceito a iniciantes.
+- **Impacto:** só o MB-VIT12. A versão exata continua por aprovar antes de publicar.
+
 ## 31/12/2026 (21:28 UTC) · LL-R04: «Comandante de 2027» liberado com correções
 - **Fundador:** escolheu «Liberar com as correções» no cartão «Liberar o 'Comandante de 2027', repetindo a Y'shtola do MB-EP40?».
 - **O quê:** só no LL-R04, libera a Y'shtola, que o `memoria.py` bloqueia por já estar no MB-EP40, e o pool corrigido (top 18 do EDHREC em 2026, com Teval e Ms. Bumbleflower no lugar de High Perfect Morcant e Doctor Doom).

@@ -295,3 +295,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 31/12/2026 · LL-R04 v3: só a roleta, 6,00 s, loop sem emenda, sem marca e sem som (pedidos do fundador às 21:45 e 21:46 UTC); 0 créditos. Substitui a v2.
 - 01/01/2027 · MB-EP77 «Atacou com 3. Entraram mais 3.» (Winota, contrato do fundador): vídeo final v1 de 28,9 s, 306 créditos, entregue para revisão sem a cena do scanner. Nada publicado.
 - 01/01/2027 · MB-VIT12 «Afinal, o que é cEDH?»: prévia sem voz de 34,27 s, capa e textos; pauta e voz à espera do fundador. 0 créditos.
+- 01/01/2027 · MB-VIT12 «Afinal, o que é cEDH?»: pauta liberada e vídeo final com a VOZ IBISSON, 31,50 s, 419 créditos. Nada publicado no Instagram.

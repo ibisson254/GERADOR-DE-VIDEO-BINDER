@@ -1,22 +1,22 @@
 {
-  "video": "PREVIA_sem_voz_MB-VIT12.mp4",
+  "video": "ManaBurn_Vitrine12_O_Que_E_cEDH.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 34.266667,
+    "dur": 31.5,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 34.266667,
+    "vdur": 31.5,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 34.266,
-    "mb": 56.5
+    "adur": 31.5,
+    "mb": 52.7
   },
-  "duracao_sem_fecho": 34.27,
+  "duracao_sem_fecho": 31.5,
   "lufs": -14.0,
-  "pico_dbtp": -2.0,
+  "pico_dbtp": -2.5,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -31,18 +31,18 @@
     "inicio_s": null
   },
   "cortes_s": [
-    2.83,
+    3.1,
     7.87,
-    14.07,
-    18.6,
-    20.6,
-    21.97,
-    23.3,
-    25.27,
-    28.6,
-    30.57
+    12.5,
+    16.6,
+    18.5,
+    19.9,
+    21.07,
+    23.03,
+    26.0,
+    28.03
   ],
-  "quadros_na_folha": 34,
+  "quadros_na_folha": 32,
   "problemas": [],
   "zona_segura_aprox_px": {
     "topo": 220,

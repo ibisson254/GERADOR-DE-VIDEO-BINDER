@@ -6,7 +6,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**MB-VIT12 «Magic sem mistério: afinal, o que é cEDH?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:48 UTC)**: segundo de dois capítulos, com a identidade da MB-VIT11. Prévia sem voz 34,27 s, QC sem problemas, capa e textos em `/mnt/project-files/manaburn/vitrine/12-o-que-e-cedh/`. **Falta** o fundador liberar a pauta (a palavra cEDH bloqueia com o MC-EP09 e o MC-EP11) e autorizar a voz (até 419 créditos). Próximo ID livre: MB-VIT13. Ficha: `manaburn/vitrine/12-o-que-e-cedh/ficha.md`.
+**MB-VIT12 «Magic sem mistério: afinal, o que é cEDH?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:48 UTC)**: segundo de dois capítulos. Vídeo final com a VOZ IBISSON, 31,50 s (419 créditos), QC sem problemas, em `/mnt/project-files/manaburn/vitrine/12-o-que-e-cedh/`. Não publicado. **Falta** o fundador ouvir, aprovar a versão exata e publicar, depois do MB-VIT11. Próximo ID livre: MB-VIT13. Ficha: `manaburn/vitrine/12-o-que-e-cedh/ficha.md`.
 
 **MB-VIT11 «Magic sem mistério: o que são Brackets?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:47 UTC)**: primeiro de dois capítulos (o segundo é o cEDH, MB-VIT12). Prévia sem voz 34,40 s, QC sem problemas, capa e textos em `/mnt/project-files/manaburn/vitrine/11-o-que-sao-brackets/`. **Falta** o fundador liberar a pauta ao lado do MB-EP36 e autorizar a voz (~250 créditos). Ficha: `manaburn/vitrine/11-o-que-sao-brackets/ficha.md`.
 
