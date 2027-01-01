@@ -1,0 +1,47 @@
+--- a/manaburn/process.py
++++ b/manaburn/process.py
+@@ -76,6 +76,8 @@
+ t = 0.35; lines = []
+ for i, (who, seg, txt) in enumerate(order):
+     if i: t = lines[-1]['start'] + lines[-1]['dur'] + GAP[i]
++    if EPI.get('inicios'):                       # MB-EP77 (opcional): instante fixo de cada fala; nunca por cima da anterior
++        t = max(EPI['inicios'][i], lines[-1]['start'] + lines[-1]['dur'] + 0.08 if lines else 0)
+     dur = len(seg) / SR
+     hop = SR // 12; e = np.array([np.sqrt((seg[j:j + hop] ** 2).mean()) for j in range(0, len(seg) - hop // 2, hop)])
+     e = np.clip(e / (np.percentile(e, 90) + 1e-6), 0, 1)
+@@ -83,7 +85,7 @@
+     print(f'{i+1:2d} {who} {t:6.2f}s +{dur:4.2f}s  {txt}')
+ 
+ last = lines[-1]
+-T_SLAM = trilha.slam_time(MUSIC, last['start'])
++T_SLAM = last['start'] + last['dur'] + 0.25   # MB-ESP09: a última fala é na sala; a TV apaga logo a seguir
+ assert last['start'] + last['dur'] < T_SLAM - 0.05, 'o "Comenta aí" passou da pancada'
+ OUTRO = EPI.get('outro', {})
+ T_SCAN = round(T_SLAM + 0.44, 3) if OUTRO.get('scanner') else None   # bloco do scanner logo depois que a TV apaga
+@@ -132,7 +134,7 @@
+     voice[a:a + len(seg)] += seg[:max(0, n - a)]
+     print(f'   fala do fecho: {F0:.2f}–{F1:.2f}s  {FALA_FECHO[2]}'); assert F1 < T_SLAM + 0.52 + 3.60, 'a fala do fecho não cabe no scanner'
+ voice /= np.max(np.abs(voice)) + 1e-9; voice *= 0.85
+-m, mdesc = trilha.bed(MUSIC, last['start'], T_SLAM, T_END, SR)
++m, mdesc = trilha.bed(MUSIC, T_SLAM - 0.1, T_SLAM, T_END, SR)
+ tt = np.arange(n) / SR
+ MIX = EPI.get('mix')
+ REF = 0.42                                       # 0 dB da música = o volume da abertura
+--- a/manaburn/sfx.py
++++ b/manaburn/sfx.py
+@@ -106,3 +106,15 @@
+         put(0.0, thump(sr) * 1.2); put(0.02, pop(sr) * 0.8, 0.1)       # impacto no quadro 0
+         put(max(0, abertura - 0.02), zap(sr), -0.1)                  # a carta entra na TV
+     return out
++
++# ---------- MB-ESP09: tique-taque, sino e carta deslizando (sintetizados, sem amostras) ----------
++def tick(sr, f0=2300):
++    n = int(0.05 * sr); t = np.arange(n) / sr
++    return (np.sin(2 * np.pi * f0 * t) * np.exp(-t / 0.004) * .6 + np.sin(2 * np.pi * f0 * .37 * t) * np.exp(-t / 0.010) * .5 + _f(rng.standard_normal(n), 'band', [1500, 6000], sr) * np.exp(-t / 0.0015) * .5) * .3
++def tock(sr): return tick(sr, 1650)
++def bell(sr, dur=3.2):
++    """Uma badalada limpa: parciais de sino (hum, prima, terça menor, quinta, nominal) com quedas próprias."""
++    n = int(dur * sr); t = np.arange(n) / sr; f = 392.0
++    x = sum(a * np.sin(2 * np.pi * f * r * t + r) * np.exp(-t / d) for r, a, d in ((.5, .5, 1.5), (1, .8, 1.0), (1.19, .5, .8), (1.5, .3, .6), (2, .75, .55), (2.52, .22, .3), (3.01, .2, .22), (4.1, .12, .12)))
++    x += _f(rng.standard_normal(n), 'band', [1500, 5000], sr) * np.exp(-t / 0.006) * .25
++    return x * np.minimum(1, t / .002) * np.minimum(1, (dur - t) / .3) * .3

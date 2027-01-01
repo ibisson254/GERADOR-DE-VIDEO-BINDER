@@ -1,0 +1,65 @@
+{
+  "video": "final.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 28.9,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 28.9,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 28.899,
+    "mb": 10.5
+  },
+  "duracao_sem_fecho": 28.9,
+  "lufs": -14.1,
+  "pico_dbtp": -2.3,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": true,
+    "presente": false,
+    "diferenca_media": 33.66,
+    "inicio_s": 25.03
+  },
+  "cortes_s": [
+    0.2,
+    0.27,
+    2.0,
+    8.0,
+    11.0,
+    14.0,
+    18.0,
+    22.0,
+    25.0,
+    26.7,
+    26.73
+  ],
+  "quadros_na_folha": 29,
+  "problemas": [
+    [
+      "P0",
+      "fecho do scanner não encontrado no fim (diferença média 33.66)"
+    ]
+  ],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

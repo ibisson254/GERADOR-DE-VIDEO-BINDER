@@ -1,0 +1,105 @@
+{
+ "schema": 2,
+ "versao": "MB-EP77 · Atacou com 3. Entraram mais 3. (Winota, 01/01/2027)",
+ "chamada": "Atacou com 3. Entraram mais 3.",
+ "comeca": "B",
+ "fala_fecho": false,
+ "falas": [
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Atacou com *três*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Winota olha *seis*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Entrou um *Humano* atacando."
+  },
+  {
+   "quem": "M",
+   "tags": "[calm]",
+   "legenda": "De novo. Mais *seis*."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "De novo. Mais *seis*."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "Três ataques viraram *seis*."
+  },
+  {
+   "quem": "B",
+   "tags": "[indignant]",
+   "legenda": "E *ninguém* conjurou os três."
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Se* achar Humano nas seis."
+  },
+  {
+   "quem": "B",
+   "tags": "[excited]",
+   "legenda": "Escaneia a *Winota* no BINDER."
+  }
+ ],
+ "gap": [
+  0,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.06,
+  "M": 1.12
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -19,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ },
+ "inicios": [
+  0.2,
+  2,
+  5,
+  8,
+  11,
+  14,
+  18,
+  22,
+  25
+ ]
+}

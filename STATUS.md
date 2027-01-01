@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-EP77 «Atacou com 3. Entraram mais 3.» (Winota, Joiner of Forces; Mana & Burn Sofá, contrato do fundador 01/01/2027)**: vídeo final v1 com voz, 28,9 s (306 créditos), no Drive (`02_prontos-revisao/`) e em `/mnt/project-files/manaburn/ep77/`. Não publicado. **Falta** a gravação real do app a escanear a Winota (o vídeo acaba na logo), ouvir, aprovar a versão exata e publicar. Próximo ID livre: MB-EP78. Ficha: `manaburn/episodios/ep77_winota_atacou_3_entraram_3/ficha.md`.
+
 **LL-R04 «Pause. Seu comandante de 2027» (Lambe-lambe, roleta de pausa; roteiro do fundador 31/12/2026)**: vídeo v3 de 6 s, loop sem emenda, sem marca e sem som (pedido do fundador), 0 créditos, em `/mnt/project-files/lambe-lambe/ll-r04/`. **Falta** o fundador ver, aprovar a versão exata e publicar (alvo 02/01/2027, fora das 19:30 e das 21:15). A legenda promete dizer em março qual comandante mais saiu. Ficha: `lambe-lambe/episodios/ll-r04_comandante_2027/ficha.md`.
 
 **Corrida diária de 31/12/2026 (16:00)**: MB-EP76 «1 de vida. 1 fada. Todo turno.» (Bitterblossom, 20/01/2027 21:15, 24,0 s) e v2 do MB-EP75 (sala, capa e fecho refeitos) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-21.md` (Bolas's Citadel).
