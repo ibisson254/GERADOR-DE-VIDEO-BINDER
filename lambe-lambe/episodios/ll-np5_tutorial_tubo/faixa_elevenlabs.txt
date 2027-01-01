@@ -3,3 +3,13 @@ Antonio de Jesus (MK5tXPmT83J5SUlpUo4K), eleven_v4, UMA geração para os dois v
 
 NP5: Ler suas cartas. Achar as que faltam. Jogar na sua loja. / Explorar. Cartas de colecionadores e lojas. Procura uma? Toque em Quero. Suas mensagens ficam no balão, no topo.
 NP6: Campeonatos. Vitrine. Página da loja. / Sua loja está no ar. Aqui você vê inscritos, seguidores e quem está na loja agora.
+
+---
+v3 · VOZ IBISSON (substitui toda a voz acima no LL-NP5) · GERADA a 01/01/2027, 21:16 UTC
+«Ibisson» (oS20b1i76568OLHHI5St), eleven_v4, UMA geração, sem efeitos nem mudança de velocidade. 382 créditos, 25,36 s. Flow nym4UgBxbr4uBh31LBHW, geração TrwnO2K7J2B6zUpZqvpG. Marcas das falas: voz_marcas.json.
+
+Você sabe tudo o que tem na sua pasta de Médjic?
+No Báinder, você vê a sua coleção e quanto ela vale. Toda carta que você salva vem para cá.
+Falta alguma? Em Explorar, tem cartas de colecionadores e lojas. Toque em Quero. As mensagens ficam no balão.
+No perfil, ficam as suas vitórias.
+Agora é com você. Toque neste botão e aponte para uma carta. O app diz qual é e quanto vale.

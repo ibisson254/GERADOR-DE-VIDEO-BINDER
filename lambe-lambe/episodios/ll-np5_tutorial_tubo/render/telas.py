@@ -1,4 +1,4 @@
-"""Prints do app com avatares, nomes e dados de teste trocados. Uso: python3 -I telas.py <pasta dos prints> <pasta de saída> <quadro do TUBO 1080x1115>"""
+"""Prints do app com avatares, nomes e dados de teste trocados. Uso: python3 -I telas.py <pasta dos prints> <pasta de saída> <quadro do TUBO 1080x1115> <pasta dos rostos>"""
 import sys, glob
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
@@ -9,10 +9,9 @@ ab = lambda n: ImageOps.exif_transpose(Image.open(glob.glob(U + n + '-image.jpg'
 EXP, BIN, LIV, PER = ab('108bf534'), ab('681b2449'), ab('4b29c85e'), ab('e6d337d7')
 def disco(im, cx, cy, r, src):
     s = src.resize((2 * r, 2 * r), Image.LANCZOS); m = Image.new('L', (8 * r, 8 * r), 0); ImageDraw.Draw(m).ellipse((0, 0, 8 * r - 1, 8 * r - 1), fill=255); im.paste(s, (cx - r, cy - r), m.resize((2 * r, 2 * r), Image.LANCZOS))
-def pessoa(bg, fg):
-    a = Image.new('RGB', (480, 480), bg); d = ImageDraw.Draw(a); d.ellipse((160, 95, 320, 255), fill=fg); d.ellipse((75, 290, 405, 640), fill=fg); return a
 TUBO = Image.open(sys.argv[3]).convert('RGB').crop((215, 45, 875, 705))      # cabeça do TUBO na gravação do tutorial
-P = [pessoa((36, 84, 120), (150, 200, 230)), pessoa((96, 62, 120), (214, 180, 236)), pessoa((126, 82, 40), (240, 204, 150)), pessoa((28, 98, 80), (150, 224, 196))]
+_r = lambda n: Image.open(f'{sys.argv[4]}/{n}.png').convert('RGB')                # rostos de planinautas (recortes de arte oficial, ver fontes.md)
+P = [_r(n) for n in ('jace', 'liliana', 'chandra', 'ajani' if glob.glob(sys.argv[4] + '/ajani.png') else 'liliana')]   # sem o recorte do Ajani, repete a Liliana
 def loja(bg=(24, 40, 58), fg=(120, 200, 230)):
     a = Image.new('RGB', (480, 480), bg); d = ImageDraw.Draw(a); d.rectangle((140, 230, 340, 350), outline=fg, width=18); d.polygon([(120, 230), (150, 140), (330, 140), (360, 230)], fill=fg); d.rectangle((215, 275, 265, 350), fill=fg); return a
 def troca(im, box, xy, s, f, cor, anchor='lm', bg=None):

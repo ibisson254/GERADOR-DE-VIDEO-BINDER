@@ -1,22 +1,22 @@
 {
-  "video": "LL-NP5_Tutorial_Colecionador.mp4",
+  "video": "LL-NP5_Tutorial_Colecionador_v3.mp4",
   "frente": "lambe",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 48.1,
+    "dur": 30.2,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 48.1,
+    "vdur": 30.2,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 48.1,
-    "mb": 14.5
+    "adur": 30.2,
+    "mb": 9.0
   },
-  "duracao_sem_fecho": 44.23,
-  "lufs": -14.2,
-  "pico_dbtp": -2.3,
+  "duracao_sem_fecho": 26.33,
+  "lufs": -14.3,
+  "pico_dbtp": -2.2,
   "alvo_audio": {
     "lufs": null,
     "pico_max": -6.0,
@@ -25,30 +25,25 @@
   "silencios_s": [],
   "pretos_s": [
     [
-      45.77,
-      46.2
+      27.87,
+      28.3
     ]
   ],
   "fecho": {
     "exigido": true,
     "presente": true,
     "diferenca_media": 0.06,
-    "inicio_s": 44.23
+    "inicio_s": 26.33
   },
   "cortes_s": [
-    6.63,
-    9.43,
-    11.07,
-    14.47,
-    23.03,
-    37.13,
-    40.3
+    2.83,
+    13.3
   ],
-  "quadros_na_folha": 48,
+  "quadros_na_folha": 30,
   "problemas": [
     [
       "P1",
-      "pico verdadeiro -2.3 dBFS, máximo < -6.0"
+      "pico verdadeiro -2.2 dBFS, máximo < -6.0"
     ]
   ],
   "zona_segura_aprox_px": {

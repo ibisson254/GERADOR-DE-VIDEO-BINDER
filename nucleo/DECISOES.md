@@ -6,6 +6,11 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 - **Fundador (projeto claude.ai «Binder_original»):** «Coloque a voz», em resposta ao cartão que pedia para gerar a VOZ IBISSON (450 a 490 créditos).
 - **Aplicação:** uma geração, só para a MB-VIT13. A MB-VIT14 tem a sua própria autorização.
 
+## 01/01/2027 (21:06 UTC) · LL-NP5 v3: até 35 s, VOZ IBISSON e rostos de planinautas
+
+- **Fundador:** «Tire a parte 3 coisas e ler suas cartas e oque for necessário o vídeo tem que ter no máximo 35 segundos […] e a voz troca pela voz ibisson» (20:38); «No lugar dos avatares coloque planinaltas», «Só a rosto» (20:41–20:42); ordem de revisão entregue às 21:06.
+- **Âmbito:** a VOZ IBISSON vale só para o LL-NP5. A voz do TUBO nas outras peças não muda. A v2 não se publica.
+
 ## 01/01/2027 (20:19 UTC) · LL-NP5 v2: cada fala na sua tela, sem rostos nem nomes reais
 
 - **Fundador:** «cada fala dele deve mudar pra tela em questão desfoque ou coloque outros avatar no lugar dos avatares que estao aparecendo e nomes e onde aparece teste».
