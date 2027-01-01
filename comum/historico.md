@@ -301,3 +301,5 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 01/01/2027 · MB-VIT11 «Magic sem mistério: o que são Brackets?» (Mana & Burn · Vitrine), vídeo final com a VOZ IBISSON (33,20 s, 481 créditos), PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.
 - 01/01/2027 · Corrida diária das 16:00: MB-EP78 (Bolas's Citadel, slot 21/01/2027), entregue para revisão no Drive. Nada publicado.
 - 01/01/2027 · MB-VIT13 «Habilidade ativada»: prévia sem voz de 33,17 s, capa e textos; voz à espera do fundador. 0 créditos.
+- 01/01/2027 · MB-VIT14 «Magic sem mistério: habilidade desencadeada»: prévia sem voz de 34,33 s, capa e textos; voz à espera do fundador. 0 créditos.
+- 01/01/2027 · MB-VIT13 «Magic sem mistério: habilidade ativada»: vídeo final com a VOZ IBISSON, 30,87 s, 456 créditos, PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.

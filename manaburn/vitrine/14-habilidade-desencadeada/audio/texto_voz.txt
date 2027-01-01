@@ -1,0 +1,13 @@
+No episódio anterior, você escolhia ativar a habilidade. Mas essa aqui funciona diferente!
+
+Essa é a Soul Warden.
+
+Sempre que outra criatura entra no campo de batalha, a habilidade dispara.
+
+Você não paga um custo para ativar. O evento aconteceu, a habilidade disparou e vai para a pilha.
+
+Quando ela resolve, você ganha um ponto de vida.
+
+A diferença é simples: uma você ativa; a outra é desencadeada por um acontecimento.
+
+Agora você já consegue reconhecer as duas!

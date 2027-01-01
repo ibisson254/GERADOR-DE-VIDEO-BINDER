@@ -1,0 +1,10 @@
+Qual habilidade desencadeada você mais esquece na mesa?
+
+O que não coube no vídeo:
+1. "Outra criatura": a Soul Warden não dispara com a própria entrada. Mas, se ela entra junto com outras, dispara uma vez para cada uma das outras.
+2. Vale para a criatura de qualquer jogador, e fichas de criatura também contam.
+3. A habilidade vai para a pilha na próxima vez que um jogador receberia prioridade, e fica lá até resolver, ser anulada ou sair de outra forma.
+4. Há exceções: uma habilidade desencadeada de mana não usa a pilha.
+5. Nas impressões novas, o texto diz só "enters". É a mesma coisa que "enters the battlefield".
+
+Fonte: Regras Abrangentes de Magic, 06/11/2026 (113.3, 602, 603 e 605).

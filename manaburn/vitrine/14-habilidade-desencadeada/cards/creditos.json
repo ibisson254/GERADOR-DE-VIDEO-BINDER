@@ -1,0 +1,44 @@
+[
+ {
+  "ficheiro": "seer.png",
+  "nome": "Viscera Seer",
+  "set": "cmr",
+  "set_name": "Commander Legends",
+  "numero": "658",
+  "ano": "2020",
+  "artista": "John Stanko",
+  "tipo": "Creature — Vampire Wizard",
+  "oracle": "Sacrifice a creature: Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "legal_commander": "legal",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/cmr/658/viscera-seer"
+ },
+ {
+  "ficheiro": "warden.png",
+  "nome": "Soul Warden",
+  "set": "mm3",
+  "set_name": "Modern Masters 2017",
+  "numero": "24",
+  "ano": "2017",
+  "artista": "Randy Gallegos",
+  "tipo": "Creature — Human Cleric",
+  "oracle": "Whenever another creature enters, you gain 1 life.",
+  "legal_commander": "legal",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/mm3/24/soul-warden"
+ },
+ {
+  "ficheiro": "giganto.png",
+  "nome": "Gigantosaurus",
+  "set": "m19",
+  "set_name": "Core Set 2019",
+  "numero": "185",
+  "ano": "2018",
+  "artista": "Jonathan Kuo",
+  "tipo": "Creature — Dinosaur",
+  "oracle": "",
+  "legal_commander": "legal",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/m19/185/gigantosaurus"
+ }
+]

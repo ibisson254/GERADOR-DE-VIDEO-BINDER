@@ -6,7 +6,9 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**MB-VIT13 «Magic sem mistério: habilidade ativada» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 19:53 UTC)**: primeiro de dois capítulos (o segundo é o MB-VIT14). Prévia sem voz de 33,17 s, capa e textos em `/mnt/project-files/manaburn/vitrine/13-habilidade-ativada/`, 0 créditos. EM ANÁLISE. **Falta** o fundador autorizar a VOZ IBISSON (450 a 490 créditos), depois montar, medir, ouvir e aprovar. Ficha: `manaburn/vitrine/13-habilidade-ativada/ficha.md`.
+**MB-VIT13 «Magic sem mistério: habilidade ativada» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 19:53 UTC)**: primeiro de dois capítulos (o segundo é o MB-VIT14). Vídeo final de 30,87 s com a VOZ IBISSON (456 créditos, flow `3vJmXVCo9mv4nvWoKqZ5`; não gerar de novo), capa e textos em `/mnt/project-files/manaburn/vitrine/13-habilidade-ativada/`. PUBLICADO pela regra de 28/11; ainda não saiu no Instagram. **Falta** o fundador ouvir («Viscera Seer», «vidência»), aprovar e publicar, antes do MB-VIT14. Ficha: `manaburn/vitrine/13-habilidade-ativada/ficha.md`.
+
+**MB-VIT14 «Magic sem mistério: habilidade desencadeada» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 19:53 UTC)**: segundo de dois capítulos (o primeiro é o MB-VIT13, habilidade ativada). Prévia sem voz de 34,33 s, capa e textos em `/mnt/project-files/manaburn/vitrine/14-habilidade-desencadeada/`; 0 créditos. **Falta** o fundador ver a prévia e autorizar a VOZ IBISSON (467 créditos); depois, final, QC com voz e encerramento. Publicar só depois do MB-VIT13. Ficha: `manaburn/vitrine/14-habilidade-desencadeada/ficha.md`.
 
 **LL-NP5 e LL-NP6, tutoriais do TUBO no app (Lambe-lambe; pedido do fundador 01/01/2027 17:12)**: colecionador 50,4 s e loja 48,6 s, com as falas em falta (293 créditos) e a trilha, entregues na conversa. **Falta** ouvir, aprovar e publicar; o da loja depende de confirmar que as funções de loja podem ser anunciadas (`binder-vision/PRODUTO.md` §2). Fichas nas pastas `ll-np5_tutorial_tubo/` e `ll-np6_tutorial_loja/`.
 
