@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-VIT14 «Magic sem mistério: habilidade desencadeada» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 19:53 UTC)**: segundo de dois capítulos (o primeiro é o MB-VIT13, habilidade ativada). Prévia sem voz de 34,33 s, capa e textos em `/mnt/project-files/manaburn/vitrine/14-habilidade-desencadeada/`; 0 créditos. **Falta** o fundador ver a prévia e autorizar a VOZ IBISSON (467 créditos); depois, final, QC com voz e encerramento. Publicar só depois do MB-VIT13. Ficha: `manaburn/vitrine/14-habilidade-desencadeada/ficha.md`.
+
 **LL-NP5 e LL-NP6, tutoriais do TUBO no app (Lambe-lambe; pedido do fundador 01/01/2027 17:12)**: colecionador 50,4 s e loja 48,6 s, com as falas em falta (293 créditos) e a trilha, entregues na conversa. **Falta** ouvir, aprovar e publicar; o da loja depende de confirmar que as funções de loja podem ser anunciadas (`binder-vision/PRODUTO.md` §2). Fichas nas pastas `ll-np5_tutorial_tubo/` e `ll-np6_tutorial_loja/`.
 
 **LL-NP4 «Quanto vale essa mítica?» (Lambe-lambe, Na prática, com o TUBO; pedido do fundador 01/01/2027 16:21)**: Reel do app, v2 com voz e verso oficial na pilha, 23,9 s (266 créditos), entregue na conversa. **Falta** ouvir, aprovar a versão exata e publicar; melhorava com uma gravação nova do scanner. Ficha: `lambe-lambe/episodios/ll-np4_quanto_vale/ficha.md`.
