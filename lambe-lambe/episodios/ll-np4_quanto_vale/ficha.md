@@ -1,6 +1,6 @@
 # Ficha · LAMBE-LAMBE · LL-NP4 · «Quanto vale essa mítica?»
 
-**Vídeo final v1 com voz (01/01/2027), 23,87 s. Falta o fundador ouvir, aprovar a versão exata e publicar.** Variável em teste: o TUBO como apresentador de uma demonstração do app.
+**Vale a v2 (01/01/2027, 17:12 UTC: verso oficial de Magic na pilha, pedido do fundador), 23,87 s. Falta o fundador ouvir, aprovar a versão exata e publicar.** Variável em teste: o TUBO como apresentador de uma demonstração do app.
 
 ## Identificação
 - Frente: Lambe-lambe, série «Na prática» (LL-NP1 a NP3) · Reel 9:16 · demonstração do app (Pilar A) · público: colecionador do Brasil · métrica: toques no link e contas novas com a primeira carta.
@@ -27,7 +27,7 @@
 ## Material e limites
 - Telas do app: gravação do fundador de 01/01/2027 (tutorial do colecionador) e `comum/outro/scan/` (leitura real de 24/10/2026). O valor R$ 15,00 é o dessa data; o ecrã diz «VALOR DE MERCADO», a voz e a nota dizem «referência» (`PRODUTO.md`).
 - Os quadros do scanner com a carta já reconhecida foram abrandados para acompanhar a fala: o vídeo não prova a velocidade da leitura e nenhum texto a promete.
-- O círculo no Confirmar e a carta a entrar no ícone do Binder são animação nossa. A foto de perfil na barra do app está desfocada; os dados de teste ficaram fora do enquadramento. As cartas da pilha são genéricas.
+- O círculo no Confirmar e a carta a entrar no ícone do Binder são animação nossa. A foto de perfil na barra do app está desfocada; os dados de teste ficaram fora do enquadramento. A pilha usa o verso oficial (`verso_oficial.png`, https://cards.scryfall.io/back.png, © Wizards of the Coast).
 - A gravação da loja não foi usada (funções de loja congeladas).
 - TUBO: o do app, sem redesenho; o LED segue a voz nova. Música: `oraculo/musica/tubo_tema.mp3` a partir de 4,6 s, ducking de 20 dB. Easter egg: 0.
 - Voz: Antonio de Jesus, eleven_v4, atempo 1,10, uma geração, 266 créditos (`faixa_elevenlabs.txt`).

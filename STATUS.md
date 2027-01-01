@@ -6,7 +6,9 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**LL-NP4 «Quanto vale essa mítica?» (Lambe-lambe, Na prática, com o TUBO; pedido do fundador 01/01/2027 16:21)**: Reel do app, v1 com voz, 23,9 s (266 créditos), entregue na conversa. **Falta** ouvir, aprovar a versão exata e publicar; melhorava com uma gravação nova do scanner. Ficha: `lambe-lambe/episodios/ll-np4_quanto_vale/ficha.md`.
+**LL-NP5 e LL-NP6, tutoriais do TUBO no app (Lambe-lambe; pedido do fundador 01/01/2027 17:12)**: colecionador 50,4 s e loja 48,6 s, com as falas em falta (293 créditos) e a trilha, entregues na conversa. **Falta** ouvir, aprovar e publicar; o da loja depende de confirmar que as funções de loja podem ser anunciadas (`binder-vision/PRODUTO.md` §2). Fichas nas pastas `ll-np5_tutorial_tubo/` e `ll-np6_tutorial_loja/`.
+
+**LL-NP4 «Quanto vale essa mítica?» (Lambe-lambe, Na prática, com o TUBO; pedido do fundador 01/01/2027 16:21)**: Reel do app, v2 com voz e verso oficial na pilha, 23,9 s (266 créditos), entregue na conversa. **Falta** ouvir, aprovar a versão exata e publicar; melhorava com uma gravação nova do scanner. Ficha: `lambe-lambe/episodios/ll-np4_quanto_vale/ficha.md`.
 
 **Corrida diária de 01/01/2027 (16:00)**: MB-EP78 «10 permanentes. 10 de vida. A mesa toda.» (Bolas's Citadel, 21/01/2027 21:15, 23,8 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-22.md` (Parallel Lives).
 

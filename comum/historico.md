@@ -294,6 +294,7 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 31/12/2026 · LL-R04 v2: roleta a 0,1 s por carta, embaralhada (pedido do fundador às 21:39 UTC); 14,40 s, 0 créditos. Substitui a v1.
 - 31/12/2026 · LL-R04 v3: só a roleta, 6,00 s, loop sem emenda, sem marca e sem som (pedidos do fundador às 21:45 e 21:46 UTC); 0 créditos. Substitui a v2.
 - 01/01/2027 · LL-NP4 «Quanto vale essa mítica?» (Reel do app com o TUBO, a partir das gravações do tutorial enviadas pelo fundador): v1 de 23,87 s com voz, 266 créditos, entregue para revisão. Nada publicado.
+- 01/01/2027 · LL-NP4 v2 (verso oficial na pilha), LL-NP5 (50,37 s) e LL-NP6 (48,57 s), tutoriais do app com as falas em falta; 293 créditos, entregues para revisão. Nada publicado.
 - 01/01/2027 · MB-EP77 «Atacou com 3. Entraram mais 3.» (Winota, contrato do fundador): vídeo final v1 de 28,9 s, 306 créditos, entregue para revisão sem a cena do scanner. Nada publicado.
 - 01/01/2027 · MB-VIT12 «Afinal, o que é cEDH?»: prévia sem voz de 34,27 s, capa e textos; pauta e voz à espera do fundador. 0 créditos.
 - 01/01/2027 · MB-VIT12 «Afinal, o que é cEDH?»: pauta liberada e vídeo final com a VOZ IBISSON, 31,50 s, 419 créditos. Nada publicado no Instagram.

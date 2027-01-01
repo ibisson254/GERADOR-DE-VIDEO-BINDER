@@ -24,6 +24,7 @@ B = [ld(f'{W_}f/b/{i:03d}.jpg') for i in range(1, len(os.listdir(W_ + 'f/b')) + 
 G = [ld(f'{W_}f/g/{i:03d}.jpg') for i in range(1, len(os.listdir(W_ + 'f/g')) + 1)]
 S = [ld(f'{R}comum/outro/scan/{i:03d}.jpg').crop((178, 152, 902, 1588)) for i in range(45)]
 CARD = Image.open(E + 'iron_man_armor_248.png').convert('RGBA')
+VERSO = Image.open(E + 'verso_oficial.png').convert('RGBA')
 
 # ---------- voz
 with wave.open(W_ + 'voz110.wav') as w: VZ = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
@@ -90,12 +91,11 @@ def pilha(im, t, t0):
     for i in range(16):
         k = eo((t - t0 - i * .045) / .28)
         if k <= 0: continue
-        rng = np.random.default_rng(i + 5); w, hh = 400, 556; c = Image.new('RGBA', (w * 2, hh * 2), 0); d = ImageDraw.Draw(c)
-        d.rounded_rectangle((4, 4, w * 2 - 5, hh * 2 - 5), 44, fill=(24, 32, 44, 255), outline=(120, 138, 158, 255), width=5); d.rounded_rectangle((50, 50, w * 2 - 51, hh * 2 - 51), 30, outline=(58, 74, 94, 255), width=5)
+        rng = np.random.default_rng(i + 5); w, hh = 400, 558; c = VERSO                                      # verso oficial (Scryfall)
         c = c.resize((w, hh), Image.LANCZOS).rotate(rng.uniform(-13, 13), Image.BICUBIC, expand=True)
         cx, cy = 540 + rng.uniform(-70, 70) + (1 - k) * 900 * (-1) ** i, 800 - i * 5; im.paste(c.convert('RGB'), (int(cx - c.width / 2), int(cy - c.height / 2)), c.getchannel('A'))
     k = eo((t - t0 - .85) / .2)
-    if k > 0: ImageDraw.Draw(im).text((540, 735), 'R$ ?', font=F('ExtraBold', int(170 * (.7 + .3 * k))), fill=WHITE, anchor='mm', stroke_width=10, stroke_fill=(10, 16, 24))
+    if k > 0: ImageDraw.Draw(im).text((540, 735), 'R$ ?', font=F('ExtraBold', int(170 * (.7 + .3 * k))), fill=WHITE, anchor='mm', stroke_width=16, stroke_fill=(10, 16, 24))
 
 def cena(t):
     im = Image.new('RGB', (W, H), BG)

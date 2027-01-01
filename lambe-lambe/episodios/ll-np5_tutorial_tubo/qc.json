@@ -1,0 +1,58 @@
+{
+  "video": "LL-NP5_Tutorial_Colecionador.mp4",
+  "frente": "lambe",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 50.366667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 50.366667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 50.366,
+    "mb": 6.7
+  },
+  "duracao_sem_fecho": 46.5,
+  "lufs": -14.3,
+  "pico_dbtp": -2.0,
+  "alvo_audio": {
+    "lufs": null,
+    "pico_max": -6.0,
+    "som_obrigatorio": null
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      48.03,
+      48.47
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.06,
+    "inicio_s": 46.5
+  },
+  "cortes_s": [],
+  "quadros_na_folha": 50,
+  "problemas": [
+    [
+      "P1",
+      "pico verdadeiro -2.0 dBFS, máximo < -6.0"
+    ]
+  ],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

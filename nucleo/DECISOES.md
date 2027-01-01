@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 01/01/2027 (17:12 UTC) · LL-NP5 e LL-NP6: tutoriais do app montados como gravados; verso oficial no LL-NP4
+
+- **Fundador:** «Era só o tutorial que te enviei montar com a voz que estava faltando e música de fundo. esse que você fez agora coloque o fundo oficial das cartas».
+- **O quê:** os dois tutoriais (colecionador e loja) montados com as falas em falta e a trilha do TUBO; libera a pauta dos dois. No LL-NP4, a pilha passa a usar o verso oficial (`https://cards.scryfall.io/back.png`), como no MB-EP49 v3.
+- **Não muda:** `PRODUTO.md` §2. O LL-NP6 mostra funções de loja e só se publica com confirmação do fundador.
+
 ## 01/01/2027 (16:47 UTC) · LL-NP4: Reel do app com o TUBO liberado e voz autorizada
 
 - **O quê:** o fundador enviou duas gravações do tutorial do TUBO no app e pediu um Reel de divulgação. Perante as opções A (colecionador, «Quanto vale essa carta?»), B (tour) e C (loja), respondeu: «Escolha a melhores opções para melhor experiência do seguidores pode colocar a voz a escanear a carta agora não». Claude escolheu a A.
