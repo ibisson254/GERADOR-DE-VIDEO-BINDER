@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 01/01/2027 (14:10 UTC) · MB-VIT11: pauta dos Brackets e voz liberadas
+- **Fundador (projeto claude.ai «Binder_original»):** «Coloque a voz», em resposta ao cartão que pedia para liberar a pauta ao lado do MB-EP36 e gerar a VOZ IBISSON.
+- **Porquê:** `memoria.py pauta` bloqueava o tema pelo MB-EP36 (Brackets, não publicado). O MB-EP36 fala da mudança de 14/12 e do que conferir no deck; a MB-VIT11 explica do zero o que são.
+- **Aplicação:** só a MB-VIT11. A regra da pauta não muda e a MB-VIT12 tem a sua própria liberação.
+
 ## 01/01/2027 (14:09 UTC) · MB-VIT12: pauta do cEDH liberada e voz autorizada
 - **Fundador:** respondeu «Pode colocar a voz» ao cartão «Liberar o vídeo do cEDH e gerar a voz (até 419 créditos)?», cuja opção recomendada era «Liberar e gerar a voz». O pedido (01/01/2027 13:48 UTC) já trazia o tema e o ID.
 - **O quê:** só no MB-VIT12, libera o tema cEDH, que o `memoria.py` bloqueia pelo MC-EP09, pelo MC-EP11, pelo MB-EP09 e pelo MB-VIT11, e autoriza uma geração com a VOZ IBISSON (419 créditos).

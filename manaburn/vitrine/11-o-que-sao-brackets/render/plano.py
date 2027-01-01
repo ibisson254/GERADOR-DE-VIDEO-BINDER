@@ -14,7 +14,7 @@ L = [("F1", "Brackets *não* são uma *nota:* são um *guia* para *combinar* o t
      ("F4c", "*Clash* traz mais *interação;*", 0.07, 0),
      ("F4d", "*High-Power* é mais *explosivo;*", 0.07, 0),
      ("F4e", "e *Unlimited* não tem *restrições* *adicionais* de *construção.*", 0.07, 0),
-     ("F5", "Mas *atenção:* *nem* *todo* deck do *Bracket* *5* é *cEDH!*", 0.22, 0)]
+     ("F5", "Mas *atenção:* *nem* *todo* deck do *Bracket* *5* é *cEDH!*", 0.32, 0)]
 VOZ = {"cEDH": "cê é dê agá", "5": "cinco"}   # só no texto da voz; a legenda mostra a grafia certa
 tem_voz = os.path.exists(f"{WK}/words.json")
 Wd = json.load(open(f"{WK}/words.json"))[V] if tem_voz else None
@@ -64,7 +64,7 @@ for fid, txt, antes, depois in L:
             c += d + (0.20 if p[-1] in ".?!:…" else 0.10 if p[-1] in ",;" else 0)
         dur = pal[-1][2] - t + 0.1
     falas.append({"id": fid, "voz": V, "ini": round(t, 3), "fim": round(t + dur, 3), "palavras": pal}); t += dur + depois
-TOT = round(falas[-1]["fim"] + 0.8, 3)   # logo BINDER: entra com a pergunta e fica até ao fim
+TOT = round(falas[-1]["fim"] + 1.2, 3)   # logo BINDER: entra com a pergunta e fica até ao fim
 if tem_voz:
     v = np.zeros(int(TOT * SR) + SR, np.float32)
     for t0, x in segs: i = int(t0 * SR); v[i:i + len(x)] += x
