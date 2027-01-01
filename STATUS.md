@@ -6,7 +6,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**LL-R05 «Y'shtola era a 7ª em janeiro» (Lambe-lambe, corrida de barras dos comandantes de 2026; pedido do fundador 01/01/2027 23:01 UTC)**: vídeo v1 de 36,5 s, sem voz, 0 créditos, em `/mnt/project-files/lambe-lambe/ll-r05/`; branch `lambe/ll-r05-corrida-comandantes`. **Falta** o fundador liberar a pauta (Y'shtola repete MB-EP40 e LL-R04), aprovar a versão exata, pôr a música no Instagram e publicar. Ficha: `lambe-lambe/episodios/ll-r05_corrida_comandantes_2026/ficha.md`.
+**LL-R05 «Y'shtola era a 7ª em janeiro» (Lambe-lambe, corrida de barras dos comandantes de 2026; pedido do fundador 01/01/2027 23:01 UTC)**: vídeo v1 de 36,5 s, sem voz, 0 créditos, em `/mnt/project-files/lambe-lambe/ll-r05/`. **Falta** o fundador aprovar a versão exata (pauta liberada às 23:34 UTC), pôr a música no Instagram e publicar. Ficha: `lambe-lambe/episodios/ll-r05_corrida_comandantes_2026/ficha.md`.
 
 **MB-VIT13 «Magic sem mistério: habilidade ativada» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 19:53 UTC)**: primeiro de dois capítulos (o segundo é o MB-VIT14). Vídeo final de 30,87 s com a VOZ IBISSON (456 créditos, flow `3vJmXVCo9mv4nvWoKqZ5`; não gerar de novo), capa e textos em `/mnt/project-files/manaburn/vitrine/13-habilidade-ativada/`. PUBLICADO pela regra de 28/11; ainda não saiu no Instagram. **Falta** o fundador ouvir («Viscera Seer», «vidência»), aprovar e publicar, antes do MB-VIT14. Ficha: `manaburn/vitrine/13-habilidade-ativada/ficha.md`.
 

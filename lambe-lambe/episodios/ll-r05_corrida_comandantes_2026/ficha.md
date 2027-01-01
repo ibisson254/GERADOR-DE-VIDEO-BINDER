@@ -1,15 +1,15 @@
 # Ficha · LAMBE-LAMBE · LL-R05 · «Y'shtola era a 7ª em janeiro»
 
-**v1 pronta (01/01/2027, 0 créditos). Falta o fundador liberar a pauta (Y'shtola repete MB-EP40 e LL-R04), aprovar a versão exata e publicar.** Slug: `corrida-comandantes-2026`.
+**v1 pronta (01/01/2027, 0 créditos). Pauta liberada pelo fundador (01/01/2027 23:34 UTC). Falta aprovar a versão exata, pôr a música no Instagram e publicar.** Slug: `corrida-comandantes-2026`.
 
 ## Identificação
-- ID: `LL-R05`. Estado: EM ANÁLISE. Frente: Lambe-lambe (contagem de decks do EDHREC, popularidade; não é torneio nem previsão, por isso não é TUBO).
+- ID: `LL-R05`. Estado: EM PRODUÇÃO. Frente: Lambe-lambe (contagem de decks do EDHREC, popularidade; não é torneio nem previsão, por isso não é TUBO).
 - Origem: pedido do fundador (01/01/2027 23:01 UTC): «quero fazer um reels so que commander inspirado nesse», com o Reel https://www.instagram.com/reel/Dhq5rPBqgaV/ (@tiagofuguete, 73 s, corrida de barras dos decks mais jogados do Pauper em 2026, visto pelo vidIQ, 10 créditos vidIQ).
 - Do modelo fica só o mecanismo (corrida de barras). Visual, dados e história são próprios.
 - Tese: a comandante n.º 1 de 2026 começou em 7.º e subiu um lugar de cada vez.
 
 ## Originalidade
-- `memoria.py pauta` pelo tema: LIVRE. Pelo objeto Y'shtola: **BLOQUEADA** (MB-EP40, LL-R04). Ângulo novo: a evolução ao longo do ano. Espera decisão do fundador.
+- `memoria.py pauta` pelo tema: LIVRE. Pelo objeto Y'shtola: **BLOQUEADA** (MB-EP40, LL-R04). Ângulo novo: a evolução ao longo do ano. **Liberada pelo fundador a 01/01/2027 23:34 UTC** (cartão, «Liberar a Y'shtola»; `nucleo/DECISOES.md`).
 
 ## Gancho visual (§4.1)
 1. Quadro 0: carta da Maralen, barras de janeiro e «Y'SHTOLA ERA A 7ª EM JANEIRO. OLHA ONDE TERMINOU». 2. Objeto: barra rosa da Y'shtola. 3. Ação: o marcador circula a 7.ª barra. 4. Som: papel e autocolante. 5. Até 3 s: quem seguir. 6. Promessa: onde terminou. 7. Pagamento: 17,6 s (1.º lugar) e 28,0 s (cartaz final).

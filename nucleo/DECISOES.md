@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 01/01/2027 (23:34 UTC) · LL-R05: Y'shtola liberada na corrida dos comandantes
+- **Fundador:** escolheu «Liberar a Y'shtola» no cartão «Liberar a Y'shtola de novo neste Reel da corrida dos comandantes?».
+- **O quê:** só no LL-R05, libera a Y'shtola, que o `memoria.py` bloqueia pelo MB-EP40 e pelo LL-R04.
+- **Porquê:** ângulo novo, a subida de 7.ª a 1.ª ao longo de 2026.
+- **Impacto:** só o LL-R05. A versão exata continua por aprovar antes de publicar.
+
 ## 01/01/2027 (20:07 UTC) · MB-VIT13: voz autorizada
 - **Fundador (projeto claude.ai «Binder_original»):** «Coloque a voz», em resposta ao cartão que pedia para gerar a VOZ IBISSON (450 a 490 créditos).
 - **Aplicação:** uma geração, só para a MB-VIT13. A MB-VIT14 tem a sua própria autorização.
