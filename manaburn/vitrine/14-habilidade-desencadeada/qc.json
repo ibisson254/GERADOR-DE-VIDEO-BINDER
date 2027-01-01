@@ -1,22 +1,22 @@
 {
-  "video": "PREVIA_sem_voz_MB-VIT14.mp4",
+  "video": "ManaBurn_Vitrine14_Habilidade_Desencadeada.mp4",
   "frente": "manaburn",
   "formato": {
     "w": 1080,
     "h": 1920,
     "fps": 30.0,
-    "dur": 34.333333,
+    "dur": 33.633333,
     "vcodec": "h264",
     "pix_fmt": "yuv420p",
-    "vdur": 34.333333,
+    "vdur": 33.633333,
     "acodec": "aac",
     "arate": 48000,
-    "adur": 34.333,
-    "mb": 42.4
+    "adur": 33.633,
+    "mb": 42.0
   },
-  "duracao_sem_fecho": 34.33,
+  "duracao_sem_fecho": 33.63,
   "lufs": -14.0,
-  "pico_dbtp": -2.0,
+  "pico_dbtp": -2.3,
   "alvo_audio": {
     "lufs": -14.0,
     "pico_max": -1.0,
@@ -31,14 +31,14 @@
     "inicio_s": null
   },
   "cortes_s": [
-    1.43,
-    7.9,
-    9.4,
-    13.0,
-    15.5,
-    23.83,
-    25.57,
-    29.93
+    1.37,
+    8.53,
+    10.03,
+    13.33,
+    15.83,
+    23.27,
+    25.03,
+    29.4
   ],
   "quadros_na_folha": 34,
   "problemas": [],

@@ -303,3 +303,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 01/01/2027 · MB-VIT13 «Habilidade ativada»: prévia sem voz de 33,17 s, capa e textos; voz à espera do fundador. 0 créditos.
 - 01/01/2027 · MB-VIT14 «Magic sem mistério: habilidade desencadeada»: prévia sem voz de 34,33 s, capa e textos; voz à espera do fundador. 0 créditos.
 - 01/01/2027 · MB-VIT13 «Magic sem mistério: habilidade ativada»: vídeo final com a VOZ IBISSON, 30,87 s, 456 créditos, PUBLICADO pela regra de 28/11; ainda não saiu no Instagram.
+- 01/01/2027 · MB-VIT14 «Magic sem mistério: habilidade desencadeada»: vídeo final com a VOZ IBISSON, 33,63 s, 467 créditos. Nada publicado no Instagram.
