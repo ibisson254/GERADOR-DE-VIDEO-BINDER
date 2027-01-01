@@ -1,0 +1,10 @@
+Em qual Bracket você mais joga: 1, 2, 3, 4 ou 5?
+
+O que não coube no vídeo:
+1. Game Changers (a lista oficial de cartas que mudam a partida): nenhum nos Brackets 1 e 2, até 3 no Clash, até 6 no High-Power e sem limite no Unlimited.
+2. Combo de duas cartas não é esperado do 1 ao 3. A partir do High-Power, pode.
+3. Destruir muitos terrenos de uma vez, como a Armageddon faz, só cabe no Unlimited.
+4. A lista de cartas banidas do Commander vale em todos os Brackets.
+5. O sistema ainda é beta e não substitui a conversa antes da partida.
+
+Fonte: Wizards of the Coast, «Commander Brackets Beta Update», 14/12/2026.

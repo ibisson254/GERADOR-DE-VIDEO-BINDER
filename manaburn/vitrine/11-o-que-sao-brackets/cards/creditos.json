@@ -1,0 +1,124 @@
+{
+ "sphere": {
+  "name": "Commander's Sphere",
+  "mana_cost": "{3}",
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add one mana of any color in your commander's color identity.\nSacrifice this artifact: Draw a card.",
+  "colors": [],
+  "game_changer": false,
+  "set": "cmm",
+  "set_name": "Commander Masters",
+  "collector_number": "377",
+  "lang": "en",
+  "released_at": "2023-08-04",
+  "artist": "Ryan Alexander Lee",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/cmm/377/commanders-sphere?utm_source=api"
+ },
+ "compass": {
+  "name": "Navigator's Compass",
+  "mana_cost": "{1}",
+  "type_line": "Artifact",
+  "oracle_text": "When this artifact enters, you gain 3 life.\n{T}: Until end of turn, target land you control becomes the basic land type of your choice in addition to its other types.",
+  "colors": [],
+  "game_changer": false,
+  "set": "dom",
+  "set_name": "Dominaria",
+  "collector_number": "225",
+  "lang": "en",
+  "released_at": "2018-04-27",
+  "artist": "Sung Choi",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/dom/225/navigators-compass?utm_source=api"
+ },
+ "exhib": {
+  "name": "Exhibition Magician",
+  "mana_cost": "{2}{R}",
+  "type_line": "Creature — Human Wizard",
+  "oracle_text": "When this creature enters, choose one —\n• Create a 1/1 green and white Citizen creature token.\n• Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "colors": [
+   "R"
+  ],
+  "game_changer": false,
+  "set": "snc",
+  "set_name": "Streets of New Capenna",
+  "collector_number": "106",
+  "lang": "en",
+  "released_at": "2022-04-29",
+  "artist": "Greg Staples",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/snc/106/exhibition-magician?utm_source=api"
+ },
+ "inspirit": {
+  "name": "Inspirit, Flagship Vessel",
+  "mana_cost": "{U}{R}{W}",
+  "type_line": "Legendary Artifact — Spacecraft",
+  "oracle_text": "Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)\n1+ | At the beginning of combat on your turn, put your choice of a +1/+1 counter or two charge counters on up to one other target artifact.\n8+ | Flying\nOther artifacts you control have hexproof and indestructible.",
+  "colors": [
+   "R",
+   "U",
+   "W"
+  ],
+  "game_changer": false,
+  "set": "eoc",
+  "set_name": "Edge of Eternities Commander",
+  "collector_number": "2",
+  "lang": "en",
+  "released_at": "2025-08-01",
+  "artist": "Titus Lunter",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/eoc/2/inspirit-flagship-vessel?utm_source=api"
+ },
+ "clash": {
+  "name": "Clash of Wills",
+  "mana_cost": "{X}{U}",
+  "type_line": "Instant",
+  "oracle_text": "Counter target spell unless its controller pays {X}.",
+  "colors": [
+   "U"
+  ],
+  "game_changer": false,
+  "set": "ori",
+  "set_name": "Magic Origins",
+  "collector_number": "49",
+  "lang": "en",
+  "released_at": "2015-07-17",
+  "artist": "Yan Li",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/ori/49/clash-of-wills?utm_source=api"
+ },
+ "tomb": {
+  "name": "Ancient Tomb",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}{C}. This land deals 2 damage to you.",
+  "colors": [],
+  "game_changer": true,
+  "set": "uma",
+  "set_name": "Ultimate Masters",
+  "collector_number": "236",
+  "lang": "en",
+  "released_at": "2018-12-07",
+  "artist": "Yeong-Hao Han",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/uma/236/ancient-tomb?utm_source=api"
+ },
+ "arma": {
+  "name": "Armageddon",
+  "mana_cost": "{3}{W}",
+  "type_line": "Sorcery",
+  "oracle_text": "Destroy all lands.",
+  "colors": [
+   "W"
+  ],
+  "game_changer": false,
+  "set": "a25",
+  "set_name": "Masters 25",
+  "collector_number": "5",
+  "lang": "en",
+  "released_at": "2018-03-16",
+  "artist": "Chris Rahn",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/a25/5/armageddon?utm_source=api"
+ }
+}
