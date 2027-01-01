@@ -1,0 +1,509 @@
+{
+ "total": 34.257,
+ "com_voz": false,
+ "falas": [
+  {
+   "id": "F1",
+   "voz": "ibisson",
+   "ini": 0.12,
+   "fim": 2.582,
+   "palavras": [
+    [
+     "cEDH",
+     0.17,
+     0.92,
+     true
+    ],
+    [
+     "é",
+     0.92,
+     1.045,
+     false
+    ],
+    [
+     "Commander",
+     1.045,
+     1.67,
+     false
+    ],
+    [
+     "competitivo.",
+     1.67,
+     2.482,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F2",
+   "voz": "ibisson",
+   "ini": 2.932,
+   "fim": 5.77,
+   "palavras": [
+    [
+     "O",
+     2.982,
+     3.107,
+     false
+    ],
+    [
+     "EDH",
+     3.107,
+     3.67,
+     false
+    ],
+    [
+     "vem",
+     3.67,
+     3.92,
+     false
+    ],
+    [
+     "de",
+     3.92,
+     4.107,
+     false
+    ],
+    [
+     "Elder",
+     4.107,
+     4.482,
+     true
+    ],
+    [
+     "Dragon",
+     4.482,
+     4.92,
+     true
+    ],
+    [
+     "Highlander;",
+     4.92,
+     5.67,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F2b",
+   "voz": "ibisson",
+   "ini": 5.97,
+   "fim": 7.557,
+   "palavras": [
+    [
+     "o",
+     6.02,
+     6.145,
+     false
+    ],
+    [
+     "C",
+     6.145,
+     6.332,
+     true
+    ],
+    [
+     "é",
+     6.332,
+     6.457,
+     false
+    ],
+    [
+     "de",
+     6.457,
+     6.645,
+     false
+    ],
+    [
+     "competitive.",
+     6.645,
+     7.457,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3",
+   "voz": "ibisson",
+   "ini": 7.957,
+   "fim": 11.482,
+   "palavras": [
+    [
+     "Quer",
+     8.007,
+     8.32,
+     false
+    ],
+    [
+     "entender",
+     8.32,
+     8.882,
+     false
+    ],
+    [
+     "onde",
+     8.882,
+     9.195,
+     false
+    ],
+    [
+     "ele",
+     9.195,
+     9.445,
+     false
+    ],
+    [
+     "se",
+     9.445,
+     9.632,
+     false
+    ],
+    [
+     "encaixa",
+     9.632,
+     10.132,
+     false
+    ],
+    [
+     "nos",
+     10.132,
+     10.382,
+     false
+    ],
+    [
+     "cinco",
+     10.382,
+     10.757,
+     true
+    ],
+    [
+     "Brackets?",
+     10.757,
+     11.382,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3b",
+   "voz": "ibisson",
+   "ini": 11.682,
+   "fim": 13.707,
+   "palavras": [
+    [
+     "Assista",
+     11.732,
+     12.232,
+     false
+    ],
+    [
+     "ao",
+     12.232,
+     12.419,
+     false
+    ],
+    [
+     "episódio",
+     12.419,
+     12.982,
+     true
+    ],
+    [
+     "anterior!",
+     12.982,
+     13.607,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F4",
+   "voz": "ibisson",
+   "ini": 14.157,
+   "fim": 18.469,
+   "palavras": [
+    [
+     "Aqui,",
+     14.207,
+     14.582,
+     false
+    ],
+    [
+     "os",
+     14.682,
+     14.869,
+     false
+    ],
+    [
+     "decks",
+     14.869,
+     15.244,
+     false
+    ],
+    [
+     "são",
+     15.244,
+     15.494,
+     false
+    ],
+    [
+     "construídos",
+     15.494,
+     16.244,
+     false
+    ],
+    [
+     "para",
+     16.244,
+     16.557,
+     false
+    ],
+    [
+     "competir",
+     16.557,
+     17.119,
+     true
+    ],
+    [
+     "no",
+     17.119,
+     17.307,
+     false
+    ],
+    [
+     "mais",
+     17.307,
+     17.619,
+     false
+    ],
+    [
+     "alto",
+     17.619,
+     17.932,
+     true
+    ],
+    [
+     "nível:",
+     17.932,
+     18.369,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F4b",
+   "voz": "ibisson",
+   "ini": 18.719,
+   "fim": 20.369,
+   "palavras": [
+    [
+     "estratégias",
+     18.769,
+     19.519,
+     false
+    ],
+    [
+     "eficientes,",
+     19.519,
+     20.269,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F4c",
+   "voz": "ibisson",
+   "ini": 20.719,
+   "fim": 21.369,
+   "palavras": [
+    [
+     "combos,",
+     20.769,
+     21.269,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F4d",
+   "voz": "ibisson",
+   "ini": 22.069,
+   "fim": 22.844,
+   "palavras": [
+    [
+     "interação",
+     22.119,
+     22.744,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F4e",
+   "voz": "ibisson",
+   "ini": 23.394,
+   "fim": 24.857,
+   "palavras": [
+    [
+     "e",
+     23.444,
+     23.569,
+     false
+    ],
+    [
+     "decisões",
+     23.569,
+     24.132,
+     false
+    ],
+    [
+     "precisas.",
+     24.132,
+     24.757,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F5",
+   "voz": "ibisson",
+   "ini": 25.357,
+   "fim": 28.357,
+   "palavras": [
+    [
+     "Ele",
+     25.407,
+     25.657,
+     false
+    ],
+    [
+     "se",
+     25.657,
+     25.845,
+     false
+    ],
+    [
+     "encaixa",
+     25.845,
+     26.345,
+     false
+    ],
+    [
+     "no",
+     26.345,
+     26.532,
+     false
+    ],
+    [
+     "Bracket",
+     26.532,
+     27.032,
+     true
+    ],
+    [
+     "5,",
+     27.032,
+     27.47,
+     true
+    ],
+    [
+     "Unlimited.",
+     27.57,
+     28.257,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F6",
+   "voz": "ibisson",
+   "ini": 28.707,
+   "fim": 32.557,
+   "palavras": [
+    [
+     "Mas",
+     28.757,
+     29.007,
+     false
+    ],
+    [
+     "atenção:",
+     29.007,
+     29.57,
+     true
+    ],
+    [
+     "nem",
+     29.77,
+     30.02,
+     true
+    ],
+    [
+     "todo",
+     30.02,
+     30.332,
+     true
+    ],
+    [
+     "deck",
+     30.332,
+     30.645,
+     false
+    ],
+    [
+     "desse",
+     30.645,
+     31.02,
+     false
+    ],
+    [
+     "Bracket",
+     31.02,
+     31.52,
+     false
+    ],
+    [
+     "é",
+     31.52,
+     31.645,
+     false
+    ],
+    [
+     "cEDH!",
+     31.645,
+     32.457,
+     true
+    ]
+   ]
+  }
+ ],
+ "eventos": {
+  "competitivo": 1.62,
+  "c_edh": 2.812,
+  "elder": 4.057,
+  "highlander": 4.87,
+  "c_letra": 5.85,
+  "competitive": 6.595,
+  "c_quer": 7.837,
+  "cinco": 10.332,
+  "c_ant": 11.562,
+  "anterior": 12.369,
+  "c_aqui": 14.037,
+  "competir": 16.507,
+  "nivel": 17.569,
+  "c_efic": 18.599,
+  "efic": 19.469,
+  "c_combo": 20.599,
+  "c_inter": 21.949,
+  "c_decis": 23.274,
+  "decis": 23.519,
+  "c_cinco": 25.237,
+  "b5": 26.982,
+  "unlimited": 27.52,
+  "c_mas": 28.587,
+  "nem": 29.72,
+  "c_fim": 30.545,
+  "cedh": 31.595,
+  "logo": 31.895
+ }
+}

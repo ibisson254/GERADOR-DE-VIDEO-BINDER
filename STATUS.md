@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-VIT12 «Magic sem mistério: afinal, o que é cEDH?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:48 UTC)**: segundo de dois capítulos, com a identidade da MB-VIT11. Prévia sem voz 34,27 s, QC sem problemas, capa e textos em `/mnt/project-files/manaburn/vitrine/12-o-que-e-cedh/`. **Falta** o fundador liberar a pauta (a palavra cEDH bloqueia com o MC-EP09 e o MC-EP11) e autorizar a voz (até 419 créditos). Próximo ID livre: MB-VIT13. Ficha: `manaburn/vitrine/12-o-que-e-cedh/ficha.md`.
+
 **MB-VIT11 «Magic sem mistério: o que são Brackets?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:47 UTC)**: primeiro de dois capítulos (o segundo é o cEDH, MB-VIT12). Prévia sem voz 34,40 s, QC sem problemas, capa e textos em `/mnt/project-files/manaburn/vitrine/11-o-que-sao-brackets/`. **Falta** o fundador liberar a pauta ao lado do MB-EP36 e autorizar a voz (~250 créditos). Ficha: `manaburn/vitrine/11-o-que-sao-brackets/ficha.md`.
 
 **MB-EP77 «Atacou com 3. Entraram mais 3.» (Winota, Joiner of Forces; Mana & Burn Sofá, contrato do fundador 01/01/2027)**: vídeo final v1 com voz, 28,9 s (306 créditos), no Drive (`02_prontos-revisao/`) e em `/mnt/project-files/manaburn/ep77/`. Não publicado. **Falta** a gravação real do app a escanear a Winota (o vídeo acaba na logo), ouvir, aprovar a versão exata e publicar. Próximo ID livre: MB-EP78. Ficha: `manaburn/episodios/ep77_winota_atacou_3_entraram_3/ficha.md`.

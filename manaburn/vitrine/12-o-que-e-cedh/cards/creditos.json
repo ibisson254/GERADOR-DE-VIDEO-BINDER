@@ -1,0 +1,118 @@
+[
+ {
+  "ficheiro": "najeela.png",
+  "nome": "Najeela, the Blade-Blossom",
+  "set": "bbd",
+  "set_name": "Battlebond",
+  "numero": "62",
+  "ano": "2018",
+  "artista": "Matt Stewart",
+  "tipo": "Legendary Creature — Human Warrior",
+  "oracle": "Whenever a Warrior attacks, you may have its controller create a 1/1 white Warrior creature token that's tapped and attacking.\n{W}{U}{B}{R}{G}: Untap all attacking creatures. They gain trample, lifelink, and haste until end of turn. After this phase, there is an additional combat phase. Activate only during combat.",
+  "legal_commander": "legal",
+  "game_changer": false,
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/bbd/62/najeela-the-blade-blossom",
+  "rulings": [
+   "Although the tokens created by Najeela's first ability are attacking, they were never declared as attacking creatures (for the purposes of abilities that trigger whenever a creature attacks, for example).",
+   "Untapping an attacking creature doesn't remove it from combat.",
+   "There is no main phase before the additional combat phase. This means that, for example, you can't activate an equip ability between combats.",
+   "The controller of each Warrior token created by Najeela chooses which player or planeswalker it's attacking. The tokens don't have to be attacking the same player or planeswalker as the creature that caused the ability to trigger. They can even be attacking players or planeswalkers that weren't being attacked."
+  ]
+ },
+ {
+  "ficheiro": "bolas.png",
+  "nome": "Nicol Bolas",
+  "set": "leg",
+  "set_name": "Legends",
+  "numero": "246",
+  "ano": "1994",
+  "artista": "Edward P. Beard, Jr.",
+  "tipo": "Legendary Creature — Elder Dragon",
+  "oracle": "Flying\nAt the beginning of your upkeep, sacrifice Nicol Bolas unless you pay {U}{B}{R}.\nWhenever Nicol Bolas deals damage to an opponent, that player discards their hand.",
+  "legal_commander": "legal",
+  "game_changer": false,
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/leg/246/nicol-bolas",
+  "rulings": [
+   "Nicol Bolas's third ability triggers whenever it deals damage to an opponent for any reason. It's not limited to combat damage."
+  ]
+ },
+ {
+  "ficheiro": "mox.png",
+  "nome": "Mox Diamond",
+  "set": "sth",
+  "set_name": "Stronghold",
+  "numero": "138",
+  "ano": "1998",
+  "artista": "Dan Frazier",
+  "tipo": "Artifact",
+  "oracle": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+  "legal_commander": "legal",
+  "game_changer": true,
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/sth/138/mox-diamond",
+  "rulings": [
+   "If you don't discard a land card, Mox Diamond never enters. It won't trigger abilities that look for something entering, and you won't get the opportunity to tap it for mana."
+  ]
+ },
+ {
+  "ficheiro": "oracle.png",
+  "nome": "Thassa's Oracle",
+  "set": "thb",
+  "set_name": "Theros Beyond Death",
+  "numero": "73",
+  "ano": "2020",
+  "artista": "Jesper Ejsing",
+  "tipo": "Creature — Merfolk Wizard",
+  "oracle": "When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",
+  "legal_commander": "legal",
+  "game_changer": true,
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/thb/73/thassas-oracle",
+  "rulings": [
+   "If your devotion to blue is zero at the time the triggered ability of Thassa's Oracle resolves, you don't look at or move any cards in your library. If you have no cards in your library, you win the game.",
+   "Colorless and generic mana symbols ({C}, {0}, {1}, {2}, {X}, and so on) in mana costs of permanents you control don't count toward your devotion to any color.",
+   "Mana symbols in the text boxes of permanents you control don't count toward your devotion to any color.",
+   "Hybrid mana symbols, monocolored hybrid mana symbols, and Phyrexian mana symbols do count toward your devotion to their color(s).",
+   "If an activated ability or triggered ability has an effect that depends on your devotion to a color, you count the number of mana symbols of that color among the mana costs of permanents you control as the ability resolves. The permanent with that ability will be counted if it's still on the battlefield at that time.",
+   "If you put an Aura on an opponent's permanent, you still control the Aura, and mana symbols in its mana cost count towards your devotion."
+  ]
+ },
+ {
+  "ficheiro": "swan.png",
+  "nome": "Swan Song",
+  "set": "ths",
+  "set_name": "Theros",
+  "numero": "65",
+  "ano": "2013",
+  "artista": "Peter Mohrbacher",
+  "tipo": "Instant",
+  "oracle": "Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird creature token with flying.",
+  "legal_commander": "legal",
+  "game_changer": false,
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/ths/65/swan-song",
+  "rulings": [
+   "Swan Song can target a spell that can't be countered. That spell won't be countered when Swan Song resolves, but its controller will get a Bird token."
+  ]
+ },
+ {
+  "ficheiro": "tutor.png",
+  "nome": "Vampiric Tutor",
+  "set": "dmr",
+  "set_name": "Dominaria Remastered",
+  "numero": "108",
+  "ano": "2023",
+  "artista": "Raymond Swanland",
+  "tipo": "Instant",
+  "oracle": "Search your library for a card, then shuffle and put that card on top. You lose 2 life.",
+  "legal_commander": "legal",
+  "game_changer": true,
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/dmr/108/vampiric-tutor",
+  "rulings": [
+   "The \"shuffle and put the card on top\" is a single action. If an effect causes the top card of the library to be face up, the second card down is not revealed."
+  ]
+ }
+]
