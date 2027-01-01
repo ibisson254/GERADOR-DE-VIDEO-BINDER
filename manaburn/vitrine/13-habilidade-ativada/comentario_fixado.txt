@@ -1,0 +1,11 @@
+Qual habilidade ativada você mais usa no seu deck?
+
+O que não coube no vídeo:
+1. Quando? Em geral, sempre que você tiver prioridade, até no turno do oponente. Algumas cartas limitam isso, com avisos como «ative somente como um feitiço».
+2. Ativar não é resolver. Você anuncia, a habilidade vai para a pilha, você paga o custo, e os outros jogadores ainda podem responder.
+3. Exceção: habilidade de mana, como virar um terreno para gerar mana, não usa a pilha e resolve na hora.
+4. O custo já foi pago: se alguém anular a habilidade da Viscera Seer, a criatura sacrificada não volta.
+5. A Viscera Seer pode sacrificar a si mesma.
+6. Algumas palavras-chave escondem os dois pontos: Equipar também é uma habilidade ativada.
+
+Fontes: Regras Abrangentes de Magic (06/11/2026), regras 113.3b, 117.1b, 602, 605.3b e 702.6a; texto e decisões oficiais da carta no Scryfall.

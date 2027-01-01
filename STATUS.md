@@ -6,13 +6,15 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**MB-VIT13 «Magic sem mistério: habilidade ativada» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 19:53 UTC)**: primeiro de dois capítulos (o segundo é o MB-VIT14). Prévia sem voz de 33,17 s, capa e textos em `/mnt/project-files/manaburn/vitrine/13-habilidade-ativada/`, 0 créditos. EM ANÁLISE. **Falta** o fundador autorizar a VOZ IBISSON (450 a 490 créditos), depois montar, medir, ouvir e aprovar. Ficha: `manaburn/vitrine/13-habilidade-ativada/ficha.md`.
+
 **LL-NP5 e LL-NP6, tutoriais do TUBO no app (Lambe-lambe; pedido do fundador 01/01/2027 17:12)**: colecionador 50,4 s e loja 48,6 s, com as falas em falta (293 créditos) e a trilha, entregues na conversa. **Falta** ouvir, aprovar e publicar; o da loja depende de confirmar que as funções de loja podem ser anunciadas (`binder-vision/PRODUTO.md` §2). Fichas nas pastas `ll-np5_tutorial_tubo/` e `ll-np6_tutorial_loja/`.
 
 **LL-NP4 «Quanto vale essa mítica?» (Lambe-lambe, Na prática, com o TUBO; pedido do fundador 01/01/2027 16:21)**: Reel do app, v2 com voz e verso oficial na pilha, 23,9 s (266 créditos), entregue na conversa. **Falta** ouvir, aprovar a versão exata e publicar; melhorava com uma gravação nova do scanner. Ficha: `lambe-lambe/episodios/ll-np4_quanto_vale/ficha.md`.
 
 **Corrida diária de 01/01/2027 (16:00)**: MB-EP78 «10 permanentes. 10 de vida. A mesa toda.» (Bolas's Citadel, 21/01/2027 21:15, 23,8 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-22.md` (Parallel Lives).
 
-**MB-VIT12 «Magic sem mistério: afinal, o que é cEDH?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:48 UTC)**: segundo de dois capítulos. Vídeo final com a VOZ IBISSON, 31,50 s (419 créditos), QC sem problemas, em `/mnt/project-files/manaburn/vitrine/12-o-que-e-cedh/`. Não publicado. **Falta** o fundador ouvir, aprovar a versão exata e publicar, depois do MB-VIT11. Próximo ID livre: MB-VIT13. Ficha: `manaburn/vitrine/12-o-que-e-cedh/ficha.md`.
+**MB-VIT12 «Magic sem mistério: afinal, o que é cEDH?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:48 UTC)**: segundo de dois capítulos. Vídeo final com a VOZ IBISSON, 31,50 s (419 créditos), QC sem problemas, em `/mnt/project-files/manaburn/vitrine/12-o-que-e-cedh/`. Não publicado. **Falta** o fundador ouvir, aprovar a versão exata e publicar, depois do MB-VIT11. Ficha: `manaburn/vitrine/12-o-que-e-cedh/ficha.md`.
 
 **MB-VIT11 «Magic sem mistério: o que são Brackets?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:47 UTC)**: primeiro de dois capítulos (o segundo é o cEDH, MB-VIT12). Final com a VOZ IBISSON, 33,20 s, 481 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/11-o-que-sao-brackets/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («cEDH», «Battlecruiser», «High-Power», «Brackets»), escrever a aprovação final, publicar antes da MB-VIT12 e fixar o comentário. Ficha: `manaburn/vitrine/11-o-que-sao-brackets/ficha.md`.
 

@@ -1,0 +1,61 @@
+{
+  "video": "PREVIA_sem_voz_MB-VIT13.mp4",
+  "frente": "manaburn",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 33.166667,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 33.166667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 33.166,
+    "mb": 34.0
+  },
+  "duracao_sem_fecho": 33.17,
+  "lufs": -14.0,
+  "pico_dbtp": -2.2,
+  "alvo_audio": {
+    "lufs": -14.0,
+    "pico_max": -1.0,
+    "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+    "exigido": false,
+    "presente": null,
+    "diferenca_media": null,
+    "inicio_s": null
+  },
+  "cortes_s": [
+    3.0,
+    5.47,
+    8.0,
+    8.03,
+    9.77,
+    10.93,
+    13.73,
+    16.3,
+    18.1,
+    22.43,
+    25.37,
+    28.77
+  ],
+  "quadros_na_folha": 33,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

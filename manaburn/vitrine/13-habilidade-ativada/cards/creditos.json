@@ -1,0 +1,38 @@
+{
+ "seer": {
+  "name": "Viscera Seer",
+  "mana_cost": "{B}",
+  "type_line": "Creature — Vampire Wizard",
+  "oracle_text": "Sacrifice a creature: Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "colors": [
+   "B"
+  ],
+  "set": "cmr",
+  "set_name": "Commander Legends",
+  "collector_number": "658",
+  "lang": "en",
+  "released_at": "2020-11-20",
+  "artist": "John Stanko",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/cmr/658/viscera-seer?utm_source=api",
+  "commander": "legal"
+ },
+ "corpse": {
+  "name": "Walking Corpse",
+  "mana_cost": "{1}{B}",
+  "type_line": "Creature — Zombie",
+  "oracle_text": "",
+  "colors": [
+   "B"
+  ],
+  "set": "m21",
+  "set_name": "Core Set 2021",
+  "collector_number": "128",
+  "lang": "en",
+  "released_at": "2020-07-03",
+  "artist": "Igor Kieryluk",
+  "image_status": "highres_scan",
+  "scryfall_uri": "https://scryfall.com/card/m21/128/walking-corpse?utm_source=api",
+  "commander": "legal"
+ }
+}
