@@ -1,0 +1,1 @@
+Reel do BINDER Vision com o TUBO, um monitor antigo de olhos verdes. Ele pergunta quanto vale a carta de Magic Iron Man Armor. O scanner do app lê a carta e mostra R$ 15,00. Depois aparecem a tela do Binder, uma pilha de cartas com «R$ ?» e o convite para baixar o app no Google Play.

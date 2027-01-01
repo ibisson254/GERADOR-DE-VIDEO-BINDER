@@ -1,0 +1,62 @@
+{
+  "video": "LL-NP4_FINAL.mp4",
+  "frente": "lambe",
+  "formato": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "dur": 23.867,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "vdur": 23.866667,
+    "acodec": "aac",
+    "arate": 48000,
+    "adur": 23.867,
+    "mb": 5.9
+  },
+  "duracao_sem_fecho": 20.0,
+  "lufs": -14.5,
+  "pico_dbtp": -2.3,
+  "alvo_audio": {
+    "lufs": null,
+    "pico_max": -6.0,
+    "som_obrigatorio": null
+  },
+  "silencios_s": [],
+  "pretos_s": [
+    [
+      21.53,
+      21.97
+    ]
+  ],
+  "fecho": {
+    "exigido": true,
+    "presente": true,
+    "diferenca_media": 0.06,
+    "inicio_s": 20.0
+  },
+  "cortes_s": [
+    4.3,
+    5.57,
+    10.77
+  ],
+  "quadros_na_folha": 24,
+  "problemas": [
+    [
+      "P1",
+      "pico verdadeiro -2.3 dBFS, máximo < -6.0"
+    ]
+  ],
+  "zona_segura_aprox_px": {
+    "topo": 220,
+    "base": 380,
+    "direita": 140
+  },
+  "conferir_a_olho": [
+    "legendas e textos fora da zona vermelha",
+    "carta inteira, também nos zooms",
+    "nada a tapar fontes ou rodapés",
+    "personagens inteiros e no modelo",
+    "sem corte lateral"
+  ]
+}

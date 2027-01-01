@@ -1,0 +1,21 @@
+{
+ "iron_man_armor_248.png": {
+  "name": "Iron Man Armor",
+  "set": "MSH",
+  "setname": "Marvel Super Heroes",
+  "num": "248",
+  "ano": "2026",
+  "artist": "Javier Charro",
+  "illustration_id": "60e142e8-fca4-4f31-a590-88e4477206f2",
+  "fe": null,
+  "full_art": false,
+  "border": "black",
+  "textless": false,
+  "promo": [
+   "universesbeyond"
+  ],
+  "uri": "https://scryfall.com/card/msh/248/iron-man-armor?utm_source=api",
+  "oracle": "When this Equipment enters, attach it to target creature you control.\nEquipped creature gets +2/+1 and has flying.\n{2}: If this Equipment isn't a creature, it becomes a 0/0 Construct Hero artifact creature with flying and \"This creature gets +1/+1 for each artifact you control\" until end of turn.\nEquip {2}",
+  "cost": "{3}"
+ }
+}

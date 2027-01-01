@@ -2,6 +2,12 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 01/01/2027 (16:47 UTC) · LL-NP4: Reel do app com o TUBO liberado e voz autorizada
+
+- **O quê:** o fundador enviou duas gravações do tutorial do TUBO no app e pediu um Reel de divulgação. Perante as opções A (colecionador, «Quanto vale essa carta?»), B (tour) e C (loja), respondeu: «Escolha a melhores opções para melhor experiência do seguidores pode colocar a voz a escanear a carta agora não». Claude escolheu a A.
+- **Liberta:** a pauta, bloqueada pela `memoria.py` por semelhança com o LL-ST01; uma geração de voz do TUBO; o uso da gravação real do scanner já existente (Iron Man Armor, 24/10/2026), sem gravação nova.
+- **Não muda:** as funções de loja continuam fora do marketing (`binder-vision/PRODUTO.md` §2).
+
 ## 01/01/2027 (14:10 UTC) · MB-VIT11: pauta dos Brackets e voz liberadas
 - **Fundador (projeto claude.ai «Binder_original»):** «Coloque a voz», em resposta ao cartão que pedia para liberar a pauta ao lado do MB-EP36 e gerar a VOZ IBISSON.
 - **Porquê:** `memoria.py pauta` bloqueava o tema pelo MB-EP36 (Brackets, não publicado). O MB-EP36 fala da mudança de 14/12 e do que conferir no deck; a MB-VIT11 explica do zero o que são.
