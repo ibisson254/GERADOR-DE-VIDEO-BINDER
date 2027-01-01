@@ -6,6 +6,11 @@ Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais
 - **Fundador (projeto claude.ai «Binder_original»):** «Coloque a voz», em resposta ao cartão que pedia para gerar a VOZ IBISSON (450 a 490 créditos).
 - **Aplicação:** uma geração, só para a MB-VIT13. A MB-VIT14 tem a sua própria autorização.
 
+## 01/01/2027 (20:19 UTC) · LL-NP5 v2: cada fala na sua tela, sem rostos nem nomes reais
+
+- **Fundador:** «cada fala dele deve mudar pra tela em questão desfoque ou coloque outros avatar no lugar dos avatares que estao aparecendo e nomes e onde aparece teste».
+- **O quê:** o tutorial do colecionador passa a mostrar a tela real de que o TUBO fala, com avatares e nomes trocados. Vale para o LL-NP5; o LL-NP6 (loja) espera prints das telas da loja.
+
 ## 01/01/2027 (17:12 UTC) · LL-NP5 e LL-NP6: tutoriais do app montados como gravados; verso oficial no LL-NP4
 
 - **Fundador:** «Era só o tutorial que te enviei montar com a voz que estava faltando e música de fundo. esse que você fez agora coloque o fundo oficial das cartas».
