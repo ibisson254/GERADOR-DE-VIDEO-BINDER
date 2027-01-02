@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**CB-T17 «6 mágicas clássicas. 2 péssimas ideias.» (Cojac & Bizonho · Cartas clássicas; pedido do fundador 02/01/2027 17:55 UTC)**: carrossel de 8 slides pronto, com textos (10.962 créditos; não gerar de novo). **Falta** aprovar a versão exata, escolher a data e publicar. O formato e a visão de produtos (totens, camisetas, acessórios) ficam em `cojac-bizonho/cartas-classicas/` (`IDEIA.md`, `PRODUTOS.md`).
+
 **Corrida diária de 02/01/2027 (16:00)**: MB-EP79 «1 ficha. Entraram 2.» (Parallel Lives, 22/01/2027 21:15, 21,7 s) e v2 do MB-EP53 «10 terrenos. 1.024 insetos.» (28,6 s, correções do Muse) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-23.md` (Dark Confidant).
 
 **MB-VIT15 «O custo também dispara habilidades?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 02/01/2027 09:50 UTC)**: Lembas sacrificado para a Fanatical Offering, com o print real de @minhascartinhasmtg. Dois vídeos finais com a VOZ IBISSON, entregues na conversa: **Reels** 31,8 s, pilha inclinada (445 créditos), e **Stories** 49,7 s, roteiro integral (772 créditos); não gerar de novo. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Lembas», «Fanatical Offering», «grimório»), aprovar as versões exatas, publicar e fixar o comentário. Ficha: `manaburn/vitrine/15-custo-tambem-dispara/ficha.md`. **Versão Korvold** (pedido de 16:37 UTC): vídeo final com voz, 50,5 s (694 créditos; não gerar de novo), entregue com capa, legenda e comentário; substitui o vídeo longo. Falta o fundador ouvir, aprovar e publicar.

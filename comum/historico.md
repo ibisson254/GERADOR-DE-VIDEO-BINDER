@@ -312,3 +312,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 02/01/2027 · Corrida diária das 16:00: MB-EP79 (Parallel Lives, slot 22/01/2027) e v2 do MB-EP53 (Scute Swarm), entregues para revisão no Drive. Nada publicado.
 - 02/01/2027 · MB-VIT15, versão Korvold: prévia sem voz (52,8 s), 0 créditos. Voz por autorizar.
 - 02/01/2027 · MB-VIT15, versão Korvold: final com a VOZ IBISSON, 50,5 s, 694 créditos. Nada publicado no Instagram.
+- 02/01/2027 · CB-T17 «6 mágicas clássicas. 2 péssimas ideias.» (carrossel de 8 slides, 10.962 créditos) e formato Cartas clássicas guardado em `cojac-bizonho/cartas-classicas/`. Nada publicado.

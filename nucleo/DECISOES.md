@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 02/01/2027 (18:13 UTC) · Cojac & Bizonho: formato «Cartas clássicas» guardado, com horizonte de produto
+- **Fundador:** «crie umas pasta salvando essa ideia para próximas postagens a ideia que futuramente isso pode ser um produto para vender como totens camisetas e acessórios».
+- **O quê:** pasta `cojac-bizonho/cartas-classicas/` com a ideia, as artes, o kit e a CB-T17. Os produtos ficam como IDEIA em `PRODUTOS.md`; nada se produz nem se vende sem nova decisão.
+- **Impacto:** só a frente Cojac & Bizonho. As tirinhas de 4 quadros não mudam.
+
 ## 02/01/2027 (16:37 UTC) · MB-VIT15: nova versão longa com cartas conhecidas
 - **Fundador:** «citar o seguidor e agradecer a pessoa que comentou […] eu quero uma cartas mais coloridas e mais conhecidas para o público se identificar busque informações de cartas que as pessoas mais tem dúvidas […] ganchos visual para reter […] explicação mais simples. Refine essa ideia».
 - **O quê:** refaz o vídeo longo da MB-VIT15 com Korvold, Harrow e Mayhem Devil. Mesmo ID; é a mesma pauta, por isso o bloqueio do `memoria.py` contra a própria MB-VIT15 não se aplica.
