@@ -122,25 +122,25 @@
    "sem corte lateral"
   ]
  },
- "korvold_previa": {
+ "korvold": {
   "video": "korvold.mp4",
   "frente": "manaburn",
   "formato": {
    "w": 1080,
    "h": 1920,
    "fps": 30.0,
-   "dur": 52.8,
+   "dur": 50.533333,
    "vcodec": "h264",
    "pix_fmt": "yuv420p",
-   "vdur": 52.8,
+   "vdur": 50.533333,
    "acodec": "aac",
    "arate": 48000,
-   "adur": 52.8,
-   "mb": 30.7
+   "adur": 50.533,
+   "mb": 29.2
   },
-  "duracao_sem_fecho": 52.8,
+  "duracao_sem_fecho": 50.53,
   "lufs": -14.0,
-  "pico_dbtp": -1.9,
+  "pico_dbtp": -2.2,
   "alvo_audio": {
    "lufs": -14.0,
    "pico_max": -1.0,
@@ -155,22 +155,22 @@
    "inicio_s": null
   },
   "cortes_s": [
-   2.37,
-   3.07,
-   5.3,
-   10.97,
-   17.7,
-   22.73,
-   25.27,
-   35.13,
-   38.13,
-   39.4,
-   41.23,
-   45.27,
-   48.9,
-   48.93
+   2.57,
+   3.43,
+   5.23,
+   10.9,
+   17.33,
+   22.0,
+   24.6,
+   33.43,
+   36.37,
+   37.9,
+   39.67,
+   43.6,
+   47.2,
+   47.23
   ],
-  "quadros_na_folha": 53,
+  "quadros_na_folha": 51,
   "problemas": [],
   "zona_segura_aprox_px": {
    "topo": 220,

@@ -75,10 +75,12 @@ Retenção: quadro 0 com Magic, som em cada revelação. Visto em quadros do fic
 ## Depois de publicar
 - Convite de collab a @minhascartinhasmtg, se o fundador quiser. Data, hora e métricas: por preencher.
 
-## Versão Korvold (em preparação, substitui o vídeo dos Stories)
+## Versão Korvold (final, substitui o vídeo longo)
 - Pedido do fundador, 02/01/2027 16:37 UTC: citar e agradecer o seguidor, cartas mais coloridas e conhecidas, dúvida real da comunidade, ganchos visuais, explicação mais simples; pode ser um pouco mais longo.
 - Cartas: Korvold, Harrow, Mayhem Devil e os terrenos de John Avon. Fontes 7 a 11 em `fontes.md`.
 - Ganchos: terreno sacrificado e «DISPAROU!» nos primeiros 3 s; enquete A/B «QUEM RESOLVE PRIMEIRO?», respondida só na F7; contador 4/4 que passa a 5/5; pergunta no fim.
 - Agradecimento falado e print real do comentário.
-- Prévia sem voz: 52,8 s estimados, −14,0 LUFS, pico −1,9 dBTP; `render/cenas_korvold.py`, `audio/plano_korvold.json`. Voz: 694 caracteres (cerca de 694 créditos), **por autorizar**.
-- Textos: `legenda_korvold.txt`, `comentario_fixado_korvold.txt`. Capa: por fazer.
+- Voz autorizada: 02/01/2027 16:49 UTC, «Coloque a voz», com o roteiro mostrado. ElevenLabs, `oS20b1i76568OLHHI5St`, `eleven_v4`, uma tomada de 45,2 s, **694 créditos**, flow `A2F0oQupFEJzXk7BsDmz`. Não gerar de novo.
+- Final: 50,5 s, −14,0 LUFS, pico −2,2 dBTP, voz 22,5 dB acima da música, maior plano 5,7 s. Visto em quadros do ficheiro final; a voz não foi ouvida nem transcrita. `render/cenas_korvold.py`, `audio/plano_korvold.json`.
+- Ficheiros: `ManaBurn_Vitrine15_Korvold.mp4`, entregue na conversa (não versionado) · capa `capa_korvold.jpg` · `legenda_korvold.txt` · `comentario_fixado_korvold.txt`.
+- **Aprovação do fundador: por escrever, depois de ouvir.** Pronúncia a confirmar: «Korvold», «Harrow», «Mayhem Devil», «MTG».

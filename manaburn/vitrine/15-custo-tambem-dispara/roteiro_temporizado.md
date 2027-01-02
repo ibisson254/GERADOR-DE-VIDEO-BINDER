@@ -39,3 +39,25 @@ Tempos dos vídeos finais, medidos na voz. Narrador único: VOZ IBISSON.
 | F5d | 39,0 a 41,6 s | e você compra duas cartas e cria um Mapa. | duas cartas e a ficha de Mapa |
 | F6 | 41,9 a 45,5 s | É por isso que pagar um custo pode gerar outras habilidades. | Lembas grande, «Pagou » Aconteceu » Disparou» |
 | F6b | 45,7 a 48,0 s | A pilha tem mais história do que parece! | Lembas menor, «Custo » Evento » Gatilho » Pilha», «O topo da pilha resolve primeiro», logótipo |
+
+## Versão Korvold · 50,5 s
+
+| # | Tempo | Fala |
+|---|---|---|
+| F1 | 0,1 a 3,4 s | Você sacrifica um terreno e o Korvold dispara! |
+| F1b | 3,5 a 4,6 s | Quem resolve primeiro? |
+| F2 | 5,3 a 10,4 s | Essa ideia veio do Minhas Cartinhas MTG, aqui nos comentários. Muito obrigado! |
+| F3 | 11,0 a 12,8 s | O Korvold já está na mesa. |
+| F3b | 12,9 a 17,0 s | Toda vez que você sacrifica algo, ele cresce e você compra uma carta. |
+| F4 | 17,4 a 19,0 s | Aí você conjura Harrow. |
+| F4b | 19,3 a 21,6 s | Para pagar, precisa sacrificar um terreno. |
+| F5 | 22,1 a 24,4 s | Sacrificou? O Korvold dispara! |
+| F5b | 24,7 a 26,9 s | Mas ele espera você terminar de conjurar. |
+| F6 | 27,4 a 28,5 s | Agora olha a pilha: |
+| F6b | 28,6 a 30,8 s | Harrow embaixo, Korvold em cima. |
+| F7 | 31,4 a 33,2 s | Quem está em cima resolve primeiro! |
+| F7b | 33,5 a 36,0 s | Korvold cresce e você compra uma carta. |
+| F8 | 36,5 a 39,2 s | Só depois, Harrow busca dois terrenos. |
+| F9 | 39,8 a 43,2 s | Com Mayhem Devil é igual: o dano vem antes da mágica. |
+| F10 | 43,7 a 46,9 s | Guarde assim: pagou, disparou, vai por cima. |
+| F10b | 47,3 a 48,9 s | Qual carta faz isso no seu deck? |
