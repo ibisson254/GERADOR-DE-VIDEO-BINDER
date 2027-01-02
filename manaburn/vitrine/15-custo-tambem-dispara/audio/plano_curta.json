@@ -1,0 +1,629 @@
+{
+ "versao": "curta",
+ "total": 34.936,
+ "com_voz": false,
+ "falas": [
+  {
+   "id": "F1",
+   "voz": "ibisson",
+   "ini": 0.12,
+   "fim": 4.035,
+   "palavras": [
+    [
+     "Sacrificar",
+     0.17,
+     0.817,
+     true
+    ],
+    [
+     "uma",
+     0.817,
+     1.052,
+     false
+    ],
+    [
+     "carta",
+     1.052,
+     1.405,
+     false
+    ],
+    [
+     "como",
+     1.405,
+     1.699,
+     false
+    ],
+    [
+     "custo",
+     1.699,
+     2.052,
+     true
+    ],
+    [
+     "pode",
+     2.052,
+     2.346,
+     false
+    ],
+    [
+     "disparar",
+     2.346,
+     2.876,
+     true
+    ],
+    [
+     "outra",
+     2.876,
+     3.229,
+     false
+    ],
+    [
+     "habilidade?",
+     3.229,
+     3.935,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "F2",
+   "voz": "ibisson",
+   "ini": 4.485,
+   "fim": 6.517,
+   "palavras": [
+    [
+     "Você",
+     4.535,
+     4.829,
+     false
+    ],
+    [
+     "conjura",
+     4.829,
+     5.3,
+     false
+    ],
+    [
+     "Fanatical",
+     5.3,
+     5.888,
+     true
+    ],
+    [
+     "Offering",
+     5.888,
+     6.417,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F2b",
+   "voz": "ibisson",
+   "ini": 6.597,
+   "fim": 9.394,
+   "palavras": [
+    [
+     "e",
+     6.647,
+     6.765,
+     false
+    ],
+    [
+     "sacrifica",
+     6.765,
+     7.353,
+     true
+    ],
+    [
+     "seu",
+     7.353,
+     7.588,
+     false
+    ],
+    [
+     "Lembas",
+     7.588,
+     8.0,
+     true
+    ],
+    [
+     "como",
+     8.0,
+     8.294,
+     false
+    ],
+    [
+     "custo",
+     8.294,
+     8.647,
+     true
+    ],
+    [
+     "adicional.",
+     8.647,
+     9.294,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3",
+   "voz": "ibisson",
+   "ini": 9.614,
+   "fim": 11.293,
+   "palavras": [
+    [
+     "Ele",
+     9.664,
+     9.899,
+     false
+    ],
+    [
+     "vai",
+     9.899,
+     10.135,
+     false
+    ],
+    [
+     "para",
+     10.135,
+     10.429,
+     false
+    ],
+    [
+     "o",
+     10.429,
+     10.546,
+     false
+    ],
+    [
+     "cemitério,",
+     10.546,
+     11.193,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3b",
+   "voz": "ibisson",
+   "ini": 11.373,
+   "fim": 12.935,
+   "palavras": [
+    [
+     "e",
+     11.423,
+     11.541,
+     false
+    ],
+    [
+     "a",
+     11.541,
+     11.658,
+     false
+    ],
+    [
+     "habilidade",
+     11.658,
+     12.305,
+     false
+    ],
+    [
+     "dispara:",
+     12.305,
+     12.835,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F3d",
+   "voz": "ibisson",
+   "ini": 13.055,
+   "fim": 15.205,
+   "palavras": [
+    [
+     "seu",
+     13.105,
+     13.34,
+     false
+    ],
+    [
+     "dono",
+     13.34,
+     13.634,
+     false
+    ],
+    [
+     "o",
+     13.634,
+     13.752,
+     false
+    ],
+    [
+     "embaralha",
+     13.752,
+     14.34,
+     true
+    ],
+    [
+     "no",
+     14.34,
+     14.517,
+     false
+    ],
+    [
+     "grimório.",
+     14.517,
+     15.105,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F4",
+   "voz": "ibisson",
+   "ini": 15.455,
+   "fim": 17.487,
+   "palavras": [
+    [
+     "Mas",
+     15.505,
+     15.74,
+     false
+    ],
+    [
+     "ela",
+     15.74,
+     15.976,
+     false
+    ],
+    [
+     "não",
+     15.976,
+     16.211,
+     true
+    ],
+    [
+     "interrompe",
+     16.211,
+     16.858,
+     true
+    ],
+    [
+     "o",
+     16.858,
+     16.976,
+     false
+    ],
+    [
+     "custo.",
+     16.976,
+     17.387,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "F4b",
+   "voz": "ibisson",
+   "ini": 17.637,
+   "fim": 20.005,
+   "palavras": [
+    [
+     "Primeiro,",
+     17.687,
+     18.275,
+     false
+    ],
+    [
+     "você",
+     18.375,
+     18.669,
+     false
+    ],
+    [
+     "termina",
+     18.669,
+     19.14,
+     true
+    ],
+    [
+     "de",
+     19.14,
+     19.316,
+     false
+    ],
+    [
+     "conjurar.",
+     19.316,
+     19.905,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F4c",
+   "voz": "ibisson",
+   "ini": 20.155,
+   "fim": 23.093,
+   "palavras": [
+    [
+     "Depois,",
+     20.205,
+     20.676,
+     false
+    ],
+    [
+     "o",
+     20.776,
+     20.893,
+     false
+    ],
+    [
+     "gatilho",
+     20.893,
+     21.364,
+     true
+    ],
+    [
+     "entra",
+     21.364,
+     21.717,
+     false
+    ],
+    [
+     "na",
+     21.717,
+     21.893,
+     false
+    ],
+    [
+     "pilha,",
+     21.893,
+     22.305,
+     true
+    ],
+    [
+     "por",
+     22.405,
+     22.64,
+     false
+    ],
+    [
+     "cima.",
+     22.64,
+     22.993,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "F5",
+   "voz": "ibisson",
+   "ini": 23.343,
+   "fim": 25.14,
+   "palavras": [
+    [
+     "O",
+     23.393,
+     23.511,
+     false
+    ],
+    [
+     "gatilho",
+     23.511,
+     23.981,
+     false
+    ],
+    [
+     "resolve",
+     23.981,
+     24.452,
+     true
+    ],
+    [
+     "primeiro:",
+     24.452,
+     25.04,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F5b",
+   "voz": "ibisson",
+   "ini": 25.24,
+   "fim": 26.566,
+   "palavras": [
+    [
+     "Lembas",
+     25.29,
+     25.702,
+     false
+    ],
+    [
+     "no",
+     25.702,
+     25.878,
+     false
+    ],
+    [
+     "grimório.",
+     25.878,
+     26.466,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F5c",
+   "voz": "ibisson",
+   "ini": 26.786,
+   "fim": 29.271,
+   "palavras": [
+    [
+     "Depois,",
+     26.836,
+     27.307,
+     false
+    ],
+    [
+     "a",
+     27.407,
+     27.524,
+     false
+    ],
+    [
+     "Fanatical",
+     27.524,
+     28.112,
+     false
+    ],
+    [
+     "Offering",
+     28.112,
+     28.642,
+     false
+    ],
+    [
+     "resolve:",
+     28.642,
+     29.171,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F5d",
+   "voz": "ibisson",
+   "ini": 29.371,
+   "fim": 30.874,
+   "palavras": [
+    [
+     "duas",
+     29.421,
+     29.715,
+     true
+    ],
+    [
+     "cartas",
+     29.715,
+     30.127,
+     true
+    ],
+    [
+     "e",
+     30.127,
+     30.245,
+     false
+    ],
+    [
+     "um",
+     30.245,
+     30.421,
+     false
+    ],
+    [
+     "Mapa.",
+     30.421,
+     30.774,
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F6b",
+   "voz": "ibisson",
+   "ini": 31.174,
+   "fim": 33.736,
+   "palavras": [
+    [
+     "A",
+     31.224,
+     31.342,
+     false
+    ],
+    [
+     "pilha",
+     31.342,
+     31.695,
+     true
+    ],
+    [
+     "tem",
+     31.695,
+     31.93,
+     false
+    ],
+    [
+     "mais",
+     31.93,
+     32.224,
+     false
+    ],
+    [
+     "história",
+     32.224,
+     32.753,
+     true
+    ],
+    [
+     "do",
+     32.753,
+     32.93,
+     false
+    ],
+    [
+     "que",
+     32.93,
+     33.165,
+     false
+    ],
+    [
+     "parece!",
+     33.165,
+     33.636,
+     false
+    ]
+   ]
+  }
+ ],
+ "eventos": {
+  "c_com": 1.15,
+  "disparar": 2.296,
+  "c_off": 4.365,
+  "fanatical": 5.25,
+  "c_custo": 6.477,
+  "adicional": 8.597,
+  "c_sac": 7.488,
+  "c_cem": 9.494,
+  "cemiterio": 10.496,
+  "c_disp": 11.253,
+  "dispara": 12.255,
+  "c_cond": null,
+  "c_efe": 12.935,
+  "embaralha": 13.702,
+  "c_nao": 15.335,
+  "nao": 15.926,
+  "c_term": 17.517,
+  "conjurar": 19.266,
+  "c_pilha": 20.035,
+  "gatilho": 20.843,
+  "pilha": 21.693,
+  "c_res": 23.223,
+  "resolve": 23.931,
+  "c_grim": 25.12,
+  "grimorio": 25.828,
+  "c_dep": 26.666,
+  "depois": 28.592,
+  "c_mapa": 29.251,
+  "duas": 29.371,
+  "mapa": 30.371,
+  "c_porque": null,
+  "c_fim": 31.054,
+  "historia": 32.174,
+  "logo": 33.265
+ }
+}

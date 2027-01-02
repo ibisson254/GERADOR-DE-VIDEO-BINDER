@@ -1,0 +1,18 @@
+O que você mais gosta de sacrificar para pagar um custo?
+
+@minhascartinhasmtg, obrigado! O Lembas é um ótimo exemplo para entender essa interação.
+
+Só um detalhe de nome: na Fanatical Offering, o sacrifício é um custo adicional para conjurar a mágica. Custo de ativação é o de uma habilidade ativada, aquele que vem antes dos dois pontos. Nos dois casos, pagar o custo pode disparar habilidades.
+
+Passo a passo:
+1. Você anuncia a Fanatical Offering, e ela já vai para a pilha.
+2. Paga os custos: {1}{B} e o sacrifício do Lembas.
+3. O Lembas vai para o cemitério e a habilidade dele dispara, mas espera.
+4. A mágica termina de ser conjurada.
+5. Antes de alguém receber prioridade, o gatilho entra na pilha, acima dela.
+6. O gatilho resolve: o dono embaralha o Lembas no grimório.
+7. A Fanatical Offering resolve: duas cartas e um Mapa.
+
+E tem um bônus: como o Lembas volta para o grimório antes da compra, ele pode ser uma das duas cartas.
+
+Fonte: texto oficial das cartas e Regras Abrangentes de Magic (601.2 e 603.3).

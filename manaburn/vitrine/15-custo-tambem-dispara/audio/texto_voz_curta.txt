@@ -1,0 +1,9 @@
+Sacrificar uma carta como custo pode disparar outra habilidade?
+
+Você conjura Fanatical Offering e sacrifica seu Lembas como custo adicional.
+
+Ele vai para o cemitério, e a habilidade dispara: seu dono o embaralha no grimório.
+
+Mas ela não interrompe o custo. Primeiro, você termina de conjurar. Depois, o gatilho entra na pilha, por cima.
+
+O gatilho resolve primeiro: Lembas no grimório. Depois, a Fanatical Offering resolve: duas cartas e um Mapa. A pilha tem mais história do que parece!

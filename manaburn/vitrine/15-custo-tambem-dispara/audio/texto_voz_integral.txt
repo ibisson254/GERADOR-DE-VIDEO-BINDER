@@ -1,0 +1,11 @@
+Você sabia que sacrificar uma carta como custo pode disparar outra habilidade?
+
+Imagine que você conjura Fanatical Offering e sacrifica seu Lembas como custo adicional.
+
+O Lembas vai para o cemitério. E sua habilidade desencadeada dispara: quando ele vai do campo de batalha para o cemitério, seu dono o embaralha no próprio grimório.
+
+Mas atenção: a habilidade não interrompe o pagamento do custo. Primeiro, você termina de conjurar a mágica. Depois, o gatilho entra na pilha, acima da Fanatical Offering.
+
+Resultado: o gatilho do Lembas resolve primeiro, embaralhando a carta no grimório. Depois, a Fanatical Offering resolve e você compra duas cartas e cria um Mapa.
+
+É por isso que pagar um custo pode gerar outras habilidades. A pilha tem mais história do que parece!

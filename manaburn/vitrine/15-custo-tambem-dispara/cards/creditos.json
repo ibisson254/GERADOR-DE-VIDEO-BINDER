@@ -1,0 +1,41 @@
+[
+ {
+  "ficheiro": "lembas.png",
+  "nome": "Lembas",
+  "set": "ltr",
+  "set_name": "The Lord of the Rings: Tales of Middle-earth",
+  "numero": "243",
+  "ano": "2023",
+  "artista": "Viko Menezes",
+  "tipo": "Artifact — Food",
+  "oracle": "When this artifact enters, scry 1, then draw a card.\n{2}, {T}, Sacrifice this artifact: You gain 3 life.\nWhen this artifact is put into a graveyard from the battlefield, its owner shuffles it into their library.",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/ltr/243/lembas"
+ },
+ {
+  "ficheiro": "offering.png",
+  "nome": "Fanatical Offering",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "numero": "105",
+  "ano": "2023",
+  "artista": "Raluca Marinescu",
+  "tipo": "Instant",
+  "oracle": "As an additional cost to cast this spell, sacrifice an artifact or creature.\nDraw two cards and create a Map token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Target creature you control explores. Activate only as a sorcery.\")",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/lci/105/fanatical-offering"
+ },
+ {
+  "ficheiro": "mapa.png",
+  "nome": "Map",
+  "set": "tlci",
+  "set_name": "The Lost Caverns of Ixalan Tokens",
+  "numero": "17",
+  "ano": "2023",
+  "artista": "Francesca Baerald",
+  "tipo": "Token Artifact — Map",
+  "oracle": "{1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/tlci/17/map"
+ }
+]

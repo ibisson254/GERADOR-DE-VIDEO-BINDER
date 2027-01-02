@@ -1,0 +1,130 @@
+{
+ "integral": {
+  "video": "integral.mp4",
+  "frente": "manaburn",
+  "formato": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 54.3,
+   "vcodec": "h264",
+   "pix_fmt": "yuv420p",
+   "vdur": 54.3,
+   "acodec": "aac",
+   "arate": 48000,
+   "adur": 54.3,
+   "mb": 31.3
+  },
+  "duracao_sem_fecho": 54.3,
+  "lufs": -14.0,
+  "pico_dbtp": -2.2,
+  "alvo_audio": {
+   "lufs": -14.0,
+   "pico_max": -1.0,
+   "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+   "exigido": false,
+   "presente": null,
+   "diferenca_media": null,
+   "inicio_s": null
+  },
+  "cortes_s": [
+   1.17,
+   5.77,
+   9.6,
+   11.7,
+   13.87,
+   19.83,
+   22.8,
+   27.1,
+   30.27,
+   34.67,
+   38.0,
+   40.43,
+   42.97,
+   45.93,
+   49.93
+  ],
+  "quadros_na_folha": 54,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+   "topo": 220,
+   "base": 380,
+   "direita": 140
+  },
+  "conferir_a_olho": [
+   "legendas e textos fora da zona vermelha",
+   "carta inteira, também nos zooms",
+   "nada a tapar fontes ou rodapés",
+   "personagens inteiros e no modelo",
+   "sem corte lateral"
+  ]
+ },
+ "curta": {
+  "video": "curta.mp4",
+  "frente": "manaburn",
+  "formato": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 34.933333,
+   "vcodec": "h264",
+   "pix_fmt": "yuv420p",
+   "vdur": 34.933333,
+   "acodec": "aac",
+   "arate": 48000,
+   "adur": 34.933,
+   "mb": 20.2
+  },
+  "duracao_sem_fecho": 34.93,
+  "lufs": -14.0,
+  "pico_dbtp": -2.9,
+  "alvo_audio": {
+   "lufs": -14.0,
+   "pico_max": -1.0,
+   "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+   "exigido": false,
+   "presente": null,
+   "diferenca_media": null,
+   "inicio_s": null
+  },
+  "cortes_s": [
+   1.17,
+   4.37,
+   7.5,
+   9.5,
+   11.27,
+   12.97,
+   15.37,
+   17.53,
+   20.07,
+   23.23,
+   25.13,
+   26.67,
+   29.27,
+   31.07,
+   31.1
+  ],
+  "quadros_na_folha": 35,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+   "topo": 220,
+   "base": 380,
+   "direita": 140
+  },
+  "conferir_a_olho": [
+   "legendas e textos fora da zona vermelha",
+   "carta inteira, também nos zooms",
+   "nada a tapar fontes ou rodapés",
+   "personagens inteiros e no modelo",
+   "sem corte lateral"
+  ]
+ }
+}
