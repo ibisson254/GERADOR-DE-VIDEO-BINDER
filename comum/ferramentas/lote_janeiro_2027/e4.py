@@ -240,5 +240,85 @@ const F4 = SALA(4, null, null, (t, j) => { const T = t + L_[4].start; return CD(
 news=['Última linha muda a mesa','Dez fichas somem de uma vez','Topo do grimório cobra em vida','Três oponentes, uma conta'],
 sons=[[0,0,-.12,"thump",1.2],[0,"de",-.3,"thump",1],[0,"A",0,"pop",1],[1,0,.05,"pop",.7],[1,0,.35,"pop",.7],[1,0,.65,"pop",.7],[1,0,.95,"pop",.7],[1,0,1.25,"pop",.7],[1,"coisas?",0,"thump",1.1],[2,0,.02,"flick",.9],[2,"Vira,",0,"shuffle",1],[2,"sacrifica",0,"pop",.9],[2,"dez",0,"pop",.9],[2,"permanentes",0,"pop",.9],[2,"não",0,"pop",.8],[2,"cada",0,"flick",.9],[2,"perde",.1,"thump",1.2],[3,0,.03,"flick",.9],[3,"Jogar",0,"flick",.8],[3,"topo",0,"shuffle",1],[3,"pagando",0,"thump",1],[4,0,.03,"flick",.9],[4,"guarda",0,"pop",.8],[4,"BINDER",0,"pop",.8]],
 fecho='',capa2=('citadel',['10 PERMANENTES.','−10 DE VIDA.'],'preto','−10','CADA OPONENTE','A MESA TODA',('zumbi','servo')))
+E[79]=dict(n=79,pasta='ep79_1_ficha_entraram_2',titulo='1 ficha. Entraram 2.',sala=True,cta_sala=True,tv_img='cards/plives.png',tempo={'B':1.0,'M':1.0},gap=[0,.1,.14,.16,.2],cartas={'plives':'verde','lobo':'verde'},falas=[
+("M","[deadpan]","*1* ficha. Entraram *2*.",'M/duo'),
+("B","[suspicious]","Eu contei uma. De onde saiu *a outra*?",'B/perto'),
+("M","[deadpan]","*Parallel Lives*. Se um efeito criaria fichas pra você, ele cria *o dobro*.",'M/duo'),
+("B","[shocked]","Então o problema nunca foi a ficha. Foi *a conta*.",'B/duo'),
+("M","[calm]","Escaneia a tua *Parallel Lives* e guarda ela na *tua coleção* no BINDER Vision.",'MC/duo')],
+js=r"""
+const lobo = (x, y, w, r = 0, s = 1, o = 1) => o <= 0 ? '' : `<div style="opacity:${o}">` + G(x, y, r, s, carta('lobo', x - w / 2, y - w * .699, w, 'filter:drop-shadow(0 8px 10px rgba(0,0,0,.55));')) + '</div>';
+const num = (a, b, x, y, w, h, cor, s = 1, f = 130, g = 46) => G(x + w / 2, y + h / 2, 0, s, `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:18px;${cx}background:rgba(58,58,62,.95)"><div style="font-size:${f}px;line-height:${h - g - 26}px;letter-spacing:-3px;color:${cor}">${a}</div><div style="font-size:${g}px;line-height:${g + 6}px">${b}</div></div>`);
+// 0 · a carta e a conta no quadro 0; a ficha divide-se em duas
+const t0 = em(0, 'Entraram') - .05;
+const F0 = SALA(0, null, null, (t, j) => { const e = ease_(cl((t - t0) / .35)); return CD('plives', t, j, { s: 1 + .015 * t }) + num('1', 'FICHA', 44, 334, 244, 210, '#fff', bate_(t, .35, .1)) + num('2', 'ENTRARAM', 312, 334, 244, 210, VD, bate_(t - t0, .35, .16), 130, 40) + lobo(mix(300, 426, e), 748, 232, 3 * e + 1.5 * w_(t, 1.7), 1, e > 0 ? 1 : 0) + lobo(mix(300, 174, e), 748, 232, -3 * e + 1.5 * w_(t, 1.3)); });
+// 1 · o Burn conta: uma… e a outra
+const t1 = em(1, 'De') - .05, t1b = em(1, 'outra?') - .12;
+const F1 = SALA(1, null, null, (t) => { const T = t + L_[1].start, u = T - t1b, e = ease_(cl(u / .3)), n = u > 0 ? 2 : 1; return caixa(['CONTA DE NOVO'], 44, 322, 992, 78) + lobo(210, 660, 290, -2 + 1.5 * w_(t, 1.3), bate_(t - .15, .3, .08)) + (u > 0 ? lobo(mix(210, 530, e), 660, 290, 3 * e + 1.5 * w_(t, 1.7)) : T > t1 ? surge(T - t1, 530, 660, `<div style="position:absolute;left:385px;top:457px;width:290px;height:405px;border-radius:16px;border:6px dashed rgba(255,255,255,.75);box-sizing:border-box;background:rgba(20,24,30,.45)"></div>` + tx('?', 385, 560, 290, 190)) : '') + num(n, n > 1 ? 'FICHAS' : 'FICHA', 716, 530, 320, 262, n > 1 ? VD : '#fff', bate_(u, .3, .18), 180, 48); });
+// 2 · nome · a linha da carta · 3 viram 6
+const t2 = em(2, 'Se') - .08, t2f = em(2, 'fichas') - .05, t2e = em(2, 'ele') - .05, t2d = em(2, 'dobro.') - .1;
+const F2 = SALA(2, null, t2, (t, j) => CD('plives', t, j, { s: 1 + .03 * t }) + surge(t - .05, 300, 520, caixa(['PARALLEL', 'LIVES'], 44, 400, 512, 106)))
+  + SALA(2, t2, null, (t, j) => { const T = t + t2, v = T - t2e, on = v > 0, e = ease_(cl((T - t2d + .18) / .35)), b = T - t2d - .05;
+    return rec('plives', 40, 326, 1000, [56, 662, 632, 144], on ? [[306, 735, 362, 36], [66, 767, 112, 36]] : [[412, 669, 180, 36], [66, 702, 112, 36]])
+      + [0, 1, 2].map(i => { const u = T - t2f - i * .13, x0 = 120 + i * 160, q = ease_(cl(u / .2)); return u < 0 ? '' : lobo(x0 + 88 * e * 0, mix(770, 668, e) - 60 * (1 - q), mix(190, 142, e), 2 * w_(t, 1.3, i / 3), .6 + .4 * q) + (e > 0 ? lobo(x0, mix(770, 866, e), 142, -2 * w_(t, 1.3, i / 3), 1, e) : ''); }).join('')
+      + (b > 0 ? num('6', 'ENTRAM', 640, 600, 396, 300, VD, bate_(b, .35, .16), 210, 56) : T > t2f ? surge(T - t2f - .1, 838, 750, num('3', 'FICHAS', 640, 600, 396, 300, '#fff', 1, 210, 56)) : surge(t - .1, 540, 720, caixa(['UM EFEITO', 'CRIARIA…'], 290, 620, 500, 84))); });
+// 3 · a mesa enche: criaria n, entram 2n
+const t3 = em(3, 'Foi') - .05;
+const F3 = SALA(3, null, null, (t) => { const T = t + L_[3].start, d = (t3 - L_[3].start - .1) / 8, n = Math.max(1, Math.min(8, Math.floor((t - .04) / d) + 1)), v = t - .04 - (n - 1) * d;
+  return num(n, 'CRIARIA', 44, 322, 300, 210, '#fff', bate_(v, .18, .07), 128, 44) + G(540, 430, 0, 1, tx('×2', 390, 356, 300, 130, AM)) + num(2 * n, 'ENTRAM', 736, 322, 300, 210, VD, bate_(v, .18, .1), 128, 44)
+    + [...Array(2 * n)].map((_, i) => { const k = i >> 1, u = t - .04 - k * d, e = ease_(cl(u / .2)), c = k % 8, x = 92 + c * 128 + 0, y = i % 2 ? 838 : 654; return u < 0 ? '' : lobo(x, mix(y - 70, y, e) + 4 * w_(t, .9, i / 9), 120, 2 * w_(t, 1.3, i / 5), .6 + .4 * e); }).join('')
+    + (T > t3 ? surge(T - t3, 540, 750, caixa(['O DOBRO, SEMPRE'], 120, 690, 840, 88)) : ''); });
+// 4 · a chamada na sala, com a carta inteira
+const t4 = em(4, 'guarda') - .05, t4b = em(4, 'BINDER') - .05;
+const F4 = SALA(4, null, null, (t, j) => { const T = t + L_[4].start; return CD('plives', t, j, { s: 1 + .008 * t }) + (T < t4 ? surge(t - .05, 300, 500, caixa(['ESCANEIA', 'A TUA'], 44, 400, 512, 98)) : T < t4b ? surge(T - t4, 300, 500, caixa(['GUARDA', 'NA TUA', 'COLEÇÃO'], 44, 370, 512, 100)) : surge(T - t4b, 300, 500, caixa(['BINDER', 'VISION'], 44, 400, 512, 118))); });
+""",cred=[(k,'A CONTA',t+'<br>'+WOTC) for k,t in ((0,'Parallel Lives (Innistrad), nº 199: Steve Prescott. Ficha Wolf: David Palumbo.'),(1,'Ficha Wolf (Innistrad), nº 12. Arte: David Palumbo.'),(2,'Parallel Lives (Innistrad), nº 199: Steve Prescott. Ficha Wolf: David Palumbo.'),(3,'Ficha Wolf (Innistrad), nº 12. Arte: David Palumbo.'),(4,'Parallel Lives (Innistrad), nº 199. Arte: Steve Prescott.'))],
+news=['Lobo entra e traz o irmão','Contador de fichas pede ajuda','Encantamento não faz nada sozinho','Mesa pequena para tanto lobo'],
+sons=[[0,0,-.12,"thump",1.2],[0,"Entraram",0,"shuffle",.9],[0,"2.",0,"thump",1],[1,0,.15,"pop",.8],[1,"De",0,"flick",.8],[1,"outra?",-.1,"thump",1.1],[2,0,.02,"flick",.9],[2,"Se",0,"flick",.8],[2,"fichas",0,"pop",.8],[2,"fichas",.13,"pop",.85],[2,"fichas",.26,"pop",.9],[2,"ele",0,"flick",.8],[2,"dobro.",-.05,"thump",1.3],[3,0,.05,"pop",.7],[3,0,.4,"pop",.7],[3,0,.8,"pop",.75],[3,0,1.2,"pop",.8],[3,"Foi",0,"thump",1.2],[4,0,.03,"flick",.9],[4,"guarda",0,"pop",.8],[4,"BINDER",0,"pop",.8]],
+fecho='',capa2=('plives',['1 FICHA.','ENTRARAM 2'],'verde','×2','FICHAS','3 VIRAM 6',('lobo','lobo')))
+# v2 do MB-EP53 (correções do Muse de 01/01/2027): mesmas falas e vozes da v1, desenho «sala», fecho sem «decks», capa com a carta inteira
+E[53]=dict(n=53,pasta='ep53_mil_e_vinte_e_quatro',titulo='10 terrenos. 1.024 insetos.',sala=True,cta_sala=True,tv_img='cards/scute.png',cartas={'scute':'verde','forest':'verde'},falas=[
+("M","[deadpan]","Dez terrenos. *Mil e vinte e quatro* insetos.",'M/duo'),
+("B","[alarmed]","Isso é carta ou *infestação*?",'B!/perto'),
+("M","[deadpan]","*Scute Swarm*. Com seis terrenos na mesa, cada terreno novo *dobra tudo*.",'M/duo'),
+("B","[nervous]","*Tudo* quanto?",'B/duo'),
+("M","[deadpan]","Dois. Quatro. Oito. Dezesseis. No décimo, *mil e vinte e quatro*.",'M/duo'),
+("B","[shouting]","Não cabe *na mesa*!",'B!/perto'),
+("M","[deadpan]","Não cabe nem *na casa*.",'M/duo'),
+("B","[defeated]","Eu só queria *baixar um terreno*.",'B/duo'),
+("M","[deadpan]","A, *pago o inseticida*. B, *eu jogo com ela*.",'M/duo'),
+("B","[mischievous]","Eu jogo. Com *o inseticida na mão*.",'B/perto'),
+("M","[deadpan]","Tem uma dessas? Escaneia no *BINDER*.",'MC/duo')],
+js=r"""
+const num = (a, b, x, y, w, h, cor, s = 1, f = 130, g = 46) => G(x + w / 2, y + h / 2, 0, s, `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:18px;${cx}background:rgba(58,58,62,.95)"><div style="font-size:${f}px;line-height:${h - g - 26}px;letter-spacing:-3px;color:${cor}">${a}</div><div style="font-size:${g}px;line-height:${g + 6}px">${b}</div></div>`);
+// n cartas exatas numa grelha: azulejo da mesma imagem oficial
+const gra = (n, cx0, y0, W, H) => { const k = Math.round(Math.log2(n)), c = 2 ** Math.ceil(k / 2), l = n / c, w = Math.min(W / c, H / l / 1.398), h = w * 1.398; return `<div style="position:absolute;left:${cx0 - c * w / 2}px;top:${y0 + (H - l * h) / 2}px;width:${c * w}px;height:${l * h}px;background:url(cards/scute.png) 0 0/${w}px ${h}px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.55))"></div>`; };
+const NUM = [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024], pt = n => n >= 1000 ? '1.024' : '' + n;
+const ins = (x, y, w, r = 0, s = 1) => G(x, y, r, s, carta('scute', x - w / 2, y - w * .699, w, 'filter:drop-shadow(0 8px 10px rgba(0,0,0,.55));'));
+const t0 = em(0, 'Mil') - .05;
+const F0 = SALA(0, null, null, (t, j) => CD('scute', t, j, { s: 1 + .015 * t }) + num('10', 'TERRENOS NOVOS', 44, 334, 512, 220, '#fff', bate_(t, .35, .1), 150, 46) + num('1.024', 'INSETOS', 44, 580, 512, 250, VD, bate_(t - t0, .4, .14), 176, 54));
+const F1 = SALA(1, null, null, (t) => { const n = Math.min(12, Math.floor(t * 9) + 1); return caixa(['ISSO É CARTA', 'OU INFESTAÇÃO?'], 44, 322, 992, 92) + [...Array(n)].map((_, i) => { const u = t - i / 9, e = ease_(cl(u / .18)), x = 120 + (i * 5 % 12) * 77, y = 700 + (i % 3) * 62 - 60 * (1 - e); return ins(x, y, 168, (i * 37) % 40 - 20 + 2 * w_(t, .8, i / 6), .5 + .5 * e); }).join(''); });
+const t2 = em(2, 'Com') - .08 || L_[2].start + 1, t2c = em(2, 'cada') - .05, t2b = em(2, 'dobra') - .05;
+const F2 = SALA(2, null, t2, (t, j) => CD('scute', t, j, { s: 1 + .03 * t }) + surge(t - .03, 300, 520, caixa(['SCUTE', 'SWARM'], 44, 400, 512, 124)))
+  + SALA(2, t2, null, (t) => { const T = t + t2, u = T - t2b, e = ease_(cl(u / .3)); return rec('scute', 40, 326, 1000, [56, 672, 632, 132], T > t2c ? [[62, 767, 624, 36]] : [[152, 736, 356, 36]])
+    + (T < t2c ? surge(t - .05, 540, 730, caixa(['SEIS TERRENOS', 'OU MAIS'], 190, 620, 700, 82)) : (u > 0 ? ins(mix(200, 420, e), 750, 210, 3 * e) : '') + ins(200, 750, 210, -2 * e) + (u > 0 ? num('×2', 'CADA TERRENO', 590, 610, 446, 280, VD, bate_(u, .35, .16), 190, 50) : surge(T - t2c, 813, 750, num('+1', 'TERRENO', 590, 610, 446, 280, '#fff', 1, 190, 50)))); });
+const F3 = SALA(3, null, null, (t, j) => CD('scute', t + 1, j) + surge(t, 300, 520, caixa(['TUDO', 'QUANTO?'], 44, 400, 512, 98)));
+const ms = [L_[4].start + .02, em(4, 'Quatro.'), em(4, 'Oito.'), em(4, 'Dezesseis.')], t4 = em(4, 'décimo,');
+const H4 = ms.concat([...Array(5)].map((_, i) => ms[3] + .35 + i * Math.max(.05, (t4 - ms[3] - .35) / 5)), [t4]);
+const F4 = SALA(4, null, null, (t) => { const T = t + L_[4].start, i = Math.max(1, H4.filter(h => T >= h).length), v = T - H4[i - 1]; return G(330, 620, 0, bate_(v, .2, i > 9 ? .07 : .03), gra(NUM[i], 330, 326, 590, 600)) + num(i + 'º', 'TERRENO', 664, 334, 372, 220, '#fff', bate_(v, .2, .06), 140, 50) + num(pt(NUM[i]), 'INSETOS', 664, 580, 372, 300, VD, bate_(v, .25, i > 9 ? .2 : .1), i > 9 ? 122 : 180, 54); });
+const monte = (n, t) => [...Array(n)].map((_, i) => { const l = Math.floor(i / 9), x = 70 + (i % 9) * 118 + (l % 2 ? 50 : 0), y = 880 - l * 74 + 6 * w_(t, .6, i / 7); return ins(x, y, 128, (i * 47) % 60 - 30); }).join('');
+const F5 = SALA(5, null, null, (t) => monte(Math.min(36, 14 + Math.floor(t * 26)), t) + surge(t, 540, 430, caixa(['NÃO CABE NA MESA'], 44, 322, 992, 92)));
+const F6 = SALA(6, null, null, (t) => monte(Math.min(63, 36 + Math.floor(t * 30)), t) + surge(t, 540, 430, caixa(['NEM NA CASA'], 44, 322, 992, 120)));
+const F7 = SALA(7, null, null, (t, j) => { const e = ease_(cl((t - .1) / .35)); return CD('forest', t, j, { x: mix(700, 588, e), y: mix(200, 322, e) }) + surge(t, 300, 520, caixa(['ERA SÓ', 'UM', 'TERRENO'], 44, 370, 512, 96)); });
+const t8 = em(8, 'B,') - .05;
+const op = (l, a, y, on) => `<div style="position:absolute;left:44px;top:${y}px;width:512px;height:236px;border-radius:18px;${cx}background:rgba(58,58,62,.95);box-shadow:${on ? '0 0 0 7px #fff' : 'none'}"><div style="font-size:120px;line-height:130px">${l}</div><div style="font-size:50px;line-height:64px">${a}</div></div>`;
+const F8 = SALA(8, null, null, (t, j) => { const T = t + L_[8].start; return CD('scute', t, j) + surge(t, 300, 452, op('A', 'INSETICIDA', 334, T < t8)) + (T > t8 ? surge(T - t8, 300, 712, op('B', 'JOGO COM ELA', 594, true)) : ''); });
+const t9 = em(9, 'Com') - .05;
+const F9 = SALA(9, null, null, (t) => { const T = t + L_[9].start; return ins(250, 660, 360, -3 + 1.5 * w_(t, 1.3)) + (T < t9 ? surge(t, 740, 640, caixa(['EU', 'JOGO'], 480, 520, 540, 124)) : surge(T - t9, 740, 640, caixa(['COM O', 'INSETICIDA', 'NA MÃO'], 470, 470, 560, 88))); });
+const tA = em(10, 'Escaneia') - .05;
+const F10 = SALA(10, null, null, (t, j) => { const T = t + L_[10].start; return CD('scute', t, j, { s: 1 + .008 * t }) + (T < tA ? surge(t - .03, 300, 500, caixa(['TEM UMA', 'DESSAS?'], 44, 400, 512, 98)) : surge(T - tA, 300, 500, caixa(['ESCANEIA', 'NO', 'BINDER'], 44, 370, 512, 92))); });
+""",cred=[(0,'A CONTA',cred('scute')),(7,'A CONTA',cred('forest')),(8,'A CONTA',cred('scute'))],
+news=['Inseto dobra e pede mesa maior','Terreno novo assusta vizinhança','Calculadora abandona a partida','Loja estuda dedetização'],
+sons=[[0,0,-.12,"thump",1.2],[0,"Mil",0,"thump",1.1],[1,0,0,"shuffle",.9],[2,0,.02,"flick",1],[2,"Com",0,"flick",.8],[2,"cada",0,"pop",.8],[2,"dobra",0,"thump",1.1],[3,0,.02,"pop",.7],[4,0,.05,"pop",.8],[4,"Quatro.",0,"pop",.85],[4,"Oito.",0,"pop",.9],[4,"Dezesseis.",0,"pop",.95],[4,"décimo,",0,"thump",1.3],[5,0,.02,"shuffle",1.1],[6,0,.02,"shuffle",1.1],[7,0,.1,"flick",1],[8,0,.02,"pop",.9],[8,"B,",0,"marker",.9],[9,0,.02,"pop",.8],[9,"Com",0,"thump",.9],[10,0,.02,"flick",.9],[10,"Escaneia",0,"pop",.8]],
+fecho='',capa2=('scute',['10 TERRENOS','1.024 INSETOS'],'verde','×2','CADA TERRENO','DOBRA TUDO',('scute','scute')))
 if __name__=='__main__':
     for n in map(int,sys.argv[1:] or E): previa(E[n])

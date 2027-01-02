@@ -1,0 +1,70 @@
+{
+ "schema": 2,
+ "versao": "MB-EP79 · 1 ficha. Entraram 2. (lote de janeiro, 24/12/2026)",
+ "chamada": "1 ficha. Entraram 2.",
+ "comeca": "M",
+ "fala_fecho": false,
+ "falas": [
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*1* ficha. Entraram *2*."
+  },
+  {
+   "quem": "B",
+   "tags": "[suspicious]",
+   "legenda": "Eu contei uma. De onde saiu *a outra*?"
+  },
+  {
+   "quem": "M",
+   "tags": "[deadpan]",
+   "legenda": "*Parallel Lives*. Se um efeito criaria fichas pra você, ele cria *o dobro*."
+  },
+  {
+   "quem": "B",
+   "tags": "[shocked]",
+   "legenda": "Então o problema nunca foi a ficha. Foi *a conta*."
+  },
+  {
+   "quem": "M",
+   "tags": "[calm]",
+   "legenda": "Escaneia a tua *Parallel Lives* e guarda ela na *tua coleção* no BINDER Vision."
+  }
+ ],
+ "gap": [
+  0,
+  0.1,
+  0.14,
+  0.16,
+  0.2
+ ],
+ "ins": [],
+ "respiro_max": 0.14,
+ "tempo": {
+  "B": 1.0,
+  "M": 1.0
+ },
+ "mix": {
+  "intro_db": 0,
+  "fala_db": -14,
+  "pausa_db": -7,
+  "fecho_db": 0
+ },
+ "sfx": {
+  "tv": true,
+  "destaque": true,
+  "carta": "flick",
+  "raiva": false
+ },
+ "outro": {
+  "scanner": 0,
+  "hold": 2.75
+ },
+ "music": {
+  "file": "musica.mp3",
+  "body_start": 77.2,
+  "slam_src": 126.3,
+  "stop_len": 0.9,
+  "snap": false
+ }
+}

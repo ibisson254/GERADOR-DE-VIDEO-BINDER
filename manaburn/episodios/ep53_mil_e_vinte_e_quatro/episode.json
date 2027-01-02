@@ -3,7 +3,7 @@
  "versao": "MB-EP53 · 10 terrenos. 1.024 insetos. (lote de janeiro, 24/12/2026)",
  "chamada": "10 terrenos. 1.024 insetos.",
  "comeca": "M",
- "fala_fecho": true,
+ "fala_fecho": false,
  "falas": [
   {
    "quem": "M",

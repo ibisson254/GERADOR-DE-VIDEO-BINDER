@@ -41,11 +41,20 @@
 ## Desvios
 - A conta supõe que já há seis terrenos quando o primeiro dos dez entra, como diz a fala 3.
 
+## v2 (02/01/2027)
+- **Correções pedidas no manifesto (01/01) e o que foi feito:**
+  1. **Fecho:** saiu «organize seus decks»; ficou «Escaneie suas cartas e organize sua coleção.» O scanner mostra outra carta, e a tela avisa «Demonstração real do app, com outra carta».
+  2. **Dupla e sala:** todas as cenas foram refeitas. Mana, Burn e a TV aparecem grandes na metade de baixo (em três falas do Burn o plano fecha na dupla); a carta, a conta e a grelha dos insetos ficam na parede. Não há vazio roxo.
+  3. **Capa:** nova, com a Scute Swarm inteira à vista e o título fora da carta.
+- **Também mudou:** a última fala é dita na sala, com a carta, antes do scanner (por isso a v2 é 1,4 s mais longa). Na fala «Eu só queria baixar um terreno» entra uma Forest (Foundations, nº 280, arte de Rebecca Guay).
+- **Vozes e roteiro:** os mesmos da v1, 0 créditos.
+- **Slot:** o de 01/01 já passou. Não escolhi outro; o manifesto dá a v2 como candidata a um slot vago, por decisão do Ibisson.
+
 ## Controlo de qualidade (`qc.json`)
-- 1080×1920, 30 fps, 27,2 s, −14,1 LUFS, pico −2,4 dBTP, 6,19 MB. QC automático sem problemas; o ficheiro descodifica inteiro; folha de contacto vista a olho.
+- v2: 1080×1920, 30 fps, 28,6 s, −14,1 LUFS, pico −2,7 dBTP, 6,23 MB
 
 ## Ficheiros finais (não se versionam)
-- Original: `/mnt/project-files/manaburn/ep53/`. Entrega: Drive, `02_prontos-revisao/`, radical `2027-01-01_2115_manaburn_dez-terrenos-mil-insetos_v1`.
+- Original: `/mnt/project-files/manaburn/ep53/`. Entrega: Drive, `02_prontos-revisao/`, radical `2027-01-01_2115_manaburn_dez-terrenos-mil-insetos_v2` (vale esta; a v1 fica guardada).
 - Cenas geradas por `comum/ferramentas/lote_janeiro_2027/` (ver o LEIA-ME de lá).
 
 ## Pendências

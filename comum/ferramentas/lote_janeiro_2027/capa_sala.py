@@ -4,7 +4,7 @@ sys.path.insert(0,'/home/user/jan')
 from playwright.sync_api import sync_playwright
 from e4 import E as EP
 from fila import rad, VS
-CRED={75:'Arte: Don Hazeltine.',76:'Arte: Rebecca Guay. Ficha: Jim Nelson.',78:'Arte: Jonas De Ro. Fichas: Simon Dominic, Victor Adame Minguez.'}; T={75:12.3,76:2.6,78:3.2}; COR={75:'#5BE39A',76:'#C9A2FF',78:'#FF7A6E'}
+CRED={75:'Arte: Don Hazeltine.',76:'Arte: Rebecca Guay. Ficha: Jim Nelson.',78:'Arte: Jonas De Ro. Fichas: Simon Dominic, Victor Adame Minguez.',79:'Arte: Steve Prescott. Ficha: David Palumbo.',53:'Arte: Alex Konstad.'}; T={75:12.3,76:2.6,78:3.2,79:1.2,53:1.2}; COR={75:'#5BE39A',76:'#C9A2FF',78:'#FF7A6E',79:'#5BE39A',53:'#5BE39A'}
 def js(n):
     img,L,au,num,rot,tag,ex=EP[n]['capa2']; c=COR[n]; fs=[min(200,int(1000/(len(l)*.40))) for l in L]
     fada=('<img src="cards/%s.png" style="position:absolute;left:52px;top:880px;width:218px;transform:rotate(-4deg)">'%ex[0] if len(ex)==1 else ''.join(f'<img src="cards/{k}.png" style="position:absolute;left:{44+i*78}px;top:{886+i*10}px;width:176px;transform:rotate({-7+i*11}deg)">' for i,k in enumerate(ex))) if ex else ''

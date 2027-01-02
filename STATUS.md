@@ -6,6 +6,8 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
+**Corrida diária de 02/01/2027 (16:00)**: MB-EP79 «1 ficha. Entraram 2.» (Parallel Lives, 22/01/2027 21:15, 21,7 s) e v2 do MB-EP53 «10 terrenos. 1.024 insetos.» (28,6 s, correções do Muse) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-23.md` (Dark Confidant).
+
 **MB-VIT15 «O custo também dispara habilidades?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 02/01/2027 09:50 UTC)**: Lembas sacrificado para a Fanatical Offering, com o print real de @minhascartinhasmtg. Dois vídeos finais com a VOZ IBISSON, entregues na conversa: **Reels** 31,8 s, pilha inclinada (445 créditos), e **Stories** 49,7 s, roteiro integral (772 créditos); não gerar de novo. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Lembas», «Fanatical Offering», «grimório»), aprovar as versões exatas, publicar e fixar o comentário. Ficha: `manaburn/vitrine/15-custo-tambem-dispara/ficha.md`.
 
 **LL-R05 «Y'shtola era a 7ª em janeiro» (Lambe-lambe, corrida de barras dos comandantes de 2026; pedido do fundador 01/01/2027 23:01 UTC)**: vídeo v1 de 36,5 s, sem voz, 0 créditos, em `/mnt/project-files/lambe-lambe/ll-r05/`. **Falta** o fundador aprovar a versão exata (pauta liberada às 23:34 UTC), pôr a música no Instagram e publicar. Ficha: `lambe-lambe/episodios/ll-r05_corrida_comandantes_2026/ficha.md`.
@@ -18,13 +20,13 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 **LL-NP4 «Quanto vale essa mítica?» (Lambe-lambe, Na prática, com o TUBO; pedido do fundador 01/01/2027 16:21)**: Reel do app, v2 com voz e verso oficial na pilha, 23,9 s (266 créditos), entregue na conversa. **Falta** ouvir, aprovar a versão exata e publicar; melhorava com uma gravação nova do scanner. Ficha: `lambe-lambe/episodios/ll-np4_quanto_vale/ficha.md`.
 
-**Corrida diária de 01/01/2027 (16:00)**: MB-EP78 «10 permanentes. 10 de vida. A mesa toda.» (Bolas's Citadel, 21/01/2027 21:15, 23,8 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar. Próximo: `briefing-2027-01-22.md` (Parallel Lives).
+**Corrida diária de 01/01/2027 (16:00)**: MB-EP78 «10 permanentes. 10 de vida. A mesa toda.» (Bolas's Citadel, 21/01/2027 21:15, 23,8 s) no Drive (`02_prontos-revisao/`). **Falta** ouvir, rever e publicar.
 
 **MB-VIT12 «Magic sem mistério: afinal, o que é cEDH?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:48 UTC)**: segundo de dois capítulos. Vídeo final com a VOZ IBISSON, 31,50 s (419 créditos), QC sem problemas, em `/mnt/project-files/manaburn/vitrine/12-o-que-e-cedh/`. Não publicado. **Falta** o fundador ouvir, aprovar a versão exata e publicar, depois do MB-VIT11. Ficha: `manaburn/vitrine/12-o-que-e-cedh/ficha.md`.
 
 **MB-VIT11 «Magic sem mistério: o que são Brackets?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 01/01/2027 13:47 UTC)**: primeiro de dois capítulos (o segundo é o cEDH, MB-VIT12). Final com a VOZ IBISSON, 33,20 s, 481 créditos, −14,0 LUFS, QC sem problemas, em `/mnt/project-files/manaburn/vitrine/11-o-que-sao-brackets/`. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («cEDH», «Battlecruiser», «High-Power», «Brackets»), escrever a aprovação final, publicar antes da MB-VIT12 e fixar o comentário. Ficha: `manaburn/vitrine/11-o-que-sao-brackets/ficha.md`.
 
-**MB-EP77 «Atacou com 3. Entraram mais 3.» (Winota, Joiner of Forces; Mana & Burn Sofá, contrato do fundador 01/01/2027)**: vídeo final v1 com voz, 28,9 s (306 créditos), no Drive (`02_prontos-revisao/`) e em `/mnt/project-files/manaburn/ep77/`. Não publicado. **Falta** a gravação real do app a escanear a Winota (o vídeo acaba na logo), ouvir, aprovar a versão exata e publicar. Próximo ID livre: MB-EP79. Ficha: `manaburn/episodios/ep77_winota_atacou_3_entraram_3/ficha.md`.
+**MB-EP77 «Atacou com 3. Entraram mais 3.» (Winota, Joiner of Forces; Mana & Burn Sofá, contrato do fundador 01/01/2027)**: vídeo final v1 com voz, 28,9 s (306 créditos), no Drive (`02_prontos-revisao/`) e em `/mnt/project-files/manaburn/ep77/`. Não publicado. **Falta** a gravação real do app a escanear a Winota (o vídeo acaba na logo), ouvir, aprovar a versão exata e publicar. Próximo ID livre: MB-EP80. Ficha: `manaburn/episodios/ep77_winota_atacou_3_entraram_3/ficha.md`.
 
 **LL-R04 «Pause. Seu comandante de 2027» (Lambe-lambe, roleta de pausa; roteiro do fundador 31/12/2026)**: vídeo v3 de 6 s, loop sem emenda, sem marca e sem som (pedido do fundador), 0 créditos, em `/mnt/project-files/lambe-lambe/ll-r04/`. **Falta** o fundador ver, aprovar a versão exata e publicar (alvo 02/01/2027, fora das 19:30 e das 21:15). A legenda promete dizer em março qual comandante mais saiu. Ficha: `lambe-lambe/episodios/ll-r04_comandante_2027/ficha.md`.
 

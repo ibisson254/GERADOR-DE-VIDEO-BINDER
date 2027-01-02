@@ -21,7 +21,7 @@ const MESA = `<div style="position:absolute;left:0;top:0;width:1080px;height:192
   <div style="position:absolute;left:14px;top:290px;width:1052px;height:1160px;border:5px solid rgba(170,205,240,.16);border-radius:46px;box-sizing:border-box"></div>`;
 // aura oficial da Vitrine atrás de uma carta de largura w (quadros a 15 por segundo)
 const aura = (x, y, w, q, cor = COR) => { const k = w / 920; return `<img src="cards/aura/${cor}_${String(q % 90).padStart(3, '0')}.webp" style="position:absolute;left:${x - 210 * k}px;top:${y - 210 * k}px;width:${1340 * k}px;height:${(920 * 1040 / 744 + 420) * k}px">`; };
-const quadros = (k, a, b, fn) => { const p = 1 / 15, n = Math.ceil((b - a) / p); return [...Array(n)].map((_, j) => vis(k, a + j * p - .004, a + (j + 1) * p - .004, fn(j * p, j))).join(''); };
+const quadros = (k, a, b, fn) => { const p = 1 / 15, n = Math.ceil((b - a) / p); return [...Array(n)].map((_, j) => vis(k, a + j * p - .004, Math.min(b, a + (j + 1) * p) - .004, fn(j * p, j))).join(''); };
 const placaU = '<div style="position:absolute;left:0;top:0;width:1080px;height:1920px;';
 // mão do dono do Rhystic: verso oficial de Magic (Scryfall); a carta nova entra a azul
 const verso = (x, y, w, novo) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${w * 1.4}px;border-radius:${w * .05}px;box-shadow:${novo ? '0 0 26px 6px rgba(92,180,255,.95)' : '0 4px 10px rgba(0,0,0,.55)'}"><img src="cards/verso_oficial.png" style="position:absolute;left:0;top:0;width:100%;height:100%"></div>`;
@@ -50,7 +50,7 @@ const TT = (h, s = 80, o = {}) => { const { top = 306, a = 124, l = 34, r = 34, 
 const TT2 = (a, b, s1 = 78, s2 = s1, cor = '#fff') => `<div style="position:absolute;left:34px;right:34px;top:306px;padding:14px 0 18px;${cx}"><div style="font-size:${s1}px;line-height:1.08;color:${cor}">${a}</div><div style="font-size:${s2}px;line-height:1.1">${b}</div></div>`;
 // A/B sobre a dupla, como no publicado: duas caixas cinza
 const AB = (k, a, b, s = 50, top = 330) => { const tb = em(k, 'B,'), cx1 = (l, r, h, on) => `<div style="position:absolute;left:${l}px;right:${r}px;top:${top}px;padding:20px 8px 24px;font-size:${s}px;line-height:1.12;${cx}${on ? 'box-shadow:inset 0 0 0 7px #fff;' : ''}">${h}</div>`; return vis(k, null, tb, cx1(34, 553, a, true)) + vis(k, tb, null, cx1(34, 553, a, false) + cx1(553, 34, b, true)) + anim(k, tb, .2, q => `<div style="${D}transform-origin:800px ${top + 70}px;transform:scale(${(1 + .14 * Math.sin(Math.PI * q)).toFixed(3)})">${cx1(553, 34, b, true)}</div>`); };
-const CAMS = { cuB: { s: 1.88, cx: 349, cy: 650, tx: 540, ty: 930 }, cartaz: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1090 }, cuM: { s: 2.05, cx: 165, cy: 590, tx: 540, ty: 930 } };
+const CAMS = { duo: { s: 1, cx: 540, cy: 675, tx: 540, ty: 1230 }, perto: { s: 1.45, cx: 235, cy: 650, tx: 520, ty: 1185 } };
 
 const im = (n, x, y, w, extra = '') => `<img src="cards/am/${n}.png" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;${extra}">`;
 const FU = n => im(n, 0, 0, 1080);
@@ -76,44 +76,67 @@ const surge = (t, c0, c1, h, t0 = 0) => { const u = t - t0; if (u < 0) return ''
 const tx = (h, x, y, w, s, cor = '#fff', extra = '') => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;text-align:center;font-size:${s}px;line-height:1.05;color:${cor};white-space:nowrap;text-shadow:0 6px 0 rgba(0,0,0,.75);${FT}${extra}">${h}</div>`;
 const cxa = (h, x, y, w, a, s, cor = '#fff', bg = 'rgba(58,58,62,.94)') => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${a}px;border-radius:14px;background:${bg};text-align:center;font-size:${s}px;line-height:${a}px;color:${cor};white-space:nowrap;${FT}">${h}</div>`;
 const maos = (v, xs = [['f1', 700, 760, 14], ['f2', 370, 900, 190], ['f3', 700, 1060, -14]]) => xs.map(([n, x, y, a], i) => { const u = v - i * .16; if (u < 0) return ''; const d = 460 * (1 - ease_(cl(u / .22))) + 16 * w_(u, .5, i * .3); return `<img src="cards/ceia/${n}.png" style="position:absolute;width:1080px;left:${x - 18}px;top:${y - 111}px;transform-origin:18px 111px;transform:rotate(${a}deg) translateX(${d.toFixed(0)}px)${Math.abs(a) > 90 ? ' scaleY(-1)' : ''}">`; }).join('');
+
+// ---------- desenho «sala» (31/12/2026): dupla e TV inteiras em baixo, carta e contas na parede ----------
+const AMC = 'rgba(20,24,30,.96)', RX = '150,100,215';
+const rec = (img, x, y, w, [cx0, cy0, cw, ch], ms = [], borda = '#fff') => { const e = w / cw; return `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${ch * e}px;overflow:hidden;border-radius:14px;outline:6px solid ${borda}"><img src="cards/${img}.png" style="position:absolute;width:${745 * e}px;left:${-cx0 * e}px;top:${-cy0 * e}px">${ms.map(m => `<div style="position:absolute;left:${(m[0] - cx0) * e}px;top:${(m[1] - cy0) * e}px;width:${m[2] * e}px;height:${m[3] * e}px;border-radius:12px;border:7px solid ${AM};box-shadow:0 0 24px ${AM};box-sizing:border-box"></div>`).join('')}</div>`; };
+const pop_ = (v, x, y, h) => v > 0 ? surge(v, x, y, h) : '';
+const fimk = k => L_[k + 1] ? L_[k + 1].start : DATA.T_SLAM + .1;
+const SALA = (k, a, b, fn) => (k === 0 && a === null ? vis(0, null, .02, fn(0, 0)) : '') + quadros(k, a === null ? (k ? L_[k].start : 0) : a, b === null ? fimk(k) : b, fn);
+const CD = (img, t, j, o = {}) => { const { x = 588, y = 322, w = 446, s = 1, r = 1.2 } = o; return `<div style="${D}transform-origin:${x + w / 2}px ${y + w * .7}px;transform:translateY(${(8 * w_(t, 2.2)).toFixed(1)}px) rotate(${(r + .9 * w_(t, 3.1)).toFixed(2)}deg) scale(${(s * (1 + .014 * w_(t, 1))).toFixed(4)})">${aura(x, y, w, j)}${carta(img, x, y, w)}</div>`; };
+const bate_ = (u, d = .26, a = .16) => u >= 0 && u < d ? 1 + a * Math.sin(Math.PI * u / d) : 1;
+const caixa = (ls, x, y, w, s, lh = 1.12) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;padding:20px 0 24px;border-radius:18px;font-size:${s}px;line-height:${lh};${cx}background:rgba(58,58,62,.95)">${ls.join('<br>')}</div>`;
+const FUNDO = `<div style="${D}background:radial-gradient(ellipse 900px 1000px at 50% 44%,rgba(150,100,215,.36) 0,rgba(60,30,110,.24) 60%,rgba(5,10,16,0) 100%)"></div>`;
+const num = (a, b, x, y, w, h, cor, s = 1, f = 130, g = 46) => G(x + w / 2, y + h / 2, 0, s, `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:18px;${cx}background:rgba(58,58,62,.95)"><div style="font-size:${f}px;line-height:${h - g - 26}px;letter-spacing:-3px;color:${cor}">${a}</div><div style="font-size:${g}px;line-height:${g + 6}px">${b}</div></div>`);
 // n cartas exatas numa grelha: azulejo da mesma imagem oficial
-const gra = (n, cx0, y0, W, H) => { const k = Math.round(Math.log2(n)), c = 2 ** Math.ceil(k / 2), l = n / c, w = Math.min(W / c, H / l / 1.4), h = w * 1.4; return `<div style="position:absolute;left:${cx0 - c * w / 2}px;top:${y0 + (H - l * h) / 2}px;width:${c * w}px;height:${l * h}px;background:url(cards/scute.png) 0 0/${w}px ${h}px"></div>`; };
+const gra = (n, cx0, y0, W, H) => { const k = Math.round(Math.log2(n)), c = 2 ** Math.ceil(k / 2), l = n / c, w = Math.min(W / c, H / l / 1.398), h = w * 1.398; return `<div style="position:absolute;left:${cx0 - c * w / 2}px;top:${y0 + (H - l * h) / 2}px;width:${c * w}px;height:${l * h}px;background:url(cards/scute.png) 0 0/${w}px ${h}px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.55))"></div>`; };
 const NUM = [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024], pt = n => n >= 1000 ? '1.024' : '' + n;
-const t0 = em(0, 'Mil'), HX = (t, j) => { const i = Math.min(10, Math.floor(t * 9)); return brilho(540, 900, 700, '98,216,126', .4) + surge(t % .111 + .1, 540, 900, gra(NUM[i], 540, 446, 940, 860)); };
-const F0 = BG(0, null, t0, (t, j) => grandeC('scute', 'verde', t, j)) + BG(0, t0, null, HX) + vis(0, null, t0, TT('10 TERRENOS =', 104)) + vis(0, t0, null, TT(`= <span style="color:${VD}">1.024</span> INSETOS`, 100)) + vis(0, t0 + 1.25, null, cxa('CONTA: 2 × 2 × 2… 10 VEZES', 120, 1330, 840, 84, 52));
-const F1 = nada;
-const t2 = em(2, 'cada'), t2b = em(2, 'dobra'), F2 = BC(2, null, t2, 'scute', 'verde') + BG(2, t2, null, (t, j) => { const n = t + t2 > t2b ? 2 : 1; return brilho(540, 900, 640, '98,216,126', .4) + (n === 1 ? G(540, 850, 0, 1, carta('scute', 290, 470, 500)) : surge(t + t2 - t2b, 540, 850, carta('scute', 44, 500, 480) + carta('scute', 556, 500, 480))); }) + vis(2, null, t2, TT('SCUTE SWARM', 104)) + vis(2, t2, t2b, TT('6 TERRENOS OU MAIS', 88)) + vis(2, t2b, null, TT('CADA TERRENO: DOBRA', 86)) + vis(2, t2b, null, cxa('+1 TERRENO = × 2', 190, 1290, 700, 110, 78, VD));
-const F3 = nada;
-const ms = [L_[4].start + .2, em(4, 'Quatro.'), em(4, 'Oito.'), em(4, 'Dezesseis.')], t4 = em(4, 'décimo,');
-const pas = T => { let i = 0; ms.forEach((m, n) => { if (T >= m) i = n + 1; }); if (T > ms[3] + .35) i = Math.min(9, 4 + Math.floor((T - ms[3] - .35) / Math.max(.05, (t4 - ms[3] - .35) / 5.5))); if (T >= t4) i = 10; return i; };
-const F4 = TV(4, null, null, (t) => { const i = pas(t + L_[4].start + .2); return gra(NUM[i], 540, 345, 1000, 820) + cxa(pt(NUM[i]), 240, 1185, 600, 215, 200, VD, 'rgba(20,24,30,.95)'); }) + [...Array(10)].map((_, i) => { const a = i < 4 ? ms[i] : i === 9 ? t4 : ms[3] + .35 + (i - 4 + .0) * (t4 - ms[3] - .35) / 5.5, z = i === 9 ? null : i < 3 ? ms[i + 1] : i === 8 ? t4 : ms[3] + .35 + (i - 3) * (t4 - ms[3] - .35) / 5.5; return vis(4, i ? a : null, z, TT(`${i + 1}º TERRENO`, 100)); }).join('');
-const F5 = nada;
-const F6 = TV(6, null, null, (t) => { const n = Math.min(60, Math.floor(t * 46) + 6); return [...Array(n)].map((_, i) => { const x = 40 + (i * 263) % 900, y = 1330 - Math.floor(i / 8) * 130 + 8 * w_(t, .5, i / 7); return `<div style="${D}transform-origin:${x + 80}px ${y}px;transform:rotate(${(i * 47) % 70 - 35}deg)">${carta('scute', x, y - 100, 160)}</div>`; }).join(''); }) + TT('NÃO CABE NEM NA CASA', 82);
-const F7 = nada;
-const F8 = AB(8, 'A<br>INSETICIDA', 'B<br>EU JOGO COM ELA', 46);
-const F9 = nada;
+const ins = (x, y, w, r = 0, s = 1) => G(x, y, r, s, carta('scute', x - w / 2, y - w * .699, w, 'filter:drop-shadow(0 8px 10px rgba(0,0,0,.55));'));
+const t0 = em(0, 'Mil') - .05;
+const F0 = SALA(0, null, null, (t, j) => CD('scute', t, j, { s: 1 + .015 * t }) + num('10', 'TERRENOS NOVOS', 44, 334, 512, 220, '#fff', bate_(t, .35, .1), 150, 46) + num('1.024', 'INSETOS', 44, 580, 512, 250, VD, bate_(t - t0, .4, .14), 176, 54));
+const F1 = SALA(1, null, null, (t) => { const n = Math.min(12, Math.floor(t * 9) + 1); return caixa(['ISSO É CARTA', 'OU INFESTAÇÃO?'], 44, 322, 992, 92) + [...Array(n)].map((_, i) => { const u = t - i / 9, e = ease_(cl(u / .18)), x = 120 + (i * 5 % 12) * 77, y = 700 + (i % 3) * 62 - 60 * (1 - e); return ins(x, y, 168, (i * 37) % 40 - 20 + 2 * w_(t, .8, i / 6), .5 + .5 * e); }).join(''); });
+const t2 = em(2, 'Com') - .08 || L_[2].start + 1, t2c = em(2, 'cada') - .05, t2b = em(2, 'dobra') - .05;
+const F2 = SALA(2, null, t2, (t, j) => CD('scute', t, j, { s: 1 + .03 * t }) + surge(t - .03, 300, 520, caixa(['SCUTE', 'SWARM'], 44, 400, 512, 124)))
+  + SALA(2, t2, null, (t) => { const T = t + t2, u = T - t2b, e = ease_(cl(u / .3)); return rec('scute', 40, 326, 1000, [56, 672, 632, 132], T > t2c ? [[62, 767, 624, 36]] : [[152, 736, 356, 36]])
+    + (T < t2c ? surge(t - .05, 540, 730, caixa(['SEIS TERRENOS', 'OU MAIS'], 190, 620, 700, 82)) : (u > 0 ? ins(mix(200, 420, e), 750, 210, 3 * e) : '') + ins(200, 750, 210, -2 * e) + (u > 0 ? num('×2', 'CADA TERRENO', 590, 610, 446, 280, VD, bate_(u, .35, .16), 190, 50) : surge(T - t2c, 813, 750, num('+1', 'TERRENO', 590, 610, 446, 280, '#fff', 1, 190, 50)))); });
+const F3 = SALA(3, null, null, (t, j) => CD('scute', t + 1, j) + surge(t, 300, 520, caixa(['TUDO', 'QUANTO?'], 44, 400, 512, 98)));
+const ms = [L_[4].start + .02, em(4, 'Quatro.'), em(4, 'Oito.'), em(4, 'Dezesseis.')], t4 = em(4, 'décimo,');
+const H4 = ms.concat([...Array(5)].map((_, i) => ms[3] + .35 + i * Math.max(.05, (t4 - ms[3] - .35) / 5)), [t4]);
+const F4 = SALA(4, null, null, (t) => { const T = t + L_[4].start, i = Math.max(1, H4.filter(h => T >= h).length), v = T - H4[i - 1]; return G(330, 620, 0, bate_(v, .2, i > 9 ? .07 : .03), gra(NUM[i], 330, 326, 590, 600)) + num(i + 'º', 'TERRENO', 664, 334, 372, 220, '#fff', bate_(v, .2, .06), 140, 50) + num(pt(NUM[i]), 'INSETOS', 664, 580, 372, 300, VD, bate_(v, .25, i > 9 ? .2 : .1), i > 9 ? 122 : 180, 54); });
+const monte = (n, t) => [...Array(n)].map((_, i) => { const l = Math.floor(i / 9), x = 70 + (i % 9) * 118 + (l % 2 ? 50 : 0), y = 880 - l * 74 + 6 * w_(t, .6, i / 7); return ins(x, y, 128, (i * 47) % 60 - 30); }).join('');
+const F5 = SALA(5, null, null, (t) => monte(Math.min(36, 14 + Math.floor(t * 26)), t) + surge(t, 540, 430, caixa(['NÃO CABE NA MESA'], 44, 322, 992, 92)));
+const F6 = SALA(6, null, null, (t) => monte(Math.min(63, 36 + Math.floor(t * 30)), t) + surge(t, 540, 430, caixa(['NEM NA CASA'], 44, 322, 992, 120)));
+const F7 = SALA(7, null, null, (t, j) => { const e = ease_(cl((t - .1) / .35)); return CD('forest', t, j, { x: mix(700, 588, e), y: mix(200, 322, e) }) + surge(t, 300, 520, caixa(['ERA SÓ', 'UM', 'TERRENO'], 44, 370, 512, 96)); });
+const t8 = em(8, 'B,') - .05;
+const op = (l, a, y, on) => `<div style="position:absolute;left:44px;top:${y}px;width:512px;height:236px;border-radius:18px;${cx}background:rgba(58,58,62,.95);box-shadow:${on ? '0 0 0 7px #fff' : 'none'}"><div style="font-size:120px;line-height:130px">${l}</div><div style="font-size:50px;line-height:64px">${a}</div></div>`;
+const F8 = SALA(8, null, null, (t, j) => { const T = t + L_[8].start; return CD('scute', t, j) + surge(t, 300, 452, op('A', 'INSETICIDA', 334, T < t8)) + (T > t8 ? surge(T - t8, 300, 712, op('B', 'JOGO COM ELA', 594, true)) : ''); });
+const t9 = em(9, 'Com') - .05;
+const F9 = SALA(9, null, null, (t) => { const T = t + L_[9].start; return ins(250, 660, 360, -3 + 1.5 * w_(t, 1.3)) + (T < t9 ? surge(t, 740, 640, caixa(['EU', 'JOGO'], 480, 520, 540, 124)) : surge(T - t9, 740, 640, caixa(['COM O', 'INSETICIDA', 'NA MÃO'], 470, 470, 560, 88))); });
+const tA = em(10, 'Escaneia') - .05;
+const F10 = SALA(10, null, null, (t, j) => { const T = t + L_[10].start; return CD('scute', t, j, { s: 1 + .008 * t }) + (T < tA ? surge(t - .03, 300, 500, caixa(['TEM UMA', 'DESSAS?'], 44, 400, 512, 98)) : surge(T - tA, 300, 500, caixa(['ESCANEIA', 'NO', 'BINDER'], 44, 370, 512, 92))); });
 return {
   id: 'ep53_mil_e_vinte_e_quatro', bug: 'TV SAL', poster: 'comandante',
   fx: { foco: true, tremor: true, poster: true, celular: true, scanner: false, tv_ligada: true },
   outro: { assinatura: 'Escaneie suas cartas e organize sua coleção.' },
-  card: { img: '', cred: CR }, legenda_paginas: 58, legenda_em: {  },
-  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9].map((h, k) => ({ "de": k, ate: k, html: ([0, 2].includes(k) ? BAIXA : '') + h })),
+  card: { img: 'cards/scute.png', cred: CR }, legenda_paginas: 58, legenda_em: {  },
+  cartazes: [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10].map((h, k) => ({ "de": k, ate: k, html: ([].includes(k) ? BAIXA : '') + h })),
   cams: CAMS,
   pose: [
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
-    ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
-    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['point_tv', 'finger', 'tv', 'cam', 'normal', 'x', 'tv'],
-    ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['point_tv', 'finger', 'tv', 'cam', 'normal', 'x', 'tv'],
-    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
-    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'cartaz'],
-    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'cuB'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'duo'],
+    ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'perto'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'duo'],
+    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'duo'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'duo'],
+    ['arms_up', 'rest', 'cam', 'other', 'up', 'flat', 'perto'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'duo'],
+    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'duo'],
+    ['rest', 'finger', 'other', 'cam', 'normal', 'x', 'duo'],
+    ['shrug', 'rest', 'cam', 'other', 'up', 'flat', 'perto'],
+    ['rest', 'finger', 'cam', 'cam', 'up', 'flat', 'duo'],
   ],
-  quadroDir: 'kit/v3/conde/', quadro: ["neutro", "desconfiado", "neutro", "indignado", "neutro", "admirado", "neutro", "desconfiado", "neutro", "indignado"],
+  quadroDir: 'kit/v3/conde/', quadro: ["neutro", "desconfiado", "neutro", "indignado", "neutro", "admirado", "neutro", "desconfiado", "neutro", "indignado", "neutro"],
   inserts: [],
-  canais: [{"de": 0, "ch": 5, "canal": "A CONTA", "img": "", "cred": "Scute Swarm (Duskmourn: House of Horror Commander), nº 197. Arte: Alex Konstad.<br>© Wizards of the Coast. Conteúdo de fã não oficial.", "meter": null, "table": null}, {"de": 4, "ch": 8, "canal": "A CONTA", "img": "", "cred": "Scute Swarm (Duskmourn: House of Horror Commander), nº 197. Arte: Alex Konstad.<br>© Wizards of the Coast. Conteúdo de fã não oficial.", "meter": null, "table": null}, {"de": 6, "ch": 9, "canal": "A CONTA", "img": "", "cred": "Scute Swarm (Duskmourn: House of Horror Commander), nº 197. Arte: Alex Konstad.<br>© Wizards of the Coast. Conteúdo de fã não oficial.", "meter": null, "table": null}],
+  canais: [{"de": 0, "ch": 5, "canal": "A CONTA", "img": "cards/scute.png", "cred": "Scute Swarm (Duskmourn: House of Horror Commander), nº 197. Arte: Alex Konstad.<br>© Wizards of the Coast. Conteúdo de fã não oficial.", "meter": null, "table": null}, {"de": 7, "ch": 8, "canal": "A CONTA", "img": "cards/scute.png", "cred": "Forest (Foundations), nº 280. Arte: Rebecca Guay.<br>© Wizards of the Coast. Conteúdo de fã não oficial.", "meter": null, "table": null}, {"de": 8, "ch": 9, "canal": "A CONTA", "img": "cards/scute.png", "cred": "Scute Swarm (Duskmourn: House of Horror Commander), nº 197. Arte: Alex Konstad.<br>© Wizards of the Coast. Conteúdo de fã não oficial.", "meter": null, "table": null}],
   tv: { channel: 'TV SAL', clock: '21:15', meter: null, table: null, plantaoCor: '#D8D2C0', inteira: true, news: ["Inseto dobra e pede mesa maior", "Terreno novo assusta vizinhança", "Calculadora abandona a partida", "Loja estuda dedetização"] },
 };
 })();
