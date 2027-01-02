@@ -6,7 +6,7 @@ Branch principal: `main`. Git direto para a `main` com validação verde (`AGENT
 
 ## Última sessão
 
-**MB-VIT15 «O custo também dispara habilidades?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 02/01/2027 09:50 UTC)**: Lembas sacrificado para a Fanatical Offering, com o print real de @minhascartinhasmtg. Duas prévias sem voz, 0 créditos, entregues na conversa: A com o roteiro integral (54,3 s estimados) e B cortada (34,9 s), porque o roteiro não cabe no alvo de 30 a 35 s. **Falta** o fundador escolher A ou B e autorizar a VOZ IBISSON (A ≈ 775 créditos, B ≈ 490); depois, montar, QC final e aprovar. Ficha: `manaburn/vitrine/15-custo-tambem-dispara/ficha.md`.
+**MB-VIT15 «O custo também dispara habilidades?» (Mana & Burn · Vitrine; ordem de trabalho do fundador 02/01/2027 09:50 UTC)**: Lembas sacrificado para a Fanatical Offering, com o print real de @minhascartinhasmtg. Dois vídeos finais com a VOZ IBISSON, entregues na conversa: **Reels** 31,8 s, pilha inclinada (445 créditos), e **Stories** 49,7 s, roteiro integral (772 créditos); não gerar de novo. PUBLICADO pela regra de 28/11; não saiu no Instagram. **Falta** o fundador ouvir («Lembas», «Fanatical Offering», «grimório»), aprovar as versões exatas, publicar e fixar o comentário. Ficha: `manaburn/vitrine/15-custo-tambem-dispara/ficha.md`.
 
 **LL-R05 «Y'shtola era a 7ª em janeiro» (Lambe-lambe, corrida de barras dos comandantes de 2026; pedido do fundador 01/01/2027 23:01 UTC)**: vídeo v1 de 36,5 s, sem voz, 0 créditos, em `/mnt/project-files/lambe-lambe/ll-r05/`. **Falta** o fundador aprovar a versão exata (pauta liberada às 23:34 UTC), pôr a música no Instagram e publicar. Ficha: `lambe-lambe/episodios/ll-r05_corrida_comandantes_2026/ficha.md`.
 

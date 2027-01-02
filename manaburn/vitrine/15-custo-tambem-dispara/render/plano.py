@@ -1,5 +1,5 @@
 """MB-VIT15 «O custo também dispara habilidades?» · plano: põe as falas na linha do tempo. Base: plano.py da MB-VIT14.
-Uma só voz (Ibisson, regra permanente da Vitrine de 29/12/2026). Uso: python3 plano.py <trabalho> [integral|curta]
+Uma só voz (Ibisson, regra permanente da Vitrine de 29/12/2026). Uso: python3 plano.py <trabalho> [integral|reel]
 Com <trabalho>/words.json + audio/ibisson.mp3 (ElevenLabs) corta as falas pelas marcas de palavra e grava voz.wav.
 Sem words.json (prévia sem voz) estima o tempo de cada palavra (17,0 caracteres/s, pela voz da MB-VIT14) e não grava voz."""
 import json, os, re, subprocess, sys
@@ -22,25 +22,23 @@ INTEGRAL = [("F1", "Você sabia que *sacrificar* uma carta como *custo* pode *di
      ("F5d", "e você compra *duas* *cartas* e cria um *Mapa.*", 0.10, 0),
      ("F6", "É por isso que pagar um *custo* pode gerar *outras* *habilidades.*", 0.35, 0),
      ("F6b", "A *pilha* tem mais *história* do que parece!", 0.25, 0)]
-CURTA = [("F1", "*Sacrificar* uma carta como *custo* pode *disparar* outra habilidade?", 0.0, 0.25),
+REEL = [("F1", "*Sacrificar* uma carta como *custo* pode *disparar* outra habilidade?", 0.0, 0.60),
      ("F2", "Você conjura *Fanatical* *Offering*", 0.20, 0),
-     ("F2b", "e *sacrifica* seu *Lembas* como *custo* *adicional.*", 0.08, 0),
+     ("F2b", "e *sacrifica* o *Lembas* como *custo* *adicional.*", 0.08, 0),
      ("F3", "Ele vai para o *cemitério,*", 0.22, 0),
-     ("F3b", "e a habilidade *dispara:*", 0.08, 0),
-     ("F3d", "seu dono o *embaralha* no *grimório.*", 0.12, 0),
-     ("F4", "Mas ela *não* *interrompe* o custo.", 0.25, 0),
-     ("F4b", "Primeiro, você *termina* de *conjurar.*", 0.15, 0),
-     ("F4c", "Depois, o *gatilho* entra na *pilha,* por cima.", 0.15, 0),
+     ("F3b", "e a habilidade dele *dispara!*", 0.08, 0),
+     ("F4", "Mas ela *espera* você terminar de *conjurar.*", 0.22, 0),
+     ("F4c", "Depois, o *gatilho* entra na *pilha,* *por* *cima.*", 0.18, 0.15),
      ("F5", "O gatilho *resolve* *primeiro:*", 0.25, 0),
-     ("F5b", "Lembas no *grimório.*", 0.10, 0),
-     ("F5c", "Depois, a Fanatical Offering *resolve:*", 0.22, 0),
-     ("F5d", "*duas* *cartas* e um *Mapa.*", 0.10, 0),
+     ("F5b", "Lembas *embaralhado* no *grimório.*", 0.10, 0),
+     ("F5c", "Depois, a Fanatical Offering *resolve:*", 0.22, 0.35),
+     ("F5d", "*duas* *cartas* e um *Mapa.*", 0.10, 0.80),
      ("F6b", "A *pilha* tem mais *história* do que parece!", 0.30, 0)]
 VERSAO = sys.argv[2] if len(sys.argv) > 2 else "integral"
-L = INTEGRAL if VERSAO == "integral" else CURTA
+L = INTEGRAL if VERSAO == "integral" else REEL
 DITO = {}
 dito = lambda w: DITO.get(w.replace("*", ""), w.replace("*", ""))
-PAR = {k: " " for k in ("F2b", "F3b", "F3c", "F3d", "F4b", "F4c", "F5b", "F5c", "F5d", "F6b")}   # continua o parágrafo anterior; as outras falas abrem parágrafo
+PAR = {k: " " for k in ("F2b", "F3b", "F3c", "F3d", "F4b", "F4c", "F5b", "F5c", "F5d", "F6b") + (("F4",) if VERSAO == "reel" else ())}   # continua o parágrafo anterior; as outras falas abrem parágrafo
 open(f"{WK}/voz_texto.txt", "w").write("".join((PAR.get(f, "\n\n") if i else "") + " ".join(dito(w) for w in t.split()) for i, (f, t, *_) in enumerate(L)) + "\n")
 tem_voz = os.path.exists(f"{WK}/words.json")
 Wd = json.load(open(f"{WK}/words.json"))[V] if tem_voz else None
@@ -86,7 +84,7 @@ for fid, txt, antes, depois in L:
             c += d + (0.20 if p[-1] in ".?!:…" else 0.10 if p[-1] == "," else 0)
         dur = pal[-1][2] - t + 0.1
     falas.append({"id": fid, "voz": V, "ini": round(t, 3), "fim": round(t + dur, 3), "palavras": pal}); t += dur + depois
-TOT = round(falas[-1]["fim"] + (1.7 if VERSAO == "integral" else 1.2), 3)   # tempo para ler as duas caixas do fim
+TOT = round(falas[-1]["fim"] + (1.7 if VERSAO == "integral" else 1.5), 3)   # tempo para ler as duas caixas do fim
 if tem_voz:
     v = np.zeros(int(TOT * SR) + SR, np.float32)
     for t0, x in segs: i = int(t0 * SR); v[i:i + len(x)] += x
@@ -96,11 +94,15 @@ def pal(fid, w, n=0): return [p for p in F[fid]["palavras"] if p[0].lower().star
 c = lambda fid: round(F[fid]["ini"] - 0.12, 3)
 e = lambda fid, w, d=0.05, n=0: round(pal(fid, w, n)[1] - d, 3)
 fim = lambda fid: F[fid]["fim"]
-ev = dict(c_com=1.15, disparar=e("F1", "disparar"), c_off=c("F2"), fanatical=e("F2", "fanatical"), c_custo=c("F2b"), adicional=e("F2b", "adicional"), c_sac=e("F2b", "lembas", 0.10),
+if VERSAO == "integral": ev = dict(c_com=1.15, disparar=e("F1", "disparar"), c_off=c("F2"), fanatical=e("F2", "fanatical"), c_custo=c("F2b"), adicional=e("F2b", "adicional"), c_sac=e("F2b", "lembas", 0.10),
           c_cem=c("F3"), cemiterio=e("F3", "cemitério"), c_disp=c("F3b"), dispara=e("F3b", "dispara"), c_cond=c("F3c") if "F3c" in F else None, c_efe=c("F3d"), embaralha=e("F3d", "embaralha"),
           c_nao=c("F4"), nao=e("F4", "não"), c_term=c("F4b"), conjurar=e("F4b", "conjurar"), c_pilha=c("F4c"), gatilho=e("F4c", "gatilho"), pilha=e("F4c", "pilha", 0.20),
           c_res=c("F5"), resolve=e("F5", "resolve"), c_grim=c("F5b"), grimorio=e("F5b", "grimório"), c_dep=c("F5c"), depois=e("F5c", "resolve"), c_mapa=c("F5d"), duas=e("F5d", "duas"), mapa=e("F5d", "mapa"),
           c_porque=c("F6") if "F6" in F else None, c_fim=c("F6b"), historia=e("F6b", "história"), logo=e("F6b", "parece", -0.10))
+else: ev = dict(c_com=1.30, disparar=e("F1", "disparar"), c_off=c("F2"), fanatical=e("F2", "fanatical"), deita=round(fim("F2") - 0.38, 3), c_custo=c("F2b"), sacrifica=e("F2b", "sacrifica", -0.15), adicional=e("F2b", "adicional"),
+          c_cem=c("F3"), cemiterio=e("F3", "cemitério"), c_disp=c("F3b"), dispara=e("F3b", "dispara"), c_esp=c("F4"), espera=e("F4", "espera"), conjurar=e("F4", "conjurar"),
+          c_pilha=c("F4c"), pilha=e("F4c", "pilha", 0.25), cima=e("F4c", "por"), c_res=c("F5"), resolve=e("F5", "resolve"), c_grim=c("F5b"), grimorio=e("F5b", "embaralhado"),
+          c_dep=c("F5c"), depois=e("F5c", "resolve"), c_mapa=c("F5d"), duas=e("F5d", "duas"), mapa=e("F5d", "mapa"), c_fim=c("F6b"), historia=e("F6b", "história"), logo=e("F6b", "parece", -0.10))
 json.dump({"versao": VERSAO, "total": TOT, "com_voz": tem_voz, "falas": falas, "eventos": ev}, open(f"{WK}/plano.json", "w"), ensure_ascii=False, indent=1)
 for f in falas: print(f["id"], f["ini"], f["fim"], " ".join(p[0] for p in f["palavras"]))
 if not 30 <= TOT <= 35: print(f"AVISO: fora do alvo de 30 a 35 s: {TOT}")

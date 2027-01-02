@@ -308,3 +308,4 @@ Formato: data · ID · frente · acontecimento · estado. Mais recente no fim.
 - 01/01/2027 · MB-VIT14 «Magic sem mistério: habilidade desencadeada»: vídeo final com a VOZ IBISSON, 33,63 s, 467 créditos. Nada publicado no Instagram.
 - 01/01/2027 · LL-R05 corrida de barras dos comandantes de 2026 (Lambe-lambe): vídeo v1 36,5 s sem voz, 0 créditos, entregue para revisão; pauta liberada às 23:34 UTC (Y'shtola). Nada publicado.
 - 02/01/2027 · MB-VIT15 «O custo também dispara habilidades?» (Mana & Burn · Vitrine): prévias sem voz A (54,3 s) e B (34,9 s), 0 créditos, entregues para revisão. Voz por autorizar. Nada publicado.
+- 02/01/2027 · MB-VIT15: vídeos finais com a VOZ IBISSON, Reels 31,8 s (pilha inclinada, 445 créditos) e Stories 49,7 s (772 créditos). Nada publicado no Instagram.

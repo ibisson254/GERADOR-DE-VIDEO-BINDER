@@ -98,10 +98,10 @@ def grande(img, t, k, t0, u=0.0, zoom=1.25, fy=0.5, marca=None, entra=True, **kw
     if u > 0.01: img.alpha_composite(alfa(BASE.copy(), u))
     credito(img, k, CRD)
 def brilho(t, t0, d=0.9): return (t - t0) / d if 0 <= t - t0 <= d else None
-def carimbo(img, t, t0, y, partes, cor, fs=104, rot=-6):
+def carimbo(img, t, t0, y, partes, cor, fs=104, rot=-6, x=W / 2):
     if t < t0: return
-    u = min((t - t0) * FPS / 5, 1); z = 1.6 - 0.6 * ease(u); lay, d = nova(); w = sum(larg(d, p, fs) for p, _ in partes) / 2 * z + 34 * z; h = 92 * z; x = W / 2
-    d.rounded_rectangle((x - w, y - h, x + w, y + h), 22, fill=(20, 18, 14, 238), outline=cor + (255,), width=10); linha(d, y, partes, fs * z, 2 * w)
+    u = min((t - t0) * FPS / 5, 1); z = 1.6 - 0.6 * ease(u); lay, d = nova(); w = sum(larg(d, p, fs) for p, _ in partes) / 2 * z + 34 * z; h = 92 * z
+    d.rounded_rectangle((x - w, y - h, x + w, y + h), 22, fill=(20, 18, 14, 238), outline=cor + (255,), width=10); linha(d, y, partes, fs * z, 2 * w, 0, x)
     img.alpha_composite(alfa(lay.rotate(rot, center=(x, y), resample=Image.BICUBIC), ease(u)))
 GOLD, PRT, VI = (0xE8, 0xC3, 0x6A), (0xC9, 0xCE, 0xD6), (190, 140, 255)     # gatilho, Lembas (incolor), mágica (preto)
 CUSTO = lambda u: [(0.076, 0.628, 0.835, 0.660, u, VM), (0.076, 0.660, 0.690, 0.692, u, VM)]      # LCI 105: «As an additional cost to cast this spell, / sacrifice an artifact or creature.»
@@ -204,8 +204,10 @@ def s_fim(img, t, t0):
     for i, s in enumerate(("CUSTO", "EVENTO", "GATILHO", "PILHA")): ps += [(s, AM if i < k else CZ)] + ([(" » ", BR)] if i < 3 else [])
     caixa(img, 1346, ps, GOLD, ramp(t, t0 + 0.25, 6), 74, 88, 60, 1020); caixa(img, 1446, [("O TOPO DA PILHA ", AM), ("RESOLVE PRIMEIRO", BR)], VI, ramp(t, EV["historia"], 6), 68, 84, 60, 1020)
     if t >= EV["logo"]: img.alpha_composite(alfa(LOCK.copy(), ramp(t, EV["logo"], 8)), ((W - 190) // 2, 1552))
-CENAS = [(0.0, s_gancho), (EV["c_com"], s_com), (EV["c_off"], s_off), (EV["c_custo"], s_custo), (EV["c_sac"], s_sac), (EV["c_cem"], s_cem), (EV["c_disp"], s_disp)] + ([(EV["c_cond"], s_cond)] if EV["c_cond"] else []) + [(EV["c_efe"], s_efe), (EV["c_nao"], s_nao), (EV["c_term"], s_pilha), (EV["c_pilha"], s_pilha), (EV["c_res"], s_res), (EV["c_grim"], s_grim), (EV["c_dep"], s_dep), (EV["c_mapa"], s_mapa)] + ([(EV["c_porque"], s_porque)] if EV["c_porque"] else []) + [(EV["c_fim"], s_fim)]
-CORTES = [(EV[k], cor) for k, cor in (("c_com", GOLD), ("c_off", VI), ("c_sac", VM), ("c_disp", GOLD), ("c_efe", GOLD), ("c_nao", VM), ("c_term", VI), ("c_pilha", GOLD), ("c_res", GOLD), ("c_dep", VI), ("c_mapa", VD), ("c_fim", GOLD))]
+if P["versao"] == "integral":
+    CENAS = [(0.0, s_gancho), (EV["c_com"], s_com), (EV["c_off"], s_off), (EV["c_custo"], s_custo), (EV["c_sac"], s_sac), (EV["c_cem"], s_cem), (EV["c_disp"], s_disp)] + ([(EV["c_cond"], s_cond)] if EV["c_cond"] else []) + [(EV["c_efe"], s_efe), (EV["c_nao"], s_nao), (EV["c_term"], s_pilha), (EV["c_pilha"], s_pilha), (EV["c_res"], s_res), (EV["c_grim"], s_grim), (EV["c_dep"], s_dep), (EV["c_mapa"], s_mapa)] + ([(EV["c_porque"], s_porque)] if EV["c_porque"] else []) + [(EV["c_fim"], s_fim)]
+    CORTES = [(EV[k], cor) for k, cor in (("c_com", GOLD), ("c_off", VI), ("c_sac", VM), ("c_disp", GOLD), ("c_efe", GOLD), ("c_nao", VM), ("c_term", VI), ("c_pilha", GOLD), ("c_res", GOLD), ("c_dep", VI), ("c_mapa", VD), ("c_fim", GOLD))]
+else: exec(compile(open(os.path.join(AQ, "cenas_reel.py")).read(), "cenas_reel.py", "exec"))
 def topo(img, t):
     d = ImageDraw.Draw(img); f = F("Geist-Bold", 38); ps = [("MAGIC SEM MISTÉRIO  ", BR), ("CUSTO E GATILHO", AM)]
     x = (W - sum(d.textlength(p, font=f) for p, _ in ps)) / 2 + 20

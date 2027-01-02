@@ -2,8 +2,9 @@
 
 ## Identificação
 - ID editorial: MB-VIT15 (dado pelo fundador; livre no registo a 02/01/2027) · formato Mana & Burn · Vitrine, com a VOZ IBISSON (`nucleo/DECISOES.md` 29/12/2026).
-- Estado no registo: EM PRODUÇÃO. **Prévia sem voz entregue; voz por autorizar.**
+- Estado no registo: PUBLICADO pela regra de 28/11/2026 (voz autorizada = publicado); **não saiu no Instagram**.
 - Pedido do fundador: 02/01/2027 09:50 UTC, «PROMPT MASTER» da MB-VIT15. Print do comentário às 10:02 («Tem que colocar esse comentário»).
+- Voz autorizada: 02/01/2027 10:37 UTC, para os dois vídeos («pode botar a voz nessa e faça um novo para postar no Reels», «pode colocar a voz também nesse que você fez. Vou postar nos stories»).
 - **Aprovação do fundador: por escrever, depois de ver e ouvir o vídeo com voz.**
 
 ## Originalidade
@@ -14,24 +15,26 @@
 - Tese: pagar um custo pode disparar uma habilidade, que espera o fim da conjuração e resolve primeiro.
 - Classe: regra / tutorial, com participação da comunidade. Complexidade: média.
 
-## Gancho visual (7 campos)
-1. Quadro 0: Lembas inteiro, «O CUSTO TAMBÉM DISPARA?».
-2. Objeto: Lembas (LTR 243).
-3. Ação no primeiro segundo: carimbo «SACRIFICADO!» aos 0,4 s e o disparo aos 0,6 s.
-4. Som: pancada grave e estalo.
-5. Até 3 s: o comentário real, aos 1,2 s.
-6. Promessa: saber se o custo dispara outra habilidade.
-7. Pagamento: o disparo na F3b e a pilha na F4c.
+## Gancho visual (7 campos, Reels)
+1. Quadro 0: a pilha inclinada, Lembas por cima da Fanatical Offering, «O CUSTO TAMBÉM DISPARA?» e «QUEM RESOLVE PRIMEIRO?».
+2. Objeto: as duas cartas empilhadas.
+3. Ação no primeiro segundo: a carta de cima salta e brilha aos 0,35 s.
+4. Som: pancada grave e tom.
+5. Até 3 s: o comentário real, aos 1,3 s.
+6. Promessa: saber qual resolve primeiro.
+7. Pagamento: o gatilho deita-se no topo (F4c) e resolve primeiro (F5).
 
-## Roteiro
-`roteiro_temporizado.md`, com duas versões:
-- **A, integral:** roteiro do fundador, sem mudar uma palavra. 54,3 s estimados, 772 caracteres de voz.
-- **B, curta:** cortada para caber no alvo de 30 a 35 s. 34,9 s, 490 caracteres. **É proposta: as falas mudam e precisam de aprovação.**
+## Os dois vídeos
+| | Reels | Stories |
+|---|---|---|
+| Duração | 31,8 s (máximo pedido: 35 s) | 49,7 s |
+| Roteiro | novo, cortado, a pedido do fundador | o do fundador, sem mudar uma palavra |
+| Pilha | inclinada, uma carta por baixo da outra, como na MB-VIT07 e na MB-VIT10 (pedido de 10:37 UTC) | de frente, a da prévia A |
 
-O roteiro pedido não cabe em 35 s ao ritmo da VOZ IBISSON. Falta o fundador escolher.
+Falas e tempos: `roteiro_temporizado.md`. As falas do Reels mudaram: falta o fundador confirmá-las ao ouvir.
 
 ## Rubrica do gancho (SHOWRUNNER §4.1, prevista, 1 a 5)
-Relevância visual 5 · impacto 4 · clareza 4 · curiosidade 4 · pagamento 5 · identidade 5. Falta a medida no vídeo com voz.
+Relevância visual 5 · impacto 4 · clareza 4 · curiosidade 4 · pagamento 5 · identidade 5. Medida nos quadros do Reels: igual.
 Rubrica de seleção: não se aplica, o tema e o roteiro vieram do fundador.
 
 ## Comentário da comunidade
@@ -41,34 +44,33 @@ Recorte do print real, sem edição (foto, @, texto). Só os cantos foram arredo
 `cards/FONTES.md`. Uma carta dominante por cena; na compra, a ficha de Mapa domina e os dois versos ficam pequenos.
 
 ## Produção
-- Pipeline `render/plano.py <trabalho> [integral|curta]` → `render.py` → `audio.py` → `capa.py`, a partir da MB-VIT14. Novo: print real, pilha em pé, grimório a embaralhar, marca-texto translúcido em vez de contorno (o contorno riscava as letras).
-- **Trilha:** `manaburn/musica.mp3` a partir de 8 s. Na prévia, trilha e efeitos, sem voz. Easter egg: nenhum.
-- **Voz:** por gerar. `voice_id` em `series.yaml`; texto em `audio/texto_voz_*.txt`. Estimativa pela MB-VIT14 (cerca de 1 crédito por caractere): A ≈ 775, B ≈ 490.
-- Cabeçalho «MAGIC SEM MISTÉRIO», como nas MB-VIT06 a 14; o pedido não o refere.
+- Pipeline `render/plano.py <trabalho> [integral|reel]` → `render.py` → `audio.py` → `capa.py`. `render/cenas_reel.py` tem as cenas da pilha inclinada, com as poses da MB-VIT10 para duas cartas.
+- **Voz:** ElevenLabs, clone «Ibisson» `oS20b1i76568OLHHI5St`, `eleven_v4`, 02/01/2027, uma tomada por vídeo (não gerar de novo): Reels 28,56 s, **445 créditos**, flow `53EOxpt93PmsDbauzLs7`; Stories 47,12 s, **772 créditos**, flow `Y6paDR4Csd0Wk4XE51A9`. Total: 1.217. Sem efeitos nem mudança de velocidade. Marcas de palavra do ElevenLabs.
+- **Trilha:** `manaburn/musica.mp3` a partir de 8 s, 22,5 dB abaixo da voz na fala. Easter egg: nenhum.
 
-## Controlo de qualidade (prévias, `qc.json`)
-| Critério | Alvo | A | B |
+## Controlo de qualidade (ficheiros finais, `qc.json`)
+| Critério | Alvo | Reels | Stories |
 |---|---|---|---|
 | Resolução / fps / codecs | 1080×1920, 30, H.264 + AAC 48 kHz | sim | sim |
-| Duração | 30 a 35 s | 54,3 s (fora) | 34,9 s |
-| Loudness / pico | −14 LUFS / < −1 dBTP | −14,0 / −2,2 | −14,0 / −2,9 |
-| Maior intervalo entre planos | ≤ 6 s | 4,6 s | 3,9 s |
-| Render determinista | igual com sementes diferentes | igual (1 quadro) | mesmo código |
+| Duração | ≤ 35 s no Reels | 31,8 s | 49,7 s |
+| Loudness / pico | −14 LUFS / < −1 dBTP | −14,0 / −2,3 | −14,0 / −2,3 |
+| Voz menos música | ≥ 20 dB | 22,5 dB | 22,5 dB |
+| Maior intervalo entre planos | ≤ 6 s | 4,0 s | 4,8 s |
 | Cortes laterais | carta inteira | sim | sim |
+| Loop | volta ao quadro 0 | mesma composição | mesma carta |
 | Fecho do scanner | não se usa | ausente | ausente |
-| Voz menos música | ≥ 20 dB | por medir, sem voz | por medir, sem voz |
 
-Visto em quadros parados, não em reprodução. O QC final só fecha com a voz.
+Retenção: quadro 0 com Magic, som em cada revelação. Visto em quadros do ficheiro final, um por segundo; a voz foi medida, não ouvida por uma pessoa nem transcrita.
 
-## Por ouvir quando houver voz
+## Por ouvir antes de publicar
 «Lembas», «Fanatical Offering», «desencadeada» e «grimório».
 
-## Ficheiros (não versionados)
-- `ManaBurn_Vitrine15_PREVIA_A_integral.mp4` e `ManaBurn_Vitrine15_PREVIA_B_35s.mp4`, entregues na conversa de 02/01/2027. Refazem-se com os scripts de `render/`.
-- Capa: `capa.jpg`, nesta pasta.
+## Ficheiros finais (não versionados)
+- Vídeos: `ManaBurn_Vitrine15_REELS.mp4` (31,8 s) e `ManaBurn_Vitrine15_STORIES.mp4` (49,7 s) · entregues na conversa de 02/01/2027 (projeto «Binder Marketing»; `/mnt/project-files` não existia nessa sessão)
+- Capa do Reels: `capa.jpg`, nesta pasta
 
 ## Pacote de publicação
-- [x] `legenda.txt` (texto do fundador; acrescentados só créditos e hashtags) · [x] `comentario_fixado.txt` · [x] `texto_alternativo.txt` · [x] `fontes.md` · [x] `capa.jpg` · [ ] vídeo com voz
+- [x] `legenda.txt` (texto do fundador; acrescentados só créditos e hashtags) · [x] `comentario_fixado.txt` · [x] `texto_alternativo.txt` · [x] `fontes.md` · [x] `capa.jpg` · [x] vídeos com voz
 
 ## Depois de publicar
 - Convite de collab a @minhascartinhasmtg, se o fundador quiser. Data, hora e métricas: por preencher.

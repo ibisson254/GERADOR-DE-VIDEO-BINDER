@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 02/01/2027 (10:37 UTC) · MB-VIT15: voz em dois vídeos e pilha inclinada no Reels
+- **Fundador:** «muito muito longo o episódio, no máximo 35 segundos. Mas pode botar a voz nessa e faça um novo para postar no Reels. […] em vez de aparecer uma carta de frente, aparece uma carta por baixo da outra. […] pode colocar a voz também nesse que você fez. Vou postar nos stories.»
+- **O quê:** uma geração da VOZ IBISSON para cada vídeo. O do roteiro integral vai para os Stories; o do Reels tem no máximo 35 s e mostra a pilha inclinada, como na MB-VIT07 e na MB-VIT10, com as duas cartas juntas.
+- **Impacto:** só o MB-VIT15.
+
 ## 01/01/2027 (23:34 UTC) · LL-R05: Y'shtola liberada na corrida dos comandantes
 - **Fundador:** escolheu «Liberar a Y'shtola» no cartão «Liberar a Y'shtola de novo neste Reel da corrida dos comandantes?».
 - **O quê:** só no LL-R05, libera a Y'shtola, que o `memoria.py` bloqueia pelo MB-EP40 e pelo LL-R04.
