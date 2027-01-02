@@ -121,5 +121,68 @@
    "personagens inteiros e no modelo",
    "sem corte lateral"
   ]
+ },
+ "korvold_previa": {
+  "video": "korvold.mp4",
+  "frente": "manaburn",
+  "formato": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 52.8,
+   "vcodec": "h264",
+   "pix_fmt": "yuv420p",
+   "vdur": 52.8,
+   "acodec": "aac",
+   "arate": 48000,
+   "adur": 52.8,
+   "mb": 30.7
+  },
+  "duracao_sem_fecho": 52.8,
+  "lufs": -14.0,
+  "pico_dbtp": -1.9,
+  "alvo_audio": {
+   "lufs": -14.0,
+   "pico_max": -1.0,
+   "som_obrigatorio": true
+  },
+  "silencios_s": [],
+  "pretos_s": [],
+  "fecho": {
+   "exigido": false,
+   "presente": null,
+   "diferenca_media": null,
+   "inicio_s": null
+  },
+  "cortes_s": [
+   2.37,
+   3.07,
+   5.3,
+   10.97,
+   17.7,
+   22.73,
+   25.27,
+   35.13,
+   38.13,
+   39.4,
+   41.23,
+   45.27,
+   48.9,
+   48.93
+  ],
+  "quadros_na_folha": 53,
+  "problemas": [],
+  "zona_segura_aprox_px": {
+   "topo": 220,
+   "base": 380,
+   "direita": 140
+  },
+  "conferir_a_olho": [
+   "legendas e textos fora da zona vermelha",
+   "carta inteira, também nos zooms",
+   "nada a tapar fontes ou rodapés",
+   "personagens inteiros e no modelo",
+   "sem corte lateral"
+  ]
  }
 }

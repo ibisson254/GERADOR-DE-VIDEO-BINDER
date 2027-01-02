@@ -1,0 +1,15 @@
+Antes do vídeo, você achava que era A (Harrow) ou B (Korvold)?
+
+@minhascartinhasmtg, muito obrigado pela ideia!
+
+Passo a passo:
+1. Você anuncia Harrow, e ela já vai para a pilha.
+2. Paga o mana e sacrifica um terreno.
+3. O Korvold dispara, mas espera a mágica terminar de ser conjurada.
+4. O gatilho entra na pilha, acima de Harrow.
+5. O gatilho resolve: Korvold ganha um marcador +1/+1 e você compra uma carta.
+6. Harrow resolve: você busca até dois terrenos básicos e coloca no campo de batalha.
+
+Cuidado: isso vale quando o sacrifício é custo. Se você sacrifica durante a resolução de um efeito, o efeito termina primeiro e só depois o gatilho entra na pilha.
+
+Fonte: esclarecimentos oficiais de Korvold (04/10/2019) e Mayhem Devil (03/05/2019), no Scryfall.

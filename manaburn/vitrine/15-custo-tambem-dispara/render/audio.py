@@ -31,7 +31,7 @@ if P["versao"] == "integral":
     boom(e["c_dep"], 0.7); tom(e["depois"], 587, 0.6); sopro(e["c_mapa"] - 0.05, 0.26, 0.6); boom(e["duas"] + 0.1, 0.7); sopro(e["mapa"] - 0.10, 0.28, 0.6); boom(e["mapa"] + 0.1, 0.8); tom(e["mapa"] + 0.1, 880, 0.5)
     if e["c_porque"]: boom(e["c_porque"], 0.6); [estalo(e["c_porque"] + 0.5 + 0.8 * k, 600 + 120 * k, 0.45) for k in range(3)]
     sopro(e["c_fim"] - 0.05, 0.35, 0.6); boom(e["c_fim"], 0.6); [estalo(e["c_fim"] + 0.35 + 0.28 * k, 600 + 90 * k, 0.4) for k in range(4)]; estalo(e["historia"], 880, 0.45); estalo(e["logo"] + 0.15, 980, 0.4)
-else:   # Reel com a pilha inclinada
+elif P["versao"] == "reel":   # Reel com a pilha inclinada
     boom(0.0, 1.0); boom(0.35, 0.8); tom(0.35, 659, 0.5); sopro(e["c_com"] - 0.05, 0.32, 0.7); tom(e["c_com"] + 0.12, 659, 0.5); estalo(e["disparar"], 880, 0.45)
     boom(e["c_off"], 0.8); sopro(e["deita"], 0.34, 0.8); boom(e["deita"] + 0.33, 0.9); sopro(e["c_custo"], 0.26, 0.6); boom(e["sacrifica"], 1.0); estalo(e["sacrifica"] + 0.05, 240, 0.6); estalo(e["adicional"], 700, 0.4)
     sopro(e["c_cem"], 0.45, 0.7); boom(e["cemiterio"], 0.9); boom(e["c_disp"], 0.5); tom(e["dispara"], 659, 0.6); estalo(e["dispara"], 880, 0.5)
@@ -39,6 +39,14 @@ else:   # Reel com a pilha inclinada
     boom(e["c_res"], 0.5); sopro(e["resolve"] - 0.05, 0.26, 0.7); tom(e["resolve"] + 0.1, 784, 0.6); sopro(e["c_grim"], 0.30, 0.6); [sopro(e["c_grim"] + 0.35 + 0.28 * k, 0.24, 0.5) for k in range(4)]; tom(e["grimorio"], 988, 0.4)
     boom(e["c_dep"], 0.6); sopro(e["depois"] - 0.05, 0.26, 0.7); tom(e["depois"] + 0.1, 587, 0.6); sopro(e["c_mapa"] - 0.05, 0.26, 0.6); boom(e["duas"] + 0.1, 0.7); sopro(e["mapa"] - 0.10, 0.28, 0.6); boom(e["mapa"] + 0.1, 0.8); tom(e["mapa"] + 0.1, 880, 0.5)
     sopro(e["c_fim"] - 0.05, 0.35, 0.6); boom(e["c_fim"], 0.7); estalo(e["historia"], 880, 0.45); estalo(e["logo"] + 0.15, 980, 0.4)
+else:   # korvold
+    boom(0.0, 1.0)
+    for k in ("sac0", "disp0", "sacrificar", "dispara", "cresce2", "dano"): boom(e[k], 1.0); estalo(e[k] + 0.03, 240, 0.6)
+    for k in ("disp0", "dispara"): tom(e[k], 659, 0.6); estalo(e[k] + 0.06, 880, 0.5)
+    for k in ("c_quiz", "c_com", "c_kor", "c_txt", "c_har", "c_sac", "c_esp", "c_pilha", "c_res", "c_cre", "c_dep", "c_ter", "c_dev", "c_reg", "c_fim"): boom(e[k], 0.5); sopro(e[k] - 0.05, 0.28, 0.6)
+    for k in ("resolve0", "obrigado", "cresce", "compra", "espera", "embaixo", "antes", "pagou", "disparou", "seu", "logo"): estalo(e[k], 800, 0.45)
+    tom(e["obrigado"], 784, 0.5); tom(e["conjurar"], 440, 0.5); boom(e["conjurar"], 0.7); sopro(e["deita"], 0.34, 0.8); boom(e["deita"] + 0.33, 0.9); sopro(e["cima"], 0.34, 0.8); boom(e["cima"] + 0.33, 1.0); tom(e["cima"] + 0.33, 659, 0.6)
+    tom(e["resolve"] + 0.1, 784, 0.7); tom(e["cresce2"], 880, 0.5); sopro(e["compra2"] - 0.08, 0.26, 0.6); boom(e["dois"], 0.8); tom(e["dois"], 988, 0.5); sopro(e["vai"], 0.32, 0.7); boom(e["vai"] + 0.30, 0.9)
 med = {}
 if P["com_voz"]:
     voz = wf.read(f"{WK}/voz.wav")[1].astype(np.float32); voz = np.pad(voz, (0, max(0, N - len(voz))))[:N]; voz *= db(-14.6 - lufs(voz)); mus *= db(-22 - lufs(mus))

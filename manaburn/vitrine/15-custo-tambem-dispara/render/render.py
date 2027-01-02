@@ -18,6 +18,12 @@ CARTAS = {
  "lembas":   dict(tipo="incolor", l="Lembas · O Senhor dos Anéis (LTR, 2023) · Arte: Viko Menezes", c="© Wizards of the Coast · © MEE", seed=7),
  "offering": dict(tipo="preto", l="Fanatical Offering · Ixalan (LCI, 2023) · Arte: Raluca Marinescu", c="© Wizards of the Coast", seed=11),
  "mapa":     dict(tipo="incolor", l="Ficha de Mapa · Ixalan (LCI, 2023) · Arte: Francesca Baerald", c="© Wizards of the Coast", seed=13),
+ "korvold":  dict(tipo="vermelho+verde+preto", l="Korvold, Fae-Cursed King · Trono de Eldraine (ELD, 2019) · Arte: Wisnu Tan", c="© Wizards of the Coast", seed=19),
+ "harrow":   dict(tipo="verde", l="Harrow · Edge of Eternities Commander (EOC, 2025) · Arte: Rob Alexander", c="© Wizards of the Coast", seed=23),
+ "devil":    dict(tipo="vermelho", l="Mayhem Devil · Guerra da Centelha (WAR, 2019) · Arte: Dmitry Burmak", c="© Wizards of the Coast", seed=29),
+ "forest":   dict(tipo="verde", l="Forest · Unhinged (UNH, 2004) · Arte: John Avon", c="© Wizards of the Coast", seed=31),
+ "mountain": dict(tipo="vermelho", l="Mountain e Swamp · Unhinged (UNH, 2004) · Arte: John Avon", c="© Wizards of the Coast", seed=37),
+ "swamp":    dict(tipo="preto", l="", c="", seed=41),
  "back":     dict(tipo="incolor", l="", c="", seed=17)}
 AZ, LA, RX, PR = (0x5C, 0xB4, 0xFF), (0xFF, 0x6A, 0x3C), (0x8E, 0x5C, 0xD0), (0xC9, 0xCE, 0xD6)
 CW, TOPO = 920, 392; CH = round(CW * 1040 / 745); CY = TOPO + CH / 2
@@ -207,7 +213,8 @@ def s_fim(img, t, t0):
 if P["versao"] == "integral":
     CENAS = [(0.0, s_gancho), (EV["c_com"], s_com), (EV["c_off"], s_off), (EV["c_custo"], s_custo), (EV["c_sac"], s_sac), (EV["c_cem"], s_cem), (EV["c_disp"], s_disp)] + ([(EV["c_cond"], s_cond)] if EV["c_cond"] else []) + [(EV["c_efe"], s_efe), (EV["c_nao"], s_nao), (EV["c_term"], s_pilha), (EV["c_pilha"], s_pilha), (EV["c_res"], s_res), (EV["c_grim"], s_grim), (EV["c_dep"], s_dep), (EV["c_mapa"], s_mapa)] + ([(EV["c_porque"], s_porque)] if EV["c_porque"] else []) + [(EV["c_fim"], s_fim)]
     CORTES = [(EV[k], cor) for k, cor in (("c_com", GOLD), ("c_off", VI), ("c_sac", VM), ("c_disp", GOLD), ("c_efe", GOLD), ("c_nao", VM), ("c_term", VI), ("c_pilha", GOLD), ("c_res", GOLD), ("c_dep", VI), ("c_mapa", VD), ("c_fim", GOLD))]
-else: exec(compile(open(os.path.join(AQ, "cenas_reel.py")).read(), "cenas_reel.py", "exec"))
+elif P["versao"] == "reel": exec(compile(open(os.path.join(AQ, "cenas_reel.py")).read(), "cenas_reel.py", "exec"))
+else: exec(compile(open(os.path.join(AQ, "cenas_reel.py")).read().split("def s_gancho(")[0] + open(os.path.join(AQ, "cenas_korvold.py")).read(), "cenas_korvold.py", "exec"))   # funções da pilha + cenas do Korvold
 def topo(img, t):
     d = ImageDraw.Draw(img); f = F("Geist-Bold", 38); ps = [("MAGIC SEM MISTÉRIO  ", BR), ("CUSTO E GATILHO", AM)]
     x = (W - sum(d.textlength(p, font=f) for p, _ in ps)) / 2 + 20

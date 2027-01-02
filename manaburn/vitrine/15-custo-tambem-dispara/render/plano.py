@@ -1,5 +1,5 @@
 """MB-VIT15 «O custo também dispara habilidades?» · plano: põe as falas na linha do tempo. Base: plano.py da MB-VIT14.
-Uma só voz (Ibisson, regra permanente da Vitrine de 29/12/2026). Uso: python3 plano.py <trabalho> [integral|reel]
+Uma só voz (Ibisson, regra permanente da Vitrine de 29/12/2026). Uso: python3 plano.py <trabalho> [integral|reel|korvold]
 Com <trabalho>/words.json + audio/ibisson.mp3 (ElevenLabs) corta as falas pelas marcas de palavra e grava voz.wav.
 Sem words.json (prévia sem voz) estima o tempo de cada palavra (17,0 caracteres/s, pela voz da MB-VIT14) e não grava voz."""
 import json, os, re, subprocess, sys
@@ -34,11 +34,28 @@ REEL = [("F1", "*Sacrificar* uma carta como *custo* pode *disparar* outra habili
      ("F5c", "Depois, a Fanatical Offering *resolve:*", 0.22, 0.35),
      ("F5d", "*duas* *cartas* e um *Mapa.*", 0.10, 0.80),
      ("F6b", "A *pilha* tem mais *história* do que parece!", 0.30, 0)]
+KORVOLD = [("F1", "Você *sacrifica* um terreno e o *Korvold* *dispara!*", 0.0, 0),
+     ("F1b", "Quem *resolve* *primeiro?*", 0.15, 0.45),
+     ("F2", "Essa ideia veio do *Minhas* *Cartinhas* MTG, aqui nos comentários. *Muito* *obrigado!*", 0.25, 0.35),
+     ("F3", "O *Korvold* já está na mesa.", 0.25, 0),
+     ("F3b", "Toda vez que você *sacrifica* algo, ele *cresce* e você *compra* uma carta.", 0.15, 0.20),
+     ("F4", "Aí você conjura *Harrow.*", 0.25, 0.15),
+     ("F4b", "Para pagar, precisa *sacrificar* um *terreno.*", 0.12, 0.25),
+     ("F5", "Sacrificou? O Korvold *dispara!*", 0.20, 0.20),
+     ("F5b", "Mas ele *espera* você terminar de *conjurar.*", 0.15, 0.25),
+     ("F6", "Agora olha a *pilha:*", 0.20, 0),
+     ("F6b", "Harrow *embaixo,* Korvold em *cima.*", 0.15, 0.35),
+     ("F7", "Quem está em cima *resolve* *primeiro!*", 0.20, 0.15),
+     ("F7b", "Korvold *cresce* e você *compra* uma carta.", 0.15, 0.25),
+     ("F8", "Só depois, *Harrow* *busca* *dois* *terrenos.*", 0.25, 0.30),
+     ("F9", "Com *Mayhem* *Devil* é igual: o *dano* vem *antes* da mágica.", 0.25, 0.25),
+     ("F10", "Guarde assim: *pagou,* *disparou,* vai por *cima.*", 0.25, 0.25),
+     ("F10b", "*Qual* carta faz isso no *seu* deck?", 0.20, 0)]
 VERSAO = sys.argv[2] if len(sys.argv) > 2 else "integral"
-L = INTEGRAL if VERSAO == "integral" else REEL
+L = dict(integral=INTEGRAL, reel=REEL, korvold=KORVOLD)[VERSAO]
 DITO = {}
 dito = lambda w: DITO.get(w.replace("*", ""), w.replace("*", ""))
-PAR = {k: " " for k in ("F2b", "F3b", "F3c", "F3d", "F4b", "F4c", "F5b", "F5c", "F5d", "F6b") + (("F4",) if VERSAO == "reel" else ())}   # continua o parágrafo anterior; as outras falas abrem parágrafo
+PAR = {k: " " for k in ("F1b", "F3b", "F4b", "F5b", "F6b", "F7b", "F10b") if VERSAO == "korvold"} or {k: " " for k in ("F2b", "F3b", "F3c", "F3d", "F4b", "F4c", "F5b", "F5c", "F5d", "F6b") + (("F4",) if VERSAO == "reel" else ())}   # continua o parágrafo anterior; as outras falas abrem parágrafo
 open(f"{WK}/voz_texto.txt", "w").write("".join((PAR.get(f, "\n\n") if i else "") + " ".join(dito(w) for w in t.split()) for i, (f, t, *_) in enumerate(L)) + "\n")
 tem_voz = os.path.exists(f"{WK}/words.json")
 Wd = json.load(open(f"{WK}/words.json"))[V] if tem_voz else None
@@ -84,7 +101,7 @@ for fid, txt, antes, depois in L:
             c += d + (0.20 if p[-1] in ".?!:…" else 0.10 if p[-1] == "," else 0)
         dur = pal[-1][2] - t + 0.1
     falas.append({"id": fid, "voz": V, "ini": round(t, 3), "fim": round(t + dur, 3), "palavras": pal}); t += dur + depois
-TOT = round(falas[-1]["fim"] + (1.7 if VERSAO == "integral" else 1.5), 3)   # tempo para ler as duas caixas do fim
+TOT = round(falas[-1]["fim"] + (1.5 if VERSAO == "reel" else 1.7), 3)   # tempo para ler as duas caixas do fim
 if tem_voz:
     v = np.zeros(int(TOT * SR) + SR, np.float32)
     for t0, x in segs: i = int(t0 * SR); v[i:i + len(x)] += x
@@ -99,11 +116,16 @@ if VERSAO == "integral": ev = dict(c_com=1.15, disparar=e("F1", "disparar"), c_o
           c_nao=c("F4"), nao=e("F4", "não"), c_term=c("F4b"), conjurar=e("F4b", "conjurar"), c_pilha=c("F4c"), gatilho=e("F4c", "gatilho"), pilha=e("F4c", "pilha", 0.20),
           c_res=c("F5"), resolve=e("F5", "resolve"), c_grim=c("F5b"), grimorio=e("F5b", "grimório"), c_dep=c("F5c"), depois=e("F5c", "resolve"), c_mapa=c("F5d"), duas=e("F5d", "duas"), mapa=e("F5d", "mapa"),
           c_porque=c("F6") if "F6" in F else None, c_fim=c("F6b"), historia=e("F6b", "história"), logo=e("F6b", "parece", -0.10))
-else: ev = dict(c_com=1.30, disparar=e("F1", "disparar"), c_off=c("F2"), fanatical=e("F2", "fanatical"), deita=round(fim("F2") - 0.38, 3), c_custo=c("F2b"), sacrifica=e("F2b", "sacrifica", -0.15), adicional=e("F2b", "adicional"),
+elif VERSAO == "reel": ev = dict(c_com=1.30, disparar=e("F1", "disparar"), c_off=c("F2"), fanatical=e("F2", "fanatical"), deita=round(fim("F2") - 0.38, 3), c_custo=c("F2b"), sacrifica=e("F2b", "sacrifica", -0.15), adicional=e("F2b", "adicional"),
           c_cem=c("F3"), cemiterio=e("F3", "cemitério"), c_disp=c("F3b"), dispara=e("F3b", "dispara"), c_esp=c("F4"), espera=e("F4", "espera"), conjurar=e("F4", "conjurar"),
           c_pilha=c("F4c"), pilha=e("F4c", "pilha", 0.25), cima=e("F4c", "por"), c_res=c("F5"), resolve=e("F5", "resolve"), c_grim=c("F5b"), grimorio=e("F5b", "embaralhado"),
           c_dep=c("F5c"), depois=e("F5c", "resolve"), c_mapa=c("F5d"), duas=e("F5d", "duas"), mapa=e("F5d", "mapa"), c_fim=c("F6b"), historia=e("F6b", "história"), logo=e("F6b", "parece", -0.10))
+else: ev = dict(sac0=e("F1", "sacrifica", -0.10), disp0=e("F1", "dispara"), c_quiz=c("F1b"), resolve0=e("F1b", "resolve"), c_com=c("F2"), obrigado=e("F2", "muito"), c_kor=c("F3"), c_txt=c("F3b"), sac1=e("F3b", "sacrifica"), cresce=e("F3b", "cresce"), compra=e("F3b", "compra"),
+          c_har=c("F4"), deita=round(fim("F4") - 0.20, 3), c_sac=c("F4b"), sacrificar=e("F4b", "sacrificar", -0.15), c_disp=c("F5"), dispara=e("F5", "dispara"), c_esp=c("F5b"), espera=e("F5b", "espera"), conjurar=e("F5b", "conjurar"),
+          c_pilha=c("F6"), embaixo=e("F6b", "embaixo"), cima=e("F6b", "korvold", 0.10), c_res=c("F7"), resolve=e("F7", "resolve"), c_cre=c("F7b"), cresce2=e("F7b", "cresce"), compra2=e("F7b", "compra"),
+          c_dep=c("F8"), harrow=e("F8", "harrow"), c_ter=e("F8", "busca"), dois=e("F8", "dois"), c_dev=c("F9"), dano=e("F9", "dano"), antes=e("F9", "antes"), c_reg=c("F10"), pagou=e("F10", "pagou"), disparou=e("F10", "disparou"), vai=e("F10", "vai"),
+          c_fim=c("F10b"), seu=e("F10b", "seu"), logo=e("F10b", "deck", -0.10))
 json.dump({"versao": VERSAO, "total": TOT, "com_voz": tem_voz, "falas": falas, "eventos": ev}, open(f"{WK}/plano.json", "w"), ensure_ascii=False, indent=1)
 for f in falas: print(f["id"], f["ini"], f["fim"], " ".join(p[0] for p in f["palavras"]))
-if not 30 <= TOT <= 35: print(f"AVISO: fora do alvo de 30 a 35 s: {TOT}")
+if VERSAO == "reel" and not 30 <= TOT <= 35: print(f"AVISO: fora do alvo de 30 a 35 s: {TOT}")
 print(V, len(open(f"{WK}/voz_texto.txt").read().strip()), "caracteres de voz"); print("TOTAL", TOT)

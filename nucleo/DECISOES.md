@@ -2,6 +2,11 @@
 
 Uma entrada por alteração de regra: data · o quê · porquê · impacto. Mais recente no topo.
 
+## 02/01/2027 (16:37 UTC) · MB-VIT15: nova versão longa com cartas conhecidas
+- **Fundador:** «citar o seguidor e agradecer a pessoa que comentou […] eu quero uma cartas mais coloridas e mais conhecidas para o público se identificar busque informações de cartas que as pessoas mais tem dúvidas […] ganchos visual para reter […] explicação mais simples. Refine essa ideia».
+- **O quê:** refaz o vídeo longo da MB-VIT15 com Korvold, Harrow e Mayhem Devil. Mesmo ID; é a mesma pauta, por isso o bloqueio do `memoria.py` contra a própria MB-VIT15 não se aplica.
+- **Impacto:** só o MB-VIT15. Voz nova por autorizar.
+
 ## 02/01/2027 (10:37 UTC) · MB-VIT15: voz em dois vídeos e pilha inclinada no Reels
 - **Fundador:** «muito muito longo o episódio, no máximo 35 segundos. Mas pode botar a voz nessa e faça um novo para postar no Reels. […] em vez de aparecer uma carta de frente, aparece uma carta por baixo da outra. […] pode colocar a voz também nesse que você fez. Vou postar nos stories.»
 - **O quê:** uma geração da VOZ IBISSON para cada vídeo. O do roteiro integral vai para os Stories; o do Reels tem no máximo 35 s e mostra a pilha inclinada, como na MB-VIT07 e na MB-VIT10, com as duas cartas juntas.

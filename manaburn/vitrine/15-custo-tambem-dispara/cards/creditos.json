@@ -37,5 +37,83 @@
   "oracle": "{1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)",
   "imagem": "highres_scan",
   "url": "https://scryfall.com/card/tlci/17/map"
+ },
+ {
+  "ficheiro": "korvold.png",
+  "nome": "Korvold, Fae-Cursed King",
+  "set": "eld",
+  "set_name": "Throne of Eldraine",
+  "numero": "329",
+  "ano": "2019",
+  "artista": "Wisnu Tan",
+  "tipo": "Legendary Creature — Dragon Noble",
+  "oracle": "Flying\nWhenever Korvold enters or attacks, sacrifice another permanent.\nWhenever you sacrifice a permanent, put a +1/+1 counter on Korvold and draw a card.",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/eld/329/korvold-fae-cursed-king"
+ },
+ {
+  "ficheiro": "harrow.png",
+  "nome": "Harrow",
+  "set": "eoc",
+  "set_name": "Edge of Eternities Commander",
+  "numero": "98",
+  "ano": "2025",
+  "artista": "Rob Alexander",
+  "tipo": "Instant",
+  "oracle": "As an additional cost to cast this spell, sacrifice a land.\nSearch your library for up to two basic land cards, put them onto the battlefield, then shuffle.",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/eoc/98/harrow"
+ },
+ {
+  "ficheiro": "devil.png",
+  "nome": "Mayhem Devil",
+  "set": "war",
+  "set_name": "War of the Spark",
+  "numero": "204",
+  "ano": "2019",
+  "artista": "Dmitry Burmak",
+  "tipo": "Creature — Devil",
+  "oracle": "Whenever a player sacrifices a permanent, this creature deals 1 damage to any target.",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/war/204/mayhem-devil"
+ },
+ {
+  "ficheiro": "forest.png",
+  "nome": "Forest",
+  "set": "unh",
+  "set_name": "Unhinged",
+  "numero": "140",
+  "ano": "2004",
+  "artista": "John Avon",
+  "tipo": "Basic Land — Forest",
+  "oracle": "({T}: Add {G}.)",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/unh/140/forest"
+ },
+ {
+  "ficheiro": "mountain.png",
+  "nome": "Mountain",
+  "set": "unh",
+  "set_name": "Unhinged",
+  "numero": "139",
+  "ano": "2004",
+  "artista": "John Avon",
+  "tipo": "Basic Land — Mountain",
+  "oracle": "({T}: Add {R}.)",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/unh/139/mountain"
+ },
+ {
+  "ficheiro": "swamp.png",
+  "nome": "Swamp",
+  "set": "unh",
+  "set_name": "Unhinged",
+  "numero": "138",
+  "ano": "2004",
+  "artista": "John Avon",
+  "tipo": "Basic Land — Swamp",
+  "oracle": "({T}: Add {B}.)",
+  "imagem": "highres_scan",
+  "url": "https://scryfall.com/card/unh/138/swamp"
  }
 ]
